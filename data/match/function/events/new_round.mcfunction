@@ -33,8 +33,8 @@ bossbar set match:timer players @a[tag=in_game]
 bossbar set match:timer value 10
 bossbar set match:timer visible true
 
-# Rimozione overtime
-stopwatch remove match:overtime
+# Rimozione overtime (stopwatch, punteggi e testo, nel caso fosse scattato durante la pausa)
+function match:events/overtime/stop
 stopwatch remove match:round_break
 
 # Evocazioni del round precedente

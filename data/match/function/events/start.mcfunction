@@ -33,7 +33,7 @@ team modify in_game nametagVisibility always
 team join in_game @a[tag=in_game]
 
 # Inserimento chest di HUD selezione
-item replace entity @a hotbar.4 with chest
+item replace entity @a[tag=in_game] hotbar.4 with chest
 
 # Quantità giocatori
 execute as @a[tag=in_game] run scoreboard players add #match player.amount 1
