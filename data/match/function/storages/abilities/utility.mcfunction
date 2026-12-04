@@ -6,7 +6,7 @@ data modify storage ability_data:utility skills set value [\
             abilityEffect:"movement"\
         },\
         technical: {\
-            cooldown:15,\
+            cooldown:18,\
             range:9f,\
             speedPower:20f,\
             duration:60,\
@@ -26,7 +26,7 @@ data modify storage ability_data:utility skills set value [\
         technical: {\
             cooldown:35,\
             duration:40,\
-            range:6f,\
+            range:7f,\
             immobilization:2,\
             ignoreSummons:1b\
         },\

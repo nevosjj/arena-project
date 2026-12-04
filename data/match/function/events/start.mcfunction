@@ -9,15 +9,15 @@ stopwatch create match:first_timer
 stopwatch create match:sound
 
 # Punteggio timer
-scoreboard players set #match counter 30
+scoreboard players set #match counter 60
 
 # Bossbar timer
 bossbar add match:timer [{"text":"Selezione...","color":"light_purple"}]
 bossbar set match:timer style notched_10
 bossbar set match:timer color white
-bossbar set match:timer max 30
+bossbar set match:timer max 60
 bossbar set match:timer players @a[tag=in_game]
-bossbar set match:timer value 30
+bossbar set match:timer value 60
 bossbar set match:timer visible true
 
 # Sidebar

@@ -24,13 +24,13 @@ data modify storage ability_data:support skills set value [\
             abilityEffect:"buff"\
         },\
         technical: {\
-            cooldown:17,\
+            cooldown:30,\
             delayedCooldown:1b,\
-            count:5,\
+            count:6,\
             power:100,\
-            meleePower:50,\
-            heal:30,\
-            duration:140\
+            meleePower:0,\
+            heal:25,\
+            duration:200\
         },\
         display: {\
             name:"Scudo osseo",\

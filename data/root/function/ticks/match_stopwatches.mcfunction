@@ -9,8 +9,8 @@ execute if stopwatch match:sound 1.. run function match:events/sound
 # Pausa tra un round e l'altro
 execute if stopwatch match:break 10.. run function match:events/end_selection
 
-# Primo timer di selezione (25 qui, poi altri 5 di apertura, totale 30)
-execute if stopwatch match:first_timer 25.. run function match:events/low_timer
+# Primo timer di selezione (55 qui, poi altri 5 di apertura, totale 60)
+execute if stopwatch match:first_timer 55.. run function match:events/low_timer
 
 # Apertura cancelli
 execute if stopwatch match:map_editor/opening 5.. run function match:events/end_selection

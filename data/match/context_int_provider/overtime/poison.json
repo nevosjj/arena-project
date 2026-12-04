@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:max",
+  "inputs": [
+    { "type": "minecraft:storage", "storage": "match_data:1v1", "path": "list.\"1v1\".overtimePoisonMin", "fallback": 0 },
+    {
+      "type": "minecraft:div",
+      "left": {
+        "type": "minecraft:mul",
+        "inputs": [
+          { "type": "minecraft:score", "score": "stat.current_health", "target": { "type": "context", "target": "this" }, "fallback": 0 },
+          { "type": "minecraft:storage", "storage": "match_data:1v1", "path": "list.\"1v1\".overtimePoison", "fallback": 0 }
+        ]
+      },
+      "right": 100
+    }
+  ]
+}
