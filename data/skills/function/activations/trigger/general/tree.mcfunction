@@ -1,19 +1,16 @@
-##############################################
-## Funzione ausiliaria                      ##
-## Identifica che condizione usa l'abilità  ##
-## poter potersi attivare                   ##
-##############################################
-
-# Tag di target
-$tag @s add $(skillTYPE_txt).condition.user_$(ID)
-tag @s add condition.rotation.target
-
-# Crea un marker di controllo
-$summon marker ~ ~ ~ {Tags:["$(skillTYPE_txt).marker.check","new_condition_marker"]}
+###################################################################
+## Chiamata da skills:activations/trigger/general/setup          ##
+## Esecutore e posizione: il caster                              ##
+## Macro: temporary.condition (skillTYPE_txt, ID, teamID,        ##
+##        skillRange)                                            ##
+## Smista sulla condizione dell'abilità: RAYCAST || AREA.        ##
+## Ogni ramo prepara da sé ciò che gli serve (marker, tag).      ##
+###################################################################
 
 ## Raycast
-$execute if entity @s[tag=$(skillTYPE_txt).condition.raycast] as @e[type=marker,limit=1,sort=nearest,tag=new_condition_marker] at @s run \
-    return run function skills:activations/trigger/raycast/init
+$execute if entity @s[tag=$(skillTYPE_txt).condition.raycast] run \
+    return run function skills:activations/trigger/raycast/setup with storage arenaproject:game_memory temporary.condition
 
 ## Area
-$execute if entity @s[tag=$(skillTYPE_txt).condition.area] run return run function skills:activations/trigger/area/init
+$execute if entity @s[tag=$(skillTYPE_txt).condition.area] run \
+    return run function skills:activations/trigger/area/init with storage arenaproject:game_memory temporary.condition

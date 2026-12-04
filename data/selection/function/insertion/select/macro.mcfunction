@@ -44,8 +44,8 @@ $execute if data storage arenaproject:game_memory temporary.skill.technical.cond
 # Che condizione ha? RAYCAST || AREA (tag)
 $execute if data storage arenaproject:game_memory temporary.skill.technical.condition.raycast run tag @s add $(skill_type_str).condition.raycast
 $execute if data storage arenaproject:game_memory temporary.skill.technical.condition.area run tag @s add $(skill_type_str).condition.area
-# Range condizione
-$execute if data storage arenaproject:game_memory temporary.skill.technical.condition store result score @s condition_range.$(skill_type_str) run \
+# Range condizione (se manca resta technical.range, impostato sopra)
+$execute if data storage arenaproject:game_memory temporary.skill.technical.condition.range store result score @s condition_range.$(skill_type_str) run \
 data get storage arenaproject:game_memory temporary.skill.technical.condition.range
 
 # Controllo selezione completa delle abilità

@@ -1,8 +1,9 @@
-#################################################
-## Funzione ausiliaria                         ##
-## Chiamata dalle attivazioni di abilità che   ##
-## richiedono un obiettivo per essere attivate ##
-#################################################
+##########################################################
+## Chiamata da skills:activations/trigger/raycast/setup ##
+## Esecutore e posizione: il marker di controllo        ##
+## Orienta il marker come il caster e parte il raycast  ##
+## di condizione (abilità che richiedono un bersaglio)  ##
+##########################################################
 
 ## Rimozione tag di targeting
 tag @s remove new_condition_marker

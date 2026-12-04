@@ -28,7 +28,8 @@ data modify storage ability_data:utility skills set value [\
             duration:40,\
             range:7f,\
             immobilization:2,\
-            ignoreSummons:1b\
+            ignoreSummons:1b,\
+            condition:{area:"true"}\
         },\
         display: {\
             name:"Impulso magnetico",\
