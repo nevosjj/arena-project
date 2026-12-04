@@ -16,6 +16,9 @@ execute on attacker run scoreboard players add @s stat.combo 1
 # Annullamento combo
 execute on attacker if score @s stat.combo > @s poststat.best_combo run scoreboard players operation @s poststat.best_combo = @s stat.combo
 scoreboard players set @s stat.combo 0
+# Bonus XP combo: l'attaccante avanza, la vittima perde il contatore
+execute as @a[tag=damage.dealer] run function experience:combo
+scoreboard players set @s experience_combo 0
 
 ## ABILITA
 ## Flame sword

@@ -8,7 +8,7 @@
 ################################################################
 
 # Annuncio
-function match:events/powerup/logic/pick_feedback {name:"Berserk",color:"dark_red"}
+function match:events/powerup/logic/pick_feedback {name:"Furia",color:"dark_red"}
 
 # Primo berserk: stato e anelli
 execute unless entity @s[tag=powerup.berserk] run function match:events/powerup/types/berserk/start

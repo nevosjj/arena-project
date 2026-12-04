@@ -65,6 +65,7 @@ execute as @a[tag=in_game] run scoreboard players operation @s stat.current_heal
 # Rimozione permessi energia
 scoreboard players set @a[tag=in_game] experience_timer 0
 scoreboard players set @a[tag=in_game] experience_level 0
+scoreboard players set @a[tag=in_game] experience_combo 0
 experience set @a[tag=in_game] 0 levels
 tag @a[tag=in_game] remove energy.activated
 tag @a[tag=in_game,tag=round.dead] remove round.dead

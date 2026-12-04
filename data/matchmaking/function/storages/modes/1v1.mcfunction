@@ -3,6 +3,8 @@ data modify storage match_data:1v1 list set value {\
             expGain:8,\
             expTimer:20,\
             expMelee:4,\
+            comboXPhits:3,\
+            comboXPgain:2,\
             overtime:120,\
             overtimeDamage:33,\
             overtimePoison:2,\
@@ -12,7 +14,7 @@ data modify storage match_data:1v1 list set value {\
             defense:0,\
             playerLives:2.0,\
             knockbackResistance:0.0,\
-            regenPulse:5,\
+            regenPulse:10,\
             regenFrequency:4,\
             regenDrain:10,\
         },\

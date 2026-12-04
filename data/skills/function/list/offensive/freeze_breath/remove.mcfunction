@@ -3,4 +3,5 @@ execute unless score @s freeze_breath.counter matches 0 run return run scoreboar
 
 scoreboard players reset @s freeze_breath.counter
 attribute @s minecraft:movement_speed modifier remove freeze_breath:slow
+attribute @s minecraft:jump_strength modifier remove freeze_breath:jump
 tag @s remove freeze_breath.slowed

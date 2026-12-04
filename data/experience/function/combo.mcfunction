@@ -1,0 +1,36 @@
+################################################################
+## Chiamata da health:auxiliary/attack_hurt                   ##
+## Esecutore: il giocatore che ha colpito (damage.dealer)     ##
+## Avanza experience_combo: ogni experience_combo_hits colpi  ##
+## consecutivi (comboXPhits) dà experience_combo_gain XP      ##
+## (comboXPgain) e azzera il contatore.                       ##
+## La vittima azzera il proprio contatore in attack_hurt.     ##
+## Con Spada di fiamme attiva l'energia non si genera.        ##
+################################################################
+
+# Contatore
+scoreboard players add @s experience_combo 1
+execute if score @s experience_combo < @s experience_combo_hits run return 0
+scoreboard players set @s experience_combo 0
+
+execute if entity @s[tag=flame_sword.energy] run return 0
+
+# Feedback
+title @s times 0 2 0
+title @s subtitle [{"text":"+","color":"green"},{"score":{"name":"@s","objective":"experience_combo_gain"},"color":"green"},{"text":" xᴘ","color":"green"}]
+title @s title ""
+playsound block.note_block.hat ui @s ~ ~ ~ 1 1.7
+
+# Statistiche post-partita (contata come XP da corpo a corpo, prima dell'aumento)
+data modify storage arenaproject:game_memory xpStats.objective set value "melee_xp_generated"
+execute store result storage arenaproject:game_memory xpStats.gain int 1 run scoreboard players get @s experience_combo_gain
+function experience:stats with storage arenaproject:game_memory xpStats
+
+# Già a 100: tutta l'XP è scarto (contata sopra), niente aumento
+execute if score @s experience_level matches 100.. run return 0
+
+# Aggiunta di esperienza
+scoreboard players operation @s experience_level += @s experience_combo_gain
+execute store result storage arenaproject:game_memory temporary_exp.expGain int 1.0 run scoreboard players get @s experience_level
+function experience:macro with storage arenaproject:game_memory temporary_exp
+stopsound @s * entity.player.levelup

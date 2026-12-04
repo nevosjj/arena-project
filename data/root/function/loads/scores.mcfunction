@@ -42,6 +42,9 @@ scoreboard objectives add experience_limit dummy
 scoreboard objectives add experience_timer dummy
 scoreboard objectives add experience_level dummy
 scoreboard objectives add experience_cost dummy
+scoreboard objectives add experience_combo dummy
+scoreboard objectives add experience_combo_hits dummy
+scoreboard objectives add experience_combo_gain dummy
 
 # Contatori abilità
 scoreboard objectives add counter.offensive dummy

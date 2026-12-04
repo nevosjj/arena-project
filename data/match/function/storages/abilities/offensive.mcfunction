@@ -34,6 +34,7 @@ data modify storage ability_data:offensive skills set value [\
             power:110,\
             blockedReduction:50,\
             slow:40,\
+            jumpSlow:40,\
             duration:60\
         },\
         display: {\

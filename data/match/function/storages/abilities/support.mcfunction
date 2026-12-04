@@ -70,7 +70,8 @@ data modify storage ability_data:support skills set value [\
             duration:200,\
             power:80,\
             delay:50,\
-            health:140,\
+            health:7,\
+            healthType:"hits",\
             motion:9,\
             range:7f,\
             projectileRange:1.3f,\
