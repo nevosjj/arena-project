@@ -1,0 +1,147 @@
+SELEZIONE ABILITÀ (dialog)
+==========================
+
+Ogni giocatore sceglie un'abilità per tipo (Offensiva, Controllo, Supporto, Suprema)
+tramite dialog. Il server costruisce ogni pagina in storage (selection:view) e la mostra
+con "dialog show". I pulsanti mandano "/trigger selection.nav set <codice>".
+I giocatori non sono op, quindi non possono eseguire /function: il trigger è l'unico
+modo per far arrivare un click al datapack.
+
+
+--- CICLO DI VITA
+
+1. match:events/start -> selection:phase/start
+   - abilita il trigger selection.nav ai giocatori in partita
+   - evoca un NPC in ogni stanza di spawn (selection:npc/spawn)
+   - apre l'Hub a tutti
+
+2. Durante la selezione (tag "selecting")
+   - root:ticks/main: chi ha selection.nav >= 1 esegue selection:dialog/nav
+     (route, reset dello score, trigger riabilitato solo se è ancora in selezione)
+   - cliccando l'NPC (advancement selection:npc) si riapre sempre l'Hub
+   - ESC chiude l'Hub: si torna dall'NPC per riaprirlo
+
+3. match:events/low_timer -> selection:phase/stop
+   - prima: random_pick per chi non ha finito (tipi mancanti)
+   - dialog clear per chi è ancora in selezione (anche chi aspetta una risposta)
+   - toglie "selecting", disabilita il trigger, rimuove gli NPC
+
+4. match:end/cleanup (fine o annullamento della partita): dialog clear se in selezione
+   e rimozione degli NPC.
+
+Fine della selezione del singolo giocatore: appena ha scelto tutti e 4 i tipi
+(selection:insertion/select/check_full -> finished, tag done_selecting).
+Il dialog si chiude, ma finché non parte low_timer può cambiare tornando dall'NPC.
+Se tutti hanno finito, check_full fa partire subito low_timer.
+
+
+--- CODICI DI selection.nav
+
+  1             Hub
+  2..5          Pagina del tipo t = codice - 1
+  6             Casuale dall'Hub: sceglie a caso i tipi che mancano
+  7             Chiudi dell'Hub (anche ESC): risponde con dialog clear; se era un cambio admin
+                toglie anche selecting e selection.admin
+  11..14        Casuale del tipo t = codice - 10 (anche se il tipo era già scelto)
+  100..499      Dettaglio dell'abilità: t = codice / 100, i = codice % 100
+  1100..1499    Conferma dell'abilità: t = (codice / 100) % 10, i = codice % 100
+
+  t = tipo: 1 offensive, 2 utility, 3 support, 4 ultimate
+  i = indice dell'abilità nella lista ability_data:<tipo> skills (massimo 99 per tipo)
+
+Esempi: 203 = dettaglio della 4ª abilità di Controllo, 1203 = sua conferma.
+
+Regole della route (selection:dialog/route):
+  - senza il tag "selecting" risponde sempre con dialog clear
+  - un'abilità che non esiste (codice scritto a mano) -> dialog clear
+  - codice sconosciuto -> dialog clear
+  Ogni ramo finisce con un dialog o con dialog clear: i pulsanti usano
+  after_action "wait_for_response" e il client resta in attesa finché il server non risponde.
+  Vale anche per il pulsante di uscita (exit_action): senza un comando il client aspetta
+  ~4 secondi una risposta che non arriva. Per questo "Chiudi" manda il codice 7.
+
+
+--- CAMBIO ABILITÀ ADMIN
+
+admin:main/change_skills (pulsante "Cambia abilità" del menu admin), per un giocatore in partita:
+  - durante la selezione normale apre solo l'Hub
+  - in qualsiasi altro momento aggiunge "selecting" e "selection.admin", abilita il trigger
+    e apre l'Hub. Dopo ogni conferma si torna all'Hub (done_selecting non c'è più dopo
+    low_timer). Chiudi (codice 7) toglie entrambi i tag e il trigger non viene riabilitato.
+  - l'abilità vale da subito (selection:insertion/select/macro); l'item in hotbar mostra
+    il nome e l'oggetto nuovi alla prossima ricarica (skills:restore).
+  - match:end/cleanup toglie selection.admin.
+
+La decodifica usa i context_int_provider in selection:nav/* (score selection.nav
+dell'esecutore) e selection:view/* (codici dei pulsanti calcolati dallo storage).
+
+
+--- PAGINE
+
+Hub (pages/hub)
+  - un pulsante per tipo: icona, nome del tipo, abilità scelta ("—" se manca, spunta verde),
+    riassunto dell'abilità scelta nel tooltip
+  - Casuale (solo se manca almeno un tipo: tag must_select.<tipo>)
+  - Chiudi / ESC: codice 7
+
+Pagina del tipo (pages/type)
+  - un pulsante per abilità: icona, nome in grassetto, spunta se è quella scelta,
+    display.summary nel tooltip
+  - Casuale del tipo
+  - Indietro / ESC: torna all'Hub
+
+Dettaglio dell'abilità (pages/ability, dialog "confirmation")
+  - item (display.item) con display.summary accanto
+  - "Cosa fa": una riga per ogni stringa di display.description
+  - "Statistiche": una riga "label: value" per ogni elemento di display.stats
+  - Conferma: salva l'abilità (selection:insertion/select/macro, la stessa della scelta casuale)
+    e torna all'Hub, oppure chiude se la selezione è completa
+  - Indietro / ESC: torna alla pagina del tipo
+
+
+--- DATI
+
+selection:types list (selection:load/types, chiamata da root:loads/load)
+  list[0] è vuoto, list[1..4] sono i tipi:
+  {id, name (interfaccia), color, code (pagina), random (Casuale del tipo),
+   base (100*t, dettaglio), confirm (1000+100*t, conferma), icon}
+  Il nome interno resta "utility", nell'interfaccia è "Controllo".
+
+ability_data:<tipo> skills[i].display (match:storages/abilities/*)
+  name         nome dell'abilità (usato anche da recording e skills)
+  item         item dell'abilità (usato anche da skills:restore)
+  icon         componente di testo "object" con uno sprite:
+               item  -> {type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/<nome>"}
+               blocco -> {type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/<texture>"}
+  summary      una riga: cosa fa l'abilità, per chi legge in fretta (tooltip)
+  description  lista di stringhe: cosa fa, senza numeri
+  stats        lista di {label, value}: i numeri, nello stesso ordine della descrizione
+               quando possibile. Scritti a mano: vanno aggiornati a ogni bilanciamento di technical.
+
+Per aggiungere un'abilità basta aggiungerla alla lista del suo tipo con questi campi:
+la pagina del tipo, i codici e la scelta casuale si adattano da soli.
+
+
+--- NPC
+
+selection:npc/spawn (macro: map_data:1v1 temporary)
+  Per spawn1 e spawn2 ("x y z yaw pitch"): un marker si mette sullo spawn con la sua
+  rotazione, avanza di npcDistance blocchi dove guarda il giocatore, si gira di 180°
+  e si centra sul blocco. Lì vengono evocati:
+  - mannequin (tag selection.npc) con la skin (profilo completo: id, name, textures firmate)
+  - interaction (tag selection.npc) 0.8 x 2.0, appena più grande del mannequin,
+    così il click colpisce lei
+  npcDistance è un campo di ogni mappa in matchmaking:storages/maps/1v1.
+
+Click: advancement selection:npc (player_interacted_with_entity su un'interaction con tag
+selection.npc) -> selection:npc/interact: revoca l'advancement e apre l'Hub, solo in selezione.
+Niente controlli a ogni tick.
+
+Rimozione: selection:npc/remove (il mannequin viene portato sotto il mondo prima del kill,
+così non si vede l'animazione di morte).
+
+
+--- STORAGE TEMPORANEI
+
+selection:view   pagina in costruzione (dialog, button, type, nav, loop, skills, skill, lines)
+selection:npc    rotazione dell'NPC durante l'evocazione

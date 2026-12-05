@@ -28,8 +28,6 @@ bossbar remove match:timer
 # Manichini della morte (altrimenti a fine animazione chiamano check_life)
 kill @e[type=mannequin,tag=death_mannequin]
 
-# Minecart di selezione (i block_display li uccide già cleanup)
-execute as @e[type=block_display,tag=selection_block_display] at @s run kill @e[type=chest_minecart,limit=1,sort=nearest,distance=..3]
 
 ## CHIUSURA
 # Pulizia (come a fine partita, ma senza recording:actions/start_recording)

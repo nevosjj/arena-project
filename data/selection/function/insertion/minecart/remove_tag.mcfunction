@@ -1,1 +1,0 @@
-$tag @a[limit=1,sort=nearest,distance=..2,tag=minecart_couple_$(ID)] remove minecart_couple_$(ID)

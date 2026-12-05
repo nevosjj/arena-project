@@ -1,15 +1,15 @@
-## INFO
-## Called by match/events/low_timer
-## Oppure se un giocatore decide di fare un random mix di abilità
-
-# Pulizia
-clear @s
-function selection:insertion/minecart/kill
+##########################################################
+## Chiamata da match:events/low_timer                   ##
+## || selection:dialog/random/all (Casuale dell'Hub)    ##
+## Esecutore: il giocatore                              ##
+## Sceglie a caso un'abilità per ogni tipo che manca    ##
+## (tag must_select.<tipo>)                             ##
+##########################################################
 
 # Feedback
-tellraw @s [{"text":"AVVERTENZA","color":"red","bold":false}, \
+tellraw @s [{"text":"CASUALE","color":"light_purple","bold":false}, \
     {"text":" > ","color":"dark_gray","bold":true}, \
-        {"text":" Risultati abilità casuali:","color":"gray","bold":false}]
+        {"text":"Abilità uscite:","color":"gray","bold":false}]
 
 # Offensiva
 data modify storage arenaproject:game_memory temporary.randomSelection.abilityType set value "offensive"

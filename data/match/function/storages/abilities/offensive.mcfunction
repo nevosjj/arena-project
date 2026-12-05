@@ -17,7 +17,22 @@ data modify storage ability_data:offensive skills set value [\
         display: {\
             name:"Spara Biscotto",\
             item:"cookie",\
-            chestItems:{Items:[{Slot:3b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"green","italic":false,"text":"Costo di energia"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 50 Energia"}]],"minecraft:item_model":"experience_bottle"}},{Slot:4b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"red","italic":false,"text":"Danno inflitto"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 12 per biscotto"}]],"minecraft:item_model":"blaze_powder"}},{Slot:5b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Quantità"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 7 biscotti"}]],"minecraft:item_model":"prismarine_crystals"}},{Slot:10b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"gold","italic":false,"text":"Spara biscotto"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Spara dei biscotti di fronte a te"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Infliggono danno ai nemici"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Hanno uno spread casuale"}]],"minecraft:item_model":"cookie"}},{Slot:12b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Raggio d'azione"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 1,5 blocchi"}]],"minecraft:item_model":"splash_potion"}},{Slot:13b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Distanza percorribile"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 9 tick"}]],"minecraft:item_model":"saddle"}},{Slot:14b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Velocità proiettili"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 17 velocità in aria"}]],"minecraft:item_model":"iron_boots"}},{Slot:21b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Spread casuale"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 7° rispetto alla visione"}]],"minecraft:item_model":"tnt"}}]},\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/cookie"},\
+            summary:"Spara una raffica di biscotti a corto raggio",\
+            description:[\
+                "Spara una raffica di biscotti davanti a te",\
+                "Ogni biscotto infligge danno al nemico che colpisce",\
+                "I biscotti deviano leggermente in modo casuale"\
+            ],\
+            stats:[\
+                {label:"Costo",value:"50 energia"},\
+                {label:"Danno",value:"11 per biscotto"},\
+                {label:"Biscotti",value:"7"},\
+                {label:"Deviazione",value:"7° rispetto alla visuale"},\
+                {label:"Raggio d'impatto",value:"1,5 blocchi"},\
+                {label:"Durata del volo",value:"9 tick"},\
+                {label:"Velocità",value:"17"}\
+            ]\
         }\
     },\
     {\
@@ -40,7 +55,20 @@ data modify storage ability_data:offensive skills set value [\
         display: {\
             name:"Respiro congelante",\
             item:"packed_ice",\
-            chestItems:{Items:[{Slot:3b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"green","italic":false,"text":"Costo di energia"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 90 Energia"}]],"minecraft:item_model":"experience_bottle"}},{Slot:4b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"red","italic":false,"text":"Danno inflitto"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 125 (danno completo)"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" -50% (se ostruito)"}]],"minecraft:item_model":"blaze_powder"}},{Slot:5b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Effetto lentezza"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 3 secondi di durata"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"color":"gray","text":" -35% movimento rallentato","bold":false}]],"minecraft:item_model":"snowball"}},{Slot:10b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"gold","italic":false,"text":"Respiro di ghiaccio"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Sferra un cono di ghiaccio di fronte a te"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Infligge danno e rallenta i nemici"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Il danno si riduce attraverso le pareti"}]],"minecraft:item_model":"packed_ice"}},{Slot:12b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Raggio d'azione"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 0,1 (in partenza)"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","text":" Cresce in base alla distanza"}]],"minecraft:item_model":"splash_potion"}},{Slot:13b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Distanza percorribile"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 6 blocchi"}]],"minecraft:item_model":"saddle"}}]},\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/packed_ice"},\
+            summary:"Soffia un cono di ghiaccio che danneggia e rallenta",\
+            description:[\
+                "Soffia un cono di ghiaccio davanti a te, che si allarga con la distanza",\
+                "Infligge danno e rallenta i nemici colpiti",\
+                "Il danno si riduce se il nemico è coperto da un muro"\
+            ],\
+            stats:[\
+                {label:"Costo",value:"90 energia"},\
+                {label:"Distanza",value:"6 blocchi"},\
+                {label:"Danno",value:"110"},\
+                {label:"Rallentamento",value:"-40% movimento e salto per 3 secondi"},\
+                {label:"Danno se coperto",value:"-50%"}\
+            ]\
         }\
     },\
     {\
@@ -60,7 +88,17 @@ data modify storage ability_data:offensive skills set value [\
         display: {\
             name:"Colpo folgorante",\
             item:"glowstone_dust",\
-            chestItems:{Items:[{Slot:3b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"green","italic":false,"text":"Costo energia"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 75 Energia"}]],"minecraft:item_model":"experience_bottle"}},{Slot:4b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"red","italic":false,"text":"Danno inflitto"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 100 danni"}]],"minecraft:item_model":"blaze_powder"}},{Slot:5b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Raggio d'azione"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 3 blocchi"}]],"minecraft:item_model":"splash_potion"}},{Slot:10b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"gold","italic":false,"text":"Colpo folgorante"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Crea una zona d'impatto all'estremità della tua linea visiva"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Dopo un breve intervallo, esplode"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Infligge danno ed immobilizza per una breve durata"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Non può andare attraverso i blocchi"}]],"minecraft:item_model":"glowstone_dust"}},{Slot:12b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Distanza di evocazione"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 24 blocchi"}]],"minecraft:item_model":"saddle"}},{Slot:13b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Intervallo d'impatto"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 1 secondo"}]],"minecraft:item_model":"clock"}},{Slot:14b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Effetto d'immobilizzazione"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 1 secondo di durata"}]],"minecraft:item_model":"leather_boots"}}]},\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/glowstone_dust"},\
+            summary:"Un fulmine colpisce il punto che guardi dopo un breve ritardo",\
+            description:[\
+                "Crea una zona d'impatto dove guardi",\
+                "Dopo un breve ritardo esplode, danneggia e immobilizza"\
+            ],\
+            stats:[\
+                {label:"Costo",value:"75 energia"},\
+                {label:"Danno",value:"100"},\
+                {label:"Gittata",value:"24 blocchi"}\
+            ]\
         }\
     },\
     {\
@@ -79,7 +117,16 @@ data modify storage ability_data:offensive skills set value [\
         display: {\
             name:"Spada di fiamme",\
             item:"blaze_rod",\
-            chestItems:{Items:[{Slot:3b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"green","italic":false,"text":"Costo di energia"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 80 Energia"}]],"minecraft:item_model":"experience_bottle"}},{Slot:4b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"red","italic":false,"text":"Danno extra"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" +1 per combo"}]],"minecraft:item_model":"blaze_powder"}},{Slot:5b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Distanza colpi"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" +3 blocchi"}]],"minecraft:item_model":"ender_pearl"}},{Slot:10b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"gold","italic":false,"text":"Spada di fuoco"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" I tuoi colpi di spada infliggono danni extra"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Il danno extra si basa sulla tua combo"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Aumenta anche la distanza dei tuoi colpi"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" La generazione di energia si ferma durante l'uso"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" L'abilità si può interrompere"}]],"minecraft:item_model":"blaze_rod"}},{Slot:12b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Condizioni di interruzione"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 2 colpi di spada subiti"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","text":" 9 colpi di spada inflitti"}],[{"color":"dark_gray","italic":false,"bold":true,"text":"➤"},{"color":"gray","italic":false,"bold":false,"text":" 2 secondi senza infliggere colpi"}]],"minecraft:item_model":"charcoal"}}]},\
-            }\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/blaze_rod"},\
+            summary:"I colpi di spada infliggono danno extra in base alla combo",\
+            description:[\
+                "I tuoi colpi di spada infliggono danno extra in base alla combo",\
+                "Aumenta la portata dei tuoi colpi"\
+            ],\
+            stats:[\
+                {label:"Costo",value:"80 energia"},\
+                {label:"Portata",value:"+3 blocchi"}\
+            ]\
+        }\
     }\
 ]

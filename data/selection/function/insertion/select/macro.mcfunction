@@ -1,9 +1,10 @@
-#################################################
-## Chiamato da                                 ##
-## selection:insertion/select/confirm_skill    ##
-## selection:insertion/select/random/pick_type ##
-## Prende tutti i dati dell'abilità scelta     ##
-#################################################
+##################################################################
+## Chiamata da selection:dialog/confirm                         ##
+## || selection:insertion/select/random/pick_type               ##
+## Macro: arenaproject:game_memory temporary                    ##
+## (skill_type_str, skill_id, ID)                               ##
+## Prende tutti i dati dell'abilità scelta                      ##
+##################################################################
 
 ## Reset dei dati precedenti
 $tag @s remove $(skill_type_str).condition.raycast

@@ -2,14 +2,9 @@
 ## Funzione tick principale ##
 ##############################
 
-## MINECART (Selezione oggetti)
-# TP di ogni chest minecart sul suo giocatore (una volta sola, non per giocatore: esistono solo in selezione)
-execute as @e[type=block_display,tag=selection_block_display] at @s run function selection:insertion/minecart/teleport with entity @s data
-# Solo durante la selezione (tag selecting: match:events/start -> match:events/end_selection)
-execute as @a[tag=in_game,tag=selecting] run function root:ticks/minecart
-# Un tick extra per chi aveva il minecart aperto a fine selezione: end_selection svuota l'inventario
-# e toglie selecting nello stesso tick, così minecart vede 1 -> 0 e uccide minecart e block_display
-execute as @a[tag=in_game,tag=!selecting,scores={inventory_prev.selection=1}] run function root:ticks/minecart
+## Selezione abilità (dialog): i pulsanti usano /trigger selection.nav (vedi selection/DOCS.txt)
+# Senza filtro su selecting: chi preme un pulsante a selezione finita riceve dialog clear dalla route
+execute as @a[scores={selection.nav=1..}] at @s run function selection:dialog/nav
 
 # Controllo antispam
 execute as @a[tag=in_game] run function root:ticks/antispam

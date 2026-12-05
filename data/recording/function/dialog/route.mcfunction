@@ -6,8 +6,12 @@
 ## 4 Timeline, 5 Partita (quella scelta),               ##
 ## 100+i scelta della partita (slot i della lista),     ##
 ## 200+p giocatore p, 300+r round r (indici)            ##
+## 9 Chiudi (risponde con dialog clear)                 ##
 ## La partita scelta resta in @s recording.match        ##
 ##########################################################
+
+# Chiudi: il pulsante aspetta una risposta (wait_for_response)
+execute if score @s recording.nav matches 9 run return run dialog clear @s
 
 # Home
 execute if score @s recording.nav matches 1 run return run function recording:dialog/pages/home

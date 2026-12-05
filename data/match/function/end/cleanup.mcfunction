@@ -19,6 +19,7 @@ stopwatch remove match:round_break
 function skills:auxiliary/summon/cleanup
 kill @e[type=marker]
 kill @e[type=block_display]
+function selection:npc/remove
 
 # Pulizia squadra
 team leave @s[tag=in_game]
@@ -57,7 +58,9 @@ tag @s remove ultimate_down
 tag @s remove powerup.berserk
 
 # Selezione (se la partita finisce durante la selezione)
+dialog clear @s[tag=selecting]
 tag @s remove selecting
+tag @s remove selection.admin
 tag @s remove done_selecting
 tag @s remove must_select.offensive
 tag @s remove must_select.utility

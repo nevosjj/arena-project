@@ -14,8 +14,19 @@ data modify storage ability_data:support skills set value [\
         display: {\
             name:"Mela dorata",\
             item:"golden_apple",\
-            chestItems:{Items:[{Slot:3b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"light_purple","italic":false,"text":"Ricarica"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 25 secondi"}]],"minecraft:item_model":"book"}},{Slot:4b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_green","italic":false,"text":"Vita guarita"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 250 punti salute rigenerativi"}]],"minecraft:item_model":"glistering_melon_slice"}},{Slot:5b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Raggio d'azione"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 4 blocchi"}]],"minecraft:item_model":"splash_potion"}},{Slot:10b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"gold","italic":false,"text":"Mela dorata"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Consuma una mela dorata che ti conferisce Rigenerazione"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Applica l'effetto anche agli alleati vicini"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Rimuove i depotenziamenti"}]],"minecraft:item_model":"golden_apple"}}]},\
-            }\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/golden_apple"},\
+            summary:"Ti dà Rigenerazione e ti toglie i depotenziamenti",\
+            description:[\
+                "Consumi una mela dorata che ti dà Rigenerazione",\
+                "L'effetto si applica anche agli alleati vicini",\
+                "Rimuove i depotenziamenti"\
+            ],\
+            stats:[\
+                {label:"Ricarica",value:"25 secondi"},\
+                {label:"Rigenerazione",value:"250 punti salute"},\
+                {label:"Raggio alleati",value:"4 blocchi"}\
+            ]\
+        }\
     },\
     {\
         meta: {\
@@ -35,8 +46,21 @@ data modify storage ability_data:support skills set value [\
         display: {\
             name:"Scudo osseo",\
             item:"bone",\
-            chestItems:{Items:[{Slot:3b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"light_purple","italic":false,"text":"Ricarica"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 17 secondi"}]],"minecraft:item_model":"book"}},{Slot:4b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Durata"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 7 secondi"}]],"minecraft:item_model":"clock"}},{Slot:5b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Numeri di teschi"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 5 teschi"}]],"minecraft:item_model":"skeleton_skull"}},{Slot:10b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"gold","italic":false,"text":"Scudo osseo"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Dei teschi ti circondano per una breve durata"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Annullano i danni delle abilità e dimezzano quelli corpo a corpo"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Ogni colpo subito consuma un teschio e ti cura"}]],"minecraft:item_model":"bone"}},{Slot:12b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Difesa conferita"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 100% riduzione danni da abilità"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 50% riduzione danni corpo a corpo"}]],"minecraft:item_model":"iron_chestplate"}},{Slot:13b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_green","italic":false,"text":"Cura per teschio"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 30 punti salute"}]],"minecraft:item_model":"glistering_melon_slice"}}]},\
-            }\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/bone"},\
+            summary:"Dei teschi ti proteggono dalle abilità e ti curano",\
+            description:[\
+                "Dei teschi ti circondano per una breve durata",\
+                "Annullano i danni delle abilità che subisci",\
+                "Ogni colpo subito consuma un teschio e ti cura"\
+            ],\
+            stats:[\
+                {label:"Ricarica",value:"30 secondi, dalla fine dell'effetto"},\
+                {label:"Durata",value:"10 secondi"},\
+                {label:"Teschi",value:"6"},\
+                {label:"Riduzione danni abilità",value:"100%"},\
+                {label:"Cura per teschio",value:"25 punti salute"}\
+            ]\
+        }\
     },\
     {\
         meta: {\
@@ -55,8 +79,21 @@ data modify storage ability_data:support skills set value [\
         display: {\
             name:"Catena vampirica",\
             item:"ghast_tear",\
-            chestItems:{Items:[{Slot:3b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"light_purple","italic":false,"text":"Ricarica"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 20 secondi"}]],"minecraft:item_model":"book"}},{Slot:4b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_green","italic":false,"text":"Percentuale di conversione"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 50% del danno in vita"}]],"minecraft:item_model":"golden_apple"}},{Slot:5b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Raggio d'azione"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 10 blocchi"}]],"minecraft:item_model":"splash_potion"}},{Slot:10b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"gold","italic":false,"text":"Catena vampirica"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Concatena te ed un nemico visibile di fronte a te"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Ti curi di una percentuale del danno arrecato al bersaglio"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Se il nemico esce fuori dal raggio della catena, si spezza"}]],"minecraft:item_model":"ghast_tear"}},{Slot:12b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Gittata d'aggancio"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 5 blocchi"}]],"minecraft:item_model":"compass"}},{Slot:13b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Durata"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 8 secondi"}]],"minecraft:item_model":"clock"}}]},\
-            }\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/ghast_tear"},\
+            summary:"Ti incateni a un nemico e ti curi col danno che gli infliggi",\
+            description:[\
+                "Incateni te e un nemico visibile davanti a te",\
+                "Ti curi di una parte del danno che infliggi al bersaglio",\
+                "La catena si spezza se il nemico si allontana troppo"\
+            ],\
+            stats:[\
+                {label:"Ricarica",value:"20 secondi, dalla fine dell'effetto"},\
+                {label:"Gittata d'aggancio",value:"5 blocchi"},\
+                {label:"Cura",value:"50% del danno inflitto"},\
+                {label:"Rottura della catena",value:"oltre 10 blocchi"},\
+                {label:"Durata",value:"8 secondi"}\
+            ]\
+        }\
     },\
     {\
         meta: {\
@@ -82,7 +119,22 @@ data modify storage ability_data:support skills set value [\
         display: {\
             name:"Distributore rigenerativo",\
             item:"dispenser",\
-            chestItems:{Items:[{Slot:3b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"light_purple","italic":false,"text":"Ricarica"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 20 secondi"}]],"minecraft:item_model":"book"}},{Slot:4b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_green","italic":false,"text":"Vita guarita"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 80 punti salute per proiettile"}]],"minecraft:item_model":"golden_apple"}},{Slot:5b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Durata"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 10 secondi"}]],"minecraft:item_model":"clock"}},{Slot:10b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"gold","italic":false,"text":"Distributore rigenerativo"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Evoca un distributore volante che mira all'alleato più vicino"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Spara periodicamente un proiettile"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Il proiettile cura il primo bersaglio alleato che trova"}],[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" Può essere distrutto da attacchi corpo a corpo e da abilità"}]],"minecraft:item_model":"dispenser"}},{Slot:12b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Intervallo di sparo"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 2,5 secondi"}]],"minecraft:item_model":"bow"}},{Slot:13b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Vita del distributore"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 140 punti salute"}]],"minecraft:item_model":"iron_chestplate"}},{Slot:14b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Velocità proiettili"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 9 velocità in aria"}]],"minecraft:item_model":"arrow"}},{Slot:21b,id:"minecraft:white_wool",count:1,components:{"minecraft:custom_name":{"bold":true,"color":"dark_aqua","italic":false,"text":"Raggio di bersagliamento"},"minecraft:lore":[[{"bold":true,"color":"dark_gray","italic":false,"text":"➤"},{"bold":false,"color":"gray","italic":false,"text":" 7 blocchi"}]],"minecraft:item_model":"compass"}}]},\
-            }\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/dispenser_front"},\
+            summary:"Evoca un distributore che spara proiettili curativi",\
+            description:[\
+                "Evoca un distributore volante che mira all'alleato più vicino",\
+                "Spara periodicamente un proiettile che cura il primo alleato che colpisce",\
+                "Può essere distrutto con colpi corpo a corpo e abilità"\
+            ],\
+            stats:[\
+                {label:"Ricarica",value:"20 secondi, dalla fine dell'effetto"},\
+                {label:"Durata",value:"10 secondi"},\
+                {label:"Raggio di mira",value:"7 blocchi"},\
+                {label:"Intervallo di sparo",value:"2,5 secondi"},\
+                {label:"Cura",value:"80 punti salute per proiettile"},\
+                {label:"Velocità proiettili",value:"9"},\
+                {label:"Salute",value:"7 colpi"}\
+            ]\
+        }\
     }\
 ]

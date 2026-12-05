@@ -32,9 +32,6 @@ team modify in_game friendlyFire true
 team modify in_game nametagVisibility always
 team join in_game @a[tag=in_game]
 
-# Inserimento chest di HUD selezione
-item replace entity @a[tag=in_game] hotbar.4 with chest
-
 # Quantità giocatori
 execute as @a[tag=in_game] run scoreboard players add #match player.amount 1
 
@@ -48,3 +45,6 @@ scoreboard players set @a[tag=in_game] counter.selection 0
 
 # Inserimento score
 scoreboard players set @a[tag=in_game] recent_damage 0
+
+# Selezione abilità: trigger, NPC nelle stanze di spawn, Hub (dopo i tag di selezione)
+function selection:phase/start

@@ -160,8 +160,7 @@ scoreboard objectives add motion.y1 dummy
 scoreboard objectives add motion.y2 dummy
 
 # Selezione abilità
-scoreboard objectives add inventory.selection dummy
-scoreboard objectives add inventory_prev.selection dummy
+scoreboard objectives add selection.nav trigger
 scoreboard objectives add counter.selection dummy
 
 # Sensibili alle abilità

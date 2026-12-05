@@ -45,6 +45,12 @@
             "action": {"type": "minecraft:run_command", "command": "/function admin:main/heal_all"}
         },
         {
+            "label": {"text": "Cambia abilità", "color": "yellow"},
+            "tooltip": {"text": "Apre la selezione abilità per te, in qualsiasi momento della partita"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function admin:main/change_skills"}
+        },
+        {
             "label": {"text": "Annulla partita", "color": "red"},
             "tooltip": {"text": "Chiude la partita senza vincitore e senza registrarla"},
             "width": 150,

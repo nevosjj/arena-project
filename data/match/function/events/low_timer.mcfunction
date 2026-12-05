@@ -25,9 +25,8 @@ title @a subtitle [{"text":"Apertura in 5s","color":"red"}]
 # Feedback sonoro
 execute as @a[tag=in_game] at @s run playsound block.dispenser.dispense ui @s ~ ~ ~ 1 1.3
 
-# Pulizia
-execute at @s run function selection:insertion/minecart/kill
-clear @a[tag=in_game] chest
+# Fine della selezione: dialog chiusi, trigger disabilitato, NPC rimossi
+function selection:phase/stop
 
 # Aggiornamento
 bossbar add match:timer [{"text":"Apertura","color":"red"}]

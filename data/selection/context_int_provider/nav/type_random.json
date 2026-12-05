@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:sub",
+  "left": { "type": "minecraft:score", "score": "selection.nav", "target": { "type": "context", "target": "this" }, "fallback": 0 },
+  "right": 10
+}

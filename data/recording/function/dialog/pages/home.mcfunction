@@ -7,7 +7,7 @@
 
 function recording:dialog/base/menu
 data modify storage recording:view dialog.title set value [{text:"ʀᴇɢɪsᴛʀᴏ ",color:"gray"},{text:"ᴘᴀʀᴛɪᴛᴇ",color:"gold",bold:true}]
-data modify storage recording:view dialog.exit_action set value {label:{text:"Chiudi",color:"gray"},width:150}
+data modify storage recording:view dialog.exit_action set value {label:{text:"Chiudi",color:"gray"},width:150,action:{type:"minecraft:run_command",command:"/trigger recording.nav set 9"}}
 
 # Nessuna partita salvata
 execute unless data storage api.nevosjj.lobby:match_list elements[].match_id run return run function recording:dialog/pages/home_empty

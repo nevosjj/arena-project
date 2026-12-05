@@ -11,16 +11,22 @@ data modify storage ability_data:ultimate skills set value [\
         display: {\
             name:"Fungo Apocalittico",\
             item:"brown_mushroom",\
-            lore:[{"bold":false,"color":"gray","italic":false,"text":"Pianta un fungo in posizione."},\
-                {"bold":false,"color":"gray","italic":false,"text":"Cresce nel tempo, danneggiando nel raggio."},\
-                {"bold":false,"color":"gray","italic":false,"text":"Alla fine della crescita, esplode."},\
-                {"bold":false,"color":"gray","italic":false,"text":"Può essere distrutto dai nemici."}," ",\
-                [{"bold":false,"color":"green","italic":false,"text":"Ricarica: "},{"bold":true,"color":"light_purple","italic":false,"text":"85s"}],\
-                [{"bold":false,"color":"yellow","italic":false,"text":"Raggio: "},{"bold":true,"color":"light_purple","italic":false,"text":"15"}],\
-                [{"bold":false,"color":"yellow","italic":false,"text":"Durata crescita: "},{"bold":true,"color":"light_purple","italic":false,"text":"20s"}],\
-                [{"bold":false,"color":"yellow","italic":false,"text":"Danno al secondo: "},{"bold":true,"color":"light_purple","italic":false,"text":"10"}],\
-                [{"bold":false,"color":"yellow","italic":false,"text":"Danno esplosione: "},{"bold":true,"color":"light_purple","italic":false,"text":"500"}],\
-                [{"bold":false,"color":"yellow","italic":false,"text":"Salute: "},{"bold":true,"color":"light_purple","italic":false,"text":"500"}]]\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/brown_mushroom"},\
+            summary:"Pianta un fungo che cresce, danneggia nel raggio ed esplode",\
+            description:[\
+                "Pianti un fungo sulla tua posizione",\
+                "Cresce nel tempo e danneggia i nemici nel raggio",\
+                "Alla fine della crescita esplode",\
+                "Può essere distrutto dai nemici"\
+            ],\
+            stats:[\
+                {label:"Ricarica",value:"60 secondi"},\
+                {label:"Durata della crescita",value:"20 secondi"},\
+                {label:"Raggio",value:"15 blocchi"},\
+                {label:"Danno",value:"10 al secondo"},\
+                {label:"Danno dell'esplosione",value:"500"},\
+                {label:"Salute",value:"500"}\
+            ]\
         }\
     },\
     {\
@@ -35,13 +41,21 @@ data modify storage ability_data:ultimate skills set value [\
         display: {\
             name:"Ragno madre",\
             item:"spider_spawn_egg",\
-            lore:[{"bold":false,"color":"gray","italic":false,"text":"Evoca un ragno che rimbalza sul nemico."},\
-                {"bold":false,"color":"gray","italic":false,"text":"Arreca danno. Si divide in ragni più piccoli"},\
-                {"bold":false,"color":"gray","italic":false,"text":"alla morte."},\
-                [{"bold":false,"color":"green","italic":false,"text":"Durata: "},{"bold":true,"color":"light_purple","italic":false,"text":"20s"}],\
-                [{"bold":false,"color":"yellow","italic":false,"text":"Raggio abilità: "},{"bold":true,"color":"light_purple","italic":false,"text":"+20%"}],\
-                [{"bold":false,"color":"yellow","italic":false,"text":"Durata abilità: "},{"bold":true,"color":"light_purple","italic":false,"text":"+20%"}],\
-                [{"bold":false,"color":"yellow","italic":false,"text":"Velocità proiettili: "},{"bold":true,"color":"light_purple","italic":false,"text":"+20%"}]]\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/spider_spawn_egg"},\
+            summary:"Evoca un ragno che salta sul bersaglio e si divide alla morte",\
+            description:[\
+                "Evochi un ragno per una lunga durata",\
+                "Salta periodicamente sul bersaglio e lo danneggia",\
+                "Può essere ucciso con abilità e colpi corpo a corpo",\
+                "Quando muore si divide in ragni più piccoli"\
+            ],\
+            stats:[\
+                {label:"Ricarica",value:"75 secondi"},\
+                {label:"Danno",value:"18 per salto"},\
+                {label:"Intervallo di salto",value:"2 secondi"},\
+                {label:"Salute",value:"6 colpi"},\
+                {label:"Ragni figli",value:"1/3 di danno e salute"}\
+            ]\
         }\
     },\
     {\
@@ -56,17 +70,21 @@ data modify storage ability_data:ultimate skills set value [\
         display: {\
             name:"Uovo di fenice",\
             item:"gunpowder",\
-            lore:[{"bold":false,"color":"gray","italic":false,"text":"Evoca un uovo di una fenice sul posto."},\
-                {"bold":false,"color":"gray","italic":false,"text":"Se alla tua morte l'uovo esiste, verrai"},\
-                {"bold":false,"color":"gray","italic":false,"text":"resuscitato sulla sua posizione dopo un"},\
-                {"bold":false,"color":"gray","italic":false,"text":"breve periodo, con una quantità di vita"},\
-                {"bold":false,"color":"gray","italic":false,"text":"ridotta, che aumenta ad ogni danno inflitto,"},\
-                {"bold":false,"color":"gray","italic":false,"text":"fino ad un limite."},\
-                {"bold":false,"color":"gray","italic":false,"text":"Può essere distrutto e ha una durata."},\
-                [{"bold":false,"color":"green","italic":false,"text":"Durata: "},{"bold":true,"color":"light_purple","italic":false,"text":"20s"}],\
-                [{"bold":false,"color":"yellow","italic":false,"text":"Raggio abilità: "},{"bold":true,"color":"light_purple","italic":false,"text":"+20%"}],\
-                [{"bold":false,"color":"yellow","italic":false,"text":"Durata abilità: "},{"bold":true,"color":"light_purple","italic":false,"text":"+20%"}],\
-                [{"bold":false,"color":"yellow","italic":false,"text":"Velocità proiettili: "},{"bold":true,"color":"light_purple","italic":false,"text":"+20%"}]]\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/gunpowder"},\
+            summary:"Se muori mentre l'uovo esiste, rinasci sull'uovo",\
+            description:[\
+                "Evochi un uovo di fenice personale per una durata",\
+                "Se muori mentre l'uovo esiste, rinasci sull'uovo dopo un breve ritardo",\
+                "Dopo la rinascita i tuoi danni sono ridotti per una breve durata",\
+                "L'uovo può essere distrutto con abilità e colpi corpo a corpo"\
+            ],\
+            stats:[\
+                {label:"Ricarica",value:"90 secondi"},\
+                {label:"Durata",value:"20 secondi"},\
+                {label:"Vita alla rinascita",value:"10% della vita massima"},\
+                {label:"Riduzione danni",value:"-80% per 7 secondi"},\
+                {label:"Salute",value:"18 colpi"}\
+            ]\
         }\
     },\
     {\
@@ -81,11 +99,16 @@ data modify storage ability_data:ultimate skills set value [\
         display: {\
             name:"Cassa del furto",\
             item:"ender_chest",\
-            lore:[{"bold":false,"color":"gray","italic":false,"text":"Copia l'ultima abilità usata"},\
-                {"bold":false,"color":"gray","italic":false,"text":"dal nemico più vicino."},\
-                {"bold":false,"color":"gray","italic":false,"text":"Ha proprietà potenziate."},\
-                [{"bold":false,"color":"green","italic":false,"text":"Carica: "},{"bold":true,"color":"light_purple","italic":false,"text":"40s"}],\
-                [{"bold":false,"color":"yellow","italic":false,"text":"Potenziamento proprietà: "},{"bold":true,"color":"light_purple","italic":false,"text":"+10%"}]],\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/ender_eye"},\
+            summary:"Copia e potenzia l'ultima abilità usata dal nemico",\
+            description:[\
+                "Copi l'ultima abilità usata dal nemico più vicino",\
+                "L'abilità copiata ha statistiche potenziate"\
+            ],\
+            stats:[\
+                {label:"Ricarica",value:"40 secondi"},\
+                {label:"Potenziamento",value:"+10%"}\
+            ]\
         }\
     }\
 ]
