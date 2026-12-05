@@ -2,13 +2,16 @@
 ## Chiamata da match:events/powerup/logic/tick               ##
 ## Esecutore: il giocatore | Posizione: il potenziamento     ##
 ## Macro: i data del marker del potenziamento (type)         ##
-## Legge i parametri del tipo da match_data:1v1 e li passa  ##
-## alla funzione pick del tipo via with storage.            ##
-## Applica l'effetto del tipo, poi rimuove il potenziamento. ##
+## Legge i parametri del tipo da match_data:1v1 e li passa   ##
+## alla funzione pick del tipo via with storage.             ##
+## Annuncia la raccolta, applica l'effetto del tipo, poi     ##
+## rimuove il potenziamento. In overtime il ciclo non        ##
+## riparte.                                                  ##
 ###############################################################
 
-# Effetto del tipo
+# Annuncio ed effetto del tipo
 $data modify storage arenaproject:game_memory temporary.powerup_config set from storage match_data:1v1 list.1v1.powerups[{name:"$(type)"}]
+function match:events/powerup/logic/pick_feedback with storage arenaproject:game_memory temporary.powerup_config
 $function match:events/powerup/types/$(type)/pick with storage arenaproject:game_memory temporary.powerup_config
 data remove storage arenaproject:game_memory temporary.powerup_config
 
@@ -22,9 +25,9 @@ $function recording:timestamps/powerup_pick {type:"$(type)"}
 kill @e[type=block_display,tag=powerup.visual]
 kill @e[type=marker,tag=powerup.active]
 
-# Ciclo: riparte l'attesa
+# Ciclo: riparte l'attesa (non in overtime)
 stopwatch remove match:powerup/life
-stopwatch create match:powerup/cycle
+execute unless score #overtime bool matches 1 run stopwatch create match:powerup/cycle
 
 # Sidebar
 function match:display/powerup/none

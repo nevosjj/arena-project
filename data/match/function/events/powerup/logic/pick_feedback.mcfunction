@@ -1,6 +1,8 @@
 ########################################################
-## Chiamata da match:events/powerup/types/<tipo>/pick ##
-## Esecutore: il giocatore | Macro: name, color       ##
+## Chiamata da match:events/powerup/logic/pick        ##
+## Esecutore: il giocatore                            ##
+## Macro: match_data:1v1 powerups[tipo] (displayName, ##
+##        color)                                      ##
 ## Annuncia a tutti chi ha raccolto il potenziamento. ##
 ########################################################
 
@@ -8,5 +10,5 @@ $tellraw @a [{"text":"ᴘᴏᴛᴇɴᴢɪᴀᴍᴇɴᴛᴏ","color":"light_purpl
     {"text":" > ","color":"dark_gray","bold":false}, \
         {"selector":"@s","color":"white","bold":false}, \
         {"text":" ha raccolto ","color":"gray","bold":false}, \
-        {"text":"$(name)","color":"$(color)","bold":false}, \
+        {"text":"$(displayName)","color":"$(color)","bold":false}, \
         {"text":"!","color":"gray","bold":false}]

@@ -16,6 +16,7 @@ stopwatch remove match:powerup/life
 # Entità
 kill @e[type=marker,tag=powerup.brain]
 kill @e[type=block_display,tag=powerup.visual]
+kill @e[type=block_display,tag=powerup.zone]
 
 # Berserk attivi (i marker degli anelli muoiono da soli)
 execute as @a[tag=powerup.berserk] run function match:events/powerup/types/berserk/end

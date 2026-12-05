@@ -1,14 +1,10 @@
 ################################################################
-## Chiamata da match:events/powerup/pick                      ##
+## Chiamata da match:events/powerup/logic/pick                ##
 ## Esecutore: il giocatore                                    ##
-## Macro: match_data:1v1 powerups[berserk] (name, duration,   ##
-##        bonus)                                              ##
+## Macro: match_data:1v1 powerups[berserk] (duration, bonus)  ##
 ## +$(bonus)% danni (melee e abilità) per $(duration) tick.   ##
 ## Se è già attivo riparte solo il timer (non si somma).      ##
 ################################################################
-
-# Annuncio
-function match:events/powerup/logic/pick_feedback {name:"Furia",color:"dark_red"}
 
 # Primo berserk: stato e anelli
 execute unless entity @s[tag=powerup.berserk] run function match:events/powerup/types/berserk/start

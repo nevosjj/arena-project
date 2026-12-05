@@ -3,7 +3,13 @@
 ## Esecutore e posizione: il marker in anteprima         ##
 ## Vortice cilindrico di fuochi d'artificio sul punto in ##
 ## cui apparirà il potenziamento.                        ##
+## Suona la melodia del tipo (powerup.melody conta i     ##
+## tick dall'annuncio, la melodia dura al massimo 40).   ##
 ###########################################################
+
+# Melodia del tipo
+scoreboard players add @s powerup.melody 1
+execute if score @s powerup.melody matches ..40 run function match:events/powerup/logic/melody with entity @s data
 
 # Rotazione del vortice (il marker ha pitch 0, i ^ restano orizzontali)
 tp @s ~ ~ ~ ~9 ~

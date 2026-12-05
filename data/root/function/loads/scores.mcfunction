@@ -148,6 +148,8 @@ scoreboard objectives add recording.match dummy
 # Potenziamenti
 scoreboard objectives add powerup.anim_timer dummy
 scoreboard objectives add powerup.berserk_timer dummy
+scoreboard objectives add powerup.melody dummy
+scoreboard objectives add powerup.countdown dummy
 
 # Movimento proiettili
 scoreboard objectives add motion.x1 dummy

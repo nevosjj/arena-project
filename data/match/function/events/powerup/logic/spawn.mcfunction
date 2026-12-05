@@ -1,5 +1,6 @@
 #######################################################################
-## Chiamata da root:ticks/stopwatches (match:powerup/incoming a 10s) ##
+## Chiamata da match:events/powerup/logic/preview                    ##
+## (match:powerup/incoming a powerupWarning secondi)                 ##
 ## Fine dell'anteprima: il potenziamento appare e parte              ##
 ## match:powerup/life. Senza anteprima riparte l'attesa.             ##
 #######################################################################

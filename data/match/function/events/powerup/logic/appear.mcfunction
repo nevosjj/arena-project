@@ -9,6 +9,9 @@
 kill @e[type=block_display,tag=powerup.visual]
 kill @e[type=marker,tag=powerup.active]
 
+# Fine dell'anteprima: via la zona
+kill @e[type=block_display,tag=powerup.zone]
+
 # Stato
 tag @s remove powerup.incoming
 tag @s add powerup.active

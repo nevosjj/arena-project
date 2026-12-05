@@ -1,6 +1,7 @@
 ###################################################################
 ## Chiamata da root:ticks/stopwatches (match:powerup/life a 5s)  ##
-## Nessuno l'ha raccolto: sparisce e riparte l'attesa.           ##
+## Nessuno l'ha raccolto: sparisce e riparte l'attesa (non in    ##
+## overtime).                                                    ##
 ###################################################################
 
 stopwatch remove match:powerup/life
@@ -14,8 +15,8 @@ execute at @e[type=marker,tag=powerup.active,limit=1] run playsound block.glass.
 kill @e[type=block_display,tag=powerup.visual]
 kill @e[type=marker,tag=powerup.active]
 
-# Ciclo
-stopwatch create match:powerup/cycle
+# Ciclo (non in overtime)
+execute unless score #overtime bool matches 1 run stopwatch create match:powerup/cycle
 
 # Sidebar
 function match:display/powerup/none

@@ -1,7 +1,7 @@
 #########################################################
-## Chiamata da match:events/powerup/pick               ##
+## Chiamata da match:events/powerup/logic/pick         ##
 ## Esecutore: il giocatore                             ##
-## Macro: match_data:1v1 powerups[heal] (name, power)  ##
+## Macro: match_data:1v1 powerups[heal] (power)        ##
 ## Cura rigenerativa: $(power) nella pool di           ##
 ## stat.regeneration_pool (health:regeneration/add).   ##
 #########################################################
@@ -9,9 +9,6 @@
 # Feedback
 particle totem_of_undying ~ ~1.2 ~ 0.2 0.3 0.2 0.3 10 force
 playsound minecraft:block.trial_spawner.open_shutter voice @a ~ ~ ~ 2 1
-
-# Annuncio
-function match:events/powerup/logic/pick_feedback {name:"Cura",color:"green"}
 
 # Cura rigenerativa (si somma alla pool già presente)
 $function health:regeneration/add {power:$(power)}

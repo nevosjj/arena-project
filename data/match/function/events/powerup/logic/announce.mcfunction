@@ -29,21 +29,8 @@ function match:events/powerup/logic/select with storage arenaproject:game_memory
 
 # Anteprima sul punto scelto
 function match:events/powerup/logic/incoming with storage arenaproject:game_memory temporary.powerup
-data remove storage arenaproject:game_memory temporary.powerup
 stopwatch create match:powerup/incoming
 
-# Feedback in chat
-tellraw @a [{"text":"ᴘᴏᴛᴇɴᴢɪᴀᴍᴇɴᴛᴏ","color":"light_purple","bold":true}, \
-    {"text":" > ","color":"dark_gray","bold":false}, \
-        {"text":"In arrivo tra 10s!","color":"gray","bold":false}]
-
-# Feedback titolo
-title @a times 2 8 2
-title @a title [{"text":""}]
-title @a subtitle [{"text":"ᴘᴏᴛᴇɴᴢɪᴀᴍᴇɴᴛᴏ ɪɴ ᴀʀʀɪᴠᴏ","color":"light_purple","bold":true}]
-
-# Feedback sonoro
-execute as @a at @s run playsound block.trial_spawner.about_to_spawn_item voice @a ~ ~ ~ 2 1.6
-
-# Sidebar
-function match:display/powerup/incoming
+# Feedback (chat, titolo, suono, sidebar)
+function match:events/powerup/logic/announce_feedback with storage arenaproject:game_memory temporary.powerup
+data remove storage arenaproject:game_memory temporary.powerup

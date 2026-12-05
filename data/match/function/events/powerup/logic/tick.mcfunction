@@ -23,7 +23,7 @@ execute if score @s powerup.anim_timer matches 0 run function match:events/power
 execute if score @s powerup.anim_timer matches 20 run function match:events/powerup/logic/pulse
 
 # Suono di sottofondo
-execute if score @s powerup.anim_timer matches 0 run playsound block.beacon.ambient ambient @a ~ ~ ~ 1 1.6
+execute if score @s powerup.anim_timer matches 0 run playsound block.beacon.ambient ambient @a ~ ~ ~ 2.5 1.6
 
 # Raccolta
 execute as @a[tag=in_game,tag=!round.dead,gamemode=!spectator,distance=..1,sort=nearest,limit=1] run function match:events/powerup/logic/pick with entity @e[type=marker,tag=powerup.active,limit=1,sort=nearest] data
