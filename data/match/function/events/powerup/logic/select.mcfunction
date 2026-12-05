@@ -2,7 +2,7 @@
 ## Chiamata da match:events/powerup/logic/announce         ##
 ## Macro: arenaproject:game_memory temporary.powerup       ##
 ## Copia il tipo scelto (ID, nome, colori), le coordinate  ##
-## (indici negativi), i secondi di anteprima e il raggio.  ##
+## (indici negativi), i secondi di anteprima e il lato.    ##
 #############################################################
 
 # Tipo
@@ -16,4 +16,4 @@ $data modify storage arenaproject:game_memory temporary.powerup.pos set from sto
 
 # Anteprima
 data modify storage arenaproject:game_memory temporary.powerup.warning set from storage match_data:1v1 list.1v1.powerupWarning
-data modify storage arenaproject:game_memory temporary.powerup.radius set from storage match_data:1v1 list.1v1.powerupRadius
+data modify storage arenaproject:game_memory temporary.powerup.size set from storage match_data:1v1 list.1v1.powerupSize

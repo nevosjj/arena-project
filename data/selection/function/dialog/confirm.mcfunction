@@ -6,7 +6,7 @@
 ## casuale (selection:insertion/select/macro)           ##
 ##########################################################
 
-$execute unless data storage ability_data:$(id) skills[$(index)] run return run dialog clear @s
+$execute unless data storage ability_data:$(id) skills[$(index)] run return run function selection:dialog/release
 
 data remove storage arenaproject:game_memory temporary
 $data modify storage arenaproject:game_memory temporary set value {skill_type_str:"$(id)",skill_id:$(index)}

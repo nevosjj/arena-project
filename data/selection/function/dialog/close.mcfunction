@@ -6,6 +6,6 @@
 ## (il trigger non viene riabilitato da dialog/nav)     ##
 ##########################################################
 
-dialog clear @s
+function selection:dialog/release
 tag @s[tag=selection.admin] remove selecting
 tag @s remove selection.admin

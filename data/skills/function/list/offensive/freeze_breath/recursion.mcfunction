@@ -5,7 +5,7 @@
 ## Formula chiusa al passo k (provider skills:freeze_breath/*):         ##
 ##   angolo = startAngle + twist * (k - 1)                              ##
 ##   x = growth * k * cos(angolo) | y = growth * k * sin(angolo)        ##
-##   range = rangeGrowth * k                                            ##
+##   range = max(minRange, rangeGrowth * k)                             ##
 ##########################################################################
 
 # Passo attuale

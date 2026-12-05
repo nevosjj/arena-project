@@ -7,7 +7,7 @@
 ##########################################################
 
 # Abilità inesistente (codice scritto a mano o storage cambiato)
-$execute unless data storage ability_data:$(id) skills[$(index)] run return run dialog clear @s
+$execute unless data storage ability_data:$(id) skills[$(index)] run return run function selection:dialog/release
 $data modify storage selection:view skill set from storage ability_data:$(id) skills[$(index)].display
 
 data modify storage selection:view dialog set value {type:"minecraft:confirmation",title:[{text:""},{text:" "},{text:"",bold:true}],body:[],pause:false,after_action:"wait_for_response",can_close_with_escape:true,\

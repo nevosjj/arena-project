@@ -23,7 +23,7 @@ modo per far arrivare un click al datapack.
 
 3. match:events/low_timer -> selection:phase/stop
    - prima: random_pick per chi non ha finito (tipi mancanti)
-   - dialog clear per chi è ancora in selezione (anche chi aspetta una risposta)
+   - selection:dialog/release per chi è ancora in selezione (anche chi aspetta una risposta)
    - toglie "selecting", disabilita il trigger, rimuove gli NPC
 
 4. match:end/cleanup (fine o annullamento della partita): dialog clear se in selezione
@@ -40,7 +40,7 @@ Se tutti hanno finito, check_full fa partire subito low_timer.
   1             Hub
   2..5          Pagina del tipo t = codice - 1
   6             Casuale dall'Hub: sceglie a caso i tipi che mancano
-  7             Chiudi dell'Hub (anche ESC): risponde con dialog clear; se era un cambio admin
+  7             Chiudi dell'Hub (anche ESC): risponde con dialog/release; se era un cambio admin
                 toglie anche selecting e selection.admin
   11..14        Casuale del tipo t = codice - 10 (anche se il tipo era già scelto)
   100..499      Dettaglio dell'abilità: t = codice / 100, i = codice % 100
@@ -52,13 +52,18 @@ Se tutti hanno finito, check_full fa partire subito low_timer.
 Esempi: 203 = dettaglio della 4ª abilità di Controllo, 1203 = sua conferma.
 
 Regole della route (selection:dialog/route):
-  - senza il tag "selecting" risponde sempre con dialog clear
-  - un'abilità che non esiste (codice scritto a mano) -> dialog clear
-  - codice sconosciuto -> dialog clear
-  Ogni ramo finisce con un dialog o con dialog clear: i pulsanti usano
+  - senza il tag "selecting" risponde sempre con dialog/release
+  - un'abilità che non esiste (codice scritto a mano) -> dialog/release
+  - codice sconosciuto -> dialog/release
+  Ogni ramo finisce con un dialog o con dialog/release: i pulsanti usano
   after_action "wait_for_response" e il client resta in attesa finché il server non risponde.
   Vale anche per il pulsante di uscita (exit_action): senza un comando il client aspetta
   ~4 secondi una risposta che non arriva. Per questo "Chiudi" manda il codice 7.
+
+  Chiusura: mai "dialog clear" da solo verso un client in attesa. Dopo il click il client
+  mostra una schermata di attesa che non è un dialog: dialog clear non la chiude e resta
+  "Back 4s..". selection:dialog/release mostra prima un notice vuoto (dialog show sostituisce
+  la schermata di attesa) e poi fa dialog clear.
 
 
 --- CAMBIO ABILITÀ ADMIN

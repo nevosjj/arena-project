@@ -4,6 +4,6 @@
 ## Chiude il dialog; si può ancora cambiare dall'NPC    ##
 ##########################################################
 
-dialog clear @s
+function selection:dialog/release
 title @s actionbar [{text:"Selezione completa! ",color:"gold"},{text:"Puoi cambiarla dall'NPC.",color:"gray"}]
 playsound entity.player.levelup ui @s ~ ~ ~ 1 1.5

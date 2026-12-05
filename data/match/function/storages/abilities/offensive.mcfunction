@@ -43,9 +43,8 @@ data modify storage ability_data:offensive skills set value [\
         },\
         technical: {\
             cost:90,\
-            range:0.0f,\
             distance:6f,\
-            shape:{stepLength:0.06f,growth:0.0175f,rangeGrowth:0.025f,twist:7.5f,startAngle:198.43f},\
+            shape:{stepLength:0.06f,growth:0.0175f,rangeGrowth:0.025f,minRange:0.5f,twist:7.5f,startAngle:198.43f},\
             power:110,\
             blockedReduction:50,\
             slow:40,\

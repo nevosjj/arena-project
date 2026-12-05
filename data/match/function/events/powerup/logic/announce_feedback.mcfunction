@@ -13,13 +13,10 @@ $tellraw @a [{"text":"ᴘᴏᴛᴇɴᴢɪᴀᴍᴇɴᴛᴏ","color":"light_purpl
         {"text":" in arrivo tra $(warning)s!","color":"gray","bold":false}]
 
 # Feedback titolo
-title @a times 2 8 2
+title @a times 1 16 1
 title @a title [{"text":""}]
 $title @a subtitle [{"text":"$(displayName)","color":"$(color)","bold":true}, \
     {"text":" ɪɴ ᴀʀʀɪᴠᴏ","color":"light_purple","bold":true}]
-
-# Feedback sonoro
-execute as @a at @s run playsound block.trial_spawner.about_to_spawn_item voice @s ~ ~ ~ 2 1.6
 
 # Sidebar
 function match:display/powerup/incoming

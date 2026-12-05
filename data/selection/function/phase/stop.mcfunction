@@ -5,7 +5,7 @@
 ## disabilita il trigger e rimuove gli NPC              ##
 ##########################################################
 
-dialog clear @a[tag=selecting]
+execute as @a[tag=selecting] run function selection:dialog/release
 tag @a remove selecting
 scoreboard players reset @a selection.nav
 function selection:npc/remove

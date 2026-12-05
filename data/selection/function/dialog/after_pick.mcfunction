@@ -8,6 +8,6 @@
 ## altrimenti torna all'Hub                             ##
 ##########################################################
 
-execute unless entity @s[tag=selecting] run return run dialog clear @s
+execute unless entity @s[tag=selecting] run return run function selection:dialog/release
 execute if entity @s[tag=done_selecting] run return run function selection:dialog/done
 function selection:dialog/pages/hub
