@@ -1,3 +1,6 @@
+# Durante la pausa tra i round l'actionbar mostra il vincitore (match:events/round_pause)
+execute if stopwatch match:round_break 0.. run return fail
+
 title @s actionbar \
     [{"atlas":"minecraft:particles","bold":false,"italic":false,"sprite":"heart"}," ",\
     {"color":"dark_green","score":{"name":"@s","objective":"stat.current_health"},"shadow_color":-11184811},\

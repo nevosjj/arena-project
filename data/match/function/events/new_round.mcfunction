@@ -57,6 +57,10 @@ scoreboard players reset @a death
 scoreboard players reset @a cooldown.support_timer
 scoreboard players reset @a cooldown.utility_timer
 scoreboard players reset @a cooldown.ultimate_timer
+# Tag di ricarica (già tolti in match:events/round_pause, qui per ricariche ripartite durante la pausa)
+tag @a[tag=in_game] remove utility_down
+tag @a[tag=in_game] remove support_down
+tag @a[tag=in_game] remove ultimate_down
 scoreboard players reset @a player.hearts
 # Rigenerazione: la pool rimasta si perde
 execute as @a[tag=in_game] run function health:regeneration/remove

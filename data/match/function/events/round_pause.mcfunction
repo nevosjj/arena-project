@@ -13,6 +13,15 @@ function match:events/powerup/logic/clean
 # Registrazione: fine del round
 function recording:rounds/end
 
+# Ricariche ferme fino al prossimo round (ripartono in match:events/end_selection)
+# Senza questo il tick da 1 secondo continuava a scalare timer resettati (valori negativi)
+tag @a[tag=in_game] remove utility_down
+tag @a[tag=in_game] remove support_down
+tag @a[tag=in_game] remove ultimate_down
+scoreboard players reset @a[tag=in_game] cooldown.utility_timer
+scoreboard players reset @a[tag=in_game] cooldown.support_timer
+scoreboard players reset @a[tag=in_game] cooldown.ultimate_timer
+
 # Interazioni con le entità di nuovo normali fino al prossimo round (tolte in match:events/end_selection)
 execute as @a[tag=in_game] run attribute @s minecraft:entity_interaction_range base set 3.0
 
@@ -30,3 +39,4 @@ playsound minecraft:block.beacon.power_select ui @a ~ ~ ~ 10 1
 title @a times 10 40 10
 title @a title [{"selector":"@a[tag=round.winner,limit=1,sort=nearest]","bold":true,"color":"#b1def8"}]
 title @a subtitle [{"text":"ha vinto il round!","color":"gray","bold":false}]
+title @a actionbar [{"text":"il round è vinto da ","color":"gray","bold":false},{"selector":"@a[tag=round.winner,limit=1]","color":"aqua","bold":true},{"text":"!","color":"gray","bold":false}]

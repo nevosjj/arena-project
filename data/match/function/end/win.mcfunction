@@ -23,6 +23,7 @@ title @a times 10 80 10
 execute as @a[tag=in_game] unless score @s death matches 1.. run tag @s add game.winner
 title @a title [{"text":"II ","obfuscated":true},{"selector":"@a[tag=game.winner]","color":"gold","bold":true,"obfuscated":false},{"text":" II","obfuscated":true}]
 title @a subtitle [{"text":"ha vinto la partita!","color":"dark_gray"}]
+title @a actionbar [{"text":"la partita è vinta da ","color":"gray","bold":false},{"selector":"@a[tag=game.winner,limit=1]","color":"gold","bold":true},{"text":"!","color":"gray","bold":false}]
 tellraw @a [{"text":"VINCITORE","bold":true,"color":"dark_gray"},{"text":" >> ","color":"gray","bold":false}, \
     {"selector":"@a[tag=game.winner]","color":"gold","bold":false},\
     {"text":"!","color":"gray","bold":false}]
