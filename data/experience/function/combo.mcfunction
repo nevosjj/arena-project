@@ -16,10 +16,10 @@ scoreboard players set @s experience_combo 0
 execute if entity @s[tag=flame_sword.energy] run return 0
 
 # Feedback
-title @s times 0 2 0
+title @s times 0 5 0
 title @s subtitle [{"text":"+","color":"green"},{"score":{"name":"@s","objective":"experience_combo_gain"},"color":"green"},{"text":" xᴘ","color":"green"}]
 title @s title ""
-playsound block.note_block.hat ui @s ~ ~ ~ 1 1.7
+execute at @s run playsound minecraft:block.note_block.xylophone ui @s ~ ~ ~ 10 1.3
 
 # Statistiche post-partita (contata come XP da corpo a corpo, prima dell'aumento)
 data modify storage arenaproject:game_memory xpStats.objective set value "melee_xp_generated"
