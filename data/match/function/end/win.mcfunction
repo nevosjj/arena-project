@@ -36,3 +36,5 @@ function recording:actions/start_recording
 
 # Pulizia
 execute as @a[tag=in_game] run function match:end/cleanup
+# Score di Arena: dopo vincitore, registrazione e cleanup di tutti
+function match:end/reset_scores

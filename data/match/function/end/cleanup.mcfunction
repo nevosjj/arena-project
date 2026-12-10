@@ -44,7 +44,8 @@ function match:clean/skill_state
 team remove in_game
 
 ## Obiettivi
-scoreboard players reset *
+# Non qui: match:end/reset_scores, una volta sola dopo il cleanup di tutti
+# (un reset qui cancellava l'ID degli altri giocatori prima del loro skill_state)
 
 ## Tags
 tag @s remove round.dead

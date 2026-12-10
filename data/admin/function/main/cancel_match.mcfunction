@@ -32,6 +32,7 @@ kill @e[type=mannequin,tag=death_mannequin]
 ## CHIUSURA
 # Pulizia (come a fine partita, ma senza recording:actions/start_recording)
 execute as @a[tag=in_game] run function match:end/cleanup
+function match:end/reset_scores
 
 # Ritorno in lobby e rimozione mappa
 function match:end/teleport
