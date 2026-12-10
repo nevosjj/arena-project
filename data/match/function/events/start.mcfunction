@@ -1,6 +1,10 @@
 # Booleana match attivo
 scoreboard players set #match bool 1
 
+# Gamerule della partita (la lobby li rimette a true: per ora solo al load, dalla fase 3 in nevlobby:api/return)
+gamerule log_admin_commands false
+gamerule send_command_feedback false
+
 # Pulizia inventario
 clear @a[tag=in_game]
 

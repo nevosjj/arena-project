@@ -14,8 +14,6 @@ gamerule fall_damage false
 gamerule fire_damage false
 gamerule freeze_damage false
 gamerule keep_inventory true
-gamerule log_admin_commands false
-gamerule send_command_feedback false
 gamerule lava_source_conversion false
 gamerule natural_health_regeneration false
 gamerule immediate_respawn true

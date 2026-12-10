@@ -1,7 +1,7 @@
 ##########################################################
 ## Chiamata da selection:dialog/route/random            ##
 ## Esecutore: il giocatore                              ##
-## Macro: selection:view type (id)                      ##
+## Macro: arenaproject:selection view.type (id)         ##
 ## Casuale del tipo: un'abilità a caso di quel tipo     ##
 ## (anche se il tipo era già scelto)                    ##
 ##########################################################

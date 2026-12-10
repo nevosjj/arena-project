@@ -1,6 +1,6 @@
 ##########################################################
 ## Chiamata da recording:dialog/load_match              ##
-## Macro: recording:view args (i)                       ##
+## Macro: nevlobby:recording_view args (i)              ##
 ##########################################################
 
-$data modify storage recording:view match set from storage api.nevosjj.lobby:match_list elements[$(i)]
+$data modify storage nevlobby:recording_view match set from storage nevlobby:records elements[$(i)]

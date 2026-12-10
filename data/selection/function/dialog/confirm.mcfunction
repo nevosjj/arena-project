@@ -1,7 +1,7 @@
 ##########################################################
 ## Chiamata da selection:dialog/route/confirm           ##
 ## Esecutore: il giocatore                              ##
-## Macro: selection:view type (id, index)               ##
+## Macro: arenaproject:selection view.type (id, index)  ##
 ## Salva l'abilità con la stessa macro della scelta     ##
 ## casuale (selection:insertion/select/macro)           ##
 ##########################################################

@@ -3,7 +3,7 @@
   "inputs": [
     {
       "type": "minecraft:storage",
-      "storage": "recording:view",
+      "storage": "nevlobby:recording_view",
       "path": "loop.k",
       "fallback": 0
     },

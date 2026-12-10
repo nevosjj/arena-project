@@ -1,6 +1,6 @@
 ##########################################################
 ## Chiamata da recording:dialog/pages/player            ##
-## Macro: recording:view args (p)                       ##
+## Macro: nevlobby:recording_view args (p)              ##
 ##########################################################
 
-$data modify storage recording:view player set from storage recording:view match.players[$(p)]
+$data modify storage nevlobby:recording_view player set from storage nevlobby:recording_view match.players[$(p)]

@@ -8,4 +8,4 @@
 data modify storage match_recorder:data actual_match.index set compute default integer recording:index/current
 
 # Indice della prossima partita
-data modify storage api.nevosjj.lobby:match_list saveIndex set compute default integer recording:index/next
+data modify storage nevlobby:records saveIndex set compute default integer recording:index/next

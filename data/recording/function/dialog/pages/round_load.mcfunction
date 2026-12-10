@@ -1,6 +1,6 @@
 ##########################################################
 ## Chiamata da recording:dialog/pages/round             ##
-## Macro: recording:view args (r)                       ##
+## Macro: nevlobby:recording_view args (r)              ##
 ##########################################################
 
-$data modify storage recording:view round set from storage recording:view match.rounds[$(r)]
+$data modify storage nevlobby:recording_view round set from storage nevlobby:recording_view match.rounds[$(r)]

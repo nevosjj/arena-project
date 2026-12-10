@@ -4,6 +4,7 @@
 ## sceglie a caso i tipi che mancano                    ##
 ##########################################################
 
-data modify storage selection:view button set value {label:[{text:""},{text:" "},{text:"Casuale",color:"light_purple",bold:true}],tooltip:{text:"Sceglie a caso le abilità che mancano",color:"gray"},width:300,action:{type:"minecraft:run_command",command:"/trigger selection.nav set 6"}}
-data modify storage selection:view button.label[0] set from storage selection:types random_icon
-data modify storage selection:view dialog.actions append from storage selection:view button
+execute unless data storage arenaproject:selection types run function selection:load/types
+data modify storage arenaproject:selection view.button set value {label:[{text:""},{text:" "},{text:"Casuale",color:"light_purple",bold:true}],tooltip:{text:"Sceglie a caso le abilità che mancano",color:"gray"},width:300,action:{type:"minecraft:run_command",command:"/trigger selection.nav set 6"}}
+data modify storage arenaproject:selection view.button.label[0] set from storage arenaproject:selection types.random_icon
+data modify storage arenaproject:selection view.dialog.actions append from storage arenaproject:selection view.button

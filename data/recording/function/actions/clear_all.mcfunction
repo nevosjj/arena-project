@@ -4,8 +4,8 @@
 ## saveIndex rimosso: la prossima partita riparte da 0  ##
 ##########################################################
 
-data remove storage api.nevosjj.lobby:match_list elements
-data remove storage api.nevosjj.lobby:match_list saveIndex
+data remove storage nevlobby:records elements
+data remove storage nevlobby:records saveIndex
 
 # Partita eventualmente aperta nel dialog
-data remove storage recording:view match
+data remove storage nevlobby:recording_view match

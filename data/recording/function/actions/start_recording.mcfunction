@@ -1,7 +1,7 @@
 ##########################################################
 ## Chiamata da match:end/win                            ##
 ## Completa actual_match e la salva nello storage della ##
-## lobby (api.nevosjj.lobby:match_list, 7 partite)      ##
+## lobby (nevlobby:records, 7 partite)                  ##
 ##########################################################
 
 # Durata della partita (orologio della sidebar)

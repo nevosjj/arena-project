@@ -1,7 +1,7 @@
 {
   "type": "minecraft:add",
   "inputs": [
-    { "type": "minecraft:storage", "storage": "selection:view", "path": "loop.k", "fallback": 0 },
+    { "type": "minecraft:storage", "storage": "arenaproject:selection", "path": "view.loop.k", "fallback": 0 },
     1
   ]
 }

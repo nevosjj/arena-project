@@ -1,41 +1,41 @@
 ##########################################################
 ## Chiamata da selection:dialog/route/ability           ##
 ## Esecutore: il giocatore                              ##
-## Macro: selection:view type (id, index)               ##
+## Macro: arenaproject:selection view.type (id, index)  ##
 ## Dettaglio dell'abilità (confirmation): icona e       ##
 ## riassunto, cosa fa, statistiche, Conferma/Indietro   ##
 ##########################################################
 
 # Abilità inesistente (codice scritto a mano o storage cambiato)
 $execute unless data storage ability_data:$(id) skills[$(index)] run return run function selection:dialog/release
-$data modify storage selection:view skill set from storage ability_data:$(id) skills[$(index)].display
+$data modify storage arenaproject:selection view.skill set from storage ability_data:$(id) skills[$(index)].display
 
-data modify storage selection:view dialog set value {type:"minecraft:confirmation",title:[{text:""},{text:" "},{text:"",bold:true}],body:[],pause:false,after_action:"wait_for_response",can_close_with_escape:true,\
+data modify storage arenaproject:selection view.dialog set value {type:"minecraft:confirmation",title:[{text:""},{text:" "},{text:"",bold:true}],body:[],pause:false,after_action:"wait_for_response",can_close_with_escape:true,\
     yes:{label:{text:"Conferma",color:"green",bold:true},width:150,action:{type:"minecraft:run_command",command:""}},\
     no:{label:{text:"Indietro",color:"gray"},width:150,action:{type:"minecraft:run_command",command:""}}}
-data modify storage selection:view dialog.title[0] set from storage selection:view skill.icon
-data modify storage selection:view dialog.title[2].text set from storage selection:view skill.name
-data modify storage selection:view dialog.title[2].color set from storage selection:view type.color
+data modify storage arenaproject:selection view.dialog.title[0] set from storage arenaproject:selection view.skill.icon
+data modify storage arenaproject:selection view.dialog.title[2].text set from storage arenaproject:selection view.skill.name
+data modify storage arenaproject:selection view.dialog.title[2].color set from storage arenaproject:selection view.type.color
 
 # Icona e riassunto
-data modify storage selection:view dialog.body append value {type:"minecraft:item",item:{id:"minecraft:stone"},description:{contents:{text:"",color:"gray"},width:250},show_decorations:false,show_tooltip:false}
-data modify storage selection:view dialog.body[0].item.id set from storage selection:view skill.item
-data modify storage selection:view dialog.body[0].description.contents.text set from storage selection:view skill.summary
+data modify storage arenaproject:selection view.dialog.body append value {type:"minecraft:item",item:{id:"minecraft:stone"},description:{contents:{text:"",color:"gray"},width:250},show_decorations:false,show_tooltip:false}
+data modify storage arenaproject:selection view.dialog.body[0].item.id set from storage arenaproject:selection view.skill.item
+data modify storage arenaproject:selection view.dialog.body[0].description.contents.text set from storage arenaproject:selection view.skill.summary
 
 # Cosa fa
-data modify storage selection:view dialog.body append value {type:"minecraft:plain_message",width:300,contents:[{text:""},{text:"ᴄᴏꜱᴀ ꜰᴀ",bold:true}]}
-data modify storage selection:view dialog.body[-1].contents[1].color set from storage selection:view type.color
-data modify storage selection:view lines set from storage selection:view skill.description
+data modify storage arenaproject:selection view.dialog.body append value {type:"minecraft:plain_message",width:300,contents:[{text:""},{text:"ᴄᴏꜱᴀ ꜰᴀ",bold:true}]}
+data modify storage arenaproject:selection view.dialog.body[-1].contents[1].color set from storage arenaproject:selection view.type.color
+data modify storage arenaproject:selection view.lines set from storage arenaproject:selection view.skill.description
 function selection:dialog/pages/ability_line
 
 # Statistiche
-data modify storage selection:view dialog.body append value {type:"minecraft:plain_message",width:300,contents:[{text:""},{text:"ꜱᴛᴀᴛɪꜱᴛɪᴄʜᴇ",bold:true}]}
-data modify storage selection:view dialog.body[-1].contents[1].color set from storage selection:view type.color
-data modify storage selection:view lines set from storage selection:view skill.stats
+data modify storage arenaproject:selection view.dialog.body append value {type:"minecraft:plain_message",width:300,contents:[{text:""},{text:"ꜱᴛᴀᴛɪꜱᴛɪᴄʜᴇ",bold:true}]}
+data modify storage arenaproject:selection view.dialog.body[-1].contents[1].color set from storage arenaproject:selection view.type.color
+data modify storage arenaproject:selection view.lines set from storage arenaproject:selection view.skill.stats
 function selection:dialog/pages/ability_stat
 
 # Conferma (confirm + index) e Indietro (pagina del tipo)
-data modify storage selection:view type.confirmCode set compute default integer selection:view/confirm_code
-function selection:dialog/pages/ability_buttons with storage selection:view type
+data modify storage arenaproject:selection view.type.confirmCode set compute default integer selection:view/confirm_code
+function selection:dialog/pages/ability_buttons with storage arenaproject:selection view.type
 
-function selection:dialog/show with storage selection:view
+function selection:dialog/show with storage arenaproject:selection view

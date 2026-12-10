@@ -93,15 +93,35 @@ data remove storage map_data:1v1 list
 data remove storage match_data:1v1 list
 
 # Memoria partita
+# Tutte le chiavi: vuoto, lo storage sparisce
 data remove storage arenaproject:game_memory players
 data remove storage arenaproject:game_memory temp
 data remove storage arenaproject:game_memory temporary
+data remove storage arenaproject:game_memory temporary_exp
 data remove storage arenaproject:game_memory animationTemp
+data remove storage arenaproject:game_memory roundbreakTemp
+data remove storage arenaproject:game_memory bone_shield
+data remove storage arenaproject:game_memory bezier
+data remove storage arenaproject:game_memory sword
+data remove storage arenaproject:game_memory cookieTemp
+data remove storage arenaproject:game_memory tempFreezingBreath
+data remove storage arenaproject:game_memory motion
+data remove storage arenaproject:game_memory rangePreview
+data remove storage arenaproject:game_memory targetSource
+data remove storage arenaproject:game_memory summonHealth
+data remove storage arenaproject:game_memory damageFeedback
+data remove storage arenaproject:game_memory healFeedback
+data remove storage arenaproject:game_memory regen
+data remove storage arenaproject:game_memory displayTime
+data remove storage arenaproject:game_memory xpStats
 
 data remove storage ability_data:offensive skills
 data remove storage ability_data:support skills
 data remove storage ability_data:utility skills
 data remove storage ability_data:ultimate skills
+
+# Selezione (pagina e tipi)
+function selection:phase/clean
 
 ## Tag finale
 tag @s remove in_game

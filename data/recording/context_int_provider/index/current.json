@@ -1,6 +1,6 @@
 {
   "type": "minecraft:storage",
-  "storage": "api.nevosjj.lobby:match_list",
+  "storage": "nevlobby:records",
   "path": "saveIndex",
   "fallback": 0
 }

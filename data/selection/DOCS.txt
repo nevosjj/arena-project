@@ -2,7 +2,7 @@ SELEZIONE ABILITÀ (dialog)
 ==========================
 
 Ogni giocatore sceglie un'abilità per tipo (Offensiva, Controllo, Supporto, Suprema)
-tramite dialog. Il server costruisce ogni pagina in storage (selection:view) e la mostra
+tramite dialog. Il server costruisce ogni pagina in storage (arenaproject:selection view) e la mostra
 con "dialog show". I pulsanti mandano "/trigger selection.nav set <codice>".
 I giocatori non sono op, quindi non possono eseguire /function: il trigger è l'unico
 modo per far arrivare un click al datapack.
@@ -106,7 +106,7 @@ Dettaglio dell'abilità (pages/ability, dialog "confirmation")
 
 --- DATI
 
-selection:types list (selection:load/types, chiamata da root:loads/load)
+arenaproject:selection types.list (selection:load/types, caricata dalle pagine quando manca)
   list[0] è vuoto, list[1..4] sono i tipi:
   {id, name (interfaccia), color, code (pagina), random (Casuale del tipo),
    base (100*t, dettaglio), confirm (1000+100*t, conferma), icon}
@@ -148,5 +148,10 @@ così non si vede l'animazione di morte).
 
 --- STORAGE TEMPORANEI
 
-selection:view   pagina in costruzione (dialog, button, type, nav, loop, skills, skill, lines)
-selection:npc    rotazione dell'NPC durante l'evocazione
+arenaproject:selection view    pagina in costruzione (dialog, button, type, nav, loop, skills, skill, lines)
+arenaproject:selection types   dati fissi dei tipi (vedi DATI)
+selection:npc                  rotazione dell'NPC durante l'evocazione
+
+Pulizia: view si svuota dopo ogni dialog show e dopo ogni click (selection:dialog/clean).
+view e types si tolgono a fine selezione, a ogni nuovo round e a fine partita
+(selection:phase/clean). Vuoto, lo storage sparisce; types si ricarica alla prossima pagina.

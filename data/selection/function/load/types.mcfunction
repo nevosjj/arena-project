@@ -1,11 +1,14 @@
 ##########################################################
-## Chiamata da root:loads/load                          ##
-## Dati fissi dei tipi di abilità per i dialog          ##
+## Chiamata da selection:dialog/load_type               ##
+## || pages/hub_random || pages/type, solo se mancano   ##
+## Dati fissi dei tipi di abilità per i dialog,         ##
+## caricati quando servono e tolti a fine selezione,    ##
+## round e partita (selection:phase/clean)              ##
 ## list[t], t = 1..4 (list[0] vuoto: t parte da 1)      ##
 ## Codici e campi spiegati in selection/DOCS.txt        ##
 ##########################################################
 
-data modify storage selection:types list set value [\
+data modify storage arenaproject:selection types.list set value [\
     {},\
     {id:"offensive",name:"Offensiva",color:"red",code:2,random:11,base:100,confirm:1100,\
         icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/blaze_powder"}},\
@@ -18,4 +21,4 @@ data modify storage selection:types list set value [\
 ]
 
 # Icona del pulsante "Casuale"
-data modify storage selection:types random_icon set value {type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/tnt_side"}
+data modify storage arenaproject:selection types.random_icon set value {type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/tnt_side"}

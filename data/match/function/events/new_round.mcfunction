@@ -48,8 +48,13 @@ kill @e[type=block_display,tag=bone_shield.visual]
 execute as @a[tag=in_game,tag=flame_sword.energy] run function skills:auxiliary/sword/give {reach:3.0}
 execute as @a[tag=in_game] run function match:clean/skill_state
 
-# Cleanup roundbreakTemp game_memory
+# Pulizia di game_memory: dati della pausa e dello scudo osseo (macro_tags toglie
+# bone_shield.id<ID>, ma il compound bone_shield vuoto restava e teneva in vita lo storage)
 data remove storage arenaproject:game_memory roundbreakTemp
+data remove storage arenaproject:game_memory bone_shield
+
+# Storage della selezione (pagina e tipi)
+function selection:phase/clean
 
 # Reset
 scoreboard players reset #round_ended

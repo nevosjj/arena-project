@@ -5,5 +5,5 @@
 ## Slot ancora inesistente (lista non piena): append    ##
 ##########################################################
 
-$execute unless data storage api.nevosjj.lobby:match_list elements[$(index)] run return run data modify storage api.nevosjj.lobby:match_list elements append from storage match_recorder:data actual_match
-$data modify storage api.nevosjj.lobby:match_list elements[$(index)] set from storage match_recorder:data actual_match
+$execute unless data storage nevlobby:records elements[$(index)] run return run data modify storage nevlobby:records elements append from storage match_recorder:data actual_match
+$data modify storage nevlobby:records elements[$(index)] set from storage match_recorder:data actual_match

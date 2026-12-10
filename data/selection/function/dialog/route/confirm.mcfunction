@@ -3,8 +3,8 @@
 ## Tipo t = (codice / 100) % 10, indice i = codice % 100  ##
 ############################################################
 
-data modify storage selection:view nav set value {}
-data modify storage selection:view nav.t set compute default integer selection:nav/type_ability
-data modify storage selection:view nav.i set compute default integer selection:nav/index
-function selection:dialog/load_type with storage selection:view nav
-function selection:dialog/confirm with storage selection:view type
+data modify storage arenaproject:selection view.nav set value {}
+data modify storage arenaproject:selection view.nav.t set compute default integer selection:nav/type_ability
+data modify storage arenaproject:selection view.nav.i set compute default integer selection:nav/index
+function selection:dialog/load_type with storage arenaproject:selection view.nav
+function selection:dialog/confirm with storage arenaproject:selection view.type
