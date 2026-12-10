@@ -1,6 +1,6 @@
 # arena-project
 
-**Minecraft version**: `1.26.3`
+**Minecraft version**: `26.4`
 
 This datapack is a PvP arena where two or more sides face each other using various abilities and strategies.
 
