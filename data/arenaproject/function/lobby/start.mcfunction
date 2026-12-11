@@ -5,7 +5,8 @@
 ## Giocatori: tag nevlobby.handoff, controllati sul pid ##
 ## Avvia la partita: memoria, squadre, score,           ##
 ## attributi, teletrasporto, cancelli, selezione.       ##
-## Alla fine toglie pacchetto e tag nevlobby.handoff    ##
+## Alla fine toglie pacchetto e tag nevlobby.handoff.   ##
+## Restituisce 1 se la partita parte, fail se no        ##
 ##########################################################
 
 # Giocatori: in_game solo se il pid è nel pacchetto; se non tornano, partita annullata
@@ -42,3 +43,4 @@ function match:events/start
 # Pacchetto letto: si toglie insieme al tag
 tag @a remove nevlobby.handoff
 data remove storage nevlobby:outbox request
+return 1

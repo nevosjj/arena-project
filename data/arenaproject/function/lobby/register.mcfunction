@@ -6,7 +6,7 @@
 ## modes: players = giocatori per partita,              ##
 ## quick = 1b se ha la coda rapida                      ##
 ## api: funzioni che la lobby chiama. Si aggiungono     ##
-## solo quando esistono (mancano close,                 ##
+## solo quando esistono (mancano                        ##
 ## cleanup_player, on_leave, recording_page)            ##
 ##########################################################
 
@@ -18,6 +18,7 @@ data modify storage nevlobby:games list append value {\
     ],\
     api:{\
         setup:"arenaproject:lobby/setup",\
-        start:"arenaproject:lobby/start"\
+        start:"arenaproject:lobby/start",\
+        close:"arenaproject:lobby/close"\
     }\
 }
