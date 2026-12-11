@@ -1,7 +1,7 @@
 # Booleana match attivo
 scoreboard players set #match bool 1
 
-# Gamerule della partita (la lobby li rimette a true: per ora solo al load, dalla fase 3 in nevlobby:api/return)
+# Gamerule della partita (la lobby li rimette a true in nevlobby:api/match_end)
 gamerule log_admin_commands false
 gamerule send_command_feedback false
 

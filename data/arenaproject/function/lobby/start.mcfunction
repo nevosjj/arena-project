@@ -5,7 +5,9 @@
 ## Giocatori: tag nevlobby.handoff, controllati sul pid ##
 ## Avvia la partita: memoria, squadre, score,           ##
 ## attributi, teletrasporto, cancelli, selezione.       ##
-## Alla fine toglie pacchetto e tag nevlobby.handoff.   ##
+## Copia modalità e giocatori in arenaproject:lobby     ##
+## match (per il risultato), poi toglie pacchetto e     ##
+## tag nevlobby.handoff.                                ##
 ## Restituisce 1 se la partita parte, fail se no        ##
 ##########################################################
 
@@ -36,6 +38,10 @@ function match:map_editor/bars with storage map_data:1v1 temporary
 
 # Inizio partita (selezione delle abilità)
 function match:events/start
+
+# Per il pacchetto di risultato (arenaproject:lobby/result): modalità e giocatori della partita
+data modify storage arenaproject:lobby match.mode set from storage nevlobby:outbox request.mode
+data modify storage arenaproject:lobby match.players set from storage nevlobby:outbox request.players
 
 # Pacchetto letto: si toglie insieme al tag
 tag @a remove nevlobby.handoff

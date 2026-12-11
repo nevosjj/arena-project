@@ -1,0 +1,17 @@
+##########################################################
+## Chiamata da arenaproject:lobby/result, poi da sé     ##
+## stessa                                               ##
+## Legge: arenaproject:lobby match.players              ##
+## Per ogni giocatore aggiunge {pid, winner:0b} al      ##
+## risultato, consumando la lista uno alla volta        ##
+##########################################################
+
+execute unless data storage arenaproject:lobby match.players[0] run return 0
+
+data modify storage arenaproject:lobby temp.player set value {winner:0b}
+data modify storage arenaproject:lobby temp.player.pid set from storage arenaproject:lobby match.players[0].pid
+data modify storage nevlobby:inbox result.players append from storage arenaproject:lobby temp.player
+data remove storage arenaproject:lobby temp
+data remove storage arenaproject:lobby match.players[0]
+
+function arenaproject:lobby/result/players

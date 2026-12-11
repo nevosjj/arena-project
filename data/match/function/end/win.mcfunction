@@ -34,6 +34,9 @@ function recording:rounds/end
 # Salvataggio
 function recording:actions/start_recording
 
+# Pacchetto di risultato per la lobby (prima del cleanup, che toglie game.winner)
+function arenaproject:lobby/result
+
 # Pulizia
 execute as @a[tag=in_game] run function match:end/cleanup
 # Score di Arena: dopo vincitore, registrazione e cleanup di tutti
