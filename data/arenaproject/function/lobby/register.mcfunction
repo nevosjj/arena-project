@@ -23,6 +23,7 @@ data modify storage nevlobby:games list append value {\
         start:"arenaproject:lobby/start",\
         close:"arenaproject:lobby/close",\
         on_leave:"arenaproject:lobby/on_leave",\
-        cleanup_player:"arenaproject:lobby/cleanup_player"\
+        cleanup_player:"arenaproject:lobby/cleanup_player",\
+        spectate:"arenaproject:lobby/spectate"\
     }\
 }

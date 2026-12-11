@@ -9,9 +9,9 @@
 ######################################################
 
 ## Tag con ID (serve lo score ID)
-execute store result storage arenaproject:game_memory temporary.skill_state.ID int 1 run scoreboard players get @s ID
-function match:clean/macro_tags with storage arenaproject:game_memory temporary.skill_state
-data remove storage arenaproject:game_memory temporary.skill_state
+execute store result storage arenaproject:game_memory skill_state.ID int 1 run scoreboard players get @s ID
+function match:clean/macro_tags with storage arenaproject:game_memory skill_state
+data remove storage arenaproject:game_memory skill_state
 
 ## Ricarica ritardata (abilità rimaste IN USO)
 tag @s remove support.in_use

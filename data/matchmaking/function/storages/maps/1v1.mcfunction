@@ -13,6 +13,7 @@ data modify storage map_data:1v1 list set value [\
                 bars1: "96 -29 23 96 -27 25",\
                 bars2: "132 -27 23 132 -29 25",\
                 powerup_spawns: ["114 -29 9", "114 -29 39"],\
+                spectate: "114 -20 2 0 30",\
                 npcDistance: 1,\
             }, \
             { \
@@ -26,6 +27,7 @@ data modify storage map_data:1v1 list set value [\
                 bars1: "132 -22 22 132 -18 18",\
                 bars2: "96 -22 18 96 -18 22",\
                 powerup_spawns: ["114 -26 36", "114 -26 4"],\
+                spectate: "114 -14 2 0 30",\
                 npcDistance: 2,\
             } \
         ] \
