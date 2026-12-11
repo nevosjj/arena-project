@@ -1,7 +1,4 @@
-## Orologi
-
-# QUEUE (fuori partita)
-execute if stopwatch match:queue 3.. run function matchmaking:1v1/check
+## Orologi                                              ##
 
 # Orologi della partita: solo a partita attiva (#match bool, da match:events/start a match:end/cleanup)
 execute if score #match bool matches 1 run function root:ticks/match_stopwatches

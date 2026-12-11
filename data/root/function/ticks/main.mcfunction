@@ -1,6 +1,6 @@
-##############################
-## Funzione tick principale ##
-##############################
+##########################################################
+## Funzione tick principale                             ##
+##########################################################
 
 ## Selezione abilità (dialog): i pulsanti usano /trigger selection.nav (vedi selection/DOCS.txt)
 # Senza filtro su selecting: chi preme un pulsante a selezione finita riceve dialog clear dalla route
@@ -20,9 +20,6 @@ execute as @a[tag=in_game,scores={recent_damage=1..}] run function health:auxili
 
 # Eseguibile ogni 20 tick
 execute if score #match bool matches 1 as @a[tag=in_game,limit=1] if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:periodic_tick":20}} run function root:ticks/1second
-
-# Matchmaking (code e, in futuro, stanza pre-partita)
-function matchmaking:tick
 
 # Controllo text_display danno
 execute as @e[type=text_display,tag=feedback_text] at @s run function health:texts/tick

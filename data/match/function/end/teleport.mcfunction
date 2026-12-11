@@ -15,9 +15,6 @@ tellraw @a [{"text":"\n> ","color":"gray","bold":true},{"text":"Teletrasporto in
 
 # Rimozione mappa: ora la fa arenaproject:lobby/close, chiamata dalla lobby in nevlobby:api/match_end
 
-# Rimozione possibilità spectate
-tag @e[type=interaction,tag=matchmaking.1v1] remove can_spectate
-
 # Modalità giusta
 gamemode adventure @a
 

@@ -16,9 +16,6 @@ execute unless function arenaproject:lobby/start/verify run return run function 
 tellraw @a[tag=in_game] [{"text":"\n> ","color":"gray","bold":true},{"text":"Partita cominciata.","color":"dark_green","bold":false}]
 execute as @a[tag=in_game] at @s run playsound block.note_block.pling voice @s ~ ~ ~ 1 0.9
 
-# Interaction in lobby (provvisorio: spariscono con l'NPC hub)
-tag @e[type=interaction,tag=matchmaking.1v1] add can_spectate
-
 # Memoria del gioco
 execute as @a[tag=in_game] run function selection:memory/create
 
