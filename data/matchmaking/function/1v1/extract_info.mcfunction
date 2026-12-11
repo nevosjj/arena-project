@@ -1,5 +1,5 @@
 ################################################################
-## Chiamata da matchmaking:1v1/start                          ##
+## Chiamata da arenaproject:lobby/setup                       ##
 ## Macro: storage map_data:1v1 temporary (mapIndex)           ##
 ## Copia i dati della mappa scelta in map_data:1v1 temporary. ##
 ################################################################

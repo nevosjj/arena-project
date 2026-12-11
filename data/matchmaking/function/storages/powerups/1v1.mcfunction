@@ -1,5 +1,5 @@
 ##########################################################################
-## Chiamata da matchmaking:1v1/start                                    ##
+## Chiamata da arenaproject:lobby/setup                                 ##
 ## Imposta i tempi e la lista dei potenziamenti in                      ##
 ## match_data:1v1 list.1v1. Chiamata DOPO storages/modes/1v1.           ##
 ## powerupTimer   secondi tra un potenziamento e la comparsa del dopo   ##

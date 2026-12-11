@@ -1,0 +1,32 @@
+##########################################################
+## Chiamata da nevlobby:match/call_api (API setup)      ##
+## Legge: nevlobby:outbox request (mode)                ##
+## Prepara l'arena senza giocatori: dati del gioco      ##
+## (ripartono puliti a ogni partita), mappa casuale,    ##
+## record della partita, piazzamento della mappa        ##
+##########################################################
+
+# Storage abilità
+function match:storages/abilities/offensive
+function match:storages/abilities/utility
+function match:storages/abilities/support
+function match:storages/abilities/ultimate
+
+# Storage mappe, modalità, potenziamenti
+function matchmaking:storages/maps/1v1
+function matchmaking:storages/modes/1v1
+function matchmaking:storages/powerups/1v1
+
+# Vite x2 (su MC un cuore vale 2.0 hp): lo storage è appena ricaricato, quindi raddoppia una volta sola
+execute store result storage match_data:1v1 list.1v1.playerLives float 2.0 run data get storage match_data:1v1 list.1v1.playerLives
+
+# Mappa casuale: indice in map_data:1v1 temporary.mapIndex, poi i dati della mappa nella stessa temporary
+execute store result storage map_data:1v1 temporary.mapIndex int 1.0 run random value 0..1
+function matchmaking:1v1/extract_info with storage map_data:1v1 temporary
+
+# Record della partita (prima di place_map, che ci scrive il nome della mappa)
+function recording:actions/new
+data modify storage match_recorder:data actual_match.type set from storage nevlobby:outbox request.mode
+
+# Piazzamento della mappa
+function match:map_editor/place_map with storage map_data:1v1 temporary

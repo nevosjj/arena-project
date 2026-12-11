@@ -1,5 +1,5 @@
 ##########################################################
-## Chiamata da matchmaking:1v1/start                    ##
+## Chiamata da arenaproject:lobby/setup                 ##
 ## Crea il recorder vuoto della partita                 ##
 ## rounds: un elemento per round (recording:rounds/*)   ##
 ## round_count, rounds_seconds: solo per i calcoli,     ##

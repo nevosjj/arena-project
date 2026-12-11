@@ -5,9 +5,9 @@
 ## (nevlobby:games list): id, nome, modalità            ##
 ## modes: players = giocatori per partita,              ##
 ## quick = 1b se ha la coda rapida                      ##
-## api: funzioni che la lobby chiamerà (setup, start,   ##
-## close, cleanup_player, on_leave), aggiunte quando    ##
-## esistono (divisione di matchmaking:1v1/start)        ##
+## api: funzioni che la lobby chiama. Si aggiungono     ##
+## solo quando esistono (mancano close,                 ##
+## cleanup_player, on_leave, recording_page)            ##
 ##########################################################
 
 data modify storage nevlobby:games list append value {\
@@ -16,5 +16,8 @@ data modify storage nevlobby:games list append value {\
     modes:[\
         {id:"1v1", name:"1v1", players:2, quick:1b}\
     ],\
-    api:{}\
+    api:{\
+        setup:"arenaproject:lobby/setup",\
+        start:"arenaproject:lobby/start"\
+    }\
 }
