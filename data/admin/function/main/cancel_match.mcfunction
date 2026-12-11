@@ -1,41 +1,16 @@
 ######################################################
 ## Chiamata da comando admin                        ##
 ## /function admin:main/cancel_match                ##
-## Chiude la partita in qualsiasi fase senza        ##
-## vincitore e senza registrarla, poi riporta       ##
-## tutti in lobby                                   ##
+## Annulla la partita in corso (match:end/cancel):  ##
+## senza vincitore, senza registrarla, ritorno in   ##
+## lobby                                            ##
 ######################################################
 
 # Controllo partita in corso
 execute unless entity @a[tag=in_game] run tellraw @s [{"text":"ADMIN","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Nessuna partita in corso.","color":"gray","bold":false}]
 execute unless entity @a[tag=in_game] run return fail
 
-## FASI IN CORSO
-# Overtime
-function match:events/overtime/stop
+# Feedback ai giocatori della partita (prima del cleanup, che toglie in_game)
+tellraw @a[tag=in_game] [{"text":"> ","color":"gray","bold":true},{"text":"Partita annullata da un admin.","color":"red","bold":false}]
 
-# Potenziamenti
-function match:events/powerup/logic/clean
-
-# Stopwatch non gestiti da match:end/cleanup
-stopwatch remove match:first_timer
-stopwatch remove match:map_editor/opening
-stopwatch remove match:win_break
-
-# Bossbar (selezione / apertura cancelli)
-bossbar remove match:timer
-
-# Manichini della morte (altrimenti a fine animazione chiamano check_life)
-kill @e[type=mannequin,tag=death_mannequin]
-
-
-## CHIUSURA
-# Pulizia (come a fine partita, ma senza recording:actions/start_recording)
-execute as @a[tag=in_game] run function match:end/cleanup
-function match:end/reset_scores
-
-# Ritorno in lobby e rimozione mappa
-function match:end/teleport
-
-# Feedback
-tellraw @a [{"text":"> ","color":"gray","bold":true},{"text":"Partita annullata da un admin.","color":"red","bold":false}]
+function match:end/cancel

@@ -9,8 +9,7 @@
 ## min = minimo per avviare una custom (se manca:       ##
 ## players)                                             ##
 ## api: funzioni che la lobby chiama. Si aggiungono     ##
-## solo quando esistono (mancano                        ##
-## cleanup_player, on_leave, recording_page)            ##
+## solo quando esistono (manca recording_page)          ##
 ##########################################################
 
 data modify storage nevlobby:games list append value {\
@@ -22,6 +21,8 @@ data modify storage nevlobby:games list append value {\
     api:{\
         setup:"arenaproject:lobby/setup",\
         start:"arenaproject:lobby/start",\
-        close:"arenaproject:lobby/close"\
+        close:"arenaproject:lobby/close",\
+        on_leave:"arenaproject:lobby/on_leave",\
+        cleanup_player:"arenaproject:lobby/cleanup_player"\
     }\
 }

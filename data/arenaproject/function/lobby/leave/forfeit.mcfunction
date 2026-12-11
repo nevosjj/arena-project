@@ -1,0 +1,17 @@
+##########################################################
+## Chiamata da arenaproject:lobby/on_leave              ##
+## Un giocatore è uscito dopo la selezione: chi resta   ##
+## vince a tavolino (1v1). Ferma prima quello che       ##
+## match:end/win non ferma, poi la vittoria normale     ##
+## (risultato e record compresi)                        ##
+##########################################################
+
+tellraw @a[tag=in_game] [{"text":"\n> ","color":"gray","bold":true},{"text":"L'avversario è uscito: vittoria a tavolino.","color":"gold","bold":false}]
+
+# Manichini della morte (a fine animazione chiamerebbero check_life)
+kill @e[type=mannequin,tag=death_mannequin]
+
+# Chi resta vince anche se è morto in questo round (win premia chi non ha death)
+scoreboard players reset @a[tag=in_game] death
+
+function match:end/win

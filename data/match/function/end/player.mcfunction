@@ -1,0 +1,61 @@
+##########################################################
+## Chiamata da match:end/cleanup ||                     ##
+## arenaproject:lobby/cleanup_player                    ##
+## Esecutore: un giocatore della partita                ##
+## Pulisce solo il giocatore: inventario, squadra,      ##
+## energia, attributi, stato delle abilità, tag.        ##
+## Niente di globale (entità, stopwatch, storage).      ##
+## Non toglie in_game: lo fa chi la chiama, alla fine   ##
+##########################################################
+
+# Pulizia inventario
+clear @s
+
+# Pulizia squadra
+team leave @s[tag=in_game]
+
+# Pulizia energia
+experience set @s 0 levels
+
+# Attributi
+execute as @s[tag=in_game] run attribute @s minecraft:attack_damage base set 0.0
+execute as @s[tag=in_game] run attribute @s minecraft:max_health base set 10.0
+execute as @s[tag=in_game] run attribute @s minecraft:knockback_resistance base set 1.0
+execute as @s[tag=in_game] run attribute @s minecraft:entity_interaction_range base set 3.0
+
+## Stato abilità: tag con ID, tag di stato, rallentamenti
+# Prima del reset degli obiettivi, serve lo score ID
+function match:clean/skill_state
+
+## Tags
+tag @s remove round.dead
+tag @s remove round.loser
+tag @s remove round.winner
+tag @s remove game.winner
+tag @s remove energy.activated
+tag @s remove support_down
+tag @s remove utility_down
+tag @s remove ultimate_down
+tag @s remove powerup.berserk
+
+# Selezione (se la partita finisce durante la selezione)
+dialog clear @s[tag=selecting]
+tag @s remove selecting
+tag @s remove selection.admin
+tag @s remove done_selecting
+tag @s remove must_select.offensive
+tag @s remove must_select.utility
+tag @s remove must_select.support
+tag @s remove must_select.ultimate
+
+# Condizioni di attivazione
+tag @s remove offensive.condition.raycast
+tag @s remove offensive.condition.area
+tag @s remove utility.condition.raycast
+tag @s remove utility.condition.area
+tag @s remove support.condition.raycast
+tag @s remove support.condition.area
+tag @s remove ultimate.condition.raycast
+tag @s remove ultimate.condition.area
+tag @s remove condition.rotation.target
+tag @s remove silent.cooldown.feedback
