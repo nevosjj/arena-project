@@ -1,4 +1,4 @@
-data modify storage map_data:1v1 list set value [\
+data modify storage arenaproject:map_data/1v1 list set value [\
     { \
         modeName: "1v1", \
         map: [ \

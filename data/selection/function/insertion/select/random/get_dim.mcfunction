@@ -4,7 +4,7 @@
 
 # Caso base
 execute store result score #current_index temp run data get storage arenaproject:game_memory temporary.randomSelection.index
-$execute unless data storage ability_data:$(abilityType) skills[$(index)] run return run scoreboard players remove #array_dim temp 1
+$execute unless data storage arenaproject:ability_data/$(abilityType) skills[$(index)] run return run scoreboard players remove #array_dim temp 1
 
 # temp++
 scoreboard players add #array_dim temp 1

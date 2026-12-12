@@ -15,7 +15,7 @@ data modify storage arenaproject:selection view.dialog.title[2].color set from s
 data modify storage arenaproject:selection view.dialog.body append value {type:"minecraft:plain_message",width:300,contents:{text:"Scegli un'abilità per vederne i dettagli.",color:"gray"}}
 
 # Pulsanti delle abilità (k = indice in ability_data)
-$data modify storage arenaproject:selection view.skills set from storage ability_data:$(id) skills
+$data modify storage arenaproject:selection view.skills set from storage arenaproject:ability_data/$(id) skills
 data modify storage arenaproject:selection view.loop set value {k:0}
 data modify storage arenaproject:selection view.loop.id set from storage arenaproject:selection view.type.id
 data modify storage arenaproject:selection view.loop.ID set from storage arenaproject:selection view.type.ID

@@ -31,13 +31,13 @@ function matchmaking:create/objectives
 execute as @a[tag=in_game] run function arenaproject:lobby/start/prefs
 
 # Attributi (vite già raddoppiate in setup)
-execute as @a[tag=in_game] run function matchmaking:create/attributes with storage match_data:1v1 list.1v1
+execute as @a[tag=in_game] run function matchmaking:create/attributes with storage arenaproject:match_data/1v1 list.1v1
 
 # Teletrasporto
-function match:map_editor/teleport with storage map_data:1v1 temporary
+function match:map_editor/teleport with storage arenaproject:map_data/1v1 temporary
 
 # Cancelli
-function match:map_editor/bars with storage map_data:1v1 temporary
+function match:map_editor/bars with storage arenaproject:map_data/1v1 temporary
 
 # Inizio partita (selezione delle abilità)
 function match:events/start

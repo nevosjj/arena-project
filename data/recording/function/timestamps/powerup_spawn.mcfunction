@@ -5,5 +5,5 @@
 ## Evento: {event:"powerup_spawn",powerup}              ##
 ##########################################################
 
-$data modify storage match_recorder:data event set value {event:"powerup_spawn",powerup:"$(type)"}
+$data modify storage arenaproject:match_recorder event set value {event:"powerup_spawn",powerup:"$(type)"}
 function recording:timestamps/add

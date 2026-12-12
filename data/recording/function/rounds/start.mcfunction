@@ -10,8 +10,8 @@ scoreboard players set #match round.minutes 0
 scoreboard players set #match round.seconds 0
 
 # Numero del round
-data modify storage match_recorder:data actual_match.round_count set compute default integer recording:round/next_count
+data modify storage arenaproject:match_recorder actual_match.round_count set compute default integer recording:round/next_count
 
 # Nuovo elemento
-data modify storage match_recorder:data actual_match.rounds append value {n:0,duration:{m:0,s:0},winner:"",events:[]}
-data modify storage match_recorder:data actual_match.rounds[-1].n set from storage match_recorder:data actual_match.round_count
+data modify storage arenaproject:match_recorder actual_match.rounds append value {n:0,duration:{m:0,s:0},winner:"",events:[]}
+data modify storage arenaproject:match_recorder actual_match.rounds[-1].n set from storage arenaproject:match_recorder actual_match.round_count

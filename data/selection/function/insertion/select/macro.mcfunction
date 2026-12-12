@@ -13,7 +13,7 @@ $scoreboard players reset @s condition.$(skill_type_str)
 $scoreboard players reset @s condition_range.$(skill_type_str)
 
 ## Estrazione dati skill nella temporanea
-$data modify storage arenaproject:game_memory temporary.skill set from storage ability_data:$(skill_type_str) skills[$(skill_id)]
+$data modify storage arenaproject:game_memory temporary.skill set from storage arenaproject:ability_data/$(skill_type_str) skills[$(skill_id)]
 
 ## Salva i dati dall'estrazione dati skill dalla temporanea
 $data modify storage arenaproject:game_memory players[{ID:$(ID)}].skills.$(skill_type_str) set from storage arenaproject:game_memory temporary.skill

@@ -1,10 +1,10 @@
-########################################################
-## Chiamata da match:events/powerup/logic/pick        ##
-## Esecutore: il giocatore                            ##
-## Macro: match_data:1v1 powerups[tipo] (displayName, ##
-##        color)                                      ##
-## Annuncia a tutti chi ha raccolto il potenziamento. ##
-########################################################
+#####################################################################
+## Chiamata da match:events/powerup/logic/pick                     ##
+## Esecutore: il giocatore                                         ##
+## Macro: arenaproject:match_data/1v1 powerups[tipo] (displayName, ##
+##        color)                                                   ##
+## Annuncia a tutti chi ha raccolto il potenziamento.              ##
+#####################################################################
 
 $tellraw @a [{"text":"ᴘᴏᴛᴇɴᴢɪᴀᴍᴇɴᴛᴏ","color":"light_purple","bold":true}, \
     {"text":" > ","color":"dark_gray","bold":false}, \

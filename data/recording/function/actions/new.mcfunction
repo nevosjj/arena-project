@@ -6,7 +6,7 @@
 ## rimossi prima del salvataggio                        ##
 ##########################################################
 
-data modify storage match_recorder:data actual_match \
+data modify storage arenaproject:match_recorder actual_match \
     set value \
     {\
         type:"",\

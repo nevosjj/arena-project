@@ -17,7 +17,7 @@ title @a subtitle [{"text":"ᴏᴠᴇʀᴛɪᴍᴇ","color":"red","bold":true}]
 execute as @a at @s run playsound entity.ghast.scream ui @s ~ ~ ~ 10 0
 
 # Display
-function match:display/overtime with storage match_data:1v1 list.1v1
+function match:display/overtime with storage arenaproject:match_data/1v1 list.1v1
 
 # Aumento danno
 $scoreboard players add #overtime multiplier $(overtimeDamage)

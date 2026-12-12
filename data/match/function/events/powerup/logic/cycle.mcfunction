@@ -1,6 +1,6 @@
 ########################################################################
 ## Chiamata da root:ticks/stopwatches (se match:powerup/cycle esiste) ##
-## Macro: match_data:1v1 list.1v1 (powerupWait)                       ##
+## Macro: arenaproject:match_data/1v1 list.1v1 (powerupWait)          ##
 ## Finita l'attesa annuncia il potenziamento.                         ##
 ########################################################################
 

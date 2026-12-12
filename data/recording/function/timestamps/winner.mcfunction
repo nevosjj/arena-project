@@ -6,5 +6,5 @@
 ##########################################################
 
 function recording:timestamps/name
-data modify storage match_recorder:data actual_match.rounds[-1].winner set from storage match_recorder:data name
-data modify storage match_recorder:data event.player set from storage match_recorder:data name
+data modify storage arenaproject:match_recorder actual_match.rounds[-1].winner set from storage arenaproject:match_recorder name
+data modify storage arenaproject:match_recorder event.player set from storage arenaproject:match_recorder name

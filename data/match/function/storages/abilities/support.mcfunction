@@ -1,4 +1,4 @@
-data modify storage ability_data:support skills set value [\
+data modify storage arenaproject:ability_data/support skills set value [\
     {\
         meta: {\
             abilityName:"golden_apple",\

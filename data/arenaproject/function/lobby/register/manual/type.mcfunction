@@ -8,13 +8,13 @@
 ##########################################################
 
 data remove storage arenaproject:manual saved
-$data modify storage arenaproject:manual saved set from storage ability_data:$(id) skills
+$data modify storage arenaproject:manual saved set from storage arenaproject:ability_data/$(id) skills
 
 $function match:storages/abilities/$(id)
-$data modify storage arenaproject:manual left set from storage ability_data:$(id) skills
+$data modify storage arenaproject:manual left set from storage arenaproject:ability_data/$(id) skills
 
-$data remove storage ability_data:$(id) skills
-$execute if data storage arenaproject:manual saved run data modify storage ability_data:$(id) skills set from storage arenaproject:manual saved
+$data remove storage arenaproject:ability_data/$(id) skills
+$execute if data storage arenaproject:manual saved run data modify storage arenaproject:ability_data/$(id) skills set from storage arenaproject:manual saved
 data remove storage arenaproject:manual saved
 
 $function arenaproject:lobby/register/manual/ability {color:"$(color)",kind:"$(kind)"}

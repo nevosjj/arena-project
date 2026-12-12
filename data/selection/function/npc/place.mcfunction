@@ -18,9 +18,9 @@ $execute as @e[type=marker,tag=selection.npc.anchor,limit=1] at @s run tp @s ^ ^
 execute as @e[type=marker,tag=selection.npc.anchor,limit=1] at @s align xz run tp @s ~0.5 ~ ~0.5
 
 # Evocazione con la rotazione dell'ancora
-data modify storage selection:npc rotation set from entity @e[type=marker,tag=selection.npc.anchor,limit=1] Rotation
-execute at @e[type=marker,tag=selection.npc.anchor,limit=1] run function selection:npc/summon with storage selection:npc
+data modify storage arenaproject:selection_npc rotation set from entity @e[type=marker,tag=selection.npc.anchor,limit=1] Rotation
+execute at @e[type=marker,tag=selection.npc.anchor,limit=1] run function selection:npc/summon with storage arenaproject:selection_npc
 
 # Pulizia
 kill @e[type=marker,tag=selection.npc.anchor]
-data remove storage selection:npc rotation
+data remove storage arenaproject:selection_npc rotation

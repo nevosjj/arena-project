@@ -1,4 +1,4 @@
-data modify storage ability_data:offensive skills set value [\
+data modify storage arenaproject:ability_data/offensive skills set value [\
     {\
         meta: {\
             abilityName:"cookie_blaster",\

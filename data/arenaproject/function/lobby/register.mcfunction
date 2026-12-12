@@ -2,9 +2,11 @@
 ## Chiamata da #nevlobby:register                       ##
 ## (nevlobby:load/registry)                             ##
 ## Iscrive Arena nel registro dei giochi della lobby    ##
-## (nevlobby:games list): id, nome, descrizione e       ##
-## icona (card della home e del registro partite),      ##
-## modalità                                             ##
+## (nevlobby:games list): id, nome, descrizione, icona  ##
+## (card del registro partite), modalità                ##
+## logo: nome come si vede nell'NPC dei giochi, un solo ##
+## componente di testo (sprite e nome). Se manca, la    ##
+## lobby usa name                                       ##
 ## modes: players = giocatori per partita,              ##
 ## quick = 1b se ha la coda rapida, teams = 2 se si     ##
 ## gioca in due team (scelta del team nelle stanze),    ##
@@ -31,6 +33,7 @@
 data modify storage nevlobby:games list append value {\
     id:"arenaproject",\
     name:"Arena Project",\
+    logo:{text:"",extra:[{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/diamond_helmet"},{text:" "},{text:"ᴀʀᴇɴᴀ ᴘʀᴏᴊᴇᴄᴛ",color:"red",bold:true}]},\
     description:"Combatti in un'arena con abilità epiche!",\
     icon:"minecraft:diamond_helmet",\
     modes:[\

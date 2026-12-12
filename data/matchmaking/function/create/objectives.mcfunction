@@ -10,13 +10,13 @@ scoreboard objectives setdisplay below_name stat.current_health
 ## Obiettivi
 
 # Vita (dallo storage della modalità; si parte a vita piena)
-execute store result score @a[tag=in_game] stat.max_health run data get storage match_data:1v1 list.1v1.maxHealth
+execute store result score @a[tag=in_game] stat.max_health run data get storage arenaproject:match_data/1v1 list.1v1.maxHealth
 execute as @a[tag=in_game] run scoreboard players operation @s stat.current_health = @s stat.max_health
 
 # Statistiche (dallo storage della modalità)
-execute store result score @a[tag=in_game] stat.attack run data get storage match_data:1v1 list.1v1.attack
-execute store result score @a[tag=in_game] stat.defense run data get storage match_data:1v1 list.1v1.defense
-execute store result score @a[tag=in_game] stat.regeneration_frequency run data get storage match_data:1v1 list.1v1.regenFrequency
+execute store result score @a[tag=in_game] stat.attack run data get storage arenaproject:match_data/1v1 list.1v1.attack
+execute store result score @a[tag=in_game] stat.defense run data get storage arenaproject:match_data/1v1 list.1v1.defense
+execute store result score @a[tag=in_game] stat.regeneration_frequency run data get storage arenaproject:match_data/1v1 list.1v1.regenFrequency
 
 # Combo (inizializzazione)
 scoreboard players set @a[tag=in_game] stat.combo 0
@@ -51,11 +51,11 @@ scoreboard players set @a[tag=in_game] poststat.powerup_picked 0
 # melee = ottenimento per colpo corpo a corpo (expMelee)
 # combo_hits = colpi consecutivi per il bonus combo (comboXPhits)
 # combo_gain = XP del bonus combo (comboXPgain)
-execute store result score @a[tag=in_game] experience_limit run data get storage match_data:1v1 list.1v1.expTimer
-execute store result score @a[tag=in_game] experience_gain run data get storage match_data:1v1 list.1v1.expGain
-execute store result score @a[tag=in_game] experience_melee run data get storage match_data:1v1 list.1v1.expMelee
-execute store result score @a[tag=in_game] experience_combo_hits run data get storage match_data:1v1 list.1v1.comboXPhits
-execute store result score @a[tag=in_game] experience_combo_gain run data get storage match_data:1v1 list.1v1.comboXPgain
+execute store result score @a[tag=in_game] experience_limit run data get storage arenaproject:match_data/1v1 list.1v1.expTimer
+execute store result score @a[tag=in_game] experience_gain run data get storage arenaproject:match_data/1v1 list.1v1.expGain
+execute store result score @a[tag=in_game] experience_melee run data get storage arenaproject:match_data/1v1 list.1v1.expMelee
+execute store result score @a[tag=in_game] experience_combo_hits run data get storage arenaproject:match_data/1v1 list.1v1.comboXPhits
+execute store result score @a[tag=in_game] experience_combo_gain run data get storage arenaproject:match_data/1v1 list.1v1.comboXPgain
 scoreboard players set @a[tag=in_game] experience_combo 0
 # Livello a 0 esplicito: senza score il controllo del costo (skills:activations/types/offensive) falliva e la prima abilità era gratis
 scoreboard players set @a[tag=in_game] experience_level 0

@@ -1,5 +1,5 @@
 # Rimozione cancelli
-function match:map_editor/open with storage map_data:1v1 temporary
+function match:map_editor/open with storage arenaproject:map_data/1v1 temporary
 
 # Distribuzione oggetti da combattimento
 clear @a[tag=in_game]

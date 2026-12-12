@@ -16,11 +16,11 @@ execute if stopwatch match:first_timer 55.. run function match:events/low_timer
 execute if stopwatch match:map_editor/opening 5.. run function match:events/end_selection
 
 # Check overtime DINAMICO
-execute if stopwatch match:overtime 0.. run function match:events/overtime/check with storage match_data:1v1 list.1v1
+execute if stopwatch match:overtime 0.. run function match:events/overtime/check with storage arenaproject:match_data/1v1 list.1v1
 
 # Potenziamenti: attesa -> anteprima (powerupWarning) -> in campo (5s) -> attesa
-execute if stopwatch match:powerup/cycle 0.. run function match:events/powerup/logic/cycle with storage match_data:1v1 list.1v1
-execute if stopwatch match:powerup/incoming 0.. run function match:events/powerup/logic/preview with storage match_data:1v1 list.1v1
+execute if stopwatch match:powerup/cycle 0.. run function match:events/powerup/logic/cycle with storage arenaproject:match_data/1v1 list.1v1
+execute if stopwatch match:powerup/incoming 0.. run function match:events/powerup/logic/preview with storage arenaproject:match_data/1v1 list.1v1
 execute if stopwatch match:powerup/life 5.. run function match:events/powerup/logic/despawn
 
 # Pausa dopo che un round è finito al seguito della morte di qualcuno

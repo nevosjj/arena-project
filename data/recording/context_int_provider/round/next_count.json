@@ -3,7 +3,7 @@
   "inputs": [
     {
       "type": "minecraft:storage",
-      "storage": "match_recorder:data",
+      "storage": "arenaproject:match_recorder",
       "path": "actual_match.round_count",
       "fallback": 0
     },

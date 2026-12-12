@@ -13,10 +13,10 @@ clear @a[tag=in_game]
 gamemode adventure @a[tag=in_game]
 
 # Teletrasporto
-function match:map_editor/teleport with storage map_data:1v1 temporary
+function match:map_editor/teleport with storage arenaproject:map_data/1v1 temporary
 
 # Chiusura cancelli
-function match:map_editor/bars with storage map_data:1v1 temporary
+function match:map_editor/bars with storage arenaproject:map_data/1v1 temporary
 
 # Stopwatch apertura cancelli
 stopwatch create match:break

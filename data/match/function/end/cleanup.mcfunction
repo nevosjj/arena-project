@@ -35,14 +35,14 @@ team remove in_game
 ## STORAGE
 
 # Recorder
-data remove storage match_recorder:data actual_match
+data remove storage arenaproject:match_recorder actual_match
 
 # Dati mappa
-data remove storage map_data:1v1 temporary
-data remove storage map_data:1v1 list
+data remove storage arenaproject:map_data/1v1 temporary
+data remove storage arenaproject:map_data/1v1 list
 
 # Impostazione match
-data remove storage match_data:1v1 list
+data remove storage arenaproject:match_data/1v1 list
 
 # Memoria partita
 # Tutte le chiavi: vuoto, lo storage sparisce
@@ -67,10 +67,10 @@ data remove storage arenaproject:game_memory regen
 data remove storage arenaproject:game_memory displayTime
 data remove storage arenaproject:game_memory xpStats
 
-data remove storage ability_data:offensive skills
-data remove storage ability_data:support skills
-data remove storage ability_data:utility skills
-data remove storage ability_data:ultimate skills
+data remove storage arenaproject:ability_data/offensive skills
+data remove storage arenaproject:ability_data/support skills
+data remove storage arenaproject:ability_data/utility skills
+data remove storage arenaproject:ability_data/ultimate skills
 
 # Selezione (pagina e tipi)
 function selection:phase/clean

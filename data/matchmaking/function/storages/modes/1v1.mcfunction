@@ -6,7 +6,7 @@
 ## si cambia un default qui, va cambiato anche lì       ##
 ##########################################################
 
-data modify storage match_data:1v1 list set value {\
+data modify storage arenaproject:match_data/1v1 list set value {\
     "1v1": {\
             expGain:8,\
             expTimer:20,\

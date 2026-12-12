@@ -47,7 +47,7 @@ Se tutti hanno finito, check_full fa partire subito low_timer.
   1100..1499    Conferma dell'abilità: t = (codice / 100) % 10, i = codice % 100
 
   t = tipo: 1 offensive, 2 utility, 3 support, 4 ultimate
-  i = indice dell'abilità nella lista ability_data:<tipo> skills (massimo 99 per tipo)
+  i = indice dell'abilità nella lista arenaproject:ability_data/<tipo> skills (massimo 99 per tipo)
 
 Esempi: 203 = dettaglio della 4ª abilità di Controllo, 1203 = sua conferma.
 
@@ -112,7 +112,7 @@ arenaproject:selection types.list (selection:load/types, caricata dalle pagine q
    base (100*t, dettaglio), confirm (1000+100*t, conferma), icon}
   Il nome interno resta "utility", nell'interfaccia è "Controllo".
 
-ability_data:<tipo> skills[i].display (match:storages/abilities/*)
+arenaproject:ability_data/<tipo> skills[i].display (match:storages/abilities/*)
   name         nome dell'abilità (usato anche da recording e skills)
   item         item dell'abilità (usato anche da skills:restore)
   icon         componente di testo "object" con uno sprite:
@@ -129,7 +129,7 @@ la pagina del tipo, i codici e la scelta casuale si adattano da soli.
 
 --- NPC
 
-selection:npc/spawn (macro: map_data:1v1 temporary)
+selection:npc/spawn (macro: arenaproject:map_data/1v1 temporary)
   Per spawn1 e spawn2 ("x y z yaw pitch"): un marker si mette sullo spawn con la sua
   rotazione, avanza di npcDistance blocchi dove guarda il giocatore, si gira di 180°
   e si centra sul blocco. Lì vengono evocati:
@@ -150,7 +150,7 @@ così non si vede l'animazione di morte).
 
 arenaproject:selection view    pagina in costruzione (dialog, button, type, nav, loop, skills, skill, lines)
 arenaproject:selection types   dati fissi dei tipi (vedi DATI)
-selection:npc                  rotazione dell'NPC durante l'evocazione
+arenaproject:selection_npc     rotazione dell'NPC durante l'evocazione
 
 Pulizia: view si svuota dopo ogni dialog show e dopo ogni click (selection:dialog/clean).
 view e types si tolgono a fine selezione, a ogni nuovo round e a fine partita

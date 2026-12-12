@@ -7,8 +7,8 @@
 ##########################################################
 
 # Abilità inesistente (codice scritto a mano o storage cambiato)
-$execute unless data storage ability_data:$(id) skills[$(index)] run return run function selection:dialog/release
-$data modify storage arenaproject:selection view.skill set from storage ability_data:$(id) skills[$(index)].display
+$execute unless data storage arenaproject:ability_data/$(id) skills[$(index)] run return run function selection:dialog/release
+$data modify storage arenaproject:selection view.skill set from storage arenaproject:ability_data/$(id) skills[$(index)].display
 
 data modify storage arenaproject:selection view.dialog set value {type:"minecraft:confirmation",title:[{text:""},{text:" "},{text:"",bold:true}],body:[],pause:false,after_action:"wait_for_response",can_close_with_escape:true,\
     yes:{label:{text:"Conferma",color:"green",bold:true},width:150,action:{type:"minecraft:run_command",command:""}},\

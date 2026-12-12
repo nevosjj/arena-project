@@ -1,7 +1,7 @@
 ##########################################################
 ## Chiamata da selection:npc/place                      ##
 ## Posizione: dove sta l'NPC                            ##
-## Macro: selection:npc (rotation)                      ##
+## Macro: arenaproject:selection_npc (rotation)         ##
 ## Mannequin con skin (profilo completo: id, name e     ##
 ## textures firmate, niente richieste a Mojang)         ##
 ## e interaction appena più grande che lo contiene      ##

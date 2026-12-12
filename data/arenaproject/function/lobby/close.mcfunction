@@ -18,14 +18,14 @@ kill @e[type=mannequin,tag=death_mannequin]
 fill 89 -30 -1 141 16 50 air
 
 # Dati di setup
-data remove storage match_recorder:data actual_match
-data remove storage map_data:1v1 temporary
-data remove storage map_data:1v1 list
-data remove storage match_data:1v1 list
-data remove storage ability_data:offensive skills
-data remove storage ability_data:support skills
-data remove storage ability_data:utility skills
-data remove storage ability_data:ultimate skills
+data remove storage arenaproject:match_recorder actual_match
+data remove storage arenaproject:map_data/1v1 temporary
+data remove storage arenaproject:map_data/1v1 list
+data remove storage arenaproject:match_data/1v1 list
+data remove storage arenaproject:ability_data/offensive skills
+data remove storage arenaproject:ability_data/support skills
+data remove storage arenaproject:ability_data/utility skills
+data remove storage arenaproject:ability_data/ultimate skills
 
 # Dati della partita per il risultato (restano se la partita è annullata)
 data remove storage arenaproject:lobby match
