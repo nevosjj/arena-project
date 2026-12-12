@@ -9,7 +9,6 @@
 data modify storage match_recorder:data actual_match \
     set value \
     {\
-        match_id:"",\
         type:"",\
         map:"",\
         duration:{m:0,s:0},\

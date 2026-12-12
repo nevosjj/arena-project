@@ -1,6 +1,0 @@
-{
-  "type": "minecraft:storage",
-  "storage": "nevlobby:records",
-  "path": "saveIndex",
-  "fallback": 0
-}
