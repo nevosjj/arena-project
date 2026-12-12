@@ -3,8 +3,8 @@
 ## "X ha raccolto il power-up Y"                        ##
 ##########################################################
 
-data modify storage nevlobby:recording_view icon set value "minecraft:golden_pickaxe"
-data modify storage nevlobby:recording_view line append value {text:"",color:"aqua"}
-data modify storage nevlobby:recording_view line[-1].text set from storage nevlobby:recording_view loop.entry.player
-data modify storage nevlobby:recording_view line append value {text:" ha raccolto il power-up ",color:"gray"}
+data modify storage arenaproject:recording_view icon set value "minecraft:golden_pickaxe"
+data modify storage arenaproject:recording_view line append value {text:"",color:"aqua"}
+data modify storage arenaproject:recording_view line[-1].text set from storage arenaproject:recording_view loop.entry.player
+data modify storage arenaproject:recording_view line append value {text:" ha raccolto il power-up ",color:"gray"}
 function recording:dialog/events/powerup_name

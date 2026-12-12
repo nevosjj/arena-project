@@ -24,10 +24,6 @@ execute if score #match bool matches 1 as @a[tag=in_game,limit=1] if predicate {
 # Controllo text_display danno
 execute as @e[type=text_display,tag=feedback_text] at @s run function health:texts/tick
 
-## Registro partite (dialog): i pulsanti usano /trigger recording.nav
-scoreboard players enable @a recording.nav
-execute as @a[scores={recording.nav=1..}] run function recording:dialog/nav
-
 ## Skills
 function root:ticks/skills
 

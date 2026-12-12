@@ -6,9 +6,7 @@
 ## ogni giocatore: azzera tutti gli score di Arena  ##
 ## (stessa lista di root:loads/scores).             ##
 ## Non tocca gli objective degli altri pack         ##
-## (nevlobby.*). Esclusi recording.nav e            ##
-## recording.match: stato del registro partite,     ##
-## che passerà alla lobby (fase 4).                 ##
+## (nevlobby.*)                                     ##
 ######################################################
 
 # Temporanee
