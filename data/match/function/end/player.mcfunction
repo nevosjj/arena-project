@@ -38,6 +38,7 @@ tag @s remove support_down
 tag @s remove utility_down
 tag @s remove ultimate_down
 tag @s remove powerup.berserk
+tag @s remove hit.silence
 
 # Selezione (se la partita finisce durante la selezione)
 dialog clear @s[tag=selecting]

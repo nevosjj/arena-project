@@ -32,7 +32,7 @@ execute if data storage arenaproject:game_memory bar.parts[1] run data modify st
 
 # Ricariche
 data modify storage arenaproject:game_memory bar.parts append value {text:"",color:"gray",extra:[\
-    {text:"UTIL ",color:"green",bold:true},{score:{name:"@s",objective:"cooldown.utility_timer"},shadow_color:-11184811},{text:" "},\
+    {text:"CTRL ",color:"yellow",bold:true},{score:{name:"@s",objective:"cooldown.utility_timer"},shadow_color:-11184811},{text:" "},\
     {text:"SUPP ",color:"green",bold:true},{score:{name:"@s",objective:"cooldown.support_timer"},shadow_color:-11184811},{text:" "},\
     {text:"ULT ",color:"gold",bold:true},{score:{name:"@s",objective:"cooldown.ultimate_timer"},shadow_color:-11184811}]}
 

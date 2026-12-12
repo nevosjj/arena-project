@@ -17,6 +17,9 @@ execute if score @s stat.ability_defense matches 1.. store result score @s incom
 # Display danno
 damage @s 0.0000001 generic
 
+# Suoni del colpo (dopo damage, che fa partire quello vanilla)
+function health:sounds/hit {sound:"block.ice_crystal.break",pitch:1.7}
+
 # Feedback
 $data modify storage arenaproject:game_memory damageFeedback.abilitySource set value "$(name)"
 $data modify storage arenaproject:game_memory damageFeedback.playerName set value "$(playerName)"

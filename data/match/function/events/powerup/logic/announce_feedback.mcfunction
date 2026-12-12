@@ -3,7 +3,7 @@
 ## Macro: arenaproject:game_memory temporary.powerup    ##
 ##        (displayName, color, warning)                 ##
 ## Annuncia a tutti quale potenziamento arriva e quando ##
-## (la melodia del tipo parte dal marker in anteprima). ##
+## (la melodia parte dal marker in anteprima).          ##
 ##########################################################
 
 # Feedback in chat

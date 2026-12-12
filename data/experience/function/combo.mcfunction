@@ -23,6 +23,8 @@ title @s times 0 5 0
 title @s subtitle [{"text":"+","color":"green"},{"score":{"name":"@s","objective":"experience_combo_gain"},"color":"green"},{"text":" xᴘ","color":"green"}]
 title @s title ""
 execute at @s run playsound minecraft:block.note_block.xylophone ui @s ~ ~ ~ 10 1.3
+# Sentito da tutti, da chi ha completato la combo
+execute at @s run playsound entity.player.attack.nodamage player @a ~ ~ ~ 2 0
 
 # Statistiche post-partita (contata come XP da corpo a corpo, prima dell'aumento)
 data modify storage arenaproject:game_memory xpStats.objective set value "melee_xp_generated"

@@ -61,7 +61,7 @@ data modify storage nevlobby:games list append value {\
         {section:"actionbar", id:"barRegen", name:"Rigenerazione", type:"bool", default:1, description:"Vita rigenerativa rimasta, tra parentesi"},\
         {section:"actionbar", id:"barCombo", name:"Colpi combo XP", type:"bool", default:1, description:"Colpi consecutivi su quelli necessari per il bonus XP"},\
         {section:"alerts", id:"ultReady", name:"Suprema pronta", type:"bool", default:1, description:"Melodia quando l'abilità suprema è pronta"},\
-        {section:"alerts", id:"utilReady", name:"Utilità pronta", type:"bool", default:1, description:"Melodia quando l'abilità di utilità è pronta"},\
+        {section:"alerts", id:"utilReady", name:"Controllo pronta", type:"bool", default:1, description:"Melodia quando l'abilità di controllo è pronta"},\
         {section:"alerts", id:"suppReady", name:"Supporto pronta", type:"bool", default:1, description:"Melodia quando l'abilità di supporto è pronta"},\
         {section:"alerts", id:"lowHealth", name:"Vita bassa", type:"bool", default:1, description:"Melodia quando la vita scende sotto la soglia"},\
         {section:"alerts", id:"lowHealthAt", name:"Soglia vita bassa", prefix:"", suffix:"%", default:25, min:5, max:75, step:5, description:"Percentuale della vita massima"},\

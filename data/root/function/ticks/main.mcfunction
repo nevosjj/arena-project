@@ -23,6 +23,9 @@ function root:ticks/stopwatches
 # Controllo esperienza
 execute as @a[tag=energy.activated] run function experience:tick
 
+# Suoni d'attacco vanilla dei colpi corpo a corpo
+execute as @a[tag=hit.silence] run function health:sounds/silence_attack
+
 # Controllo danno recente
 execute as @a[tag=in_game,scores={recent_damage=1..}] run function health:auxiliary/recent_damage
 
