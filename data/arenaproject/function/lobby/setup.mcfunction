@@ -3,8 +3,12 @@
 ## Legge: nevlobby:outbox request (mode, options)       ##
 ## Prepara l'arena senza giocatori: dati del gioco      ##
 ## (ripartono puliti a ogni partita), mappa casuale,    ##
-## record della partita, piazzamento della mappa        ##
+## record della partita, piazzamento della mappa.       ##
+## Accende il tick di Arena (arenaproject:lobby active) ##
 ##########################################################
+
+# Arena occupata: da qui gira root:ticks/main, fino a lobby/close
+data modify storage arenaproject:lobby active set value 1b
 
 # Storage abilità
 function match:storages/abilities/offensive

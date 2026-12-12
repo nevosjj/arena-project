@@ -1,6 +1,14 @@
-##########################################################
-## Funzione tick principale                             ##
-##########################################################
+############################################################
+## Chiamata da #minecraft:tick                            ##
+## Tick principale: gira solo ad arena occupata, cioè     ##
+## con arenaproject:lobby active (messo da                ##
+## arenaproject:lobby/setup, tolto da lobby/close).       ##
+## Non si usa #match bool: match:end/cleanup lo toglie    ##
+## prima dei festeggiamenti (match:win_break)             ##
+############################################################
+
+# Arena libera: niente da fare
+execute unless data storage arenaproject:lobby {active:1b} run return 0
 
 ## Selezione abilità (dialog): i pulsanti usano /trigger selection.nav (vedi selection/DOCS.txt)
 # Senza filtro su selecting: chi preme un pulsante a selezione finita riceve dialog clear dalla route

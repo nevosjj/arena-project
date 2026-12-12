@@ -3,9 +3,16 @@
 ## fine partita), arenaproject:lobby/abort              ##
 ## Chiude l'arena: toglie la mappa, i dati di setup e   ##
 ## arenaproject:lobby match (partita annullata).        ##
+## Spegne il tick di Arena (arenaproject:lobby active)  ##
+## e toglie le entità che solo il tick farebbe sparire. ##
 ## Si può chiamare più volte (match:end/cleanup toglie  ##
 ## già gli stessi storage a fine partita)               ##
 ##########################################################
+
+# Entità che spariscono da sole solo con il tick: testi di danni e cure, biscotti in volo, manichini della morte
+kill @e[type=text_display,tag=feedback_text]
+kill @e[type=item,tag=cookie.projectile]
+kill @e[type=mannequin,tag=death_mannequin]
 
 # Mappa
 fill 89 -30 -1 141 16 50 air
@@ -22,3 +29,6 @@ data remove storage ability_data:ultimate skills
 
 # Dati della partita per il risultato (restano se la partita è annullata)
 data remove storage arenaproject:lobby match
+
+# Arena libera: root:ticks/main si ferma
+data remove storage arenaproject:lobby active

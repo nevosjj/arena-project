@@ -2,7 +2,7 @@
 tellraw @a [{"text":"[","color":"dark_gray"},{"text":"AB PROJECT","color":"red","bold":true},\
     {"text":"]","color":"dark_gray","bold":false},{"text":" Inizio del caricamento.\n","color":"gray"}]
 
-function root:loads/gamerules
+# Gamerule del mondo: li imposta la lobby (nevlobby:load/gamerules)
 function root:loads/scores
 
 # Feedback finale
