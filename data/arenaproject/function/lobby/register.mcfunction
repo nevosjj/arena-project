@@ -23,6 +23,7 @@
 ## pref_sections: sezioni del dialog; section di ogni   ##
 ## preferenza = id della sezione                        ##
 ## patch: patch notes, in lobby/register/patch          ##
+## manual: manuale di gioco, in lobby/register/manual   ##
 ## api: funzioni che la lobby chiama. Si aggiungono     ##
 ## solo quando esistono                                 ##
 ##########################################################
@@ -77,3 +78,6 @@ data modify storage nevlobby:games list append value {\
 
 # Patch notes
 function arenaproject:lobby/register/patch
+
+# Manuale di gioco
+function arenaproject:lobby/register/manual
