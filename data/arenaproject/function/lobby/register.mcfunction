@@ -55,10 +55,10 @@ data modify storage nevlobby:games list append value {\
         {section:"actionbar", id:"barRecentTime", name:"Durata danni recenti", prefix:"", suffix:" s", default:2, min:1, max:10, step:1, description:"Dopo quanti secondi senza danni si azzerano"},\
         {section:"actionbar", id:"barRegen", name:"Rigenerazione", type:"bool", default:1, description:"Vita rigenerativa rimasta, tra parentesi"},\
         {section:"actionbar", id:"barCombo", name:"Colpi combo XP", type:"bool", default:1, description:"Colpi consecutivi su quelli necessari per il bonus XP"},\
-        {section:"alerts", id:"ultReady", name:"Suprema pronta", type:"bool", default:1, description:"Melodia quando l'abilità suprema è pronta (in arrivo)"},\
-        {section:"alerts", id:"utilReady", name:"Utilità pronta", type:"bool", default:1, description:"Melodia quando l'abilità di utilità è pronta (in arrivo)"},\
-        {section:"alerts", id:"suppReady", name:"Supporto pronta", type:"bool", default:1, description:"Melodia quando l'abilità di supporto è pronta (in arrivo)"},\
-        {section:"alerts", id:"lowHealth", name:"Vita bassa", type:"bool", default:1, description:"Melodia quando la vita scende sotto la soglia (in arrivo)"},\
+        {section:"alerts", id:"ultReady", name:"Suprema pronta", type:"bool", default:1, description:"Melodia quando l'abilità suprema è pronta"},\
+        {section:"alerts", id:"utilReady", name:"Utilità pronta", type:"bool", default:1, description:"Melodia quando l'abilità di utilità è pronta"},\
+        {section:"alerts", id:"suppReady", name:"Supporto pronta", type:"bool", default:1, description:"Melodia quando l'abilità di supporto è pronta"},\
+        {section:"alerts", id:"lowHealth", name:"Vita bassa", type:"bool", default:1, description:"Melodia quando la vita scende sotto la soglia"},\
         {section:"alerts", id:"lowHealthAt", name:"Soglia vita bassa", prefix:"", suffix:"%", default:25, min:5, max:75, step:5, description:"Percentuale della vita massima"},\
         {section:"chat", id:"chatDamage", name:"Danni da abilità", type:"bool", default:1, description:"Messaggio quando subisci danni da un'abilità"},\
         {section:"chat", id:"chatHeal", name:"Cure istantanee", type:"bool", default:1, description:"Messaggio quando ricevi una cura istantanea"}\

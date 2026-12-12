@@ -45,3 +45,6 @@ execute as @a[tag=in_game,tag=!round.dead] at @s run function skills:auxiliary/r
 
 ## Rigenerazione
 execute as @a[tag=in_game,scores={stat.regeneration_pool=1..}] run function health:regeneration/tick
+
+## Melodie degli avvisi (ricariche pronte, vita bassa)
+execute as @a[tag=in_game] at @s run function arenaproject:melody/tick

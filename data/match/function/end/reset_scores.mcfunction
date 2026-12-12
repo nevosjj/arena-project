@@ -181,6 +181,18 @@ scoreboard players reset * ap.pref.bar_regen
 scoreboard players reset * ap.pref.bar_combo
 scoreboard players reset * ap.pref.chat_damage
 scoreboard players reset * ap.pref.chat_heal
+scoreboard players reset * ap.pref.ult_ready
+scoreboard players reset * ap.pref.util_ready
+scoreboard players reset * ap.pref.supp_ready
+scoreboard players reset * ap.pref.low_health
+scoreboard players reset * ap.pref.low_at
+
+# Melodie degli avvisi
+scoreboard players reset * ap.melody.util
+scoreboard players reset * ap.melody.supp
+scoreboard players reset * ap.melody.ult
+scoreboard players reset * ap.melody.low
+scoreboard players reset * ap.melody.low_done
 
 # Animazione
 scoreboard players reset * animation

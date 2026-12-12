@@ -3,10 +3,8 @@
 ## Esecutore: un giocatore della partita                ##
 ## Copia le sue impostazioni dal pacchetto di richiesta ##
 ## negli score ap.pref.* (on/off: 1 o 0). La lobby le   ##
-## manda sempre tutte, default compresi. Gli avvisi     ##
-## (ultReady, utilReady, suppReady, lowHealth,          ##
-## lowHealthAt) non si copiano finché non ci sono le    ##
-## melodie                                              ##
+## manda sempre tutte, default compresi. Dopo           ##
+## matchmaking:create/objectives: serve stat.max_health ##
 ##########################################################
 
 execute store result storage arenaproject:lobby temp.pid int 1 run scoreboard players get @s nevlobby.pid
@@ -23,5 +21,13 @@ execute store result score @s ap.pref.recent_ticks run data get storage arenapro
 # Chat
 execute store result score @s ap.pref.chat_damage run data get storage arenaproject:lobby temp.prefs.chatDamage
 execute store result score @s ap.pref.chat_heal run data get storage arenaproject:lobby temp.prefs.chatHeal
+
+# Avvisi (arenaproject:melody/*)
+execute store result score @s ap.pref.ult_ready run data get storage arenaproject:lobby temp.prefs.ultReady
+execute store result score @s ap.pref.util_ready run data get storage arenaproject:lobby temp.prefs.utilReady
+execute store result score @s ap.pref.supp_ready run data get storage arenaproject:lobby temp.prefs.suppReady
+execute store result score @s ap.pref.low_health run data get storage arenaproject:lobby temp.prefs.lowHealth
+# Soglia in HP: percentuale della vita massima
+execute store result score @s ap.pref.low_at run compute entity @s integer arenaproject:melody/low_at
 
 data remove storage arenaproject:lobby temp

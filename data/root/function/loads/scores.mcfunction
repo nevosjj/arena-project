@@ -174,6 +174,18 @@ scoreboard objectives add ap.pref.bar_regen dummy
 scoreboard objectives add ap.pref.bar_combo dummy
 scoreboard objectives add ap.pref.chat_damage dummy
 scoreboard objectives add ap.pref.chat_heal dummy
+scoreboard objectives add ap.pref.ult_ready dummy
+scoreboard objectives add ap.pref.util_ready dummy
+scoreboard objectives add ap.pref.supp_ready dummy
+scoreboard objectives add ap.pref.low_health dummy
+scoreboard objectives add ap.pref.low_at dummy
+
+# Melodie degli avvisi (arenaproject:melody/*): tick di ognuna, vita bassa già suonata
+scoreboard objectives add ap.melody.util dummy
+scoreboard objectives add ap.melody.supp dummy
+scoreboard objectives add ap.melody.ult dummy
+scoreboard objectives add ap.melody.low dummy
+scoreboard objectives add ap.melody.low_done dummy
 
 # Animazione
 scoreboard objectives add animation dummy

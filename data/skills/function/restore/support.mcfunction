@@ -2,8 +2,8 @@
 tag @s remove support_down
 scoreboard players reset @s cooldown.support_timer
 
-# Feedback sonoro
-playsound entity.firework_rocket.twinkle ui @s ~ ~ ~ 10 1.9
+# Melodia, se l'avviso è attivo (arenaproject:melody/tick)
+execute if score @s ap.pref.supp_ready matches 1 run scoreboard players set @s ap.melody.supp 0
 
 # Inizializzazione ristorso oggetto e dati temporanei
 data modify storage arenaproject:game_memory temporary.restore merge value {itemIndex:"2",itemDye:"minecraft:green_dye",itemNameColor:"dark_green",skillTYPE_txt:"support"}

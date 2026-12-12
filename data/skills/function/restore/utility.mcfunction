@@ -2,8 +2,8 @@
 tag @s remove utility_down
 scoreboard players reset @s cooldown.utility_timer
 
-# Feedback sonoro
-playsound entity.iron_golem.repair ui @s ~ ~ ~ 10 1.9
+# Melodia, se l'avviso è attivo (arenaproject:melody/tick)
+execute if score @s ap.pref.util_ready matches 1 run scoreboard players set @s ap.melody.util 0
 
 # Inizializzazione ristorso oggetto e dati temporanei
 data modify storage arenaproject:game_memory temporary.restore merge value {itemIndex:"1",itemDye:"minecraft:yellow_dye",itemNameColor:"yellow",skillTYPE_txt:"utility"}
