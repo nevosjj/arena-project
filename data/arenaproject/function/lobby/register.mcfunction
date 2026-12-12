@@ -16,6 +16,10 @@
 ## unisce a quei dati), prefix e suffix = testo attorno ##
 ## al valore. I default vanno tenuti uguali a quelli    ##
 ## di storages/modes                                    ##
+## prefs: preferenze del giocatore, salvate dalla lobby ##
+## (nevlobby:prefs/*). type:"bool" (1|0) oppure numero  ##
+## con prefix, suffix, min, max, step. Arrivano tutte   ##
+## (anche i default) in request.players[].prefs         ##
 ## api: funzioni che la lobby chiama. Si aggiungono     ##
 ## solo quando esistono                                 ##
 ##########################################################
@@ -37,6 +41,15 @@ data modify storage nevlobby:games list append value {\
                 {id:"expMelee", name:"XP per colpo", prefix:"", suffix:" XP", default:4, min:0, max:20, step:1},\
                 {id:"comboXPgain", name:"XP bonus combo", prefix:"", suffix:" XP", default:2, min:0, max:20, step:1}\
             ]}\
+    ],\
+    prefs:[\
+        {id:"chatDamage", name:"Danni da abilità in chat", type:"bool", default:1, description:"Messaggio in chat quando subisci danni da un'abilità"},\
+        {id:"chatHeal", name:"Cure istantanee in chat", type:"bool", default:1, description:"Messaggio in chat quando ricevi una cura istantanea"},\
+        {id:"barHealth", name:"HP nell'actionbar", type:"bool", default:1, description:"La tua vita sopra la barra degli oggetti"},\
+        {id:"barRegen", name:"Rigenerazione nell'actionbar", type:"bool", default:1, description:"Vita rigenerativa rimasta, accanto ai danni recenti"},\
+        {id:"ultReady", name:"Avviso ulti pronta", type:"bool", default:1, description:"Melodia quando l'abilità suprema è pronta (in arrivo)"},\
+        {id:"lowHealth", name:"Avviso vita bassa", type:"bool", default:1, description:"Melodia quando la vita scende sotto la soglia (in arrivo)"},\
+        {id:"lowHealthAt", name:"Soglia vita bassa", prefix:"", suffix:"%", default:25, min:5, max:75, step:5, description:"Percentuale della vita massima"}\
     ],\
     api:{\
         setup:"arenaproject:lobby/setup",\
