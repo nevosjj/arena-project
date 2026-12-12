@@ -173,5 +173,14 @@ scoreboard players reset * magnetic_impulse.counter
 scoreboard players reset * switch.counter
 scoreboard players reset * end_teleport.counter
 
+# Impostazioni del giocatore
+scoreboard players reset * ap.pref.bar_health
+scoreboard players reset * ap.pref.bar_recent
+scoreboard players reset * ap.pref.recent_ticks
+scoreboard players reset * ap.pref.bar_regen
+scoreboard players reset * ap.pref.bar_combo
+scoreboard players reset * ap.pref.chat_damage
+scoreboard players reset * ap.pref.chat_heal
+
 # Animazione
 scoreboard players reset * animation

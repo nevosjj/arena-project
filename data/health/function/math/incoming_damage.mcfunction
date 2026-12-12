@@ -18,7 +18,7 @@ execute store result score @s incoming_damage run compute entity @s integer heal
 execute unless score @s stat.defense matches 0 run function health:math/halve_damage
 
 # Feedback
-$execute if score @s ability_damage matches 1.. run \
+$execute if score @s ability_damage matches 1.. if score @s ap.pref.chat_damage matches 1 run \
     tellraw @s [ \
     {"atlas":"minecraft:gui","sprite":"mob_effect/wither"},\
     {"text":" > ","color":"dark_gray","bold":false},\

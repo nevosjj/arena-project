@@ -1,16 +1,40 @@
+##########################################################
+## Chiamata da root:ticks/1second, health:math/*,       ##
+## health:regeneration/heal, auxiliary/attack_hurt|     ##
+## recent_damage, admin:main/heal_all                   ##
+## Esecutore: un giocatore della partita                ##
+## Actionbar: vita, (danni recenti), (rigenerazione),   ##
+## (colpi combo), poi le ricariche. Le prime quattro    ##
+## parti seguono le impostazioni del giocatore          ##
+## (ap.pref.*). Si monta in game_memory bar.parts       ##
+##########################################################
+
 # Durante la pausa tra i round l'actionbar mostra il vincitore (match:events/round_pause)
 execute if stopwatch match:round_break 0.. run return fail
 
-title @s actionbar \
-    [{"atlas":"minecraft:particles","bold":false,"italic":false,"sprite":"heart"}," ",\
-    {"color":"dark_green","score":{"name":"@s","objective":"stat.current_health"},"shadow_color":-11184811},\
-    {"color":"dark_gray","text":" ("},\
-    {"color":"#c47777","score":{"name":"@s","objective":"recent_damage"},"shadow_color":-11184811},\
-    {"color":"dark_gray","text":")"} \
-    ," ",{"text":"|| ","color":"dark_gray","bold":true},\
-    {"text":"UTIL ","color":"green","bold":true},\
-    {"color":"gray","score":{"name":"@s","objective":"cooldown.utility_timer"},"shadow_color":-11184811}," ",\
-    {"text":"SUPP ","color":"green","bold":true},\
-    {"color":"gray","score":{"name":"@s","objective":"cooldown.support_timer"},"shadow_color":-11184811}," ",\
-    {"text":"ULT ","color":"gold","bold":true},\
-    {"color":"gray","score":{"name":"@s","objective":"cooldown.ultimate_timer"},"shadow_color":-11184811}]
+data modify storage arenaproject:game_memory bar.parts set value [{text:""}]
+
+# Vita
+execute if score @s ap.pref.bar_health matches 1 run data modify storage arenaproject:game_memory bar.parts append value {text:"",extra:[{type:"object",object:"atlas",atlas:"minecraft:particles",sprite:"heart"},{text:" "},{score:{name:"@s",objective:"stat.current_health"},color:"dark_green",shadow_color:-11184811},{text:" "}]}
+
+# Danni recenti
+execute if score @s ap.pref.bar_recent matches 1 run data modify storage arenaproject:game_memory bar.parts append value {text:"",color:"dark_gray",extra:[{text:"("},{score:{name:"@s",objective:"recent_damage"},color:"#c47777",shadow_color:-11184811},{text:") "}]}
+
+# Vita rigenerativa rimasta (pool vuota = score assente: 0 scritto a mano)
+execute if score @s ap.pref.bar_regen matches 1 if score @s stat.regeneration_pool matches 1.. run data modify storage arenaproject:game_memory bar.parts append value {text:"",color:"dark_gray",extra:[{text:"("},{score:{name:"@s",objective:"stat.regeneration_pool"},color:"#f7b6d2",shadow_color:-11184811},{text:") "}]}
+execute if score @s ap.pref.bar_regen matches 1 unless score @s stat.regeneration_pool matches 1.. run data modify storage arenaproject:game_memory bar.parts append value {text:"",color:"dark_gray",extra:[{text:"("},{text:"0",color:"#f7b6d2",shadow_color:-11184811},{text:") "}]}
+
+# Colpi verso il bonus XP della combo
+execute if score @s ap.pref.bar_combo matches 1 run data modify storage arenaproject:game_memory bar.parts append value {text:"",color:"dark_gray",extra:[{text:"("},{score:{name:"@s",objective:"experience_combo"},color:"#b5e8a0",shadow_color:-11184811},{text:"/"},{score:{name:"@s",objective:"experience_combo_hits"},color:"#b5e8a0",shadow_color:-11184811},{text:") "}]}
+
+# Separatore, solo se prima c'è qualcosa
+execute if data storage arenaproject:game_memory bar.parts[1] run data modify storage arenaproject:game_memory bar.parts append value {text:"|| ",color:"dark_gray",bold:true}
+
+# Ricariche
+data modify storage arenaproject:game_memory bar.parts append value {text:"",color:"gray",extra:[\
+    {text:"UTIL ",color:"green",bold:true},{score:{name:"@s",objective:"cooldown.utility_timer"},shadow_color:-11184811},{text:" "},\
+    {text:"SUPP ",color:"green",bold:true},{score:{name:"@s",objective:"cooldown.support_timer"},shadow_color:-11184811},{text:" "},\
+    {text:"ULT ",color:"gold",bold:true},{score:{name:"@s",objective:"cooldown.ultimate_timer"},shadow_color:-11184811}]}
+
+function health:auxiliary/actionbar_show with storage arenaproject:game_memory bar
+data remove storage arenaproject:game_memory bar

@@ -166,6 +166,15 @@ scoreboard objectives add magnetic_impulse.counter dummy
 scoreboard objectives add switch.counter dummy
 scoreboard objectives add end_teleport.counter dummy
 
+# Impostazioni del giocatore (arenaproject:lobby/start/prefs)
+scoreboard objectives add ap.pref.bar_health dummy
+scoreboard objectives add ap.pref.bar_recent dummy
+scoreboard objectives add ap.pref.recent_ticks dummy
+scoreboard objectives add ap.pref.bar_regen dummy
+scoreboard objectives add ap.pref.bar_combo dummy
+scoreboard objectives add ap.pref.chat_damage dummy
+scoreboard objectives add ap.pref.chat_heal dummy
+
 # Animazione
 scoreboard objectives add animation dummy
 

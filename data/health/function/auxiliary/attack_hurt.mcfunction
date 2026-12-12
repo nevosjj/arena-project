@@ -18,6 +18,8 @@ execute on attacker if score @s stat.combo > @s poststat.best_combo run scoreboa
 scoreboard players set @s stat.combo 0
 # Bonus XP combo: l'attaccante avanza, la vittima perde il contatore
 execute as @a[tag=damage.dealer] run function experience:combo
+# Colpi della combo aggiornati subito nell'actionbar (la vittima la aggiorna health:math/incoming_damage)
+execute as @a[tag=damage.dealer] run function health:auxiliary/actionbar
 scoreboard players set @s experience_combo 0
 
 ## ABILITA

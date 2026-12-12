@@ -27,6 +27,9 @@ execute as @a[tag=in_game] run scoreboard players operation @s teamID = @s ID
 # Score della partita
 function matchmaking:create/objectives
 
+# Impostazioni dei giocatori (score ap.pref.*)
+execute as @a[tag=in_game] run function arenaproject:lobby/start/prefs
+
 # Attributi (vite già raddoppiate in setup)
 execute as @a[tag=in_game] run function matchmaking:create/attributes with storage match_data:1v1 list.1v1
 

@@ -20,6 +20,8 @@
 ## (nevlobby:prefs/*). type:"bool" (1|0) oppure numero  ##
 ## con prefix, suffix, min, max, step. Arrivano tutte   ##
 ## (anche i default) in request.players[].prefs         ##
+## pref_sections: sezioni del dialog; section di ogni   ##
+## preferenza = id della sezione                        ##
 ## api: funzioni che la lobby chiama. Si aggiungono     ##
 ## solo quando esistono                                 ##
 ##########################################################
@@ -42,14 +44,24 @@ data modify storage nevlobby:games list append value {\
                 {id:"comboXPgain", name:"XP bonus combo", prefix:"", suffix:" XP", default:2, min:0, max:20, step:1}\
             ]}\
     ],\
+    pref_sections:[\
+        {id:"actionbar", name:"Actionbar", description:"Cosa mostrare sopra la barra degli oggetti"},\
+        {id:"alerts", name:"Avvisi", description:"Melodie di avviso"},\
+        {id:"chat", name:"Chat", description:"Messaggi durante la partita"}\
+    ],\
     prefs:[\
-        {id:"chatDamage", name:"Danni da abilità in chat", type:"bool", default:1, description:"Messaggio in chat quando subisci danni da un'abilità"},\
-        {id:"chatHeal", name:"Cure istantanee in chat", type:"bool", default:1, description:"Messaggio in chat quando ricevi una cura istantanea"},\
-        {id:"barHealth", name:"HP nell'actionbar", type:"bool", default:1, description:"La tua vita sopra la barra degli oggetti"},\
-        {id:"barRegen", name:"Rigenerazione nell'actionbar", type:"bool", default:1, description:"Vita rigenerativa rimasta, accanto ai danni recenti"},\
-        {id:"ultReady", name:"Avviso ulti pronta", type:"bool", default:1, description:"Melodia quando l'abilità suprema è pronta (in arrivo)"},\
-        {id:"lowHealth", name:"Avviso vita bassa", type:"bool", default:1, description:"Melodia quando la vita scende sotto la soglia (in arrivo)"},\
-        {id:"lowHealthAt", name:"Soglia vita bassa", prefix:"", suffix:"%", default:25, min:5, max:75, step:5, description:"Percentuale della vita massima"}\
+        {section:"actionbar", id:"barHealth", name:"HP", type:"bool", default:1, description:"La tua vita"},\
+        {section:"actionbar", id:"barRecent", name:"Danni recenti", type:"bool", default:1, description:"Danni subiti da poco, tra parentesi"},\
+        {section:"actionbar", id:"barRecentTime", name:"Durata danni recenti", prefix:"", suffix:" s", default:2, min:1, max:10, step:1, description:"Dopo quanti secondi senza danni si azzerano"},\
+        {section:"actionbar", id:"barRegen", name:"Rigenerazione", type:"bool", default:1, description:"Vita rigenerativa rimasta, tra parentesi"},\
+        {section:"actionbar", id:"barCombo", name:"Colpi combo XP", type:"bool", default:1, description:"Colpi consecutivi su quelli necessari per il bonus XP"},\
+        {section:"alerts", id:"ultReady", name:"Suprema pronta", type:"bool", default:1, description:"Melodia quando l'abilità suprema è pronta (in arrivo)"},\
+        {section:"alerts", id:"utilReady", name:"Utilità pronta", type:"bool", default:1, description:"Melodia quando l'abilità di utilità è pronta (in arrivo)"},\
+        {section:"alerts", id:"suppReady", name:"Supporto pronta", type:"bool", default:1, description:"Melodia quando l'abilità di supporto è pronta (in arrivo)"},\
+        {section:"alerts", id:"lowHealth", name:"Vita bassa", type:"bool", default:1, description:"Melodia quando la vita scende sotto la soglia (in arrivo)"},\
+        {section:"alerts", id:"lowHealthAt", name:"Soglia vita bassa", prefix:"", suffix:"%", default:25, min:5, max:75, step:5, description:"Percentuale della vita massima"},\
+        {section:"chat", id:"chatDamage", name:"Danni da abilità", type:"bool", default:1, description:"Messaggio quando subisci danni da un'abilità"},\
+        {section:"chat", id:"chatHeal", name:"Cure istantanee", type:"bool", default:1, description:"Messaggio quando ricevi una cura istantanea"}\
     ],\
     api:{\
         setup:"arenaproject:lobby/setup",\

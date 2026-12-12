@@ -8,7 +8,7 @@ scoreboard players operation @s stat.current_health += @s incoming_heal
 scoreboard players operation @s poststat.instant_heal_received += @s incoming_heal
 
 # Feedback
-$execute if score @s incoming_heal matches 1.. run \
+$execute if score @s incoming_heal matches 1.. if score @s ap.pref.chat_heal matches 1 run \
     tellraw @s [ \
     {"atlas":"minecraft:gui","sprite":"mob_effect/health_boost"},\
     {"text":" > ","color":"dark_gray","bold":false},\
