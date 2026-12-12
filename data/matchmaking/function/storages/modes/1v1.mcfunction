@@ -1,3 +1,11 @@
+##########################################################
+## Chiamata da arenaproject:lobby/setup                 ##
+## Valori di default della modalità 1v1. Quelli che il  ##
+## master di una custom può cambiare sono dichiarati    ##
+## anche in arenaproject:lobby/register (options): se   ##
+## si cambia un default qui, va cambiato anche lì       ##
+##########################################################
+
 data modify storage match_data:1v1 list set value {\
     "1v1": {\
             expGain:8,\

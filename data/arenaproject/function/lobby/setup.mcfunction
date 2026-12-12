@@ -1,6 +1,6 @@
 ##########################################################
 ## Chiamata da nevlobby:match/call_api (API setup)      ##
-## Legge: nevlobby:outbox request (mode)                ##
+## Legge: nevlobby:outbox request (mode, options)       ##
 ## Prepara l'arena senza giocatori: dati del gioco      ##
 ## (ripartono puliti a ogni partita), mappa casuale,    ##
 ## record della partita, piazzamento della mappa        ##
@@ -16,6 +16,9 @@ function match:storages/abilities/ultimate
 function matchmaking:storages/maps/1v1
 function matchmaking:storages/modes/1v1
 function matchmaking:storages/powerups/1v1
+
+# Opzioni della custom: solo i valori cambiati dal master, con gli stessi nomi dei campi della modalità (vedi lobby/register)
+execute if data storage nevlobby:outbox request.options run data modify storage match_data:1v1 list.1v1 merge from storage nevlobby:outbox request.options
 
 # Vite x2 (su MC un cuore vale 2.0 hp): lo storage è appena ricaricato, quindi raddoppia una volta sola
 execute store result storage match_data:1v1 list.1v1.playerLives float 2.0 run data get storage match_data:1v1 list.1v1.playerLives

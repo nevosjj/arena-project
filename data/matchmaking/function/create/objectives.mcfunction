@@ -57,3 +57,5 @@ execute store result score @a[tag=in_game] experience_melee run data get storage
 execute store result score @a[tag=in_game] experience_combo_hits run data get storage match_data:1v1 list.1v1.comboXPhits
 execute store result score @a[tag=in_game] experience_combo_gain run data get storage match_data:1v1 list.1v1.comboXPgain
 scoreboard players set @a[tag=in_game] experience_combo 0
+# Livello a 0 esplicito: senza score il controllo del costo (skills:activations/types/offensive) falliva e la prima abilità era gratis
+scoreboard players set @a[tag=in_game] experience_level 0

@@ -15,6 +15,9 @@ scoreboard players set @s experience_combo 0
 
 execute if entity @s[tag=flame_sword.energy] run return 0
 
+# XP del bonus a 0 (opzione della custom): niente scritta né suono
+execute if score @s experience_combo_gain matches ..0 run return 0
+
 # Feedback
 title @s times 0 5 0
 title @s subtitle [{"text":"+","color":"green"},{"score":{"name":"@s","objective":"experience_combo_gain"},"color":"green"},{"text":" xᴘ","color":"green"}]

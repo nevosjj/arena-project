@@ -1,6 +1,9 @@
 # Aggiunta di esperienza (col tempo)
 scoreboard players reset @s experience_timer
 
+# XP passiva a 0 (opzione della custom)
+execute if score @s experience_gain matches ..0 run return 0
+
 # Statistiche post-partita (prima dell'aumento)
 data modify storage arenaproject:game_memory xpStats.objective set value "timer_xp_generated"
 execute store result storage arenaproject:game_memory xpStats.gain int 1 run scoreboard players get @s experience_gain

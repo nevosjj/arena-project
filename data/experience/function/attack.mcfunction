@@ -7,6 +7,9 @@
 
 execute if entity @s[tag=flame_sword.energy] run return 0
 
+# XP per colpo a 0 (opzione della custom)
+execute if score @s experience_melee matches ..0 run return 0
+
 # Statistiche post-partita (prima dell'aumento, stessa quantità sotto)
 data modify storage arenaproject:game_memory xpStats.objective set value "melee_xp_generated"
 execute store result storage arenaproject:game_memory xpStats.gain int 1 run scoreboard players get @s experience_melee

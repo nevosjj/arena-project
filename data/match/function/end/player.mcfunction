@@ -16,6 +16,7 @@ team leave @s[tag=in_game]
 
 # Pulizia energia
 experience set @s 0 levels
+experience set @s 0 points
 
 # Attributi
 execute as @s[tag=in_game] run attribute @s minecraft:attack_damage base set 0.0
