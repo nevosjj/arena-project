@@ -22,6 +22,7 @@
 ## (anche i default) in request.players[].prefs         ##
 ## pref_sections: sezioni del dialog; section di ogni   ##
 ## preferenza = id della sezione                        ##
+## patch: patch notes, in lobby/register/patch          ##
 ## api: funzioni che la lobby chiama. Si aggiungono     ##
 ## solo quando esistono                                 ##
 ##########################################################
@@ -73,3 +74,6 @@ data modify storage nevlobby:games list append value {\
         recording_page:"arenaproject:lobby/recording_page"\
     }\
 }
+
+# Patch notes
+function arenaproject:lobby/register/patch
