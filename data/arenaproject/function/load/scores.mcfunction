@@ -45,6 +45,7 @@ scoreboard objectives add ap.experience_cost dummy
 scoreboard objectives add ap.experience_combo dummy
 scoreboard objectives add ap.experience_combo_hits dummy
 scoreboard objectives add ap.experience_combo_gain dummy
+scoreboard objectives add ap.experience_combo_damage dummy
 
 # Contatori abilità
 scoreboard objectives add ap.counter.offensive dummy

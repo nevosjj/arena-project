@@ -16,7 +16,7 @@ execute on attacker run scoreboard players add @s ap.stat.combo 1
 # Annullamento combo
 execute on attacker if score @s ap.stat.combo > @s ap.poststat.best_combo run scoreboard players operation @s ap.poststat.best_combo = @s ap.stat.combo
 scoreboard players set @s ap.stat.combo 0
-# Bonus XP combo: l'attaccante avanza, la vittima perde il contatore
+# Bonus combo (XP e danni extra): l'attaccante avanza, la vittima perde il contatore
 execute as @a[tag=damage.dealer] run function arenaproject:experience/combo
 # Colpi della combo aggiornati subito nell'actionbar (la vittima la aggiorna arenaproject:health/math/incoming_damage)
 execute as @a[tag=damage.dealer] run function arenaproject:health/auxiliary/actionbar

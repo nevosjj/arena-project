@@ -13,6 +13,7 @@ data modify storage arenaproject:match_data/1v1 list set value {\
             expMelee:4,\
             comboXPhits:3,\
             comboXPgain:2,\
+            comboDamage:10,\
             overtime:120,\
             overtimeDamage:33,\
             overtimePoison:2,\

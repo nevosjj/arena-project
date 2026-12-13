@@ -51,11 +51,13 @@ scoreboard players set @a[tag=in_game] ap.poststat.powerup_picked 0
 # melee = ottenimento per colpo corpo a corpo (expMelee)
 # combo_hits = colpi consecutivi per il bonus combo (comboXPhits)
 # combo_gain = XP del bonus combo (comboXPgain)
+# combo_damage = danni extra del colpo che completa la combo (comboDamage)
 execute store result score @a[tag=in_game] ap.experience_limit run data get storage arenaproject:match_data/1v1 list.1v1.expTimer
 execute store result score @a[tag=in_game] ap.experience_gain run data get storage arenaproject:match_data/1v1 list.1v1.expGain
 execute store result score @a[tag=in_game] ap.experience_melee run data get storage arenaproject:match_data/1v1 list.1v1.expMelee
 execute store result score @a[tag=in_game] ap.experience_combo_hits run data get storage arenaproject:match_data/1v1 list.1v1.comboXPhits
 execute store result score @a[tag=in_game] ap.experience_combo_gain run data get storage arenaproject:match_data/1v1 list.1v1.comboXPgain
+execute store result score @a[tag=in_game] ap.experience_combo_damage run data get storage arenaproject:match_data/1v1 list.1v1.comboDamage
 scoreboard players set @a[tag=in_game] ap.experience_combo 0
 # Livello a 0 esplicito: senza score il controllo del costo (arenaproject:skills/activations/types/offensive) falliva e la prima abilità era gratis
 scoreboard players set @a[tag=in_game] ap.experience_level 0

@@ -52,6 +52,7 @@ scoreboard players reset * ap.experience_cost
 scoreboard players reset * ap.experience_combo
 scoreboard players reset * ap.experience_combo_hits
 scoreboard players reset * ap.experience_combo_gain
+scoreboard players reset * ap.experience_combo_damage
 
 # Contatori abilità
 scoreboard players reset * ap.counter.offensive
