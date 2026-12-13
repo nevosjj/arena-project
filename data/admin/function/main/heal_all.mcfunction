@@ -10,7 +10,7 @@ execute unless entity @a[tag=in_game] run tellraw @s [{"text":"ADMIN","color":"d
 execute unless entity @a[tag=in_game] run return fail
 
 # Cura
-execute as @a[tag=in_game,tag=!round.dead] run scoreboard players operation @s stat.current_health = @s stat.max_health
+execute as @a[tag=in_game,tag=!round.dead] run scoreboard players operation @s ap.stat.current_health = @s ap.stat.max_health
 
 # Aggiornamento display
 execute as @a[tag=in_game,tag=!round.dead] run function match:display/update

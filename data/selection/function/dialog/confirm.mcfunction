@@ -10,7 +10,7 @@ $execute unless data storage arenaproject:ability_data/$(id) skills[$(index)] ru
 
 data remove storage arenaproject:game_memory temporary
 $data modify storage arenaproject:game_memory temporary set value {skill_type_str:"$(id)",skill_id:$(index)}
-execute store result storage arenaproject:game_memory temporary.ID int 1 run scoreboard players get @s ID
+execute store result storage arenaproject:game_memory temporary.ID int 1 run scoreboard players get @s ap.ID
 
 # Feedback
 playsound block.note_block.pling ui @s ~ ~ ~ 1 1.25

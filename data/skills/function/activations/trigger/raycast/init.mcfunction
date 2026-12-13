@@ -14,9 +14,9 @@ tag @a[limit=1,sort=nearest,distance=..3,tag=condition.rotation.target] remove c
 data modify entity @s data set from storage arenaproject:game_memory temporary.condition
 
 ## Inizializzazione punteggio dal datapath
-execute store result score @s ID run data get entity @s data.ID
-execute store result score @s teamID run data get entity @s data.teamID
-execute store result score @s temp run data get entity @s data.skillRange 2.0
+execute store result score @s ap.ID run data get entity @s data.ID
+execute store result score @s ap.teamID run data get entity @s data.teamID
+execute store result score @s ap.temp run data get entity @s data.skillRange 2.0
 
 ## Inizializzazione raycast ricorsivo
 execute at @s run function skills:activations/trigger/raycast/recursion with entity @s data

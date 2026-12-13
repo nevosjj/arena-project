@@ -1,18 +1,18 @@
-######################################################################################
-## Chiamata da health:summon/melee                                                  ##
-## Esecutore e posizione: la hitbox colpita                                         ##
-## Danno = stat.attack dell'attaccante, NESSUN bonus (energia, combo, flame_sword). ##
-######################################################################################
+#########################################################################################
+## Chiamata da health:summon/melee                                                     ##
+## Esecutore e posizione: la hitbox colpita                                            ##
+## Danno = ap.stat.attack dell'attaccante, NESSUN bonus (energia, combo, flame_sword). ##
+#########################################################################################
 
 # Danno
-scoreboard players operation @s melee_damage = @a[tag=summon.attacker,limit=1] stat.attack
-scoreboard players operation @s incoming_damage += @s melee_damage
+scoreboard players operation @s ap.melee_damage = @a[tag=summon.attacker,limit=1] ap.stat.attack
+scoreboard players operation @s ap.incoming_damage += @s ap.melee_damage
 
 # Iframes
-scoreboard players set @s summon.iframes 10
+scoreboard players set @s ap.summon.iframes 10
 
 # Flusso danni
 function health:summon/incoming_damage
 
 # Controllo morte
-execute if score @s summon.health matches ..0 run function health:summon/death
+execute if score @s ap.summon.health matches ..0 run function health:summon/death

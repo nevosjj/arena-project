@@ -14,10 +14,10 @@ playsound minecraft:block.bubble_column.whirlpool_inside voice @s ~ ~ ~ 2 0.7
 # Eredità (distanceOrigin è unico di magnetic_impulse)
 data modify entity @s data.distanceOrigin set from entity @e[type=marker,distance=..3,limit=1,sort=nearest,tag=magnetic_impulse.marker] data.range
 
-# Contatori: temp = cerchio attuale, range = punto del cerchio (ring), bool = alternanza particelle
-scoreboard players set @s temp 0
-scoreboard players set @s range 0
-scoreboard players reset @s bool
+# Contatori: ap.temp = cerchio attuale, ap.range = punto del cerchio (ring), ap.bool = alternanza particelle
+scoreboard players set @s ap.temp 0
+scoreboard players set @s ap.range 0
+scoreboard players reset @s ap.bool
 
 # Primo cerchio a terra (piedi +0.2), orizzontale
 tp @s ~ ~-0.3 ~ ~ 0

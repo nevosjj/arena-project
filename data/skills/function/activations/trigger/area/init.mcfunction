@@ -12,7 +12,7 @@
 
 # Successo al primo nemico trovato (il caster ha il suo teamID, escluso da sé)
 $execute positioned ~ ~1 ~ as @a[tag=in_game,gamemode=!spectator,distance=..$(skillRange)] \
-    unless score @s teamID matches $(teamID) run return 1
+    unless score @s ap.teamID matches $(teamID) run return 1
 
 # Fallimento
-$scoreboard players set @s condition.$(skillTYPE_txt) 2
+$scoreboard players set @s ap.condition.$(skillTYPE_txt) 2

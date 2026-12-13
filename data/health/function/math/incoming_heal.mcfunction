@@ -1,19 +1,19 @@
-# Limite: min(incoming_heal, max_health - current_health) (health:heal/limited)
-execute store result score @s incoming_heal run compute entity @s integer health:heal/limited
+# Limite: min(ap.incoming_heal, max_health - current_health) (health:heal/limited)
+execute store result score @s ap.incoming_heal run compute entity @s integer health:heal/limited
 
 # Applica la guarigione limitata
-scoreboard players operation @s stat.current_health += @s incoming_heal
+scoreboard players operation @s ap.stat.current_health += @s ap.incoming_heal
 
 # Accumula cure istantanee ricevute (nette, dopo il limite)
-scoreboard players operation @s poststat.instant_heal_received += @s incoming_heal
+scoreboard players operation @s ap.poststat.instant_heal_received += @s ap.incoming_heal
 
 # Feedback
-$execute if score @s incoming_heal matches 1.. if score @s ap.pref.chat_heal matches 1 run \
+$execute if score @s ap.incoming_heal matches 1.. if score @s ap.pref.chat_heal matches 1 run \
     tellraw @s [ \
     {"atlas":"minecraft:gui","sprite":"mob_effect/health_boost"},\
     {"text":" > ","color":"dark_gray","bold":false},\
     {"text":"+","color":"green","bold":false},\
-    {"score":{objective:"incoming_heal","name":"@s"},"color":"dark_green","bold":false},\
+    {"score":{objective:"ap.incoming_heal","name":"@s"},"color":"dark_green","bold":false},\
     {"text":" da ","color":"gray","bold":false},\
     {"text":"$(name) ","color":"white","bold":false},\
     {"text":" di ","color":"gray","bold":false},\
@@ -22,8 +22,8 @@ $execute if score @s incoming_heal matches 1.. if score @s ap.pref.chat_heal mat
     ]
 
 # Feedback in-game text_display
-execute store result storage arenaproject:game_memory healFeedback.text int 1.0 run scoreboard players get @s incoming_heal
-execute if score @s incoming_heal matches 1.. at @s run function health:texts/heal with storage arenaproject:game_memory healFeedback
+execute store result storage arenaproject:game_memory healFeedback.text int 1.0 run scoreboard players get @s ap.incoming_heal
+execute if score @s ap.incoming_heal matches 1.. at @s run function health:texts/heal with storage arenaproject:game_memory healFeedback
 
 # Aggiornamento sidebar
 function match:display/update
@@ -33,4 +33,4 @@ function health:auxiliary/actionbar
 
 # Reset
 data remove storage arenaproject:game_memory healFeedback
-scoreboard players reset @s incoming_heal
+scoreboard players reset @s ap.incoming_heal

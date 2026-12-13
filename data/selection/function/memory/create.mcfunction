@@ -2,7 +2,7 @@
 data remove storage arenaproject:game_memory temporary
 
 # Assegna ID
-execute store result score @s ID store result storage arenaproject:game_memory temporary.ID int 1 run scoreboard players add #memory ID 1
+execute store result score @s ap.ID store result storage arenaproject:game_memory temporary.ID int 1 run scoreboard players add #memory ap.ID 1
 
 # Inizializza abilità
 data modify storage arenaproject:game_memory temporary.skills set value {offensive:{},support:{},utility:{},ultimate:{}}

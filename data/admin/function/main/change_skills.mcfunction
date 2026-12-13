@@ -16,5 +16,5 @@ execute if entity @s[tag=selecting,tag=!selection.admin] at @s run return run fu
 # Cambio admin: selezione aperta solo per sé (selection:dialog/close la richiude)
 tag @s add selecting
 tag @s add selection.admin
-scoreboard players enable @s selection.nav
+scoreboard players enable @s ap.selection.nav
 execute at @s run function selection:dialog/pages/hub

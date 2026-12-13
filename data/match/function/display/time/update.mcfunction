@@ -1,1 +1,1 @@
-$scoreboard players display name .timetitle game_display [{"text":"ᴛᴇᴍᴘᴏ $(minutes):$(seconds)","color":"gold","bold":false}]
+$scoreboard players display name .timetitle ap.game_display [{"text":"ᴛᴇᴍᴘᴏ $(minutes):$(seconds)","color":"gold","bold":false}]

@@ -20,7 +20,7 @@ $execute as @a[limit=1,sort=nearest,tag=switch_user.$(ID)] at @e[type=marker,lim
 $execute as @a[tag=switch.stun_pending] at @s run function skills:list/utility/switch/stun {duration:$(duration)}
 
 # Ricarica del caster
-$execute as @a[tag=in_game,scores={ID=$(ID)},limit=1] run function skills:cooldowns/delayed/start {skillTYPE_txt:"utility",hotbarIndex:1}
+$execute as @a[tag=in_game,scores={ap.ID=$(ID)},limit=1] run function skills:cooldowns/delayed/start {skillTYPE_txt:"utility",hotbarIndex:1}
 
 # Pulizia
 $tag @a[tag=switch_target.$(ID)] remove switch_target.$(ID)

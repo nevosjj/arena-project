@@ -11,8 +11,8 @@
 
 # Cervello (contatori di melodia e conto alla rovescia)
 $summon marker $(pos) {Tags:["powerup.brain","powerup.incoming"],data:{type:"$(type)"}}
-scoreboard players set @e[type=marker,tag=powerup.incoming] powerup.melody 0
-scoreboard players set @e[type=marker,tag=powerup.incoming] powerup.countdown 0
+scoreboard players set @e[type=marker,tag=powerup.incoming] ap.powerup.melody 0
+scoreboard players set @e[type=marker,tag=powerup.incoming] ap.powerup.countdown 0
 
 # Zona: lastra sottile con contorno luminoso del colore del tipo
 kill @e[type=block_display,tag=powerup.zone]

@@ -26,5 +26,5 @@ function selection:dialog/pages/hub_type with storage arenaproject:selection vie
 execute unless entity @s[tag=!must_select.offensive,tag=!must_select.utility,tag=!must_select.support,tag=!must_select.ultimate] run function selection:dialog/pages/hub_random
 
 # Chiudi (anche ESC): codice 7, il server risponde con dialog/release
-data modify storage arenaproject:selection view.dialog.exit_action set value {label:{text:"Chiudi",color:"gray"},width:150,action:{type:"minecraft:run_command",command:"/trigger selection.nav set 7"}}
+data modify storage arenaproject:selection view.dialog.exit_action set value {label:{text:"Chiudi",color:"gray"},width:150,action:{type:"minecraft:run_command",command:"/trigger ap.selection.nav set 7"}}
 function selection:dialog/show with storage arenaproject:selection view

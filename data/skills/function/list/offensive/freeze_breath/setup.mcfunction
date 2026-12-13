@@ -18,7 +18,7 @@ data modify entity @s data.powerDown set compute default integer skills:freeze_b
 data modify storage arenaproject:game_memory tempFreezingBreath.steps set compute default integer skills:freeze_breath/steps
 
 # Impostazione teamID
-execute store result score @s teamID run data get entity @s data.teamID
+execute store result score @s ap.teamID run data get entity @s data.teamID
 
 # Il marker prende la visuale del caster (pitch compreso): l'asse della spirale è dove guardi
 tp @s ~ ~ ~ ~ ~

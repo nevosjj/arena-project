@@ -16,7 +16,7 @@ kill @e[type=block_display,tag=powerup.visual]
 kill @e[type=marker,tag=powerup.active]
 
 # Ciclo (non in overtime)
-execute unless score #overtime bool matches 1 run stopwatch create match:powerup/cycle
+execute unless score #overtime ap.bool matches 1 run stopwatch create match:powerup/cycle
 
 # Sidebar
 function match:display/powerup/none

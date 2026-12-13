@@ -11,8 +11,8 @@ tellraw @a [\
     {"text":" è morto!","color":"gray"}]
 
 # Operazione
-scoreboard players operation @s stat.current_health = @s stat.max_health
-scoreboard players add @s death 1
+scoreboard players operation @s ap.stat.current_health = @s ap.stat.max_health
+scoreboard players add @s ap.death 1
 
 # Modalità spettatore per il perdente
 gamemode spectator @s
@@ -23,7 +23,7 @@ gamemode spectator @s
 ## Se sono vivi in un team, per esempio, 2v1, il team con 2 membri può ancora ricevere danni e il team con 1 membro pure
 ## ma quello che è morto non più.
 ## Ma se la situazione è tipo 2v0/1v0, quindi se in un team ci sono al più 0 players, tutti i danni sono disabilitati
-scoreboard players set #round_ended bool 1
+scoreboard players set #round_ended ap.bool 1
 
 # Inserimento tag della morte per evitare di chiamare più di una volta questo flusso
 # La prevenzione viene fatta in health:math/incoming_damage
@@ -39,11 +39,11 @@ execute if entity @s[tag=powerup.berserk] run function match:events/powerup/type
 function match:display/update
 
 # Ottenimento cuori giocatori in uno score
-execute store result score @s player.hearts run attribute @s max_health base get
+execute store result score @s ap.player.hearts run attribute @s max_health base get
 
 ## Inserimento dati animazione morte
 # ID
-execute store result storage arenaproject:game_memory animationTemp.ID int 1.0 run scoreboard players get @s ID
+execute store result storage arenaproject:game_memory animationTemp.ID int 1.0 run scoreboard players get @s ap.ID
 # Nome profilo
 loot replace entity @s enderchest.0 loot animation:player_name
 data modify storage arenaproject:game_memory animationTemp.profileName set from entity @s EnderItems[0].components."minecraft:custom_name".hover_event.name

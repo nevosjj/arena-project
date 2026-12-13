@@ -18,9 +18,9 @@ function recording:rounds/end
 tag @a[tag=in_game] remove utility_down
 tag @a[tag=in_game] remove support_down
 tag @a[tag=in_game] remove ultimate_down
-scoreboard players reset @a[tag=in_game] cooldown.utility_timer
-scoreboard players reset @a[tag=in_game] cooldown.support_timer
-scoreboard players reset @a[tag=in_game] cooldown.ultimate_timer
+scoreboard players reset @a[tag=in_game] ap.cooldown.utility_timer
+scoreboard players reset @a[tag=in_game] ap.cooldown.support_timer
+scoreboard players reset @a[tag=in_game] ap.cooldown.ultimate_timer
 
 # Interazioni con le entità di nuovo normali fino al prossimo round (tolte in match:events/end_selection)
 execute as @a[tag=in_game] run attribute @s minecraft:entity_interaction_range base set 3.0
@@ -32,7 +32,7 @@ stopwatch create match:round_break
 # Perdente
 tag @s add round.loser
 # Vincitore
-execute as @a[tag=in_game] unless score @s death matches 1.. run tag @s add round.winner
+execute as @a[tag=in_game] unless score @s ap.death matches 1.. run tag @s add round.winner
 
 # Annuncia vincitore
 playsound minecraft:block.beacon.power_select ui @a ~ ~ ~ 10 1

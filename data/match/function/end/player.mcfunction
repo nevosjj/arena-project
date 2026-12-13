@@ -25,7 +25,7 @@ execute as @s[tag=in_game] run attribute @s minecraft:knockback_resistance base 
 execute as @s[tag=in_game] run attribute @s minecraft:entity_interaction_range base set 3.0
 
 ## Stato abilità: tag con ID, tag di stato, rallentamenti
-# Prima del reset degli obiettivi, serve lo score ID
+# Prima del reset degli obiettivi, serve lo score ap.ID
 function match:clean/skill_state
 
 ## Tags

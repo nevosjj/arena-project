@@ -5,8 +5,8 @@
 ## Reset anche in match:clean/skill_state               ##
 ##########################################################
 
-execute unless score @s end_teleport.counter matches ..0 run return run scoreboard players remove @s end_teleport.counter 1
+execute unless score @s ap.end_teleport.counter matches ..0 run return run scoreboard players remove @s ap.end_teleport.counter 1
 
-scoreboard players reset @s end_teleport.counter
+scoreboard players reset @s ap.end_teleport.counter
 attribute @s minecraft:movement_speed modifier remove end_teleport:speed
 tag @s remove end_teleport.speed

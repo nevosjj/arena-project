@@ -12,6 +12,6 @@ tellraw @a[tag=in_game] [{"text":"\n> ","color":"gray","bold":true},{"text":"L'a
 kill @e[type=mannequin,tag=death_mannequin]
 
 # Chi resta vince anche se è morto in questo round (win premia chi non ha death)
-scoreboard players reset @a[tag=in_game] death
+scoreboard players reset @a[tag=in_game] ap.death
 
 function match:end/win

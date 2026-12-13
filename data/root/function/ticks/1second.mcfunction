@@ -7,13 +7,13 @@ execute as @a[tag=in_game,tag=ultimate_down] run function skills:cooldowns/ultim
 function match:display/time/check
 
 # Controllo colore overtime
-execute if score #overtime bool matches 1 run function match:events/overtime/neon with storage arenaproject:match_data/1v1 list.1v1
+execute if score #overtime ap.bool matches 1 run function match:events/overtime/neon with storage arenaproject:match_data/1v1 list.1v1
 
 # Actionbar in-game
 execute as @a[tag=in_game] run function health:auxiliary/actionbar
 
 # Durata partita++
-execute if score #match bool matches 1 run scoreboard players add #match match.duration 1
+execute if score #match ap.bool matches 1 run scoreboard players add #match ap.match.duration 1
 
 # Debug fame, toglierò quando il gioco sarà completo
-execute as @a[tag=in_game] if score @s stat.hunger matches ..19 run effect give @s saturation 1 0 true
+execute as @a[tag=in_game] if score @s ap.stat.hunger matches ..19 run effect give @s saturation 1 0 true

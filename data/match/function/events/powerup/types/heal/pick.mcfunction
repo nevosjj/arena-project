@@ -3,7 +3,7 @@
 ## Esecutore: il giocatore                                   ##
 ## Macro: arenaproject:match_data/1v1 powerups[heal] (power) ##
 ## Cura rigenerativa: $(power) nella pool di                 ##
-## stat.regeneration_pool (health:regeneration/add).         ##
+## ap.stat.regeneration_pool (health:regeneration/add).      ##
 ###############################################################
 
 # Feedback

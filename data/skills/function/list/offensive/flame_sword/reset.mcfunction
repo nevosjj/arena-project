@@ -1,12 +1,12 @@
 # Reset punteggio
-scoreboard players reset @s duration.offensive
-scoreboard players reset @s duration.offensive2
-scoreboard players reset @s counter.offensive
-scoreboard players reset @s counter.offensive2
+scoreboard players reset @s ap.duration.offensive
+scoreboard players reset @s ap.duration.offensive2
+scoreboard players reset @s ap.counter.offensive
+scoreboard players reset @s ap.counter.offensive2
 
 # Visuale della fine
 summon marker ~ ~1 ~ {Tags:["flame_sword.end_visual"]}
-scoreboard players set @e[type=marker,limit=1,sort=nearest,distance=..2,tag=flame_sword.end_visual] temp 0
+scoreboard players set @e[type=marker,limit=1,sort=nearest,distance=..2,tag=flame_sword.end_visual] ap.temp 0
 execute as @e[type=marker,limit=1,sort=nearest,distance=..2,tag=flame_sword.end_visual] at @s run function skills:list/offensive/flame_sword/visual_smoke
 
 # Portata normale della spada

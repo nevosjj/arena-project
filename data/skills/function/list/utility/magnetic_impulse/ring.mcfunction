@@ -6,10 +6,10 @@
 ################################################################
 
 # Caso base (cerchio chiuso): azzera per il prossimo
-$execute if score @s range matches $(points).. run return run scoreboard players set @s range 0
+$execute if score @s ap.range matches $(points).. run return run scoreboard players set @s ap.range 0
 
 # Punto
-scoreboard players add @s range 1
+scoreboard players add @s ap.range 1
 $tp @s ~ ~ ~ ~$(step) 0
 $execute at @s run particle $(particle) ^ ^ ^$(distance) 0 0 0 0 1 force
 

@@ -13,10 +13,10 @@ function skills:cooldowns/delayed/start {skillTYPE_txt:"support",hotbarIndex:2}
 $data remove storage arenaproject:game_memory bone_shield.id$(ID)
 
 # Resetta quantità teschi
-scoreboard players reset @s counter.support
+scoreboard players reset @s ap.counter.support
 
 # Resetta timer abilità
-scoreboard players reset @s duration.support
+scoreboard players reset @s ap.duration.support
 
 # Rimuovi tag generico
 tag @s remove skill.bone_shield
@@ -29,8 +29,8 @@ $execute as @e[type=block_display,tag=bone_shield.id$(ID),distance=..5] \
 $tag @s remove owner_$(ID).bone_shield
 
 # Rimuovi difesa abilità e melee
-scoreboard players reset @s stat.ability_defense
-scoreboard players reset @s stat.melee_defense
+scoreboard players reset @s ap.stat.ability_defense
+scoreboard players reset @s ap.stat.melee_defense
 
 # Feedback
 playsound entity.skeleton.death player @a ~ ~ ~ 2 0.8

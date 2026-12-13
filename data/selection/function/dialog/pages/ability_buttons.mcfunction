@@ -5,5 +5,5 @@
 ## Comandi di Conferma e Indietro                       ##
 ##########################################################
 
-$data modify storage arenaproject:selection view.dialog.yes.action.command set value "/trigger selection.nav set $(confirmCode)"
-$data modify storage arenaproject:selection view.dialog.no.action.command set value "/trigger selection.nav set $(code)"
+$data modify storage arenaproject:selection view.dialog.yes.action.command set value "/trigger ap.selection.nav set $(confirmCode)"
+$data modify storage arenaproject:selection view.dialog.no.action.command set value "/trigger ap.selection.nav set $(code)"

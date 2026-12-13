@@ -1,8 +1,8 @@
 # Reset dati fantasma
-scoreboard players reset @s temp
-scoreboard players reset @s sound
-scoreboard players reset @s temp2
-scoreboard players reset @s temp3
+scoreboard players reset @s ap.temp
+scoreboard players reset @s ap.sound
+scoreboard players reset @s ap.temp2
+scoreboard players reset @s ap.temp3
 
 # Ricerca danni
 function skills:auxiliary/targeting/search_damage with entity @s data

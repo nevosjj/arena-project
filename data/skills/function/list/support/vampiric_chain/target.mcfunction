@@ -12,7 +12,7 @@ $tag @a[limit=1,sort=nearest,tag=support.skill_target.$(ID)] remove support.skil
 $tag @a[limit=1,distance=..2,sort=nearest,tag=vampiric_chain_user] add vampiric_chain_user.$(ID)
 
 # Durata (scala in vampiric_chain/tick)
-$scoreboard players set @s duration.support $(duration)
+$scoreboard players set @s ap.duration.support $(duration)
 
 # Inizializza tick
 tag @s add ready

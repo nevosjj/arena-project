@@ -5,7 +5,7 @@
 ############################################################
 
 # Iframes
-execute if score @s summon.iframes matches 1.. run scoreboard players remove @s summon.iframes 1
+execute if score @s ap.summon.iframes matches 1.. run scoreboard players remove @s ap.summon.iframes 1
 
 # Melee
 execute if data entity @s attack run function health:summon/melee

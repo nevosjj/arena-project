@@ -1,7 +1,7 @@
-#####################################################################
-## Chiamata da root:ticks/stopwatches (solo se #match bool vale 1) ##
-## Orologi che esistono solo durante una partita.                  ##
-#####################################################################
+########################################################################
+## Chiamata da root:ticks/stopwatches (solo se #match ap.bool vale 1) ##
+## Orologi che esistono solo durante una partita.                     ##
+########################################################################
 
 # Suono di selezione
 execute if stopwatch match:sound 1.. run function match:events/sound

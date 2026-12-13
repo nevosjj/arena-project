@@ -10,7 +10,7 @@
 tag @s add powerup.berserk
 
 # Marker degli anelli
-execute store result storage arenaproject:game_memory temporary.berserk.ID int 1 run scoreboard players get @s ID
+execute store result storage arenaproject:game_memory temporary.berserk.ID int 1 run scoreboard players get @s ap.ID
 execute at @s run function match:events/powerup/types/berserk/summon_visual with storage arenaproject:game_memory temporary.berserk
 data remove storage arenaproject:game_memory temporary.berserk
 

@@ -6,7 +6,7 @@
 tellraw @s [{"text":"DANNO ANNULLATO","color":"gold","bold":true}]
 
 # Pulizia
-scoreboard players reset @s melee_damage
-scoreboard players reset @s ability_damage
-scoreboard players reset @s incoming_damage
+scoreboard players reset @s ap.melee_damage
+scoreboard players reset @s ap.ability_damage
+scoreboard players reset @s ap.incoming_damage
 data remove storage arenaproject:game_memory damageFeedback

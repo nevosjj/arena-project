@@ -10,4 +10,4 @@
 execute unless entity @s[tag=powerup.berserk] run function match:events/powerup/types/berserk/start
 
 # Durata
-$scoreboard players set @s powerup.berserk_timer $(duration)
+$scoreboard players set @s ap.powerup.berserk_timer $(duration)

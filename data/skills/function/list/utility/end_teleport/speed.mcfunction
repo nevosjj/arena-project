@@ -7,7 +7,7 @@
 ## Scala in end_teleport/remove (root:ticks/skills)     ##
 ##########################################################
 
-$scoreboard players set @p[tag=end_teleport.player] end_teleport.counter $(duration)
+$scoreboard players set @p[tag=end_teleport.player] ap.end_teleport.counter $(duration)
 tag @p[tag=end_teleport.player] add end_teleport.speed
 execute as @p[tag=end_teleport.player] run attribute @s movement_speed modifier remove end_teleport:speed
 $execute as @p[tag=end_teleport.player] run attribute @s movement_speed modifier add end_teleport:speed $(speedFactor) add_multiplied_base

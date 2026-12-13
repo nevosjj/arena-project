@@ -8,11 +8,11 @@
 ## Va chiamata PRIMA di aumentare l'XP.                     ##
 ##############################################################
 
-# XP netta = min(gain, max(0, 100 - experience_level)) (provider experience:xp/net)
-$execute store result score @s poststat.$(objective) run compute entity @s integer {type:"minecraft:add",inputs:[{type:"minecraft:score",score:"poststat.$(objective)",target:{type:"context",target:"this"},fallback:0},"experience:xp/net"]}
+# XP netta = min(gain, max(0, 100 - ap.experience_level)) (provider experience:xp/net)
+$execute store result score @s ap.poststat.$(objective) run compute entity @s integer {type:"minecraft:add",inputs:[{type:"minecraft:score",score:"ap.poststat.$(objective)",target:{type:"context",target:"this"},fallback:0},"experience:xp/net"]}
 
 # Scarto = gain - XP netta
-execute store result score @s poststat.xp_wasted run compute entity @s integer experience:xp/wasted_total
+execute store result score @s ap.poststat.xp_wasted run compute entity @s integer experience:xp/wasted_total
 
 # Pulizia
 data remove storage arenaproject:game_memory xpStats

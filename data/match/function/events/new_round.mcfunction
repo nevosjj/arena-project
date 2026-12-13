@@ -4,7 +4,7 @@
 ################################################
 
 # Impostazione nuova vita dei giocatori morti
-$execute as @a[tag=in_game] if score @s death matches 1.. run attribute @s max_health base set $(newLives)
+$execute as @a[tag=in_game] if score @s ap.death matches 1.. run attribute @s max_health base set $(newLives)
 
 # Impostazione oggetti
 clear @a[tag=in_game]
@@ -23,7 +23,7 @@ stopwatch create match:break
 stopwatch create match:sound
 
 # Punteggio timer
-scoreboard players set #match counter 10
+scoreboard players set #match ap.counter 10
 
 # Bossbar
 bossbar add match:timer [{"text":"Apertura","color":"red"}]
@@ -58,23 +58,23 @@ function selection:phase/clean
 
 # Reset
 scoreboard players reset #round_ended
-scoreboard players reset @a death
-scoreboard players reset @a cooldown.support_timer
-scoreboard players reset @a cooldown.utility_timer
-scoreboard players reset @a cooldown.ultimate_timer
+scoreboard players reset @a ap.death
+scoreboard players reset @a ap.cooldown.support_timer
+scoreboard players reset @a ap.cooldown.utility_timer
+scoreboard players reset @a ap.cooldown.ultimate_timer
 # Tag di ricarica (già tolti in match:events/round_pause, qui per ricariche ripartite durante la pausa)
 tag @a[tag=in_game] remove utility_down
 tag @a[tag=in_game] remove support_down
 tag @a[tag=in_game] remove ultimate_down
-scoreboard players reset @a player.hearts
+scoreboard players reset @a ap.player.hearts
 # Rigenerazione: la pool rimasta si perde
 execute as @a[tag=in_game] run function health:regeneration/remove
-execute as @a[tag=in_game] run scoreboard players operation @s stat.current_health = @s stat.max_health
+execute as @a[tag=in_game] run scoreboard players operation @s ap.stat.current_health = @s ap.stat.max_health
 
 # Rimozione permessi energia
-scoreboard players set @a[tag=in_game] experience_timer 0
-scoreboard players set @a[tag=in_game] experience_level 0
-scoreboard players set @a[tag=in_game] experience_combo 0
+scoreboard players set @a[tag=in_game] ap.experience_timer 0
+scoreboard players set @a[tag=in_game] ap.experience_level 0
+scoreboard players set @a[tag=in_game] ap.experience_combo 0
 experience set @a[tag=in_game] 0 levels
 tag @a[tag=in_game] remove energy.activated
 tag @a[tag=in_game,tag=round.dead] remove round.dead

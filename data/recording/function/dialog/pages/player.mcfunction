@@ -1,14 +1,14 @@
 ##########################################################
 ## Chiamata da recording:dialog/route                   ##
-## Esecutore: il giocatore (score temp)                 ##
+## Esecutore: il giocatore (score ap.temp)              ##
 ## Statistiche del giocatore p = nevlobby.rec - 200,    ##
 ## tutte le sezioni nella stessa pagina                 ##
 ##########################################################
 
 # Giocatore
-scoreboard players operation @s temp = @s nevlobby.rec
-scoreboard players remove @s temp 200
-execute store result storage arenaproject:recording_view args.p int 1.0 run scoreboard players get @s temp
+scoreboard players operation @s ap.temp = @s nevlobby.rec
+scoreboard players remove @s ap.temp 200
+execute store result storage arenaproject:recording_view args.p int 1.0 run scoreboard players get @s ap.temp
 data remove storage arenaproject:recording_view player
 function recording:dialog/pages/player_load with storage arenaproject:recording_view args
 execute unless data storage arenaproject:recording_view player run return run function recording:dialog/pages/stats

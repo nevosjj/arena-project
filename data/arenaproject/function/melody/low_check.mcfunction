@@ -6,13 +6,13 @@
 ## riarma quando la vita torna sopra                    ##
 ##########################################################
 
-execute if score @s stat.current_health > @s ap.pref.low_at run return run scoreboard players reset @s ap.melody.low_done
+execute if score @s ap.stat.current_health > @s ap.pref.low_at run return run scoreboard players reset @s ap.melody.low_done
 execute if score @s ap.melody.low_done matches 1 run return 0
 
 # Morto, o round finito
-execute if score @s stat.current_health matches ..0 run return 0
+execute if score @s ap.stat.current_health matches ..0 run return 0
 execute if entity @s[tag=round.dead] run return 0
-execute if score #round_ended bool matches 1 run return 0
+execute if score #round_ended ap.bool matches 1 run return 0
 
 # Interrompe le altre melodie
 scoreboard players reset @s ap.melody.util

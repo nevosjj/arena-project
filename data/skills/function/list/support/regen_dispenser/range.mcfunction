@@ -12,9 +12,9 @@
 rotate @s ~6 0
 
 # Punti (piedi del caster = centro -1, +0.1)
-$execute rotated ~ 0 run particle dust{color:[0.55,1.0,0.45],scale:1.0} ^ ^-0.9 ^$(range) 0 0 0 0 1 force @a[tag=in_game,scores={teamID=$(teamID)}]
-$execute rotated ~60 0 run particle dust{color:[0.55,1.0,0.45],scale:1.0} ^ ^-0.9 ^$(range) 0 0 0 0 1 force @a[tag=in_game,scores={teamID=$(teamID)}]
-$execute rotated ~120 0 run particle dust{color:[0.55,1.0,0.45],scale:1.0} ^ ^-0.9 ^$(range) 0 0 0 0 1 force @a[tag=in_game,scores={teamID=$(teamID)}]
-$execute rotated ~180 0 run particle dust{color:[0.55,1.0,0.45],scale:1.0} ^ ^-0.9 ^$(range) 0 0 0 0 1 force @a[tag=in_game,scores={teamID=$(teamID)}]
-$execute rotated ~240 0 run particle dust{color:[0.55,1.0,0.45],scale:1.0} ^ ^-0.9 ^$(range) 0 0 0 0 1 force @a[tag=in_game,scores={teamID=$(teamID)}]
-$execute rotated ~300 0 run particle dust{color:[0.55,1.0,0.45],scale:1.0} ^ ^-0.9 ^$(range) 0 0 0 0 1 force @a[tag=in_game,scores={teamID=$(teamID)}]
+$execute rotated ~ 0 run particle dust{color:[0.55,1.0,0.45],scale:1.0} ^ ^-0.9 ^$(range) 0 0 0 0 1 force @a[tag=in_game,scores={ap.teamID=$(teamID)}]
+$execute rotated ~60 0 run particle dust{color:[0.55,1.0,0.45],scale:1.0} ^ ^-0.9 ^$(range) 0 0 0 0 1 force @a[tag=in_game,scores={ap.teamID=$(teamID)}]
+$execute rotated ~120 0 run particle dust{color:[0.55,1.0,0.45],scale:1.0} ^ ^-0.9 ^$(range) 0 0 0 0 1 force @a[tag=in_game,scores={ap.teamID=$(teamID)}]
+$execute rotated ~180 0 run particle dust{color:[0.55,1.0,0.45],scale:1.0} ^ ^-0.9 ^$(range) 0 0 0 0 1 force @a[tag=in_game,scores={ap.teamID=$(teamID)}]
+$execute rotated ~240 0 run particle dust{color:[0.55,1.0,0.45],scale:1.0} ^ ^-0.9 ^$(range) 0 0 0 0 1 force @a[tag=in_game,scores={ap.teamID=$(teamID)}]
+$execute rotated ~300 0 run particle dust{color:[0.55,1.0,0.45],scale:1.0} ^ ^-0.9 ^$(range) 0 0 0 0 1 force @a[tag=in_game,scores={ap.teamID=$(teamID)}]

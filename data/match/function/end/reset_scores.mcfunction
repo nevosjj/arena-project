@@ -10,168 +10,168 @@
 ######################################################
 
 # Temporanee
-scoreboard players reset * temp
-scoreboard players reset * temp2
-scoreboard players reset * temp3
+scoreboard players reset * ap.temp
+scoreboard players reset * ap.temp2
+scoreboard players reset * ap.temp3
 
 # Giocatore
-scoreboard players reset * ID
-scoreboard players reset * teamID
+scoreboard players reset * ap.ID
+scoreboard players reset * ap.teamID
 
 # Display di lato
-scoreboard players reset * game_display
+scoreboard players reset * ap.game_display
 
 # Statistiche giocatore
-scoreboard players reset * stat.defense
-scoreboard players reset * stat.ability_defense
-scoreboard players reset * stat.melee_defense
-scoreboard players reset * stat.attack
-scoreboard players reset * stat.max_health
-scoreboard players reset * stat.current_health
-scoreboard players reset * stat.combo
-scoreboard players reset * stat.regeneration_pool
-scoreboard players reset * stat.regeneration_timer
-scoreboard players reset * stat.regeneration_frequency
-scoreboard players reset * stat.hunger
+scoreboard players reset * ap.stat.defense
+scoreboard players reset * ap.stat.ability_defense
+scoreboard players reset * ap.stat.melee_defense
+scoreboard players reset * ap.stat.attack
+scoreboard players reset * ap.stat.max_health
+scoreboard players reset * ap.stat.current_health
+scoreboard players reset * ap.stat.combo
+scoreboard players reset * ap.stat.regeneration_pool
+scoreboard players reset * ap.stat.regeneration_timer
+scoreboard players reset * ap.stat.regeneration_frequency
+scoreboard players reset * ap.stat.hunger
 
 # Operazioni vita
-scoreboard players reset * incoming_heal
-scoreboard players reset * incoming_damage
-scoreboard players reset * melee_damage
-scoreboard players reset * ability_damage
-scoreboard players reset * recent_damage
-scoreboard players reset * recent_damage.timer
+scoreboard players reset * ap.incoming_heal
+scoreboard players reset * ap.incoming_damage
+scoreboard players reset * ap.melee_damage
+scoreboard players reset * ap.ability_damage
+scoreboard players reset * ap.recent_damage
+scoreboard players reset * ap.recent_damage.timer
 
 # Operazioni esperienza
-scoreboard players reset * experience_gain
-scoreboard players reset * experience_melee
-scoreboard players reset * experience_limit
-scoreboard players reset * experience_timer
-scoreboard players reset * experience_level
-scoreboard players reset * experience_cost
-scoreboard players reset * experience_combo
-scoreboard players reset * experience_combo_hits
-scoreboard players reset * experience_combo_gain
+scoreboard players reset * ap.experience_gain
+scoreboard players reset * ap.experience_melee
+scoreboard players reset * ap.experience_limit
+scoreboard players reset * ap.experience_timer
+scoreboard players reset * ap.experience_level
+scoreboard players reset * ap.experience_cost
+scoreboard players reset * ap.experience_combo
+scoreboard players reset * ap.experience_combo_hits
+scoreboard players reset * ap.experience_combo_gain
 
 # Contatori abilità
-scoreboard players reset * counter.offensive
-scoreboard players reset * counter.offensive2
-scoreboard players reset * counter.support
-scoreboard players reset * counter.support2
-scoreboard players reset * counter.utility
-scoreboard players reset * counter.utility2
+scoreboard players reset * ap.counter.offensive
+scoreboard players reset * ap.counter.offensive2
+scoreboard players reset * ap.counter.support
+scoreboard players reset * ap.counter.support2
+scoreboard players reset * ap.counter.utility
+scoreboard players reset * ap.counter.utility2
 
 # Durata abilità
-scoreboard players reset * duration.support
-scoreboard players reset * duration.offensive
-scoreboard players reset * duration.offensive2
-scoreboard players reset * duration.utility
+scoreboard players reset * ap.duration.support
+scoreboard players reset * ap.duration.offensive
+scoreboard players reset * ap.duration.offensive2
+scoreboard players reset * ap.duration.utility
 
 # Condizioni abilità
-scoreboard players reset * condition.utility
-scoreboard players reset * condition.offensive
-scoreboard players reset * condition.support
-scoreboard players reset * condition.ultimate
+scoreboard players reset * ap.condition.utility
+scoreboard players reset * ap.condition.offensive
+scoreboard players reset * ap.condition.support
+scoreboard players reset * ap.condition.ultimate
 
 # Gittata raycast condizioni
-scoreboard players reset * condition_range.offensive
-scoreboard players reset * condition_range.support
-scoreboard players reset * condition_range.utility
-scoreboard players reset * condition_range.ultimate
+scoreboard players reset * ap.condition_range.offensive
+scoreboard players reset * ap.condition_range.support
+scoreboard players reset * ap.condition_range.utility
+scoreboard players reset * ap.condition_range.ultimate
 
 # Cooldown abilità
-scoreboard players reset * cooldown.offensive
-scoreboard players reset * cooldown.utility
-scoreboard players reset * cooldown.support
-scoreboard players reset * cooldown.ultimate
+scoreboard players reset * ap.cooldown.offensive
+scoreboard players reset * ap.cooldown.utility
+scoreboard players reset * ap.cooldown.support
+scoreboard players reset * ap.cooldown.ultimate
 
 # Timer delle cooldown
-scoreboard players reset * cooldown.utility_timer
-scoreboard players reset * cooldown.support_timer
-scoreboard players reset * cooldown.ultimate_timer
+scoreboard players reset * ap.cooldown.utility_timer
+scoreboard players reset * ap.cooldown.support_timer
+scoreboard players reset * ap.cooldown.ultimate_timer
 
 # Antispam abilità
-scoreboard players reset * antispam.offensive
-scoreboard players reset * antispam.utility
-scoreboard players reset * antispam.support
-scoreboard players reset * antispam.ultimate
+scoreboard players reset * ap.antispam.offensive
+scoreboard players reset * ap.antispam.utility
+scoreboard players reset * ap.antispam.support
+scoreboard players reset * ap.antispam.ultimate
 
 # Antispam abilità (feedback "nessun bersaglio")
-scoreboard players reset * antispam_target.offensive
-scoreboard players reset * antispam_target.utility
-scoreboard players reset * antispam_target.support
-scoreboard players reset * antispam_target.ultimate
+scoreboard players reset * ap.antispam_target.offensive
+scoreboard players reset * ap.antispam_target.utility
+scoreboard players reset * ap.antispam_target.support
+scoreboard players reset * ap.antispam_target.ultimate
 
 # Statistiche summon
-scoreboard players reset * summon.health
-scoreboard players reset * summon.iframes
+scoreboard players reset * ap.summon.health
+scoreboard players reset * ap.summon.iframes
 
 # Utilità
-scoreboard players reset * bool
-scoreboard players reset * counter
-scoreboard players reset * death
-scoreboard players reset * multiplier
-scoreboard players reset * sound
-scoreboard players reset * range
-scoreboard players reset * raycast
+scoreboard players reset * ap.bool
+scoreboard players reset * ap.counter
+scoreboard players reset * ap.death
+scoreboard players reset * ap.multiplier
+scoreboard players reset * ap.sound
+scoreboard players reset * ap.range
+scoreboard players reset * ap.raycast
 
 # Info partita
-scoreboard players reset * player.amount
-scoreboard players reset * match.duration
-scoreboard players reset * match.seconds
-scoreboard players reset * match.minutes
-scoreboard players reset * round.seconds
-scoreboard players reset * round.minutes
-scoreboard players reset * player.hearts
+scoreboard players reset * ap.player.amount
+scoreboard players reset * ap.match.duration
+scoreboard players reset * ap.match.seconds
+scoreboard players reset * ap.match.minutes
+scoreboard players reset * ap.round.seconds
+scoreboard players reset * ap.round.minutes
+scoreboard players reset * ap.player.hearts
 
 ## Statistiche post-partita
 # Danno
-scoreboard players reset * poststat.melee_inflicted
-scoreboard players reset * poststat.ability_inflicted
-scoreboard players reset * poststat.best_combo
-scoreboard players reset * poststat.summon_damage_inflicted
+scoreboard players reset * ap.poststat.melee_inflicted
+scoreboard players reset * ap.poststat.ability_inflicted
+scoreboard players reset * ap.poststat.best_combo
+scoreboard players reset * ap.poststat.summon_damage_inflicted
 # Difesa
-scoreboard players reset * poststat.total_damage_received
-scoreboard players reset * poststat.melee_damage_received
-scoreboard players reset * poststat.damage_halved
-scoreboard players reset * poststat.ability_damage_received
+scoreboard players reset * ap.poststat.total_damage_received
+scoreboard players reset * ap.poststat.melee_damage_received
+scoreboard players reset * ap.poststat.damage_halved
+scoreboard players reset * ap.poststat.ability_damage_received
 # Cure
-scoreboard players reset * poststat.instant_heal_received
-scoreboard players reset * poststat.regen_healed
-scoreboard players reset * poststat.regen_lost
-scoreboard players reset * poststat.total_heal_received
+scoreboard players reset * ap.poststat.instant_heal_received
+scoreboard players reset * ap.poststat.regen_healed
+scoreboard players reset * ap.poststat.regen_lost
+scoreboard players reset * ap.poststat.total_heal_received
 # XP
-scoreboard players reset * poststat.total_xp_generated
-scoreboard players reset * poststat.timer_xp_generated
-scoreboard players reset * poststat.melee_xp_generated
-scoreboard players reset * poststat.xp_wasted
+scoreboard players reset * ap.poststat.total_xp_generated
+scoreboard players reset * ap.poststat.timer_xp_generated
+scoreboard players reset * ap.poststat.melee_xp_generated
+scoreboard players reset * ap.poststat.xp_wasted
 # Obiettivi
-scoreboard players reset * poststat.powerup_picked
+scoreboard players reset * ap.poststat.powerup_picked
 
 # Potenziamenti
-scoreboard players reset * powerup.anim_timer
-scoreboard players reset * powerup.berserk_timer
-scoreboard players reset * powerup.melody
-scoreboard players reset * powerup.countdown
+scoreboard players reset * ap.powerup.anim_timer
+scoreboard players reset * ap.powerup.berserk_timer
+scoreboard players reset * ap.powerup.melody
+scoreboard players reset * ap.powerup.countdown
 
 # Movimento proiettili
-scoreboard players reset * motion.x1
-scoreboard players reset * motion.x2
-scoreboard players reset * motion.z1
-scoreboard players reset * motion.z2
-scoreboard players reset * motion.y1
-scoreboard players reset * motion.y2
+scoreboard players reset * ap.motion.x1
+scoreboard players reset * ap.motion.x2
+scoreboard players reset * ap.motion.z1
+scoreboard players reset * ap.motion.z2
+scoreboard players reset * ap.motion.y1
+scoreboard players reset * ap.motion.y2
 
 # Selezione abilità
-scoreboard players reset * selection.nav
-scoreboard players reset * counter.selection
+scoreboard players reset * ap.selection.nav
+scoreboard players reset * ap.counter.selection
 
 # Sensibili alle abilità
-scoreboard players reset * freeze_breath.counter
-scoreboard players reset * lightning_strike.counter
-scoreboard players reset * magnetic_impulse.counter
-scoreboard players reset * switch.counter
-scoreboard players reset * end_teleport.counter
+scoreboard players reset * ap.freeze_breath.counter
+scoreboard players reset * ap.lightning_strike.counter
+scoreboard players reset * ap.magnetic_impulse.counter
+scoreboard players reset * ap.switch.counter
+scoreboard players reset * ap.end_teleport.counter
 
 # Impostazioni del giocatore
 scoreboard players reset * ap.pref.bar_health
@@ -195,4 +195,4 @@ scoreboard players reset * ap.melody.low
 scoreboard players reset * ap.melody.low_done
 
 # Animazione
-scoreboard players reset * animation
+scoreboard players reset * ap.animation

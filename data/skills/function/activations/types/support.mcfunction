@@ -17,8 +17,8 @@ data modify storage arenaproject:game_memory temporary.condition.skillTYPE_txt s
 function skills:activations/check/condition with storage arenaproject:game_memory temporary.condition
 
 ## Check fail
-execute if score @s condition.support matches 2 run data modify storage arenaproject:game_memory temporary.condition.skillTYPE_txt set value "support"
-execute if score @s condition.support matches 2 run return run function skills:activations/trigger/general/block with storage arenaproject:game_memory temporary.condition
+execute if score @s ap.condition.support matches 2 run data modify storage arenaproject:game_memory temporary.condition.skillTYPE_txt set value "support"
+execute if score @s ap.condition.support matches 2 run return run function skills:activations/trigger/general/block with storage arenaproject:game_memory temporary.condition
 
 # Inserimento tipo
 # hotbarIndex serve a cercare l'indice dell'abilità nella hotbar per sostituire l'item

@@ -17,8 +17,8 @@ data modify storage arenaproject:game_memory temporary.condition.skillTYPE_txt s
 function skills:activations/check/condition with storage arenaproject:game_memory temporary.condition
 
 ## Check fail
-execute if score @s condition.ultimate matches 2 run data modify storage arenaproject:game_memory temporary.condition.skillTYPE_txt set value "ultimate"
-execute if score @s condition.ultimate matches 2 run return run function skills:activations/trigger/general/block with storage arenaproject:game_memory temporary.condition
+execute if score @s ap.condition.ultimate matches 2 run data modify storage arenaproject:game_memory temporary.condition.skillTYPE_txt set value "ultimate"
+execute if score @s ap.condition.ultimate matches 2 run return run function skills:activations/trigger/general/block with storage arenaproject:game_memory temporary.condition
 
 ## Impostazione ricarica
 # NON ESISTE, LA ULTIMATE VA USATA UNA VOLTA SOLA

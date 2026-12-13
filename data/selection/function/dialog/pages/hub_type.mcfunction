@@ -14,5 +14,5 @@ data modify storage arenaproject:selection view.button.label[2].color set from s
 # Abilità già scelta
 $execute if data storage arenaproject:game_memory players[{ID:$(ID)}].skills.$(id).display.name run function selection:dialog/pages/hub_pick with storage arenaproject:selection view.type
 
-$data modify storage arenaproject:selection view.button.action.command set value "/trigger selection.nav set $(code)"
+$data modify storage arenaproject:selection view.button.action.command set value "/trigger ap.selection.nav set $(code)"
 data modify storage arenaproject:selection view.dialog.actions append from storage arenaproject:selection view.button

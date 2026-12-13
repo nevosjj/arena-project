@@ -3,10 +3,10 @@
   "left": {
     "type": "minecraft:mul",
     "inputs": [
-      { "type": "minecraft:score", "score": "incoming_damage", "target": { "type": "context", "target": "this" }, "fallback": 0 },
+      { "type": "minecraft:score", "score": "ap.incoming_damage", "target": { "type": "context", "target": "this" }, "fallback": 0 },
       {
         "type": "minecraft:add",
-        "inputs": [ 100, { "type": "minecraft:score", "score": "multiplier", "target": { "type": "fixed", "name": "#overtime" }, "fallback": 0 } ]
+        "inputs": [ 100, { "type": "minecraft:score", "score": "ap.multiplier", "target": { "type": "fixed", "name": "#overtime" }, "fallback": 0 } ]
       }
     ]
   },

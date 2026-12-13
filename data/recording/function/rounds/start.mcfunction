@@ -6,8 +6,8 @@
 ##########################################################
 
 # Orologio del round (aumentato da match:display/time/check)
-scoreboard players set #match round.minutes 0
-scoreboard players set #match round.seconds 0
+scoreboard players set #match ap.round.minutes 0
+scoreboard players set #match ap.round.seconds 0
 
 # Numero del round
 data modify storage arenaproject:match_recorder actual_match.round_count set compute default integer recording:round/next_count

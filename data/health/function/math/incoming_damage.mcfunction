@@ -4,26 +4,26 @@
 #######################################################################
 
 # Ignora completamente se il round è finito
-execute if score #round_ended bool matches 1 run function health:math/nullify
+execute if score #round_ended ap.bool matches 1 run function health:math/nullify
 
-# Berserk dell'attaccante: incoming_damage * (100 + bonus) / 100
+# Berserk dell'attaccante: ap.incoming_damage * (100 + bonus) / 100
     # Melee: l'attaccante ha il tag damage.dealer | Abilità: l'attaccante si trova dal nome (playerName)
-execute if score @s melee_damage matches 1.. if entity @a[tag=damage.dealer,tag=powerup.berserk] store result score @s incoming_damage run compute entity @s integer health:damage/berserk
-$execute if score @s ability_damage matches 1.. if entity @a[name="$(playerName)",tag=powerup.berserk] store result score @s incoming_damage run compute entity @s integer health:damage/berserk
+execute if score @s ap.melee_damage matches 1.. if entity @a[tag=damage.dealer,tag=powerup.berserk] store result score @s ap.incoming_damage run compute entity @s integer health:damage/berserk
+$execute if score @s ap.ability_damage matches 1.. if entity @a[name="$(playerName)",tag=powerup.berserk] store result score @s ap.incoming_damage run compute entity @s integer health:damage/berserk
 
-# Moltiplicatore overtime: incoming_damage * (100 + #overtime multiplier) / 100
-execute store result score @s incoming_damage run compute entity @s integer health:damage/overtime
+# Moltiplicatore overtime: ap.incoming_damage * (100 + #overtime ap.multiplier) / 100
+execute store result score @s ap.incoming_damage run compute entity @s integer health:damage/overtime
 
 # Rimozione danni resistenza danni
-execute unless score @s stat.defense matches 0 run function health:math/halve_damage
+execute unless score @s ap.stat.defense matches 0 run function health:math/halve_damage
 
 # Feedback
-$execute if score @s ability_damage matches 1.. if score @s ap.pref.chat_damage matches 1 run \
+$execute if score @s ap.ability_damage matches 1.. if score @s ap.pref.chat_damage matches 1 run \
     tellraw @s [ \
     {"atlas":"minecraft:gui","sprite":"mob_effect/wither"},\
     {"text":" > ","color":"dark_gray","bold":false},\
     {"text":"-","color":"red","bold":false},\
-    {"score":{objective:"incoming_damage","name":"@s"},"color":"dark_red","bold":false},\
+    {"score":{objective:"ap.incoming_damage","name":"@s"},"color":"dark_red","bold":false},\
     {"text":" da ","color":"gray","bold":false},\
     {"text":"$(abilitySource)"},\
     {"text":" di ","color":"gray","bold":false},\
@@ -32,7 +32,7 @@ $execute if score @s ability_damage matches 1.. if score @s ap.pref.chat_damage 
     ]
 
 # Feedback in-game text_display
-execute store result storage arenaproject:game_memory damageFeedback.text int 1.0 run scoreboard players get @s incoming_damage
+execute store result storage arenaproject:game_memory damageFeedback.text int 1.0 run scoreboard players get @s ap.incoming_damage
 execute at @s run function health:texts/damage with storage arenaproject:game_memory damageFeedback
 
 ## ABILITA
@@ -42,28 +42,28 @@ execute at @s as @e[type=marker,tag=vampiric_chain.marker,distance=..96] run fun
 ## STATISTICHE POST-PARTITA
 # Danno netto: dopo overtime e difesa
 # Corpo a corpo: l'attaccante ha il tag damage.dealer (health:auxiliary/attack_hurt)
-execute if score @s melee_damage matches 1.. run scoreboard players operation @s poststat.melee_damage_received += @s incoming_damage
-execute if score @s melee_damage matches 1.. run scoreboard players operation @a[tag=damage.dealer] poststat.melee_inflicted += @s incoming_damage
+execute if score @s ap.melee_damage matches 1.. run scoreboard players operation @s ap.poststat.melee_damage_received += @s ap.incoming_damage
+execute if score @s ap.melee_damage matches 1.. run scoreboard players operation @a[tag=damage.dealer] ap.poststat.melee_inflicted += @s ap.incoming_damage
 # Abilità: l'attaccante si trova dal nome (playerName)
-execute if score @s ability_damage matches 1.. run scoreboard players operation @s poststat.ability_damage_received += @s incoming_damage
-$execute if score @s ability_damage matches 1.. run tag $(playerName) add damage.ability_dealer
-scoreboard players operation @a[tag=damage.ability_dealer] poststat.ability_inflicted += @s incoming_damage
+execute if score @s ap.ability_damage matches 1.. run scoreboard players operation @s ap.poststat.ability_damage_received += @s ap.incoming_damage
+$execute if score @s ap.ability_damage matches 1.. run tag $(playerName) add damage.ability_dealer
+scoreboard players operation @a[tag=damage.ability_dealer] ap.poststat.ability_inflicted += @s ap.incoming_damage
 tag @a[tag=damage.ability_dealer] remove damage.ability_dealer
 
 # Rimozione
-scoreboard players operation @s stat.current_health -= @s incoming_damage
+scoreboard players operation @s ap.stat.current_health -= @s ap.incoming_damage
 
 # La vita non scende mai sotto lo zero
-execute if score @s stat.current_health matches ..-1 run scoreboard players set @s stat.current_health 0
+execute if score @s ap.stat.current_health matches ..-1 run scoreboard players set @s ap.stat.current_health 0
 
 # Pool di rigenerazione: ogni colpo con danno > 0 toglie regenDrain (overtime escluso, non passa da qui)
-execute if score @s incoming_damage matches 1.. if score @s stat.regeneration_pool matches 1.. run function health:regeneration/drain
+execute if score @s ap.incoming_damage matches 1.. if score @s ap.stat.regeneration_pool matches 1.. run function health:regeneration/drain
 
 # Aumento danni recenti
-scoreboard players operation @s recent_damage += @s incoming_damage
+scoreboard players operation @s ap.recent_damage += @s ap.incoming_damage
 
 # Reset dei danni recenti
-scoreboard players set @s recent_damage.timer 1
+scoreboard players set @s ap.recent_damage.timer 1
 
 # Aggiornamento sidebar
 function match:display/update
@@ -72,16 +72,16 @@ function match:display/update
 function health:auxiliary/actionbar
 
 # Registrazione: uccisione (timestamps), prima del flusso di morte
-execute if score @s[tag=!round.dead] stat.current_health matches ..0 run function recording:timestamps/kill
+execute if score @s[tag=!round.dead] ap.stat.current_health matches ..0 run function recording:timestamps/kill
 
 # Controllo morte
-execute if score @s[tag=!round.dead] stat.current_health matches ..0 at @s run function health:deaths/health
+execute if score @s[tag=!round.dead] ap.stat.current_health matches ..0 at @s run function health:deaths/health
 
 # Reset
 data remove storage arenaproject:game_memory damageFeedback
-scoreboard players reset @s melee_damage
-scoreboard players reset @s ability_damage
-scoreboard players reset @s incoming_damage
+scoreboard players reset @s ap.melee_damage
+scoreboard players reset @s ap.ability_damage
+scoreboard players reset @s ap.incoming_damage
 
 # Cura
 effect give @s instant_health 1 10 true

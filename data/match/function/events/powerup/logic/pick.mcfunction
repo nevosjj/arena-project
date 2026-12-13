@@ -16,7 +16,7 @@ $function match:events/powerup/types/$(type)/pick with storage arenaproject:game
 data remove storage arenaproject:game_memory temporary.powerup_config
 
 # Statistica post-partita
-scoreboard players add @s poststat.powerup_picked 1
+scoreboard players add @s ap.poststat.powerup_picked 1
 
 # Registrazione: raccolta (timestamps)
 $function recording:timestamps/powerup_pick {type:"$(type)"}
@@ -27,7 +27,7 @@ kill @e[type=marker,tag=powerup.active]
 
 # Ciclo: riparte l'attesa (non in overtime)
 stopwatch remove match:powerup/life
-execute unless score #overtime bool matches 1 run stopwatch create match:powerup/cycle
+execute unless score #overtime ap.bool matches 1 run stopwatch create match:powerup/cycle
 
 # Sidebar
 function match:display/powerup/none

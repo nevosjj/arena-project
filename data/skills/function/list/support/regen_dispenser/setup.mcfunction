@@ -9,9 +9,9 @@
 tag @s remove summon.new
 
 # Durata e primo sparo dopo un intervallo completo
-$scoreboard players set @s duration.support $(duration)
-$scoreboard players set @s counter.support $(delay)
-scoreboard players set @s counter.support2 0
+$scoreboard players set @s ap.duration.support $(duration)
+$scoreboard players set @s ap.counter.support $(delay)
+scoreboard players set @s ap.counter.support2 0
 
 # Visual: dispenser nel centro (oscilla con la translation)
 summon block_display ~ ~ ~ {Tags:["summon.part","regen_dispenser.visual"],block_state:{id:"minecraft:dispenser",properties:{facing:"north"}},interpolation_duration:20,teleport_duration:3,transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[-0.2f,-0.3f,-0.2f],scale:[0.4f,0.4f,0.4f]}}

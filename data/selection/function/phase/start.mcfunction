@@ -6,7 +6,7 @@
 ##########################################################
 
 # Trigger dei pulsanti
-scoreboard players enable @a[tag=in_game] selection.nav
+scoreboard players enable @a[tag=in_game] ap.selection.nav
 
 # NPC nelle stanze di spawn
 function selection:npc/spawn with storage arenaproject:map_data/1v1 temporary

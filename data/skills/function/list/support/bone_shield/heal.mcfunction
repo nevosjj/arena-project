@@ -7,7 +7,7 @@
 ##############################################################
 
 # Cura fissa per teschio
-$scoreboard players set @s incoming_heal $(heal)
+$scoreboard players set @s ap.incoming_heal $(heal)
 
 # Applica
 $function health:math/incoming_heal {name:"$(name)",playerName:"$(playerName)"}

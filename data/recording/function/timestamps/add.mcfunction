@@ -10,8 +10,8 @@
 execute unless data storage arenaproject:match_recorder actual_match.rounds[-1] run return run data remove storage arenaproject:match_recorder event
 
 # Tempo dall'inizio del round
-execute store result storage arenaproject:match_recorder event.m int 1.0 run scoreboard players get #match round.minutes
-execute store result storage arenaproject:match_recorder event.s int 1.0 run scoreboard players get #match round.seconds
+execute store result storage arenaproject:match_recorder event.m int 1.0 run scoreboard players get #match ap.round.minutes
+execute store result storage arenaproject:match_recorder event.s int 1.0 run scoreboard players get #match ap.round.seconds
 
 # Inserimento
 data modify storage arenaproject:match_recorder actual_match.rounds[-1].events append from storage arenaproject:match_recorder event

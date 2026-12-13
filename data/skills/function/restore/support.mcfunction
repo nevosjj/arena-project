@@ -1,6 +1,6 @@
 # Reset
 tag @s remove support_down
-scoreboard players reset @s cooldown.support_timer
+scoreboard players reset @s ap.cooldown.support_timer
 
 # Melodia, se l'avviso è attivo (arenaproject:melody/tick)
 execute if score @s ap.pref.supp_ready matches 1 run scoreboard players set @s ap.melody.supp 0

@@ -10,7 +10,7 @@
 #####################################################################################
 
 # Gittata in terzi di blocco
-execute store result score @s raycast run data get entity @s data.range 3
+execute store result score @s ap.raycast run data get entity @s data.range 3
 
 # Inizio ricorsione
 $return run function skills:auxiliary/raycast/recursion {step:"$(step)"}

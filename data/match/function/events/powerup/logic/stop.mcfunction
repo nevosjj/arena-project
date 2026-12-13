@@ -4,7 +4,7 @@
 ## fermano attesa e anteprima (via marker e zona).       ##
 ## Un potenziamento già in campo resta raccoglibile, ma  ##
 ## raccolta o scadenza non fanno ripartire il ciclo      ##
-## (#overtime bool). Furie attive invariate.             ##
+## (#overtime ap.bool). Furie attive invariate.          ##
 ###########################################################
 
 # Attesa e anteprima

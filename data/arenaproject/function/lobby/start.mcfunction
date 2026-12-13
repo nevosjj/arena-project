@@ -22,7 +22,7 @@ execute as @a[tag=in_game] at @s run playsound block.note_block.pling voice @s ~
 execute as @a[tag=in_game] run function selection:memory/create
 
 # teamID
-execute as @a[tag=in_game] run scoreboard players operation @s teamID = @s ID
+execute as @a[tag=in_game] run scoreboard players operation @s ap.teamID = @s ap.ID
 
 # Score della partita
 function matchmaking:create/objectives

@@ -13,7 +13,7 @@ tag @s remove switch.stun_pending
 playsound minecraft:item.trident.return voice @a ~ ~ ~ 2 0.8
 
 # Stordimento
-$scoreboard players set @s switch.counter $(duration)
+$scoreboard players set @s ap.switch.counter $(duration)
 tag @s add switch.stunned
 attribute @s minecraft:movement_speed modifier add switch:stun -1 add_multiplied_total
 attribute @s minecraft:jump_strength modifier add switch:stun -1 add_multiplied_total

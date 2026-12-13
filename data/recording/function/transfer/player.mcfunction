@@ -7,7 +7,7 @@
 
 # ID (solo per trovare le abilità in game_memory) e pid della lobby
 data modify storage arenaproject:match_recorder player set value {winner:0b}
-execute store result storage arenaproject:match_recorder player.ID int 1.0 run scoreboard players get @s ID
+execute store result storage arenaproject:match_recorder player.ID int 1.0 run scoreboard players get @s ap.ID
 execute store result storage arenaproject:match_recorder player.pid int 1.0 run scoreboard players get @s nevlobby.pid
 
 # Nome

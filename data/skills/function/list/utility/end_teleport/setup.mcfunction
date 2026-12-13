@@ -5,7 +5,7 @@ data modify entity @s data set from entity @e[type=marker,distance=..5,tag=end_t
 tp @s ~ ~ ~ ~ ~
 
 # Ottenimento ID da sé stesso
-execute store result score @s ID run data get entity @s data.ID
+execute store result score @s ap.ID run data get entity @s data.ID
 
 # Assegnazione tag al giocatore (per ora più vicino, metodo un po' fragile lo ammetto)
 tag @p[distance=..2] add end_teleport.player

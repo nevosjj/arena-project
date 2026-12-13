@@ -6,8 +6,8 @@
 ######################################################################
 
 # Durata della partita (orologio della sidebar)
-execute store result storage arenaproject:match_recorder actual_match.duration.m int 1.0 run scoreboard players get #match match.minutes
-execute store result storage arenaproject:match_recorder actual_match.duration.s int 1.0 run scoreboard players get #match match.seconds
+execute store result storage arenaproject:match_recorder actual_match.duration.m int 1.0 run scoreboard players get #match ap.match.minutes
+execute store result storage arenaproject:match_recorder actual_match.duration.s int 1.0 run scoreboard players get #match ap.match.seconds
 
 # Durata media dei round
 data modify storage arenaproject:match_recorder actual_match.avg_round.m set compute default integer recording:round/average_minutes

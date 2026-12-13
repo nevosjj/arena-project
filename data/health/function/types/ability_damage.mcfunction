@@ -5,14 +5,14 @@
 
 
 # Trasformazione danni
-scoreboard players operation @s incoming_damage += @s ability_damage
+scoreboard players operation @s ap.incoming_damage += @s ap.ability_damage
 
 ## Operazione moltiplicatori
 # Positivi (debuff di chi subisce): nessuno per ora
 # Negativi (buff di chi subisce)
-    # Difesa abilità: danno assorbito (poststat) PRIMA di ridurre, poi incoming_damage * max(0, 100 - stat.ability_defense) / 100
-execute if score @s stat.ability_defense matches 1.. store result score @s poststat.damage_halved run compute entity @s integer health:damage/ability_halved_total
-execute if score @s stat.ability_defense matches 1.. store result score @s incoming_damage run compute entity @s integer health:damage/ability_defense
+    # Difesa abilità: danno assorbito (poststat) PRIMA di ridurre, poi ap.incoming_damage * max(0, 100 - ap.stat.ability_defense) / 100
+execute if score @s ap.stat.ability_defense matches 1.. store result score @s ap.poststat.damage_halved run compute entity @s integer health:damage/ability_halved_total
+execute if score @s ap.stat.ability_defense matches 1.. store result score @s ap.incoming_damage run compute entity @s integer health:damage/ability_defense
 
 # Display danno
 damage @s 0.0000001 generic
@@ -32,4 +32,4 @@ function health:math/incoming_damage with storage arenaproject:game_memory damag
 
 ## Abilità che reagiscono al colpo (dopo il danno: la cura del teschio non va sprecata a vita piena)
 # Scudo osseo: consuma un teschio e cura
-execute if entity @s[tag=skill.bone_shield] unless score #round_ended bool matches 1 run function skills:list/support/bone_shield/marker
+execute if entity @s[tag=skill.bone_shield] unless score #round_ended ap.bool matches 1 run function skills:list/support/bone_shield/marker

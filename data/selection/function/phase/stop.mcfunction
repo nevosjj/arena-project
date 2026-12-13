@@ -8,6 +8,6 @@
 
 execute as @a[tag=selecting] run function selection:dialog/release
 tag @a remove selecting
-scoreboard players reset @a selection.nav
+scoreboard players reset @a ap.selection.nav
 function selection:npc/remove
 function selection:phase/clean

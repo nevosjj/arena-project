@@ -25,9 +25,9 @@ function selection:dialog/pages/type_loop
 execute unless data storage arenaproject:selection types run function selection:load/types
 data modify storage arenaproject:selection view.button set value {label:[{text:""},{text:" "},{text:"Casuale",color:"light_purple",bold:true}],tooltip:{text:"Sceglie a caso un'abilità di questo tipo",color:"gray"},width:300,action:{type:"minecraft:run_command",command:""}}
 data modify storage arenaproject:selection view.button.label[0] set from storage arenaproject:selection types.random_icon
-$data modify storage arenaproject:selection view.button.action.command set value "/trigger selection.nav set $(random)"
+$data modify storage arenaproject:selection view.button.action.command set value "/trigger ap.selection.nav set $(random)"
 data modify storage arenaproject:selection view.dialog.actions append from storage arenaproject:selection view.button
 
 # Indietro (anche con ESC)
-data modify storage arenaproject:selection view.dialog.exit_action set value {label:{text:"Indietro",color:"gray"},width:150,action:{type:"minecraft:run_command",command:"/trigger selection.nav set 1"}}
+data modify storage arenaproject:selection view.dialog.exit_action set value {label:{text:"Indietro",color:"gray"},width:150,action:{type:"minecraft:run_command",command:"/trigger ap.selection.nav set 1"}}
 function selection:dialog/show with storage arenaproject:selection view

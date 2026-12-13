@@ -3,16 +3,16 @@
 ## Tick principale: gira solo ad arena occupata, cioè     ##
 ## con arenaproject:lobby active (messo da                ##
 ## arenaproject:lobby/setup, tolto da lobby/close).       ##
-## Non si usa #match bool: match:end/cleanup lo toglie    ##
+## Non si usa #match ap.bool: match:end/cleanup lo toglie ##
 ## prima dei festeggiamenti (match:win_break)             ##
 ############################################################
 
 # Arena libera: niente da fare
 execute unless data storage arenaproject:lobby {active:1b} run return 0
 
-## Selezione abilità (dialog): i pulsanti usano /trigger selection.nav (vedi selection/DOCS.txt)
+## Selezione abilità (dialog): i pulsanti usano /trigger ap.selection.nav (vedi selection/DOCS.txt)
 # Senza filtro su selecting: chi preme un pulsante a selezione finita riceve dialog clear dalla route
-execute as @a[scores={selection.nav=1..}] at @s run function selection:dialog/nav
+execute as @a[scores={ap.selection.nav=1..}] at @s run function selection:dialog/nav
 
 # Controllo antispam
 execute as @a[tag=in_game] run function root:ticks/antispam
@@ -27,10 +27,10 @@ execute as @a[tag=energy.activated] run function experience:tick
 execute as @a[tag=hit.silence] run function health:sounds/silence_attack
 
 # Controllo danno recente
-execute as @a[tag=in_game,scores={recent_damage=1..}] run function health:auxiliary/recent_damage
+execute as @a[tag=in_game,scores={ap.recent_damage=1..}] run function health:auxiliary/recent_damage
 
 # Eseguibile ogni 20 tick
-execute if score #match bool matches 1 as @a[tag=in_game,limit=1] if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:periodic_tick":20}} run function root:ticks/1second
+execute if score #match ap.bool matches 1 as @a[tag=in_game,limit=1] if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:periodic_tick":20}} run function root:ticks/1second
 
 # Controllo text_display danno
 execute as @e[type=text_display,tag=feedback_text] at @s run function health:texts/tick
@@ -55,7 +55,7 @@ execute as @e[type=mannequin,tag=death_mannequin,tag=death_mannequin.tick] at @s
 execute as @a[tag=in_game,tag=!round.dead] at @s run function skills:auxiliary/range_preview/check
 
 ## Rigenerazione
-execute as @a[tag=in_game,scores={stat.regeneration_pool=1..}] run function health:regeneration/tick
+execute as @a[tag=in_game,scores={ap.stat.regeneration_pool=1..}] run function health:regeneration/tick
 
 ## Melodie degli avvisi (ricariche pronte, vita bassa)
 execute as @a[tag=in_game] at @s run function arenaproject:melody/tick

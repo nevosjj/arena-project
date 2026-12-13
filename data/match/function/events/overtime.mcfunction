@@ -20,7 +20,7 @@ execute as @a at @s run playsound entity.ghast.scream ui @s ~ ~ ~ 10 0
 function match:display/overtime with storage arenaproject:match_data/1v1 list.1v1
 
 # Aumento danno
-$scoreboard players add #overtime multiplier $(overtimeDamage)
+$scoreboard players add #overtime ap.multiplier $(overtimeDamage)
 
 # Potenziamenti: niente più comparse (quello in campo resta)
 function match:events/powerup/logic/stop

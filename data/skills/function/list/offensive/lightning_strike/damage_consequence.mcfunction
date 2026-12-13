@@ -7,4 +7,4 @@ execute unless entity @s[type=player] run return 0
 tag @s add lightning_strike.immobilized
 attribute @s minecraft:movement_speed modifier add lightning_strike:slow -1 add_multiplied_total
 attribute @s minecraft:jump_strength modifier add lightning_strike:jump -1 add_multiplied_total
-$scoreboard players set @s lightning_strike.counter $(duration)
+$scoreboard players set @s ap.lightning_strike.counter $(duration)

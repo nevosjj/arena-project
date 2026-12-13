@@ -5,8 +5,8 @@
 
 ## Immagazzina nello storage temporaneo gli ID giocatore, ID squadra e ID abilità
 # ID e teamID sono importanti per capire i bersagli delle abilità
-execute store result storage arenaproject:game_memory temporary.activation.ID int 1 run scoreboard players get @s ID
-execute store result storage arenaproject:game_memory temporary.activation.teamID int 1 run scoreboard players get @s teamID
+execute store result storage arenaproject:game_memory temporary.activation.ID int 1 run scoreboard players get @s ap.ID
+execute store result storage arenaproject:game_memory temporary.activation.teamID int 1 run scoreboard players get @s ap.teamID
 
 ## Vetro di default (IN RICARICA), skills:activations/flow/cooldown può cambiarlo
 data modify storage arenaproject:game_memory temporary.activation merge value {glassItem:"red_stained_glass_pane",glassName:"IN RICARICA",glassColor:"red"}

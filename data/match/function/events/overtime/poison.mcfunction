@@ -11,9 +11,9 @@
 playsound minecraft:entity.player.hurt_sweet_berry_bush ui @s ~ ~ ~ 0.1 2 0.1
 
 # Riduzione vita
-execute store result score @s temp run compute entity @s integer match:overtime/poison
-scoreboard players operation @s stat.current_health -= @s temp
-execute if score @s stat.current_health matches ..0 run scoreboard players set @s stat.current_health 1
+execute store result score @s ap.temp run compute entity @s integer match:overtime/poison
+scoreboard players operation @s ap.stat.current_health -= @s ap.temp
+execute if score @s ap.stat.current_health matches ..0 run scoreboard players set @s ap.stat.current_health 1
 
 # Update display
 function match:display/update

@@ -1,11 +1,11 @@
-##########################################################
-## Chiamata da arenaproject:lobby/start                 ##
-## Esecutore: un giocatore della partita                ##
-## Copia le sue impostazioni dal pacchetto di richiesta ##
-## negli score ap.pref.* (on/off: 1 o 0). La lobby le   ##
-## manda sempre tutte, default compresi. Dopo           ##
-## matchmaking:create/objectives: serve stat.max_health ##
-##########################################################
+#############################################################
+## Chiamata da arenaproject:lobby/start                    ##
+## Esecutore: un giocatore della partita                   ##
+## Copia le sue impostazioni dal pacchetto di richiesta    ##
+## negli score ap.pref.* (on/off: 1 o 0). La lobby le      ##
+## manda sempre tutte, default compresi. Dopo              ##
+## matchmaking:create/objectives: serve ap.stat.max_health ##
+#############################################################
 
 execute store result storage arenaproject:lobby temp.pid int 1 run scoreboard players get @s nevlobby.pid
 function arenaproject:lobby/start/prefs_read with storage arenaproject:lobby temp

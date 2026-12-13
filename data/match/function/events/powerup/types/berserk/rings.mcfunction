@@ -7,10 +7,10 @@
 #############################################################
 
 # Berserk finito
-$execute unless entity @a[tag=powerup.berserk,scores={ID=$(ID)},limit=1] run return run kill @s
+$execute unless entity @a[tag=powerup.berserk,scores={ap.ID=$(ID)},limit=1] run return run kill @s
 
 # Segue il giocatore ruotando
-$execute positioned as @a[tag=powerup.berserk,scores={ID=$(ID)},limit=1] run tp @s ~ ~ ~ ~15 ~
+$execute positioned as @a[tag=powerup.berserk,scores={ap.ID=$(ID)},limit=1] run tp @s ~ ~ ~ ~15 ~
 
 # Anelli (piedi, busto, testa), 2 punti opposti per anello
 execute at @s rotated ~ 0 run particle dust{color:[0.6,0.03,0.12],scale:0.8} ^ ^0.2 ^0.6 0 0 0 0 1

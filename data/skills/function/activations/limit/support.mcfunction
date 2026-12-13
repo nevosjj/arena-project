@@ -5,7 +5,7 @@ tellraw @s[tag=!silent.cooldown.feedback] [\
     {"text":" L'abilità è in ricarica.","color":"gray"},\
     ]
 playsound block.note_block.bass ui @s[tag=!silent.cooldown.feedback] ~ ~ ~ 1 0
-scoreboard players set @s[tag=!silent.cooldown.feedback] antispam.support 30
+scoreboard players set @s[tag=!silent.cooldown.feedback] ap.antispam.support 30
 
 ## Pulizia tag
 tag @s remove silent.cooldown.feedback

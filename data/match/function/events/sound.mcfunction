@@ -9,10 +9,10 @@ execute as @a at @s run playsound block.lever.click ui @s ~ ~ ~ 1 1.9
 stopwatch restart match:sound
 
 # Rimozione --timer
-scoreboard players remove #match counter 1
+scoreboard players remove #match ap.counter 1
 
 # Aggiornamento timer bossbar
-execute store result bossbar match:timer value run scoreboard players get #match counter
+execute store result bossbar match:timer value run scoreboard players get #match ap.counter
 
 # Check che il timer non sia a 5 secondi, forzando la selezione randomica
-execute if score #match counter matches 5 run function match:events/low_timer
+execute if score #match ap.counter matches 5 run function match:events/low_timer

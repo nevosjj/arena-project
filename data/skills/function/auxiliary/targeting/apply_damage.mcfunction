@@ -5,7 +5,7 @@
 #############################################################################
 
 # Applicazione danno
-$scoreboard players add @s ability_damage $(power)
+$scoreboard players add @s ap.ability_damage $(power)
 
 # Flusso danni (giocatori: con origine del danno | evocazioni: flusso dedicato)
 execute if entity @s[type=player] run function health:types/ability_damage with storage arenaproject:game_memory targetSource
@@ -17,4 +17,4 @@ execute if entity @s[tag=player_summon] run function health:summon/ability_damag
 $execute at @s run function skills:list/$(abilityType)/$(abilityName)/damage_consequence with storage arenaproject:game_memory targetSource
 
 # Morte evocazione (dopo la consequence, che può ancora riferirsi a lei)
-execute if entity @s[tag=player_summon] if score @s summon.health matches ..0 run function health:summon/death
+execute if entity @s[tag=player_summon] if score @s ap.summon.health matches ..0 run function health:summon/death

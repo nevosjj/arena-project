@@ -9,4 +9,4 @@ $summon marker ~ ~ ~ {Tags:["tornado.range"],data:{particles:"dust{color:[0.541,
 execute as @e[type=marker,limit=1,sort=nearest,distance=..2,tag=tornado.range] at @s run function skills:auxiliary/ability_range with entity @s data
 
 # Reinserimento score
-$scoreboard players set @s counter.utility $(interval)
+$scoreboard players set @s ap.counter.utility $(interval)

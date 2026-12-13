@@ -1,8 +1,8 @@
 # temp++
-scoreboard players add @s temp 1
+scoreboard players add @s ap.temp 1
 
 # Controllo
-$execute if score @s temp matches $(charge) run function skills:list/offensive/lightning_strike/end with entity @s data
+$execute if score @s ap.temp matches $(charge) run function skills:list/offensive/lightning_strike/end with entity @s data
 
 # Feedback sonoro
 function skills:auxiliary/sound with entity @s data

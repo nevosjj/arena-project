@@ -1,6 +1,6 @@
 # Reset
 tag @s remove ultimate_down
-scoreboard players reset @s cooldown.ultimate_timer
+scoreboard players reset @s ap.cooldown.ultimate_timer
 
 # Melodia, se l'avviso è attivo (arenaproject:melody/tick)
 execute if score @s ap.pref.ult_ready matches 1 run scoreboard players set @s ap.melody.ult 0

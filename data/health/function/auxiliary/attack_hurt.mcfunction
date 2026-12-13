@@ -12,15 +12,15 @@ execute as @a[tag=damage.dealer] run function experience:attack
 
 ## COMBO
 # Aumento della combo
-execute on attacker run scoreboard players add @s stat.combo 1
+execute on attacker run scoreboard players add @s ap.stat.combo 1
 # Annullamento combo
-execute on attacker if score @s stat.combo > @s poststat.best_combo run scoreboard players operation @s poststat.best_combo = @s stat.combo
-scoreboard players set @s stat.combo 0
+execute on attacker if score @s ap.stat.combo > @s ap.poststat.best_combo run scoreboard players operation @s ap.poststat.best_combo = @s ap.stat.combo
+scoreboard players set @s ap.stat.combo 0
 # Bonus XP combo: l'attaccante avanza, la vittima perde il contatore
 execute as @a[tag=damage.dealer] run function experience:combo
 # Colpi della combo aggiornati subito nell'actionbar (la vittima la aggiorna health:math/incoming_damage)
 execute as @a[tag=damage.dealer] run function health:auxiliary/actionbar
-scoreboard players set @s experience_combo 0
+scoreboard players set @s ap.experience_combo 0
 
 ## ABILITA
 ## Flame sword
@@ -31,7 +31,7 @@ execute on attacker if entity @s[tag=flame_sword.energy] as @s run function skil
 
 ## MATEMATICA
 # Operazione
-scoreboard players operation @a[tag=damage.victim] melee_damage += @a[tag=damage.dealer] stat.attack
+scoreboard players operation @a[tag=damage.victim] ap.melee_damage += @a[tag=damage.dealer] ap.stat.attack
 # Chiamata funzione 
 function health:types/melee_damage
 # Reset tags

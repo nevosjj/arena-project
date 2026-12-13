@@ -7,27 +7,27 @@
 advancement revoke @s only skills:offensive
 
 # Check tra un uso e l'altro (Il cui feedback NON viene restituito al player per evitare spam)
-execute if score @s cooldown.offensive matches 1.. run return fail
+execute if score @s ap.cooldown.offensive matches 1.. run return fail
 
 # Check esperienza (Il cui feedback NON viene restituito al player per evitare spam)
-execute if score @s antispam.offensive matches 1.. if score @s experience_level < @s experience_cost run return fail
+execute if score @s ap.antispam.offensive matches 1.. if score @s ap.experience_level < @s ap.experience_cost run return fail
 
 # Check esperienza (Il cui feedback viene restituito al player)
-execute unless score @s antispam.offensive matches 1.. if score @s experience_level < @s experience_cost run return run function skills:activations/limit/offensive
+execute unless score @s ap.antispam.offensive matches 1.. if score @s ap.experience_level < @s ap.experience_cost run return run function skills:activations/limit/offensive
 
 # Aggiunta cooldown tra un uso e l'altro
-scoreboard players set @s cooldown.offensive 5
+scoreboard players set @s ap.cooldown.offensive 5
 
 ## CHECK CONDIZIONE DI ATTIVAZIONE
 # Prepara ambiente nel datapath
-execute if score @s condition.offensive matches 1 run data modify storage arenaproject:game_memory temporary.condition.skillTYPE_txt set value "offensive"
-execute if score @s condition.offensive matches 1 run function skills:activations/trigger/general/setup with storage arenaproject:game_memory temporary.condition
+execute if score @s ap.condition.offensive matches 1 run data modify storage arenaproject:game_memory temporary.condition.skillTYPE_txt set value "offensive"
+execute if score @s ap.condition.offensive matches 1 run function skills:activations/trigger/general/setup with storage arenaproject:game_memory temporary.condition
 
 # Fail del check
-execute if score @s condition.offensive matches 2 run return run function skills:activations/trigger/general/block with storage arenaproject:game_memory temporary.condition
+execute if score @s ap.condition.offensive matches 2 run return run function skills:activations/trigger/general/block with storage arenaproject:game_memory temporary.condition
 
 # Aggiunta dei dati sensibili al costo
-execute store result storage arenaproject:game_memory temporary.activation.abilityCost int 1.0 run scoreboard players get @s experience_cost
+execute store result storage arenaproject:game_memory temporary.activation.abilityCost int 1.0 run scoreboard players get @s ap.experience_cost
 
 # Rimozione esperienza con le informazioni con le macro del costo
 function experience:remove with storage arenaproject:game_memory temporary.activation

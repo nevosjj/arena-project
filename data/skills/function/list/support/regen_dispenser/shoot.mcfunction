@@ -16,4 +16,4 @@ execute facing entity @a[tag=target.selected,limit=1] eyes run function skills:l
 
 # Chiusura ricerca e ricarica
 function skills:auxiliary/targeting/clear
-$scoreboard players set @s counter.support $(delay)
+$scoreboard players set @s ap.counter.support $(delay)

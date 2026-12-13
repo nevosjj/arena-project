@@ -1,14 +1,14 @@
 # Estrazione
-execute store result score @s temp run data get entity @s data.duration
-execute store result score @s temp2 run data get entity @s data.hit
+execute store result score @s ap.temp run data get entity @s data.duration
+execute store result score @s ap.temp2 run data get entity @s data.hit
 
 # Durata abilità
-$scoreboard players set @p[distance=..2,tag=flame_sword.setup] duration.offensive2 $(duration)
-$scoreboard players set @p[distance=..2,tag=flame_sword.setup] duration.offensive $(duration)
+$scoreboard players set @p[distance=..2,tag=flame_sword.setup] ap.duration.offensive2 $(duration)
+$scoreboard players set @p[distance=..2,tag=flame_sword.setup] ap.duration.offensive $(duration)
 # Colpi massimi per il reset
-$scoreboard players set @p[distance=..2,tag=flame_sword.setup] counter.offensive $(hit)
+$scoreboard players set @p[distance=..2,tag=flame_sword.setup] ap.counter.offensive $(hit)
 # Colpi massimi dati
-$scoreboard players set @p[distance=..2,tag=flame_sword.setup] counter.offensive2 $(max_hit)
+$scoreboard players set @p[distance=..2,tag=flame_sword.setup] ap.counter.offensive2 $(max_hit)
 
 # Portata extra: spada con attack_range = 3 (base) + range
 $data modify storage arenaproject:game_memory sword.reach set compute default float {type:"minecraft:add",inputs:[3,$(range)]}

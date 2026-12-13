@@ -6,4 +6,4 @@ tellraw @s [\
 
 tag @s remove offensive.cooldown.failed
 playsound block.note_block.bass ui @s ~ ~ ~ 1 0
-scoreboard players set @s antispam.offensive 30
+scoreboard players set @s ap.antispam.offensive 30

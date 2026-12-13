@@ -1,14 +1,14 @@
 ##########################################################
 ## Chiamata da recording:dialog/route                   ##
-## Esecutore: il giocatore (score temp)                 ##
+## Esecutore: il giocatore (score ap.temp)              ##
 ## Round r = nevlobby.rec - 300: durata, vincitore      ##
 ## ed eventi in ordine                                  ##
 ##########################################################
 
 # Round
-scoreboard players operation @s temp = @s nevlobby.rec
-scoreboard players remove @s temp 300
-execute store result storage arenaproject:recording_view args.r int 1.0 run scoreboard players get @s temp
+scoreboard players operation @s ap.temp = @s nevlobby.rec
+scoreboard players remove @s ap.temp 300
+execute store result storage arenaproject:recording_view args.r int 1.0 run scoreboard players get @s ap.temp
 data remove storage arenaproject:recording_view round
 function recording:dialog/pages/round_load with storage arenaproject:recording_view args
 execute unless data storage arenaproject:recording_view round run return run function recording:dialog/pages/timeline

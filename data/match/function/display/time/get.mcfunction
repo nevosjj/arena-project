@@ -4,5 +4,5 @@
 ## e i secondi del display                          ##
 ######################################################
 
-scoreboard players add #match match.minutes 1
-scoreboard players set #match match.seconds 0
+scoreboard players add #match ap.match.minutes 1
+scoreboard players set #match ap.match.seconds 0

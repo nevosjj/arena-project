@@ -7,13 +7,13 @@
 # 5. Usa la macro
 
 # 0.
-execute store result storage arenaproject:game_memory temporary.randomSelection.ID int 1 run scoreboard players get @s ID
-scoreboard players set #array_dim temp 0
+execute store result storage arenaproject:game_memory temporary.randomSelection.ID int 1 run scoreboard players get @s ap.ID
+scoreboard players set #array_dim ap.temp 0
 data modify storage arenaproject:game_memory temporary.randomSelection.index set value "0"
 # 1.
 function selection:insertion/select/random/get_dim with storage arenaproject:game_memory temporary.randomSelection
 # 2.
-execute store result storage arenaproject:game_memory temporary.randomSelection.lastIndex int 1.0 run scoreboard players get #array_dim temp
+execute store result storage arenaproject:game_memory temporary.randomSelection.lastIndex int 1.0 run scoreboard players get #array_dim ap.temp
 function selection:insertion/select/random/randomize with storage arenaproject:game_memory temporary.randomSelection
 # 3.
 function selection:insertion/select/random/extract

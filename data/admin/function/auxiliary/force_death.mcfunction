@@ -4,5 +4,5 @@
 ## Azzera la vita e avvia il flusso di morte        ##
 ######################################################
 
-scoreboard players set @s stat.current_health 0
+scoreboard players set @s ap.stat.current_health 0
 function health:deaths/health

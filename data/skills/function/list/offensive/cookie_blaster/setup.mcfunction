@@ -11,7 +11,7 @@ function skills:list/offensive/cookie_blaster/offset with entity @s data
 function skills:list/offensive/cookie_blaster/aim with storage arenaproject:game_memory cookieTemp
 
 # Integrazione punteggio
-execute store result score @s teamID run data get entity @s data.teamID
+execute store result score @s ap.teamID run data get entity @s data.teamID
 
 # Pulizia
 data remove storage arenaproject:game_memory cookieTemp

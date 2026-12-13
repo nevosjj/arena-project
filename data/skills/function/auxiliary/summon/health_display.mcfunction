@@ -6,8 +6,8 @@
 ## hitbox): colpi rimasti (⚔) col tag summon.hits, altrimenti HP.  ##
 #####################################################################
 
-execute store result storage arenaproject:game_memory summonHealth.hp int 1 run scoreboard players get @s summon.health
-execute if score @s summon.health matches ..-1 run data modify storage arenaproject:game_memory summonHealth.hp set value 0
+execute store result storage arenaproject:game_memory summonHealth.hp int 1 run scoreboard players get @s ap.summon.health
+execute if score @s ap.summon.health matches ..-1 run data modify storage arenaproject:game_memory summonHealth.hp set value 0
 data modify storage arenaproject:game_memory summonHealth.icon set value "♥"
 execute if entity @s[tag=summon.hits] run data modify storage arenaproject:game_memory summonHealth.icon set value "⚔"
 function skills:auxiliary/summon/health_text with storage arenaproject:game_memory summonHealth

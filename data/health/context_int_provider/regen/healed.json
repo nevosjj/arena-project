@@ -2,6 +2,6 @@
   "type": "minecraft:min",
   "inputs": [
     "health:regen/step",
-    { "type": "minecraft:max", "inputs": [ 0, { "type": "minecraft:sub", "left": { "type": "minecraft:score", "score": "stat.max_health", "target": { "type": "context", "target": "this" }, "fallback": 0 }, "right": { "type": "minecraft:score", "score": "stat.current_health", "target": { "type": "context", "target": "this" }, "fallback": 0 } } ] }
+    { "type": "minecraft:max", "inputs": [ 0, { "type": "minecraft:sub", "left": { "type": "minecraft:score", "score": "ap.stat.max_health", "target": { "type": "context", "target": "this" }, "fallback": 0 }, "right": { "type": "minecraft:score", "score": "ap.stat.current_health", "target": { "type": "context", "target": "this" }, "fallback": 0 } } ] }
   ]
 }

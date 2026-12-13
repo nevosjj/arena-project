@@ -16,11 +16,11 @@ function skills:auxiliary/targeting/source
 
 # Candidati giocatori
 $execute as @a[tag=in_game,gamemode=!spectator,distance=..$(range),tag=!$(abilityName)_$(ID).victim] \
-    unless score @s teamID = #source teamID run tag @s add target.candidate
+    unless score @s ap.teamID = #source ap.teamID run tag @s add target.candidate
 
 # Candidati evocazioni
 $execute unless data entity @s data{ignoreSummons:1b} as @e[type=interaction,tag=player_summon,distance=..$(range),tag=!$(abilityName)_$(ID).victim] \
-    unless score @s teamID = #source teamID run tag @s add target.candidate
+    unless score @s ap.teamID = #source ap.teamID run tag @s add target.candidate
 
 # Selezione del più vicino
 $tag @e[tag=target.candidate,distance=..$(range),sort=nearest,limit=1] add target.selected

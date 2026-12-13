@@ -5,7 +5,7 @@
 #########################################################
 
 # Ricarica del caster
-$execute as @a[tag=in_game,scores={ID=$(ID)},limit=1] run function skills:cooldowns/delayed/start {skillTYPE_txt:"support",hotbarIndex:2}
+$execute as @a[tag=in_game,scores={ap.ID=$(ID)},limit=1] run function skills:cooldowns/delayed/start {skillTYPE_txt:"support",hotbarIndex:2}
 
 # Reset temporaneo da rifare
 $tag @a remove vampiric_chain_user.$(ID)

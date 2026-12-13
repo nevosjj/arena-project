@@ -10,7 +10,7 @@
 execute if data storage arenaproject:game_memory targetSource{regen_heal:1b} run function health:regeneration/add with storage arenaproject:game_memory targetSource
 
 # Cura istantanea
-$execute unless data storage arenaproject:game_memory targetSource{regen_heal:1b} run scoreboard players add @s incoming_heal $(power)
+$execute unless data storage arenaproject:game_memory targetSource{regen_heal:1b} run scoreboard players add @s ap.incoming_heal $(power)
 execute unless data storage arenaproject:game_memory targetSource{regen_heal:1b} run function health:math/incoming_heal with storage arenaproject:game_memory targetSource
 
 # Effetti legati alle abilità (insieme ai visual)

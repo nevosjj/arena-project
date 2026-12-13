@@ -14,4 +14,4 @@ function skills:auxiliary/targeting/source
 
 # Selezione
 $execute as @a[tag=in_game,gamemode=!spectator,distance=..$(range),tag=!$(abilityName)_$(ID).victim] \
-    if score @s teamID = #source teamID run tag @s add target.selected
+    if score @s ap.teamID = #source ap.teamID run tag @s add target.selected

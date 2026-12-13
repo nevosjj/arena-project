@@ -14,9 +14,9 @@ item replace entity @a[tag=in_game] hotbar.3 with red_stained_glass_pane[custom_
 execute as @a[tag=in_game] run attribute @s minecraft:entity_interaction_range base set 0.0
 
 # Ricarica iniziale
-scoreboard players set @a[tag=in_game] cooldown.support_timer 5
-scoreboard players set @a[tag=in_game] cooldown.utility_timer 5
-execute as @a[tag=in_game] run scoreboard players operation @s cooldown.ultimate_timer = @s cooldown.ultimate
+scoreboard players set @a[tag=in_game] ap.cooldown.support_timer 5
+scoreboard players set @a[tag=in_game] ap.cooldown.utility_timer 5
+execute as @a[tag=in_game] run scoreboard players operation @s ap.cooldown.ultimate_timer = @s ap.cooldown.ultimate
 tag @a[tag=in_game] add utility_down
 tag @a[tag=in_game] add support_down
 tag @a[tag=in_game] add ultimate_down
@@ -28,8 +28,8 @@ stopwatch remove match:sound
 stopwatch remove match:map_editor/opening
 
 # Reset
-scoreboard players reset #match counter
-scoreboard players reset #match temp
+scoreboard players reset #match ap.counter
+scoreboard players reset #match ap.temp
 
 # Rimozione bossbar
 bossbar remove match:timer

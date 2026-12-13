@@ -13,15 +13,15 @@ data modify entity @e[type=item,tag=new.projectile,distance=..1,limit=1] data se
 data modify entity @e[type=item,tag=new.projectile,distance=..1,limit=1] data.range set from entity @s data.projectileRange
 
 # Item casuale: mela d'oro (1), carota d'oro (2), pozione splash di guarigione (3)
-execute as @e[type=item,tag=new.projectile,distance=..1,limit=1] store result score @s temp run random value 1..3
-execute as @e[type=item,tag=new.projectile,distance=..1,limit=1] if score @s temp matches 2 run item replace entity @s contents with golden_carrot
-execute as @e[type=item,tag=new.projectile,distance=..1,limit=1] if score @s temp matches 3 run item replace entity @s contents with splash_potion[potion_contents={potion:"minecraft:healing"}]
+execute as @e[type=item,tag=new.projectile,distance=..1,limit=1] store result score @s ap.temp run random value 1..3
+execute as @e[type=item,tag=new.projectile,distance=..1,limit=1] if score @s ap.temp matches 2 run item replace entity @s contents with golden_carrot
+execute as @e[type=item,tag=new.projectile,distance=..1,limit=1] if score @s ap.temp matches 3 run item replace entity @s contents with splash_potion[potion_contents={potion:"minecraft:healing"}]
 
 # Movimento (la rotazione verso il bersaglio arriva dal facing)
 $execute as @e[type=item,tag=new.projectile,distance=..1,limit=1] positioned as @s run function skills:auxiliary/set_motion {motion:$(motion)}
 
 # Pronto (temp = tick di vita)
-scoreboard players set @e[type=item,tag=new.projectile,distance=..1,limit=1] temp 0
+scoreboard players set @e[type=item,tag=new.projectile,distance=..1,limit=1] ap.temp 0
 tag @e[type=item,tag=new.projectile,distance=..1] remove new.projectile
 
 # Feedback

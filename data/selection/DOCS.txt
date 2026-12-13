@@ -3,7 +3,7 @@ SELEZIONE ABILITÀ (dialog)
 
 Ogni giocatore sceglie un'abilità per tipo (Offensiva, Controllo, Supporto, Suprema)
 tramite dialog. Il server costruisce ogni pagina in storage (arenaproject:selection view) e la mostra
-con "dialog show". I pulsanti mandano "/trigger selection.nav set <codice>".
+con "dialog show". I pulsanti mandano "/trigger ap.selection.nav set <codice>".
 I giocatori non sono op, quindi non possono eseguire /function: il trigger è l'unico
 modo per far arrivare un click al datapack.
 
@@ -11,12 +11,12 @@ modo per far arrivare un click al datapack.
 --- CICLO DI VITA
 
 1. match:events/start -> selection:phase/start
-   - abilita il trigger selection.nav ai giocatori in partita
+   - abilita il trigger ap.selection.nav ai giocatori in partita
    - evoca un NPC in ogni stanza di spawn (selection:npc/spawn)
    - apre l'Hub a tutti
 
 2. Durante la selezione (tag "selecting")
-   - root:ticks/main: chi ha selection.nav >= 1 esegue selection:dialog/nav
+   - root:ticks/main: chi ha ap.selection.nav >= 1 esegue selection:dialog/nav
      (route, reset dello score, trigger riabilitato solo se è ancora in selezione)
    - cliccando l'NPC (advancement selection:npc) si riapre sempre l'Hub
    - ESC chiude l'Hub: si torna dall'NPC per riaprirlo
@@ -35,7 +35,7 @@ Il dialog si chiude, ma finché non parte low_timer può cambiare tornando dall'
 Se tutti hanno finito, check_full fa partire subito low_timer.
 
 
---- CODICI DI selection.nav
+--- CODICI DI ap.selection.nav
 
   1             Hub
   2..5          Pagina del tipo t = codice - 1
@@ -77,7 +77,7 @@ admin:main/change_skills (pulsante "Cambia abilità" del menu admin), per un gio
     il nome e l'oggetto nuovi alla prossima ricarica (skills:restore).
   - match:end/cleanup toglie selection.admin.
 
-La decodifica usa i context_int_provider in selection:nav/* (score selection.nav
+La decodifica usa i context_int_provider in selection:nav/* (score ap.selection.nav
 dell'esecutore) e selection:view/* (codici dei pulsanti calcolati dallo storage).
 
 

@@ -17,7 +17,7 @@ tag @s remove powerup.incoming
 tag @s add powerup.active
 
 # Animazione (39: la fluttuazione parte al primo tick)
-scoreboard players set @s powerup.anim_timer 39
+scoreboard players set @s ap.powerup.anim_timer 39
 
 # Visual del tipo
 $function match:events/powerup/types/$(type)/visual

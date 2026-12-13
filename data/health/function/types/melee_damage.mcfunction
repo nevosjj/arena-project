@@ -3,13 +3,13 @@
 # Negativi
 
 # Trasformazione danni
-scoreboard players operation @s incoming_damage += @s melee_damage
+scoreboard players operation @s ap.incoming_damage += @s ap.melee_damage
 
 ## Operazione moltiplicatori
 # Negativi (buff di chi subisce)
-    # Difesa melee: danno assorbito (poststat) PRIMA di ridurre, poi incoming_damage * max(0, 100 - stat.melee_defense) / 100
-execute if score @s stat.melee_defense matches 1.. store result score @s poststat.damage_halved run compute entity @s integer health:damage/melee_halved_total
-execute if score @s stat.melee_defense matches 1.. store result score @s incoming_damage run compute entity @s integer health:damage/melee_defense
+    # Difesa melee: danno assorbito (poststat) PRIMA di ridurre, poi ap.incoming_damage * max(0, 100 - ap.stat.melee_defense) / 100
+execute if score @s ap.stat.melee_defense matches 1.. store result score @s ap.poststat.damage_halved run compute entity @s integer health:damage/melee_halved_total
+execute if score @s ap.stat.melee_defense matches 1.. store result score @s ap.incoming_damage run compute entity @s integer health:damage/melee_defense
 
 # Suoni del colpo (quelli d'attacco vanilla si tolgono al tick dopo: health:sounds/silence_attack)
 function health:sounds/hit {sound:"item.spear.hit",pitch:0.78}
@@ -24,4 +24,4 @@ function health:math/incoming_damage with storage arenaproject:game_memory damag
 
 ## Abilità che reagiscono al colpo (dopo il danno: la cura del teschio non va sprecata a vita piena)
 # Scudo osseo: consuma un teschio e cura
-execute if entity @s[tag=skill.bone_shield] unless score #round_ended bool matches 1 run function skills:list/support/bone_shield/marker
+execute if entity @s[tag=skill.bone_shield] unless score #round_ended ap.bool matches 1 run function skills:list/support/bone_shield/marker

@@ -8,7 +8,7 @@ playsound entity.player.attack.crit player @a ~ ~ ~ 2 0
 tag @s[type=player] add freeze_breath.slowed
 $execute if entity @s[type=player] run attribute @s minecraft:movement_speed modifier add freeze_breath:slow -0.$(slow) add_multiplied_base
 $execute if entity @s[type=player] run attribute @s minecraft:jump_strength modifier add freeze_breath:jump -0.$(jumpSlow) add_multiplied_base
-$execute if entity @s[type=player] run scoreboard players set @s freeze_breath.counter $(duration)
+$execute if entity @s[type=player] run scoreboard players set @s ap.freeze_breath.counter $(duration)
 
 # Aggiunta tag (anche alle evocazioni, per non colpirle più volte)
 $tag @s add freeze_breath_$(ID).victim

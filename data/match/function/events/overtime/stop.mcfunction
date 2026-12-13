@@ -14,4 +14,4 @@ stopwatch remove match:overtime
 scoreboard players reset #overtime
 
 # Aggiunta del testo di overtime
-scoreboard players display name .overtime game_display ""
+scoreboard players display name .overtime ap.game_display ""

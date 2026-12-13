@@ -15,8 +15,8 @@ execute unless entity @s[tag=energy.activated] run tellraw @s [{"text":"ADMIN","
 execute unless entity @s[tag=energy.activated] run return fail
 
 # Round già concluso
-execute if score #round_ended bool matches 1 run tellraw @s [{"text":"ADMIN","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Il round è già concluso.","color":"gray","bold":false}]
-execute if score #round_ended bool matches 1 run return fail
+execute if score #round_ended ap.bool matches 1 run tellraw @s [{"text":"ADMIN","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Il round è già concluso.","color":"gray","bold":false}]
+execute if score #round_ended ap.bool matches 1 run return fail
 
 # Avversario presente
 tag @s add admin.self

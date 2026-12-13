@@ -15,11 +15,11 @@ $summon interaction ~ ~ ~ {width:$(width)f,height:$(height)f,response:1b,Tags:["
 data modify entity @e[type=interaction,tag=summon.new,distance=..0.1,limit=1] data set from entity @s data
 
 # Statistiche
-$scoreboard players set @e[type=interaction,tag=summon.new,distance=..0.1,limit=1] summon.health $(health)
+$scoreboard players set @e[type=interaction,tag=summon.new,distance=..0.1,limit=1] ap.summon.health $(health)
 execute if data entity @s data{healthType:"hits"} run tag @e[type=interaction,tag=summon.new,distance=..0.1,limit=1] add summon.hits
-scoreboard players set @e[type=interaction,tag=summon.new,distance=..0.1,limit=1] summon.iframes 0
-scoreboard players operation @e[type=interaction,tag=summon.new,distance=..0.1,limit=1] ID = @s ID
-scoreboard players operation @e[type=interaction,tag=summon.new,distance=..0.1,limit=1] teamID = @s teamID
+scoreboard players set @e[type=interaction,tag=summon.new,distance=..0.1,limit=1] ap.summon.iframes 0
+scoreboard players operation @e[type=interaction,tag=summon.new,distance=..0.1,limit=1] ap.ID = @s ap.ID
+scoreboard players operation @e[type=interaction,tag=summon.new,distance=..0.1,limit=1] ap.teamID = @s ap.teamID
 
 # Indicatore HP: text_display piccolo, passeggero della hitbox (resta sopra anche se si muove o cambia dimensione)
 summon text_display ~ ~ ~ {Tags:["summon.part","summon.health_display","summon.health_new"],billboard:"center",shadow:1b,background:0,see_through:0b,alignment:"center",transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0.15f,0f],scale:[0.5f,0.5f,0.5f]},text:""}

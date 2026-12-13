@@ -1,8 +1,8 @@
 # Caso base (Angolo 12, ruota 30 volte per formare un cerchio di 360 gradi)
-execute if score @s range matches 30.. run return run kill @s
+execute if score @s ap.range matches 30.. run return run kill @s
 
 # Aumento punteggio
-scoreboard players add @s range 1
+scoreboard players add @s ap.range 1
 
 # Rotazione
 tp @s ~ ~ ~ ~12 ~

@@ -10,7 +10,7 @@
 $tag $(playerName) add summon.attacker
 
 # Flusso danni
-scoreboard players operation @s incoming_damage += @s ability_damage
+scoreboard players operation @s ap.incoming_damage += @s ap.ability_damage
 function health:summon/incoming_damage
 
 # Pulizia

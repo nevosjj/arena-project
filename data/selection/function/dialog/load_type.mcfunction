@@ -11,4 +11,4 @@ execute unless data storage arenaproject:selection types run function selection:
 
 $data modify storage arenaproject:selection view.type set from storage arenaproject:selection types.list[$(t)]
 $data modify storage arenaproject:selection view.type.index set value $(i)
-execute store result storage arenaproject:selection view.type.ID int 1 run scoreboard players get @s ID
+execute store result storage arenaproject:selection view.type.ID int 1 run scoreboard players get @s ap.ID
