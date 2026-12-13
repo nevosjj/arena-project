@@ -9,6 +9,6 @@
 ##########################################################
 
 data modify storage arenaproject:recording_view match set from storage nevlobby:outbox record.detail
-function recording:dialog/title with storage nevlobby:outbox record
-function recording:dialog/route
-function recording:dialog/clean
+function arenaproject:recording/dialog/title with storage nevlobby:outbox record
+function arenaproject:recording/dialog/route
+function arenaproject:recording/dialog/clean

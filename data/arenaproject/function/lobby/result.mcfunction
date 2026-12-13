@@ -1,16 +1,16 @@
-################################################################
-## Chiamata da match:end/win, dopo                            ##
-## recording:actions/start_recording e prima del cleanup      ##
-## Legge: arenaproject:lobby match (mode, players),           ##
-## arenaproject:match_recorder actual_match (record di Arena) ##
-## Scrive il pacchetto di risultato per la lobby:             ##
-## nevlobby:inbox result {game, mode, players:[{pid,          ##
-## UUID, name, winner}], record}. Ci sono tutti i             ##
-## giocatori della partita, anche gli offline (perdenti).     ##
-## Vince chi ha il tag game.winner. Il record lo archivia     ##
-## la lobby (api/match_end) e lo legge solo Arena.            ##
-## Poi toglie arenaproject:lobby match                        ##
-################################################################
+########################################################################
+## Chiamata da arenaproject:match/end/win, dopo                       ##
+## arenaproject:recording/actions/start_recording e prima del cleanup ##
+## Legge: arenaproject:lobby match (mode, players),                   ##
+## arenaproject:match_recorder actual_match (record di Arena)         ##
+## Scrive il pacchetto di risultato per la lobby:                     ##
+## nevlobby:inbox result {game, mode, players:[{pid,                  ##
+## UUID, name, winner}], record}. Ci sono tutti i                     ##
+## giocatori della partita, anche gli offline (perdenti).             ##
+## Vince chi ha il tag game.winner. Il record lo archivia             ##
+## la lobby (api/match_end) e lo legge solo Arena.                    ##
+## Poi toglie arenaproject:lobby match                                ##
+########################################################################
 
 execute unless data storage arenaproject:lobby match run return fail
 

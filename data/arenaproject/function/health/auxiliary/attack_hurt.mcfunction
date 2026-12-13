@@ -1,0 +1,39 @@
+## TECNICO
+# Rimozione advancement
+advancement revoke @s only arenaproject:health/attack
+
+# Assegnazione tags
+tag @s add damage.victim
+execute on attacker run tag @s add damage.dealer
+
+## ESPERIENZA
+# Assegnazione esperienza per l'attacco
+execute as @a[tag=damage.dealer] run function arenaproject:experience/attack
+
+## COMBO
+# Aumento della combo
+execute on attacker run scoreboard players add @s ap.stat.combo 1
+# Annullamento combo
+execute on attacker if score @s ap.stat.combo > @s ap.poststat.best_combo run scoreboard players operation @s ap.poststat.best_combo = @s ap.stat.combo
+scoreboard players set @s ap.stat.combo 0
+# Bonus XP combo: l'attaccante avanza, la vittima perde il contatore
+execute as @a[tag=damage.dealer] run function arenaproject:experience/combo
+# Colpi della combo aggiornati subito nell'actionbar (la vittima la aggiorna arenaproject:health/math/incoming_damage)
+execute as @a[tag=damage.dealer] run function arenaproject:health/auxiliary/actionbar
+scoreboard players set @s ap.experience_combo 0
+
+## ABILITA
+## Flame sword
+# Ricevimento danno spada di fuoco
+execute if entity @s[tag=flame_sword.energy] run function arenaproject:skills/list/offensive/flame_sword/get_damage
+# Controlla se l'attaccante è un utente della spada di fuoco
+execute on attacker if entity @s[tag=flame_sword.energy] as @s run function arenaproject:skills/list/offensive/flame_sword/apply_damage
+
+## MATEMATICA
+# Operazione
+scoreboard players operation @a[tag=damage.victim] ap.melee_damage += @a[tag=damage.dealer] ap.stat.attack
+# Chiamata funzione 
+function arenaproject:health/types/melee_damage
+# Reset tags
+execute on attacker run tag @s remove damage.dealer
+tag @s remove damage.victim

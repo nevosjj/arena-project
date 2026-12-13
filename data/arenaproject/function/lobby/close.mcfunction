@@ -1,13 +1,13 @@
-##########################################################
-## Chiamata da nevlobby:api/call_close (API close, a    ##
-## fine partita), arenaproject:lobby/abort              ##
-## Chiude l'arena: toglie la mappa, i dati di setup e   ##
-## arenaproject:lobby match (partita annullata).        ##
-## Spegne il tick di Arena (arenaproject:lobby active)  ##
-## e toglie le entità che solo il tick farebbe sparire. ##
-## Si può chiamare più volte (match:end/cleanup toglie  ##
-## già gli stessi storage a fine partita)               ##
-##########################################################
+######################################################################
+## Chiamata da nevlobby:api/call_close (API close, a                ##
+## fine partita), arenaproject:lobby/abort                          ##
+## Chiude l'arena: toglie la mappa, i dati di setup e               ##
+## arenaproject:lobby match (partita annullata).                    ##
+## Spegne il tick di Arena (arenaproject:lobby active)              ##
+## e toglie le entità che solo il tick farebbe sparire.             ##
+## Si può chiamare più volte (arenaproject:match/end/cleanup toglie ##
+## già gli stessi storage a fine partita)                           ##
+######################################################################
 
 # Entità che spariscono da sole solo con il tick: testi di danni e cure, biscotti in volo, manichini della morte
 kill @e[type=text_display,tag=feedback_text]
@@ -30,5 +30,5 @@ data remove storage arenaproject:ability_data/ultimate skills
 # Dati della partita per il risultato (restano se la partita è annullata)
 data remove storage arenaproject:lobby match
 
-# Arena libera: root:ticks/main si ferma
+# Arena libera: arenaproject:root/ticks/main si ferma
 data remove storage arenaproject:lobby active

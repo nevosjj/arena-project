@@ -1,0 +1,1 @@
+{ "type": "minecraft:add", "inputs": [ { "type": "minecraft:score", "score": "ap.poststat.regen_lost", "target": { "type": "context", "target": "this" }, "fallback": 0 }, "arenaproject:health/regen/drain" ] }

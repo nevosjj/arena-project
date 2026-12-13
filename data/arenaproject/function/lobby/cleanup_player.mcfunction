@@ -10,7 +10,7 @@
 execute unless entity @s[tag=in_game] run return 0
 
 # Inventario, squadra, energia, attributi, stato abilità, tag
-function match:end/player
+function arenaproject:match/end/player
 
 # Effetti della partita
 effect clear @s
@@ -18,4 +18,4 @@ effect clear @s
 tag @s remove in_game
 
 # Bossbar della selezione, se la partita c'è ancora (si riassegna senza di lui)
-execute if entity @a[tag=in_game] run bossbar set match:timer players @a[tag=in_game]
+execute if entity @a[tag=in_game] run bossbar set arenaproject:match/timer players @a[tag=in_game]

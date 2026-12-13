@@ -7,19 +7,19 @@
 ## Accende il tick di Arena (arenaproject:lobby active) ##
 ##########################################################
 
-# Arena occupata: da qui gira root:ticks/main, fino a lobby/close
+# Arena occupata: da qui gira arenaproject:root/ticks/main, fino a lobby/close
 data modify storage arenaproject:lobby active set value 1b
 
 # Storage abilità
-function match:storages/abilities/offensive
-function match:storages/abilities/utility
-function match:storages/abilities/support
-function match:storages/abilities/ultimate
+function arenaproject:match/storages/abilities/offensive
+function arenaproject:match/storages/abilities/utility
+function arenaproject:match/storages/abilities/support
+function arenaproject:match/storages/abilities/ultimate
 
 # Storage mappe, modalità, potenziamenti
-function matchmaking:storages/maps/1v1
-function matchmaking:storages/modes/1v1
-function matchmaking:storages/powerups/1v1
+function arenaproject:matchmaking/storages/maps/1v1
+function arenaproject:matchmaking/storages/modes/1v1
+function arenaproject:matchmaking/storages/powerups/1v1
 
 # Opzioni della custom: solo i valori cambiati dal master, con gli stessi nomi dei campi della modalità (vedi lobby/register)
 execute if data storage nevlobby:outbox request.options run data modify storage arenaproject:match_data/1v1 list.1v1 merge from storage nevlobby:outbox request.options
@@ -29,11 +29,11 @@ execute store result storage arenaproject:match_data/1v1 list.1v1.playerLives fl
 
 # Mappa casuale: indice in arenaproject:map_data/1v1 temporary.mapIndex, poi i dati della mappa nella stessa temporary
 execute store result storage arenaproject:map_data/1v1 temporary.mapIndex int 1.0 run random value 0..1
-function matchmaking:1v1/extract_info with storage arenaproject:map_data/1v1 temporary
+function arenaproject:matchmaking/1v1/extract_info with storage arenaproject:map_data/1v1 temporary
 
 # Record della partita (prima di place_map, che ci scrive il nome della mappa)
-function recording:actions/new
+function arenaproject:recording/actions/new
 data modify storage arenaproject:match_recorder actual_match.type set from storage nevlobby:outbox request.mode
 
 # Piazzamento della mappa
-function match:map_editor/place_map with storage arenaproject:map_data/1v1 temporary
+function arenaproject:match/map_editor/place_map with storage arenaproject:map_data/1v1 temporary

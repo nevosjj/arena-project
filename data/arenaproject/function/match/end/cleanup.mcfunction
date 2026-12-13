@@ -1,0 +1,79 @@
+######################################################################
+## La funzione pulisce tutto ciò che c'è da pulire dopo una partita ##
+######################################################################
+
+# Sidebar
+# Impostare in modo tale che mostri il vincitore con colori intermittenti
+scoreboard objectives setdisplay sidebar
+
+# Stopwatches (eccetto arenaproject:match/win_break)
+stopwatch remove arenaproject:match/break
+stopwatch remove arenaproject:match/sound
+stopwatch remove arenaproject:match/overtime
+stopwatch remove arenaproject:match/round_break
+
+# Uccisione entità
+function arenaproject:skills/auxiliary/summon/cleanup
+kill @e[type=marker]
+kill @e[type=block_display]
+function arenaproject:selection/npc/remove
+
+# Giocatore: inventario, squadra, energia, attributi, stato abilità, tag (stessa funzione del rientro dopo un'uscita)
+function arenaproject:match/end/player
+
+# Effetto di rigenerazione dopo la redistribuzione di vita
+effect give @s regeneration 10 10 true
+
+## Squadre
+team remove in_game
+
+## Obiettivi
+# Non qui: arenaproject:match/end/reset_scores, una volta sola dopo il cleanup di tutti
+# (un reset qui cancellava l'ID degli altri giocatori prima del loro skill_state)
+
+
+## STORAGE
+
+# Recorder
+data remove storage arenaproject:match_recorder actual_match
+
+# Dati mappa
+data remove storage arenaproject:map_data/1v1 temporary
+data remove storage arenaproject:map_data/1v1 list
+
+# Impostazione match
+data remove storage arenaproject:match_data/1v1 list
+
+# Memoria partita
+# Tutte le chiavi: vuoto, lo storage sparisce
+data remove storage arenaproject:game_memory players
+data remove storage arenaproject:game_memory temp
+data remove storage arenaproject:game_memory temporary
+data remove storage arenaproject:game_memory temporary_exp
+data remove storage arenaproject:game_memory animationTemp
+data remove storage arenaproject:game_memory roundbreakTemp
+data remove storage arenaproject:game_memory bone_shield
+data remove storage arenaproject:game_memory bezier
+data remove storage arenaproject:game_memory sword
+data remove storage arenaproject:game_memory cookieTemp
+data remove storage arenaproject:game_memory tempFreezingBreath
+data remove storage arenaproject:game_memory motion
+data remove storage arenaproject:game_memory rangePreview
+data remove storage arenaproject:game_memory targetSource
+data remove storage arenaproject:game_memory summonHealth
+data remove storage arenaproject:game_memory damageFeedback
+data remove storage arenaproject:game_memory healFeedback
+data remove storage arenaproject:game_memory regen
+data remove storage arenaproject:game_memory displayTime
+data remove storage arenaproject:game_memory xpStats
+
+data remove storage arenaproject:ability_data/offensive skills
+data remove storage arenaproject:ability_data/support skills
+data remove storage arenaproject:ability_data/utility skills
+data remove storage arenaproject:ability_data/ultimate skills
+
+# Selezione (pagina e tipi)
+function arenaproject:selection/phase/clean
+
+## Tag finale
+tag @s remove in_game

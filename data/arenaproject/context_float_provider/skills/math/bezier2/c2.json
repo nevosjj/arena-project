@@ -1,0 +1,4 @@
+{
+  "type": "minecraft:mul",
+  "inputs": [ "arenaproject:skills/math/bezier2/t", "arenaproject:skills/math/bezier2/t" ]
+}

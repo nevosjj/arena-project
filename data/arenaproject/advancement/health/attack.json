@@ -1,0 +1,17 @@
+{
+  "criteria": {
+    "attack_player": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "minecraft:type_specific/player": {}
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "arenaproject:health/auxiliary/attack_hurt"
+  }
+}

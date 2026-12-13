@@ -25,7 +25,7 @@ data modify storage nevlobby:games list[-1].manual set value {sections:[\
         ]}\
 ]}
 
-# Abilità: i testi sono quelli della partita (match:storages/abilities/*)
+# Abilità: i testi sono quelli della partita (arenaproject:match/storages/abilities/*)
 function arenaproject:lobby/register/manual/type {id:"offensive",color:"red",kind:"Abilità offensiva"}
 function arenaproject:lobby/register/manual/type {id:"utility",color:"yellow",kind:"Abilità di controllo"}
 function arenaproject:lobby/register/manual/type {id:"support",color:"green",kind:"Abilità di supporto"}

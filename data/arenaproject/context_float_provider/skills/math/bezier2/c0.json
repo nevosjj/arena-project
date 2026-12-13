@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:mul",
+  "inputs": [
+    { "type": "minecraft:sub", "left": 1, "right": "arenaproject:skills/math/bezier2/t" },
+    { "type": "minecraft:sub", "left": 1, "right": "arenaproject:skills/math/bezier2/t" }
+  ]
+}

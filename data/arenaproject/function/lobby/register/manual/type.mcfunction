@@ -10,7 +10,7 @@
 data remove storage arenaproject:manual saved
 $data modify storage arenaproject:manual saved set from storage arenaproject:ability_data/$(id) skills
 
-$function match:storages/abilities/$(id)
+$function arenaproject:match/storages/abilities/$(id)
 $data modify storage arenaproject:manual left set from storage arenaproject:ability_data/$(id) skills
 
 $data remove storage arenaproject:ability_data/$(id) skills

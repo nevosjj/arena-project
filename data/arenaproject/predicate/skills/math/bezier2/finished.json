@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:int_value_check",
+  "value": "arenaproject:skills/math/bezier2/current_i",
+  "test": { "min": "arenaproject:skills/math/bezier2/points" }
+}
