@@ -5,6 +5,9 @@
 ## Si tiene solo l'ultima patch. version: testo libero  ##
 ## (vuota: non si mostra). lines: un testo per riga,    ##
 ## per esempio lines:["Prima riga","Seconda riga"].     ##
+## Al posto di un testo, nome con i suoi cambiamenti:   ##
+## {name:"…",changes:[{type:"nerf",text:"…"}]}          ##
+## type: nerf | buff | rework | removed | new           ##
 ## Le sezioni senza righe non si vedono; senza nessuna  ##
 ## riga Arena non compare tra i giochi cambiati         ##
 ##########################################################
@@ -23,15 +26,35 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             "Overtime, inizio: 100 → 120 secondi.",\
             "Overtime, veleno: 20 HP → 2% della vita attuale al secondo (minimo 5 HP).",\
             "Overtime, aumento dei danni: 50% → 33%.",\
-            "Spara Biscotto: 12 → 11 danni per biscotto.",\
-            "Respiro congelante: danni 125 → 110, rallentamento 35% → 40%. Ora riduce anche il salto del 40% e colpisce più facilmente da vicino.",\
-            "Distributore rigenerativo: salute 140 HP → 7 colpi.",\
-            "Scudo osseo: teschi 5 → 6, durata 7 → 10 secondi, cura per teschio 30 → 25 HP, ricarica 17 → 30 secondi. Non riduce più i danni corpo a corpo.",\
-            "Teletrasporto dell'End: ricarica 15 → 18 secondi.",\
-            "Impulso magnetico: raggio 6 → 7 blocchi. Non si attiva più se non ci sono nemici vicini.",\
             "Berserk ora si chiama Furia: durata 10 → 7 secondi.",\
             "I power-up non compaiono più durante l'overtime.",\
-            "Rigenerazione: cura più velocemente, ogni 0,25 → 0,2 secondi."\
+            "Rigenerazione: cura più velocemente, ogni 0,25 → 0,2 secondi.",\
+            {name:"Spara Biscotto", changes:[\
+                {type:"nerf", text:"danni per biscotto 12 → 11"}\
+            ]},\
+            {name:"Respiro congelante", changes:[\
+                {type:"nerf", text:"danni 125 → 110"},\
+                {type:"buff", text:"rallentamento 35% → 40%"},\
+                {type:"buff", text:"colpisce più facilmente da vicino"},\
+                {type:"new", text:"riduce anche il salto del 40% per 3 secondi"}\
+            ]},\
+            {name:"Distributore rigenerativo", changes:[\
+                {type:"rework", text:"la salute ora si conta in colpi, 140 HP → 7 colpi"}\
+            ]},\
+            {name:"Scudo osseo", changes:[\
+                {type:"buff", text:"teschi 5 → 6"},\
+                {type:"buff", text:"durata 7 → 10 secondi"},\
+                {type:"nerf", text:"cura per teschio 30 → 25 HP"},\
+                {type:"nerf", text:"ricarica 17 → 30 secondi"},\
+                {type:"removed", text:"riduzione del 50% dei danni corpo a corpo"}\
+            ]},\
+            {name:"Teletrasporto dell'End", changes:[\
+                {type:"nerf", text:"ricarica 15 → 18 secondi"}\
+            ]},\
+            {name:"Impulso magnetico", changes:[\
+                {type:"buff", text:"raggio 6 → 7 blocchi"},\
+                {type:"rework", text:"non si attiva se non ci sono nemici vicini"}\
+            ]}\
         ]},\
         {name:"QOL", lines:[\
             "Tempo per scegliere le abilità: 25 → 55 secondi.",\
