@@ -1,17 +1,24 @@
-#################################################
-## Chiamato da skills:activations/flow/generic ##
-## Macro: hotbarIndex, glassItem/Name/Color    ##
-## Imposta un oggetto al posto dell'abilità    ##
-## Questo fa capire all'utente                 ##
-## che l'abilità non è disponibile             ##
-#################################################
+####################################################
+## Chiamata da skills:activations/flow/generic || ##
+## skills:cooldowns/delayed/start ||              ##
+## match:events/end_selection                     ##
+## Esecutore: il giocatore                        ##
+## Macro: hotbarIndex, skillTYPE_txt,             ##
+## glassItem, glassName, glassColor               ##
+## Mette un vetro al posto dell'abilità:          ##
+## fa capire che non è disponibile                ##
+####################################################
 
 ## RIMOZIONE Item
-item replace entity @s weapon.mainhand with air
+# Per tipo e non dalla mano principale: usata dalla mano sinistra, spariva l'oggetto tenuto nell'altra
+$function skills:auxiliary/slots/clean {slot:$(hotbarIndex),type:"$(skillTYPE_txt)"}
 
 ## INSERIMENTO Item di non disponibilità
 # glassItem, glassName, glassColor: impostati in skills:activations/flow/generic || cooldown
-$item replace entity @s hotbar.$(hotbarIndex) with $(glassItem)[custom_name=[{"text":"$(glassName)","color":"$(glassColor)","bold":true,"italic":false}]]
+$item replace entity @s hotbar.$(hotbarIndex) with $(glassItem)[custom_data={ap_slot:$(hotbarIndex)},custom_name=[{"text":"$(glassName)","color":"$(glassColor)","bold":true,"italic":false}]]
+
+# Copia per slots/fix
+$function skills:auxiliary/slots/save {slot:$(hotbarIndex)}
 
 ## TAG ESCLUSIVO
 # Support, Utility, Ultimate

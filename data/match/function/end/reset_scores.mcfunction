@@ -110,6 +110,7 @@ scoreboard players reset * ap.summon.iframes
 scoreboard players reset * ap.bool
 scoreboard players reset * ap.counter
 scoreboard players reset * ap.death
+scoreboard players reset * ap.deaths
 scoreboard players reset * ap.multiplier
 scoreboard players reset * ap.sound
 scoreboard players reset * ap.range

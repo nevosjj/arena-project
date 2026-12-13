@@ -8,8 +8,12 @@
 ## Non toglie in_game: lo fa chi la chiama, alla fine   ##
 ##########################################################
 
-# Pulizia inventario
+# Pulizia inventario e copie degli oggetti (skills:auxiliary/slots/save)
 clear @s
+item replace entity @s enderchest.10 with air
+item replace entity @s enderchest.11 with air
+item replace entity @s enderchest.12 with air
+item replace entity @s enderchest.13 with air
 
 # Pulizia squadra
 team leave @s[tag=in_game]

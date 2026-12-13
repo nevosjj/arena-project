@@ -8,6 +8,10 @@ gamerule send_command_feedback false
 # Pulizia inventario
 clear @a[tag=in_game]
 
+# Morti vanilla (match:events/vanilla_death): si rinasce nella propria stanza di spawn, contatore da zero
+execute as @a[tag=in_game] at @s run spawnpoint @s ~ ~ ~
+scoreboard players reset @a[tag=in_game] ap.deaths
+
 # Conteggio stopwatch
 stopwatch create match:first_timer
 stopwatch create match:sound

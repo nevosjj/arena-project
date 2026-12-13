@@ -14,6 +14,12 @@ execute unless data storage arenaproject:lobby {active:1b} run return 0
 # Senza filtro su selecting: chi preme un pulsante a selezione finita riceve dialog clear dalla route
 execute as @a[scores={ap.selection.nav=1..}] at @s run function selection:dialog/nav
 
+# Morti vanilla (/kill, vuoto): @e[type=player] e non @a, esclude chi non è ancora rinato
+execute as @e[type=player,tag=in_game,scores={ap.deaths=1..}] at @s run function match:events/vanilla_death
+
+# Oggetti al loro posto (buttati, mano sinistra, spostati): solo in combattimento
+execute as @a[tag=in_game,tag=energy.activated] run function skills:auxiliary/slots/check
+
 # Controllo antispam
 execute as @a[tag=in_game] run function root:ticks/antispam
 

@@ -15,5 +15,4 @@ $tag @s remove $(skillTYPE_txt).in_use
 $function skills:activations/trigger/general/down {skillTYPE_txt:"$(skillTYPE_txt)"}
 
 # Vetro IN RICARICA al posto di quello IN USO
-# (non flow/unavailable: svuoterebbe la mano principale)
-$item replace entity @s hotbar.$(hotbarIndex) with red_stained_glass_pane[custom_name=[{"text":"IN RICARICA","color":"red","bold":true,"italic":false}]]
+$function skills:activations/flow/unavailable {hotbarIndex:$(hotbarIndex),skillTYPE_txt:"$(skillTYPE_txt)",glassItem:"red_stained_glass_pane",glassName:"IN RICARICA",glassColor:"red"}
