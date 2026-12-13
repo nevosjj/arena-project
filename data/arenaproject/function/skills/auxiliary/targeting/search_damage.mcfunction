@@ -1,5 +1,5 @@
 #############################################################################################
-## Chiamata dalle abilità di danno (es. tornado, freeze_breath, lightning_strike)          ##
+## Chiamata dalle abilità di danno (es. tornado, lightning_strike)                         ##
 ## Uso: function arenaproject:skills/auxiliary/targeting/search_damage with entity @s data ##
 ## Esecutore e posizione: il finder                                                        ##
 ## Danneggia TUTTI i nemici nel raggio (giocatori ed evocazioni).                          ##

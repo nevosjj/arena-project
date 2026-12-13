@@ -1,8 +1,8 @@
-################################################
-## Chiamata da arenaproject:health/summon/hit ##
-## La funzione crea feedback                  ##
-## quando il dispenser viene colpito          ##
-################################################
+#########################################
+## Chiamata da arenaproject:summon/hit ##
+## La funzione crea feedback           ##
+## quando il dispenser viene colpito   ##
+#########################################
 
 # Feedback sonoro
 playsound entity.breeze.hurt player @a ~ ~ ~ 1.5 1.7

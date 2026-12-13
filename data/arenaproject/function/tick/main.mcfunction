@@ -1,0 +1,67 @@
+#########################################################################
+## Chiamata da #minecraft:tick                                         ##
+## Tick principale: gira solo ad arena occupata, cioè                  ##
+## con arenaproject:lobby active (messo da                             ##
+## arenaproject:lobby/setup, tolto da lobby/close).                    ##
+## Non si usa #match ap.bool: arenaproject:match/end/cleanup lo toglie ##
+## prima dei festeggiamenti (arenaproject:match/win_break)             ##
+#########################################################################
+
+# Arena libera: niente da fare
+execute unless data storage arenaproject:lobby {active:1b} run return 0
+
+## Selezione abilità (dialog): i pulsanti usano /trigger ap.selection.nav (vedi docs/selection.txt)
+# Senza filtro su selecting: chi preme un pulsante a selezione finita riceve dialog clear dalla route
+execute as @a[scores={ap.selection.nav=1..}] at @s run function arenaproject:selection/dialog/nav
+
+# Morti vanilla (/kill, vuoto): @e[type=player] e non @a, esclude chi non è ancora rinato
+execute as @e[type=player,tag=in_game,scores={ap.deaths=1..}] at @s run function arenaproject:match/round/vanilla_death
+
+# Oggetti al loro posto (buttati, mano sinistra, spostati): solo in combattimento
+execute as @a[tag=in_game,tag=energy.activated] run function arenaproject:skills/auxiliary/slots/check
+
+# Controllo antispam
+execute as @a[tag=in_game] run function arenaproject:tick/antispam
+
+# Controllo stopwatches
+function arenaproject:tick/stopwatches
+
+# Controllo esperienza
+execute as @a[tag=energy.activated] run function arenaproject:experience/tick
+
+# Suoni d'attacco vanilla dei colpi corpo a corpo
+execute as @a[tag=hit.silence] run function arenaproject:health/sounds/silence_attack
+
+# Controllo danno recente
+execute as @a[tag=in_game,scores={ap.recent_damage=1..}] run function arenaproject:health/auxiliary/recent_damage
+
+# Eseguibile ogni 20 tick
+execute if score #match ap.bool matches 1 as @a[tag=in_game,limit=1] if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:periodic_tick":20}} run function arenaproject:tick/1second
+
+# Controllo text_display danno
+execute as @e[type=text_display,tag=feedback_text] at @s run function arenaproject:health/texts/tick
+
+## Skills
+function arenaproject:tick/skills
+
+## Potenziamenti
+# Anteprima (vortice prima della comparsa)
+execute as @e[type=marker,tag=powerup.incoming] at @s run function arenaproject:powerup/logic/preview_tick
+# In campo (fluttuazione, impulso, scadenza, raccolta)
+execute as @e[type=marker,tag=powerup.active] at @s run function arenaproject:powerup/logic/tick
+# Berserk: durata e anelli
+execute as @a[tag=powerup.berserk] run function arenaproject:powerup/types/berserk/tick
+execute as @e[type=marker,tag=powerup.berserk_visual] at @s run function arenaproject:powerup/types/berserk/rings with entity @s data
+
+## Animazioni
+# Morte
+execute as @e[type=mannequin,tag=death_mannequin,tag=death_mannequin.tick] at @s run function arenaproject:animation/deaths/general/tick with entity @s data
+
+## Anteprima gittata delle abilità con condizione raycast (visibile solo al giocatore)
+execute as @a[tag=in_game,tag=!round.dead] at @s run function arenaproject:skills/auxiliary/range_preview/check
+
+## Rigenerazione
+execute as @a[tag=in_game,scores={ap.stat.regeneration_pool=1..}] run function arenaproject:health/regeneration/tick
+
+## Melodie degli avvisi (ricariche pronte, vita bassa)
+execute as @a[tag=in_game] at @s run function arenaproject:melody/tick

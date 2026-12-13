@@ -1,34 +1,34 @@
-##################################################################
-## Chiamata da #nevlobby:register                               ##
-## (nevlobby:load/registry)                                     ##
-## Iscrive Arena nel registro dei giochi della lobby            ##
-## (nevlobby:games list): id, nome, descrizione, icona          ##
-## (card del registro partite), modalità                        ##
-## logo: nome come si vede nell'NPC dei giochi, un solo         ##
-## componente di testo (sprite e nome). Se manca, la            ##
-## lobby usa name                                               ##
-## modes: players = giocatori per partita,                      ##
-## quick = 1b se ha la coda rapida, teams = 2 se si             ##
-## gioca in due team (scelta del team nelle stanze),            ##
-## min = minimo per avviare una custom (se manca:               ##
-## players), description (tooltip del pulsante "Coda")          ##
-## modes[].options: valori che il master di una custom          ##
-## può cambiare. id = nome del campo in                         ##
-## arenaproject:matchmaking/storages/modes/<modalità> (setup li ##
-## unisce a quei dati), prefix e suffix = testo attorno         ##
-## al valore. I default vanno tenuti uguali a quelli            ##
-## di storages/modes                                            ##
-## prefs: preferenze del giocatore, salvate dalla lobby         ##
-## (nevlobby:prefs/*). type:"bool" (1|0) oppure numero          ##
-## con prefix, suffix, min, max, step. Arrivano tutte           ##
-## (anche i default) in request.players[].prefs                 ##
-## pref_sections: sezioni del dialog; section di ogni           ##
-## preferenza = id della sezione                                ##
-## patch: patch notes, in lobby/register/patch                  ##
-## manual: manuale di gioco, in lobby/register/manual           ##
-## api: funzioni che la lobby chiama. Si aggiungono             ##
-## solo quando esistono                                         ##
-##################################################################
+##########################################################
+## Chiamata da #nevlobby:register                       ##
+## (nevlobby:load/registry)                             ##
+## Iscrive Arena nel registro dei giochi della lobby    ##
+## (nevlobby:games list): id, nome, descrizione, icona  ##
+## (card del registro partite), modalità                ##
+## logo: nome come si vede nell'NPC dei giochi, un solo ##
+## componente di testo (sprite e nome). Se manca, la    ##
+## lobby usa name                                       ##
+## modes: players = giocatori per partita,              ##
+## quick = 1b se ha la coda rapida, teams = 2 se si     ##
+## gioca in due team (scelta del team nelle stanze),    ##
+## min = minimo per avviare una custom (se manca:       ##
+## players), description (tooltip del pulsante "Coda")  ##
+## modes[].options: valori che il master di una custom  ##
+## può cambiare. id = nome del campo in                 ##
+## arenaproject:data/modes/<modalità> (setup li         ##
+## unisce a quei dati), prefix e suffix = testo attorno ##
+## al valore. I default vanno tenuti uguali a quelli    ##
+## di arenaproject:data/modes                           ##
+## prefs: preferenze del giocatore, salvate dalla lobby ##
+## (nevlobby:prefs/*). type:"bool" (1|0) oppure numero  ##
+## con prefix, suffix, min, max, step. Arrivano tutte   ##
+## (anche i default) in request.players[].prefs         ##
+## pref_sections: sezioni del dialog; section di ogni   ##
+## preferenza = id della sezione                        ##
+## patch: patch notes, in lobby/register/patch          ##
+## manual: manuale di gioco, in lobby/register/manual   ##
+## api: funzioni che la lobby chiama. Si aggiungono     ##
+## solo quando esistono                                 ##
+##########################################################
 
 data modify storage nevlobby:games list append value {\
     id:"arenaproject",\

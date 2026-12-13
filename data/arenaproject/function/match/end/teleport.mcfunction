@@ -1,10 +1,10 @@
-####################################################################################
-## Chiamata da arenaproject:root/ticks/stopwatches (arenaproject:match/win_break, ##
-## dopo i festeggiamenti) || arenaproject:admin/main/cancel_match                 ##
-## Chiude la partita per la lobby. Mappa (close),                                 ##
-## stato, tp, gamemode, squadra, actionbar, messaggio                             ##
-## e gamerule: li fa nevlobby:api/match_end                                       ##
-####################################################################################
+##############################################################################
+## Chiamata da arenaproject:tick/stopwatches (arenaproject:match/win_break, ##
+## dopo i festeggiamenti) || arenaproject:match/end/cancel                  ##
+## Chiude la partita per la lobby. Mappa (close),                           ##
+## stato, tp, gamemode, squadra, actionbar, messaggio                       ##
+## e gamerule: li fa nevlobby:api/match_end                                 ##
+##############################################################################
 
 # Rimozione stopwatch
 stopwatch remove arenaproject:match/win_break

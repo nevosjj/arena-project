@@ -1,10 +1,10 @@
-#################################################################
-## Chiamato da switch/swap                                     ##
-## Salva nel data del marker le coordinate di arrivo ($(to))   ##
-## e genera la particella dalla posizione di $(from)           ##
-## Parametri: from, to, color (RGB intero), duration, count    ##
-## ATTENZIONE: sovrascrive ap.temp2                            ##
-#################################################################
+###############################################################
+## Chiamata da arenaproject:skills/list/utility/switch/chain ##
+## Salva nel data del marker le coordinate di arrivo ($(to)) ##
+## e genera la particella dalla posizione di $(from)         ##
+## Parametri: from, to, color (RGB intero), duration, count  ##
+## ATTENZIONE: sovrascrive ap.temp2                          ##
+###############################################################
 
 ## Parametri particella
 $data modify entity @s data.color set value $(color)

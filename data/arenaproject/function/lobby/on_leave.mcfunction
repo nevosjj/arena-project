@@ -18,7 +18,7 @@ execute unless entity @a[tag=in_game] run return run function arenaproject:lobby
 
 # Selezione delle abilità (anche il conto dei cancelli)
 execute if stopwatch arenaproject:match/first_timer 0.. run return run function arenaproject:lobby/leave/cancel
-execute if stopwatch arenaproject:match/map_editor/opening 0.. run return run function arenaproject:lobby/leave/cancel
+execute if stopwatch arenaproject:map/opening 0.. run return run function arenaproject:lobby/leave/cancel
 execute if stopwatch arenaproject:match/break 0.. run return run function arenaproject:lobby/leave/cancel
 
 # Dopo la selezione: vittoria a tavolino

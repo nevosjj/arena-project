@@ -1,7 +1,7 @@
 #################################################################
 ## Chiamata da arenaproject:skills/activations/flow/generic || ##
 ## arenaproject:skills/cooldowns/delayed/start ||              ##
-## arenaproject:match/events/end_selection                     ##
+## arenaproject:match/round/end_selection                      ##
 ## Esecutore: il giocatore                                     ##
 ## Macro: hotbarIndex, skillTYPE_txt,                          ##
 ## glassItem, glassName, glassColor                            ##

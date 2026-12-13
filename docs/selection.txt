@@ -10,18 +10,18 @@ modo per far arrivare un click al datapack.
 
 --- CICLO DI VITA
 
-1. arenaproject:match/events/start -> arenaproject:selection/phase/start
+1. arenaproject:match/start -> arenaproject:selection/phase/start
    - abilita il trigger ap.selection.nav ai giocatori in partita
    - evoca un NPC in ogni stanza di spawn (arenaproject:selection/npc/spawn)
    - apre l'Hub a tutti
 
 2. Durante la selezione (tag "selecting")
-   - arenaproject:root/ticks/main: chi ha ap.selection.nav >= 1 esegue arenaproject:selection/dialog/nav
+   - arenaproject:tick/main: chi ha ap.selection.nav >= 1 esegue arenaproject:selection/dialog/nav
      (route, reset dello score, trigger riabilitato solo se è ancora in selezione)
    - cliccando l'NPC (advancement arenaproject:selection/npc) si riapre sempre l'Hub
    - ESC chiude l'Hub: si torna dall'NPC per riaprirlo
 
-3. arenaproject:match/events/low_timer -> arenaproject:selection/phase/stop
+3. arenaproject:match/round/low_timer -> arenaproject:selection/phase/stop
    - prima: random_pick per chi non ha finito (tipi mancanti)
    - arenaproject:selection/dialog/release per chi è ancora in selezione (anche chi aspetta una risposta)
    - toglie "selecting", disabilita il trigger, rimuove gli NPC
@@ -106,13 +106,13 @@ Dettaglio dell'abilità (pages/ability, dialog "confirmation")
 
 --- DATI
 
-arenaproject:selection types.list (arenaproject:selection/load/types, caricata dalle pagine quando manca)
+arenaproject:selection types.list (arenaproject:data/selection_types, caricata dalle pagine quando manca)
   list[0] è vuoto, list[1..4] sono i tipi:
   {id, name (interfaccia), color, code (pagina), random (Casuale del tipo),
    base (100*t, dettaglio), confirm (1000+100*t, conferma), icon}
   Il nome interno resta "utility", nell'interfaccia è "Controllo".
 
-arenaproject:ability_data/<tipo> skills[i].display (arenaproject:match/storages/abilities/*)
+arenaproject:ability_data/<tipo> skills[i].display (arenaproject:data/abilities/*)
   name         nome dell'abilità (usato anche da recording e skills)
   item         item dell'abilità (usato anche da arenaproject:skills/restore)
   icon         componente di testo "object" con uno sprite:
@@ -136,7 +136,7 @@ arenaproject:selection/npc/spawn (macro: arenaproject:map_data/1v1 temporary)
   - mannequin (tag selection.npc) con la skin (profilo completo: id, name, textures firmate)
   - interaction (tag selection.npc) 0.8 x 2.0, appena più grande del mannequin,
     così il click colpisce lei
-  npcDistance è un campo di ogni mappa in arenaproject:matchmaking/storages/maps/1v1.
+  npcDistance è un campo di ogni mappa in arenaproject:data/maps/1v1.
 
 Click: advancement arenaproject:selection/npc (player_interacted_with_entity su un'interaction con tag
 selection.npc) -> arenaproject:selection/npc/interact: revoca l'advancement e apre l'Hub, solo in selezione.

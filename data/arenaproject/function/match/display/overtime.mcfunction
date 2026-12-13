@@ -1,7 +1,7 @@
-####################################################
-## Chiamato da arenaproject:match/events/overtime ##
-## La funzione attiva il sistema di overtime      ##
-####################################################
+###################################################
+## Chiamato da arenaproject:match/overtime/start ##
+## La funzione attiva il sistema di overtime     ##
+###################################################
 
 # Abilitazione neon
 scoreboard players set #overtime ap.counter 1

@@ -1,5 +1,5 @@
 ######################################################################
-## Chiamata da arenaproject:root/ticks/main (tag hit.silence)       ##
+## Chiamata da arenaproject:tick/main (tag hit.silence)             ##
 ## Esecutore: la vittima di un colpo corpo a corpo                  ##
 ## Toglie i suoni d'attacco vanilla (debole, critico,               ##
 ## normale). Il gioco li fa partire dopo l'advancement              ##

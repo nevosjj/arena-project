@@ -1,5 +1,5 @@
 ##########################################################
-## Chiamata da arenaproject:root/ticks/main             ##
+## Chiamata da arenaproject:tick/main                   ##
 ## Esecutore e posizione: un giocatore della partita    ##
 ## Melodie degli avvisi, sentite solo da lui. Ognuna ha ##
 ## il suo contatore di tick (ap.melody.*, 0 = parte al  ##

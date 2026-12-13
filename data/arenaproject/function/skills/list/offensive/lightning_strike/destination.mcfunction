@@ -1,7 +1,7 @@
-##########################################################################
-## Chiamato da arenaproject:skills/list/offensive/lightning_strike/init ##
-## Inizalizza l'attacco e le stat                                       ##
-##########################################################################
+############################################################################
+## Chiamata da arenaproject:skills/list/offensive/lightning_strike/target ##
+## Inizializza l'attacco e le stat                                        ##
+############################################################################
 
 # Distribuzione tag per trovare danno
 tag @s add lightning_strike.finder

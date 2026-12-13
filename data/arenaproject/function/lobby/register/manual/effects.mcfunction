@@ -3,7 +3,7 @@
 ## Effetti del manuale: solo cosa fanno, senza dire chi ##
 ## li provoca (andrebbe aggiornato a ogni cambio). I    ##
 ## numeri della Rigenerazione vengono da                ##
-## arenaproject:matchmaking/storages/modes/1v1 (regen*) ##
+## arenaproject:data/modes/1v1 (regen*)                 ##
 ##########################################################
 
 data modify storage nevlobby:games list[-1].manual.sections[1].entries append value {name:"Rigenerazione",color:"green",kind:"Effetto positivo",\

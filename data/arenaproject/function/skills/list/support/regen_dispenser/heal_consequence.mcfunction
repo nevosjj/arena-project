@@ -4,7 +4,7 @@
 ####################################################################
 
 # Uccisione proiettile
-execute as @e[type=item,tag=target.source,distance=..3,limit=1] run function arenaproject:skills/auxiliary/summon/kill
+execute as @e[type=item,tag=target.source,distance=..3,limit=1] run function arenaproject:summon/kill
 
 # Feedback particellare
 particle heart ~ ~2 ~ 0.4 0.2 0.4 0.05 3 force

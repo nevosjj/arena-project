@@ -138,7 +138,11 @@ This project is developed and maintained using Git and GitHub.
 The datapack is organized into multiple subsystems, including:
 
 * `match/` — Match lifecycle and game management.
-* `matchmaking/` — Match queues, rooms and matchmaking logic.
+* `powerup/` — Power-up spawning, effects and display.
+* `map/` — Map placement, gates and spawn points.
+* `summon/` — Summoned entities, their health and the damage they take.
+* `data/` — Ability, map, game mode and power-up data.
+* `lobby/` — Functions called by the lobby datapack, which handles queues and rooms.
 * `skills/` — Ability activation, cooldowns and individual ability implementations.
 * `health/` — Custom health, damage calculation and related mechanics.
 * `selection/` — Player and ability selection systems.
@@ -168,7 +172,7 @@ This allows new abilities to be added without duplicating the entire activation 
 
 ### Matchmaking & Match Lifecycle
 
-The project contains a matchmaking system that handles player queues, rooms and the transition from matchmaking to an active match.
+Player queues and rooms are handled by a separate lobby datapack, which hands the players over to this one when a match starts.
 
 The match itself is managed through different stages, including setup, ability selection, gameplay, round progression and match completion.
 
@@ -176,7 +180,7 @@ The match itself is managed through different stages, including setup, ability s
 
 Some abilities use custom mathematical and movement logic implemented entirely through Minecraft commands.
 
-For example, the Flame Sword ability uses a quadratic Bézier curve calculated through scoreboard-based arithmetic to generate its movement path.
+For example, the Flame Sword ability uses a quadratic Bézier curve calculated through number providers to generate its movement path.
 
 ## Installation
 

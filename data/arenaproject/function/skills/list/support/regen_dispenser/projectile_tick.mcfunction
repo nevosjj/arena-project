@@ -1,5 +1,5 @@
 #################################################################################
-## Chiamata da arenaproject:root/ticks/skills                                  ##
+## Chiamata da arenaproject:tick/skills                                        ##
 ## Esecutore e posizione: il proiettile | Macro: i suoi data                   ##
 ## Attraversa i nemici, cura il primo alleato che tocca.                       ##
 ## Lo uccide la heal_consequence, oppure projectile_end (muro o fine gittata). ##

@@ -1,9 +1,9 @@
-##########################################################
-## Chiamata da arenaproject:match/events/end_selection  ##
-## Apertura cancelli: inizia un nuovo round             ##
-## Azzera l'orologio del round e crea il suo elemento   ##
-## in actual_match.rounds                               ##
-##########################################################
+########################################################
+## Chiamata da arenaproject:match/round/end_selection ##
+## Apertura cancelli: inizia un nuovo round           ##
+## Azzera l'orologio del round e crea il suo elemento ##
+## in actual_match.rounds                             ##
+########################################################
 
 # Orologio del round (aumentato da arenaproject:match/display/time/check)
 scoreboard players set #match ap.round.minutes 0

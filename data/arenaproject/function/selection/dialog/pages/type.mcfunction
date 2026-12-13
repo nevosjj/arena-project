@@ -22,7 +22,7 @@ data modify storage arenaproject:selection view.loop.ID set from storage arenapr
 function arenaproject:selection/dialog/pages/type_loop
 
 # Casuale del tipo
-execute unless data storage arenaproject:selection types run function arenaproject:selection/load/types
+execute unless data storage arenaproject:selection types run function arenaproject:data/selection_types
 data modify storage arenaproject:selection view.button set value {label:[{text:""},{text:" "},{text:"Casuale",color:"light_purple",bold:true}],tooltip:{text:"Sceglie a caso un'abilità di questo tipo",color:"gray"},width:300,action:{type:"minecraft:run_command",command:""}}
 data modify storage arenaproject:selection view.button.label[0] set from storage arenaproject:selection types.random_icon
 $data modify storage arenaproject:selection view.button.action.command set value "/trigger ap.selection.nav set $(random)"

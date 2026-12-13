@@ -1,9 +1,9 @@
-##############################################################
-## Chiamata da arenaproject:match/events/powerup/logic/pick ##
-## Esecutore: il giocatore                                  ##
-## Macro: i data del marker (type)                          ##
-## Evento: {event:"powerup_pick",player,powerup}            ##
-##############################################################
+###################################################
+## Chiamata da arenaproject:powerup/logic/pick   ##
+## Esecutore: il giocatore                       ##
+## Macro: i data del marker (type)               ##
+## Evento: {event:"powerup_pick",player,powerup} ##
+###################################################
 
 $data modify storage arenaproject:match_recorder event set value {event:"powerup_pick",powerup:"$(type)"}
 function arenaproject:recording/timestamps/name

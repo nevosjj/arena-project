@@ -1,5 +1,5 @@
 ########################################################
-## Chiamata da arenaproject:health/summon/destroyed   ##
+## Chiamata da arenaproject:summon/destroyed          ##
 ## Esecutore e posizione: l'evocazione (piedi hitbox) ##
 ## Nome richiesto dal sistema evocazioni: rimanda     ##
 ## all'unica fine, regen_dispenser/end                ##

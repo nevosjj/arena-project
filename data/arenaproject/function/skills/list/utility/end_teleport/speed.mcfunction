@@ -4,7 +4,7 @@
 ## Macro: speedFactor (calcolato lì), duration                   ##
 ## +speedPower% di velocità per duration tick.                   ##
 ## Se è già attiva riparte (il modificatore si rimette)          ##
-## Scala in end_teleport/remove (arenaproject:root/ticks/skills) ##
+## Scala in end_teleport/remove (arenaproject:tick/skills)       ##
 ###################################################################
 
 $scoreboard players set @p[tag=end_teleport.player] ap.end_teleport.counter $(duration)

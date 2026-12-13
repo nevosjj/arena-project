@@ -1,7 +1,6 @@
-#################################################
-## INFO                                        ##
-## CHIAMATA DA skills/activations/tipo_abilita ##
-#################################################
+#########################################################
+## Chiamata da arenaproject:skills/activations/types/* ##
+#########################################################
 
 ## Immagazzina nello storage temporaneo gli ID giocatore, ID squadra e ID abilità
 # ID e teamID sono importanti per capire i bersagli delle abilità

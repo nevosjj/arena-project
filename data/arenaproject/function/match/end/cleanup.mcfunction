@@ -13,7 +13,7 @@ stopwatch remove arenaproject:match/overtime
 stopwatch remove arenaproject:match/round_break
 
 # Uccisione entità
-function arenaproject:skills/auxiliary/summon/cleanup
+function arenaproject:summon/cleanup
 kill @e[type=marker]
 kill @e[type=block_display]
 function arenaproject:selection/npc/remove

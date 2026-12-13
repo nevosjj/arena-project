@@ -1,5 +1,5 @@
 ####################################################################
-## Chiamata da arenaproject:match/events/low_timer                ##
+## Chiamata da arenaproject:match/round/low_timer                 ##
 ## || arenaproject:selection/dialog/random/all (Casuale dell'Hub) ##
 ## Esecutore: il giocatore                                        ##
 ## Sceglie a caso un'abilità per ogni tipo che manca              ##

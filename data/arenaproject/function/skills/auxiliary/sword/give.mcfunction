@@ -1,10 +1,10 @@
-#####################################################################################
-## Chiamata da arenaproject:match/events/end_selection e flame_sword (setup/reset) ##
-## Esecutore: il giocatore | Macro: reach (portata attacco, blocchi)               ##
-## La portata degli attacchi è data da attack_range sull'oggetto:                  ##
-## entity_interaction_range è 0 durante il round (niente interazioni               ##
-## con le interaction, che bloccavano la guardia della spada).                     ##
-#####################################################################################
+###########################################################################################
+## Chiamata da arenaproject:match/round/end_selection || new e flame_sword (setup/reset) ##
+## Esecutore: il giocatore | Macro: reach (portata attacco, blocchi)                     ##
+## La portata degli attacchi è data da attack_range sull'oggetto:                        ##
+## entity_interaction_range è 0 durante il round (niente interazioni                     ##
+## con le interaction, che bloccavano la guardia della spada).                           ##
+###########################################################################################
 
 # Via quella vecchia, ovunque sia
 function arenaproject:skills/auxiliary/slots/clean {slot:0,type:"offensive"}

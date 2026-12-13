@@ -1,9 +1,11 @@
-###############################################################################################
-## Chiamata da arenaproject:health/math/incoming_damage || incoming_heal                     ##
-## arenaproject:health/deaths/health, arenaproject:match/events/new_round || start || poison ##
-## Aggiornamento informazioni del display giocatore usando gli storage.                      ##
-## Se il giocatore è morto mostra "MORTO" al posto della vita.                               ##
-###############################################################################################
+###################################################################################
+## Chiamata da arenaproject:health/math/incoming_damage || incoming_heal         ##
+## || arenaproject:health/deaths/health || arenaproject:health/regeneration/heal ##
+## || arenaproject:match/round/new || arenaproject:match/overtime/poison         ##
+## || arenaproject:admin/main/heal_all                                           ##
+## Aggiornamento informazioni del display giocatore usando gli storage.          ##
+## Se il giocatore è morto mostra "MORTO" al posto della vita.                   ##
+###################################################################################
 
 # Impostazione vita
 scoreboard players operation @s ap.game_display = @s ap.stat.current_health

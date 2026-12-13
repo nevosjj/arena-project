@@ -1,13 +1,13 @@
-#######################################################
-## Chiamata da arenaproject:match/end/win ||         ##
-## arenaproject:admin/main/cancel_match              ##
-## Esecutore: qualsiasi, una sola volta per partita  ##
-## Dopo vincitore, registrazione e cleanup di        ##
-## ogni giocatore: azzera tutti gli score di Arena   ##
-## (stessa lista di arenaproject:root/loads/scores). ##
-## Non tocca gli objective degli altri pack          ##
-## (nevlobby.*)                                      ##
-#######################################################
+######################################################
+## Chiamata da arenaproject:match/end/win ||        ##
+## arenaproject:admin/main/cancel_match             ##
+## Esecutore: qualsiasi, una sola volta per partita ##
+## Dopo vincitore, registrazione e cleanup di       ##
+## ogni giocatore: azzera tutti gli score di Arena  ##
+## (stessa lista di arenaproject:load/scores).      ##
+## Non tocca gli objective degli altri pack         ##
+## (nevlobby.*)                                     ##
+######################################################
 
 # Temporanee
 scoreboard players reset * ap.temp

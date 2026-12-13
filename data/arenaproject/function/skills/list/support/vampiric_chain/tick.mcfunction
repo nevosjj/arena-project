@@ -1,5 +1,5 @@
 #################################################################
-## Chiamato da arenaproject:root/ticks/skills                  ##
+## Chiamato da arenaproject:tick/skills                        ##
 ## Funzione tick di vampiric_chain                             ##
 ## Controlla se esiste ancora il bersaglio ancorato nel raggio ##
 #################################################################

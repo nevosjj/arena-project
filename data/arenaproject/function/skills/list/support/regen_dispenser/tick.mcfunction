@@ -1,5 +1,5 @@
 #######################################################
-## Chiamata da arenaproject:root/ticks/skills        ##
+## Chiamata da arenaproject:tick/skills              ##
 ## Esecutore: l'evocazione | Macro: i suoi data      ##
 ## Posizione: il centro del dispenser (hitbox + 0.3) ##
 #######################################################

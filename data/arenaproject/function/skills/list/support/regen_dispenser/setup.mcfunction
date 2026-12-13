@@ -29,5 +29,5 @@ playsound block.dispenser.dispense player @a ~ ~ ~ 2 0.8
 playsound block.piston.contract player @a ~ ~ ~ 2 1.2
 playsound block.vault.open_shutter player @a ~ ~ ~ 2 0.8
 
-# Pronto (tick in arenaproject:root/ticks/skills)
+# Pronto (tick in arenaproject:tick/skills)
 tag @s add regen_dispenser.summon

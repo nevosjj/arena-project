@@ -9,14 +9,14 @@
 
 ## FASI IN CORSO
 # Overtime
-function arenaproject:match/events/overtime/stop
+function arenaproject:match/overtime/stop
 
 # Potenziamenti
-function arenaproject:match/events/powerup/logic/clean
+function arenaproject:powerup/logic/clean
 
 # Stopwatch non gestiti da arenaproject:match/end/cleanup
 stopwatch remove arenaproject:match/first_timer
-stopwatch remove arenaproject:match/map_editor/opening
+stopwatch remove arenaproject:map/opening
 stopwatch remove arenaproject:match/win_break
 
 # Bossbar (selezione / apertura cancelli)

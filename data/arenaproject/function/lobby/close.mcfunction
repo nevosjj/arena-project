@@ -30,5 +30,5 @@ data remove storage arenaproject:ability_data/ultimate skills
 # Dati della partita per il risultato (restano se la partita è annullata)
 data remove storage arenaproject:lobby match
 
-# Arena libera: arenaproject:root/ticks/main si ferma
+# Arena libera: arenaproject:tick/main si ferma
 data remove storage arenaproject:lobby active

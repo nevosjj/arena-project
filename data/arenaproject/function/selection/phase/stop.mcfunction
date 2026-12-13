@@ -1,10 +1,10 @@
-##########################################################
-## Chiamata da arenaproject:match/events/low_timer      ##
-## Fine della selezione: chiude i dialog aperti         ##
-## (anche chi aspetta una risposta), toglie selecting,  ##
-## disabilita il trigger, rimuove gli NPC e pulisce     ##
-## gli storage della selezione                          ##
-##########################################################
+#########################################################
+## Chiamata da arenaproject:match/round/low_timer      ##
+## Fine della selezione: chiude i dialog aperti        ##
+## (anche chi aspetta una risposta), toglie selecting, ##
+## disabilita il trigger, rimuove gli NPC e pulisce    ##
+## gli storage della selezione                         ##
+#########################################################
 
 execute as @a[tag=selecting] run function arenaproject:selection/dialog/release
 tag @a remove selecting

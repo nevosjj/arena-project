@@ -1,5 +1,6 @@
-## INFO
-# Called by root/ticks/tick
+########################################
+## Chiamata da arenaproject:tick/main ##
+########################################
 
 # Aumento timer (anche a 100: arenaproject:experience/gain conta lo scarto)
 scoreboard players add @s ap.experience_timer 1

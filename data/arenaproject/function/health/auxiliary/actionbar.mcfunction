@@ -1,15 +1,15 @@
-##############################################################################
-## Chiamata da arenaproject:root/ticks/1second, arenaproject:health/math/*, ##
-## arenaproject:health/regeneration/heal, auxiliary/attack_hurt|            ##
-## recent_damage, arenaproject:admin/main/heal_all                          ##
-## Esecutore: un giocatore della partita                                    ##
-## Actionbar: vita, (danni recenti), (rigenerazione),                       ##
-## (colpi combo), poi le ricariche. Le prime quattro                        ##
-## parti seguono le impostazioni del giocatore                              ##
-## (ap.pref.*). Si monta in game_memory bar.parts                           ##
-##############################################################################
+########################################################################
+## Chiamata da arenaproject:tick/1second, arenaproject:health/math/*, ##
+## arenaproject:health/regeneration/heal, auxiliary/attack_hurt,      ##
+## recent_damage, arenaproject:admin/main/heal_all                    ##
+## Esecutore: un giocatore della partita                              ##
+## Actionbar: vita, (danni recenti), (rigenerazione),                 ##
+## (colpi combo), poi le ricariche. Le prime quattro                  ##
+## parti seguono le impostazioni del giocatore                        ##
+## (ap.pref.*). Si monta in game_memory bar.parts                     ##
+########################################################################
 
-# Durante la pausa tra i round l'actionbar mostra il vincitore (arenaproject:match/events/round_pause)
+# Durante la pausa tra i round l'actionbar mostra il vincitore (arenaproject:match/round/pause)
 execute if stopwatch arenaproject:match/round_break 0.. run return fail
 
 data modify storage arenaproject:game_memory bar.parts set value [{text:""}]

@@ -33,7 +33,7 @@ tag @s add round.dead
 function arenaproject:health/regeneration/remove
 
 # Fine del berserk (potenziamento)
-execute if entity @s[tag=powerup.berserk] run function arenaproject:match/events/powerup/types/berserk/end
+execute if entity @s[tag=powerup.berserk] run function arenaproject:powerup/types/berserk/end
 
 # Aggiornamento sidebar (mostra "MORTO")
 function arenaproject:match/display/update

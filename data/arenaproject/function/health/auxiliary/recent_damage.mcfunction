@@ -1,10 +1,10 @@
-##########################################################
-## Chiamata da arenaproject:root/ticks/main             ##
-## Esecutore: un giocatore con ap.recent_damage >= 1    ##
-## Contatore dei danni recenti: si azzera dopo          ##
-## ap.pref.recent_ticks tick senza danni (impostazione  ##
-## del giocatore, 1-10 secondi)                         ##
-##########################################################
+#########################################################
+## Chiamata da arenaproject:tick/main                  ##
+## Esecutore: un giocatore con ap.recent_damage >= 1   ##
+## Contatore dei danni recenti: si azzera dopo         ##
+## ap.pref.recent_ticks tick senza danni (impostazione ##
+## del giocatore, 1-10 secondi)                        ##
+#########################################################
 
 # Aumento
 scoreboard players add @s ap.recent_damage.timer 1

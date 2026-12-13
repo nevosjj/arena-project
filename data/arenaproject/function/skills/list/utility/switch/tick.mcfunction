@@ -1,6 +1,6 @@
-################################################
-## Chiamato da arenaproject:root/ticks/skills ##
-################################################
+##########################################
+## Chiamato da arenaproject:tick/skills ##
+##########################################
 
 # temp++
 scoreboard players add @s ap.temp 1

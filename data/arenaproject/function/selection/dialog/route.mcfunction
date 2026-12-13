@@ -1,10 +1,10 @@
-##########################################################
-## Chiamata da arenaproject:selection/dialog/nav        ##
-## Esecutore: il giocatore                              ##
-## Smista il codice di ap.selection.nav (vedi DOCS.txt) ##
-## Ogni ramo risponde con un dialog o con               ##
-## dialog/release, così il client non resta in attesa   ##
-##########################################################
+####################################################################
+## Chiamata da arenaproject:selection/dialog/nav                  ##
+## Esecutore: il giocatore                                        ##
+## Smista il codice di ap.selection.nav (vedi docs/selection.txt) ##
+## Ogni ramo risponde con un dialog o con                         ##
+## dialog/release, così il client non resta in attesa             ##
+####################################################################
 
 # Fuori dalla selezione: libera il client
 execute unless entity @s[tag=selecting] run return run function arenaproject:selection/dialog/release

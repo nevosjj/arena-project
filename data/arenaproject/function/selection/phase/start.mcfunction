@@ -1,9 +1,9 @@
-##########################################################
-## Chiamata da arenaproject:match/events/start          ##
-## Inizio della selezione: abilita il trigger,          ##
-## evoca gli NPC nelle stanze di spawn e apre l'Hub     ##
-## a tutti i giocatori in partita                       ##
-##########################################################
+######################################################
+## Chiamata da arenaproject:match/start             ##
+## Inizio della selezione: abilita il trigger,      ##
+## evoca gli NPC nelle stanze di spawn e apre l'Hub ##
+## a tutti i giocatori in partita                   ##
+######################################################
 
 # Trigger dei pulsanti
 scoreboard players enable @a[tag=in_game] ap.selection.nav

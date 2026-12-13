@@ -25,22 +25,22 @@ execute as @a[tag=in_game] run function arenaproject:selection/memory/create
 execute as @a[tag=in_game] run scoreboard players operation @s ap.teamID = @s ap.ID
 
 # Score della partita
-function arenaproject:matchmaking/create/objectives
+function arenaproject:match/setup/objectives
 
 # Impostazioni dei giocatori (score ap.pref.*)
 execute as @a[tag=in_game] run function arenaproject:lobby/start/prefs
 
 # Attributi (vite già raddoppiate in setup)
-execute as @a[tag=in_game] run function arenaproject:matchmaking/create/attributes with storage arenaproject:match_data/1v1 list.1v1
+execute as @a[tag=in_game] run function arenaproject:match/setup/attributes with storage arenaproject:match_data/1v1 list.1v1
 
 # Teletrasporto
-function arenaproject:match/map_editor/teleport with storage arenaproject:map_data/1v1 temporary
+function arenaproject:map/teleport with storage arenaproject:map_data/1v1 temporary
 
 # Cancelli
-function arenaproject:match/map_editor/bars with storage arenaproject:map_data/1v1 temporary
+function arenaproject:map/bars with storage arenaproject:map_data/1v1 temporary
 
 # Inizio partita (selezione delle abilità)
-function arenaproject:match/events/start
+function arenaproject:match/start
 
 # Per il pacchetto di risultato (arenaproject:lobby/result): modalità e giocatori della partita
 data modify storage arenaproject:lobby match.mode set from storage nevlobby:outbox request.mode

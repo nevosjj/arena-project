@@ -1,8 +1,8 @@
-#################################################
-## Chiamato da arenaproject:root/ticks/1second ##
-## La funzione aumenta di 1 secondo la durata  ##
-## della partita e aggiorna lo stato           ##
-#################################################
+################################################
+## Chiamato da arenaproject:tick/1second      ##
+## La funzione aumenta di 1 secondo la durata ##
+## della partita e aggiorna lo stato          ##
+################################################
 
 # Aumento secondi
 scoreboard players add #match ap.match.seconds 1

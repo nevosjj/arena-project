@@ -1,12 +1,12 @@
-######################################################
-## Chiamata da                                      ##
-## arenaproject:match/events/new_round              ##
-## arenaproject:match/end/cleanup                   ##
-## Esecutore: un giocatore in partita               ##
-## Azzera lo stato lasciato dalle abilità attive:   ##
-## tag dinamici, tag di stato, rallentamenti,       ##
-## scudo osseo. Non tocca i dati della selezione.   ##
-######################################################
+####################################################
+## Chiamata da                                    ##
+## arenaproject:match/round/new                   ##
+## arenaproject:match/end/player                  ##
+## Esecutore: un giocatore in partita             ##
+## Azzera lo stato lasciato dalle abilità attive: ##
+## tag dinamici, tag di stato, rallentamenti,     ##
+## scudo osseo. Non tocca i dati della selezione. ##
+####################################################
 
 ## Tag con ID (serve lo score ap.ID)
 execute store result storage arenaproject:game_memory skill_state.ID int 1 run scoreboard players get @s ap.ID

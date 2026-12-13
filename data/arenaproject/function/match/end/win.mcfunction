@@ -7,10 +7,10 @@
 ## NON FUNZIONA BENE, SOLO 1V1
 
 # Ferma l'overtime
-function arenaproject:match/events/overtime/stop
+function arenaproject:match/overtime/stop
 
 # Ferma i potenziamenti (e i berserk attivi)
-function arenaproject:match/events/powerup/logic/clean
+function arenaproject:powerup/logic/clean
 
 # Creazione stopwatch
 stopwatch create arenaproject:match/win_break

@@ -1,5 +1,6 @@
-## INFO
-## Called by selection/insertion/select/check_full
+####################################################################
+## Chiamata da arenaproject:selection/insertion/select/check_full ##
+####################################################################
 
 # Feedback
 tellraw @a [{"selector":"@s","color":"gold"},{"text":" ha finito di scegliere.","color":"gray"}]

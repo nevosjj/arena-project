@@ -1,5 +1,5 @@
 #######################################################################
-## Chiamata da arenaproject:root/ticks/main                          ##
+## Chiamata da arenaproject:tick/main                                ##
 ## Esecutore e posizione: il giocatore                               ##
 ## Se tiene in mano un'abilità con condizione raycast (pronta),      ##
 ## mostra solo a lui la fine della gittata (condition_range.<tipo>). ##

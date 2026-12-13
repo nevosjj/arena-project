@@ -1,11 +1,11 @@
-##################################################################################
-## Chiamata da arenaproject:selection/dialog/route (codice 1)                   ##
-## || arenaproject:selection/phase/start || arenaproject:selection/npc/interact ##
-## || arenaproject:selection/dialog/after_pick                                  ##
-## Esecutore: il giocatore                                                      ##
-## Hub: un pulsante per tipo con la scelta attuale,                             ##
-## più Casuale se mancano dei tipi                                              ##
-##################################################################################
+##########################################################################################
+## Chiamata da arenaproject:selection/dialog/route (codice 1)                           ##
+## || arenaproject:selection/phase/start || arenaproject:selection/npc/interact         ##
+## || arenaproject:selection/dialog/after_pick || arenaproject:admin/main/change_skills ##
+## Esecutore: il giocatore                                                              ##
+## Hub: un pulsante per tipo con la scelta attuale,                                     ##
+## più Casuale se mancano dei tipi                                                      ##
+##########################################################################################
 
 function arenaproject:selection/dialog/base
 data modify storage arenaproject:selection view.dialog.title set value [{text:"ꜱᴇʟᴇᴢɪᴏɴᴇ ",color:"gray"},{text:"ᴀʙɪʟɪᴛÀ",color:"gold",bold:true}]

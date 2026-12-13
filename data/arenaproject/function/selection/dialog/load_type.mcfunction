@@ -7,7 +7,7 @@
 ####################################################################
 
 # Dati dei tipi (tolti a fine selezione, round e partita)
-execute unless data storage arenaproject:selection types run function arenaproject:selection/load/types
+execute unless data storage arenaproject:selection types run function arenaproject:data/selection_types
 
 $data modify storage arenaproject:selection view.type set from storage arenaproject:selection types.list[$(t)]
 $data modify storage arenaproject:selection view.type.index set value $(i)

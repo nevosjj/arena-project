@@ -1,5 +1,5 @@
 #############################################################
-## Chiamata da arenaproject:root/ticks/skills              ##
+## Chiamata da arenaproject:tick/skills                    ##
 ## Esecutore e posizione: un giocatore stordito da Scambio ##
 ## Scala il contatore e, a 0, rimuove lo stordimento.      ##
 #############################################################

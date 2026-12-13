@@ -1,11 +1,11 @@
-######################################################################
-## Chiamata da arenaproject:lobby/register/manual                   ##
-## Supreme del manuale: per ora solo il Ragno madre,                ##
-## nella versione nuova (TODO di Arena). Quando le                  ##
-## supreme saranno pronte in arenaproject:match/storages/abilities/ ##
-## ultimate, questa funzione si toglie e manual chiama              ##
-## type anche per loro                                              ##
-######################################################################
+############################################################
+## Chiamata da arenaproject:lobby/register/manual         ##
+## Supreme del manuale: per ora solo il Ragno madre,      ##
+## nella versione nuova (TODO di Arena). Quando le        ##
+## supreme saranno pronte in arenaproject:data/abilities/ ##
+## ultimate, questa funzione si toglie e manual chiama    ##
+## type anche per loro                                    ##
+############################################################
 
 data modify storage nevlobby:games list[-1].manual.sections[0].entries append value {name:"Ragno madre",color:"gold",kind:"Abilità suprema",\
         icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/spider_spawn_egg"},\

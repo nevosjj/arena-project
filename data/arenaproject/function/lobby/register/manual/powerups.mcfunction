@@ -1,9 +1,9 @@
-####################################################################
-## Chiamata da arenaproject:lobby/register/manual                 ##
-## Power-up del manuale. I numeri sono copiati a mano             ##
-## da arenaproject:matchmaking/storages/powerups/1v1: se cambiano ##
-## lì, vanno cambiati anche qui                                   ##
-####################################################################
+########################################################
+## Chiamata da arenaproject:lobby/register/manual     ##
+## Power-up del manuale. I numeri sono copiati a mano ##
+## da arenaproject:data/powerups/1v1: se cambiano     ##
+## lì, vanno cambiati anche qui                       ##
+########################################################
 
 data modify storage nevlobby:games list[-1].manual.sections[2].entries append value {name:"Cura",color:"green",kind:"Potenziamento",\
         icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/emerald_block"},\
