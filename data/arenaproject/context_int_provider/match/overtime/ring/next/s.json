@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:max",
+  "inputs": [
+    2,
+    {
+      "type": "minecraft:sub",
+      "left": {
+        "type": "minecraft:storage",
+        "storage": "arenaproject:game_memory",
+        "path": "ring.s",
+        "fallback": 0
+      },
+      "right": 1
+    }
+  ]
+}

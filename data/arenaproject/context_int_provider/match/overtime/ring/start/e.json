@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:sub",
+  "left": {
+    "type": "minecraft:storage",
+    "storage": "arenaproject:game_memory",
+    "path": "ring.x2",
+    "fallback": 0
+  },
+  "right": {
+    "type": "minecraft:storage",
+    "storage": "arenaproject:game_memory",
+    "path": "ring.x",
+    "fallback": 0
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:sub",
+  "left": "arenaproject:match/overtime/ring/size/x",
+  "right": 1
+}

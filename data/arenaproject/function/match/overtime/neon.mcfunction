@@ -4,8 +4,8 @@
 ## ad intermittenza dell'overtime          ##
 #############################################
 
-# Veleno
-execute as @a[tag=in_game] if score @s ap.stat.current_health matches 2.. at @s run function arenaproject:match/overtime/poison
+# Anello: veleno a chi è fuori, poi si stringe
+function arenaproject:match/overtime/ring/step
 
 # Controllo (bianco)
 $execute if score #overtime ap.counter matches 2 run scoreboard players display name .overtime ap.game_display [{"text":">> ","color":"dark_red","bold":true},{"text":"ᴏᴠᴇʀᴛɪᴍᴇ +$(overtimeDamage)%","color":"red","bold":false},{"text":" <<","color":"dark_red","bold":true}]

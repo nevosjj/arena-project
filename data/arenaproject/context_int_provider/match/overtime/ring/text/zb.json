@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    {
+      "type": "minecraft:mul",
+      "inputs": [
+        {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "ring.n",
+          "fallback": 0
+        },
+        -4
+      ]
+    },
+    {
+      "type": "minecraft:mul",
+      "inputs": [
+        {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "ring.s",
+          "fallback": 0
+        },
+        6
+      ]
+    }
+  ]
+}

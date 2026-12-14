@@ -14,6 +14,8 @@ data modify storage arenaproject:map_data/1v1 list set value [\
                 bars2: "132 -27 23 132 -29 25",\
                 powerup_spawns: ["114 -29 9", "114 -29 39"],\
                 spectate: "114 -20 2 0 30",\
+                ring: {x1:90,x2:138,z1:0,z2:48,y:-30,height:48},\
+                ring_centers: [{x:114,z:24}, {x:114,z:24}, {x:114,z:24}, {x:114,z:24}],\
                 npcDistance: 1,\
             }, \
             { \
@@ -28,6 +30,8 @@ data modify storage arenaproject:map_data/1v1 list set value [\
                 bars2: "96 -22 18 96 -18 22",\
                 powerup_spawns: ["114 -26 36", "114 -26 4"],\
                 spectate: "114 -14 2 0 30",\
+                ring: {x1:90,x2:138,z1:0,z2:41,y:-30,height:48},\
+                ring_centers: [{x:114,z:20}, {x:114,z:20}, {x:114,z:20}, {x:114,z:20}],\
                 npcDistance: 2,\
             } \
         ] \

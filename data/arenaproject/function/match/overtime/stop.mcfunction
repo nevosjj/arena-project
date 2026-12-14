@@ -10,6 +10,9 @@
 # tra un round e l'altro e restare attivo nel round successivo
 stopwatch remove arenaproject:match/overtime
 
+# Anello
+function arenaproject:match/overtime/ring/stop
+
 # Resetta il punteggio di overtime
 scoreboard players reset #overtime
 

@@ -1,6 +1,6 @@
 #####################################################################
-## Chiamato da arenaproject:match/overtime/neon                    ##
-## Esecutore: il giocatore in partita con almeno 2 HP              ##
+## Chiamata da arenaproject:match/overtime/ring/poison             ##
+## Esecutore: un giocatore fuori dall'anello con almeno 2 HP       ##
 ## Avvelena il giocatore ogni secondo di overtimePoison%           ##
 ## della vita attuale, minimo overtimePoisonMin                    ##
 ## (arenaproject:match/overtime/poison). Non uccide: la vita resta ##

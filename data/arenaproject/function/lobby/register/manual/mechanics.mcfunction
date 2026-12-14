@@ -86,18 +86,21 @@ data modify storage nevlobby:games list[-1].manual.sections[3].entries append va
 data modify storage nevlobby:games list[-1].manual.sections[3].entries append value {name:"Overtime",color:"red",kind:"Meccanica",\
         icon:{type:"object",object:"atlas",atlas:"minecraft:gui",sprite:"mob_effect/wither"},\
         item:"wither_rose",\
-        summary:"Se il round dura troppo, tutti subiscono più danni",\
+        summary:"Se il round dura troppo, i danni aumentano e un anello si stringe",\
         description:[\
             "Comincia un po' di tempo dopo l'apertura dei cancelli e dura fino a fine round",\
             "Aumenta tutti i danni di colpi e abilità",\
-            "Un veleno toglie punti salute a tutti ogni secondo, anche a chi ha una Barriera",\
+            "Un anello rosso parte dai bordi della mappa e si stringe fino a lasciare poco spazio",\
+            "Chi è fuori dall'anello perde punti salute ogni secondo per il veleno, anche con una Barriera",\
             "Il veleno non uccide: ti lascia almeno 1 punto salute",\
             "Non compaiono altri power-up"\
         ],\
         stats:[\
             {label:"Inizio",value:"dopo 120 secondi"},\
             {label:"Danni",value:"+33%"},\
-            {label:"Veleno",value:"2% della vita attuale al secondo, minimo 5 punti salute"}\
+            {label:"Veleno",value:"2% della vita attuale al secondo, minimo 5 punti salute"},\
+            {label:"Velocità dell'anello",value:"1 blocco al secondo per lato"},\
+            {label:"Dimensione finale",value:"3x3 blocchi"}\
         ]}
 
 data modify storage nevlobby:games list[-1].manual.sections[3].entries append value {name:"Anti-camp",color:"white",kind:"Meccanica",\

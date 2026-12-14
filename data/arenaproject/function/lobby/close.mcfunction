@@ -14,6 +14,9 @@ kill @e[type=text_display,tag=feedback_text]
 kill @e[type=item,tag=cookie.projectile]
 kill @e[type=mannequin,tag=death_mannequin]
 
+# Anello dell'overtime
+function arenaproject:match/overtime/ring/stop
+
 # Mappa
 fill 89 -30 -1 141 16 50 air
 

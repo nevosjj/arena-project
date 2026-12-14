@@ -31,6 +31,7 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             "Overtime, inizio: 100 → 120 secondi.",\
             "Overtime, veleno: 20 HP → 2% della vita attuale al secondo (minimo 5 HP).",\
             "Overtime, aumento dei danni: 50% → 33%.",\
+            {name:"Anello dell'overtime", type:"new", text:"durante l'overtime un anello si stringe, e il veleno colpisce solo chi è fuori."},\
             {name:"Anti-camp", type:"new", text:"se non dai né ricevi colpi per 10 secondi, il tuo contorno diventa visibile a tutti."},\
             {title:"Power-up"},\
             "Berserk ora si chiama Furia: durata 10 → 7 secondi.",\
