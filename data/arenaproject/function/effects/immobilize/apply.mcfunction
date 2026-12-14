@@ -1,0 +1,19 @@
+#########################################################
+## Chiamata da magnetic_impulse/teleport ||            ##
+## lightning_strike/damage_consequence, o da comando   ##
+## Esecutore: il giocatore colpito                     ##
+## Macro: duration (tick)                              ##
+## Immobilizzazione: niente movimento né salto, niente ##
+## abilità di movimento (effects/immobilize/check).    ##
+## Il knockback sposta lo stesso. Se ce n'è già una,   ##
+## vale la durata più lunga                            ##
+#########################################################
+
+# Già immobilizzato per un tempo uguale o maggiore
+$execute if score @s ap.effect.immobilized matches $(duration).. run return 0
+
+$scoreboard players set @s ap.effect.immobilized $(duration)
+
+# -1 add_multiplied_total = x0: resta 0 qualunque altro modificatore ci sia
+attribute @s minecraft:movement_speed modifier add arenaproject:effect/immobilized -1 add_multiplied_total
+attribute @s minecraft:jump_strength modifier add arenaproject:effect/immobilized -1 add_multiplied_total

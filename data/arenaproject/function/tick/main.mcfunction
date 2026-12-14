@@ -18,7 +18,8 @@ execute as @a[scores={ap.selection.nav=1..}] at @s run function arenaproject:sel
 execute as @e[type=player,tag=in_game,scores={ap.deaths=1..}] at @s run function arenaproject:match/round/vanilla_death
 
 # Oggetti al loro posto (buttati, mano sinistra, spostati): solo in combattimento
-execute as @a[tag=in_game,tag=energy.activated] run function arenaproject:skills/auxiliary/slots/check
+# Da storditi ci pensa arenaproject:effects/stun/items
+execute as @a[tag=in_game,tag=energy.activated] unless score @s ap.effect.stunned matches 0.. run function arenaproject:skills/auxiliary/slots/check
 
 # Controllo antispam
 execute as @a[tag=in_game] run function arenaproject:tick/antispam

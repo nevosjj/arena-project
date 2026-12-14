@@ -163,10 +163,11 @@ scoreboard objectives add ap.counter.selection dummy
 
 # Sensibili alle abilità
 scoreboard objectives add ap.freeze_breath.counter dummy
-scoreboard objectives add ap.lightning_strike.counter dummy
-scoreboard objectives add ap.magnetic_impulse.counter dummy
-scoreboard objectives add ap.switch.counter dummy
 scoreboard objectives add ap.end_teleport.counter dummy
+
+# Effetti comuni (arenaproject:effects/*): tick rimasti
+scoreboard objectives add ap.effect.immobilized dummy
+scoreboard objectives add ap.effect.stunned dummy
 
 # Impostazioni del giocatore (arenaproject:lobby/start/prefs)
 scoreboard objectives add ap.pref.bar_health dummy

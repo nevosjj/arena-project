@@ -10,6 +10,8 @@
 ## type: nerf | buff | rework | removed | new           ##
 ## note (facoltativa, accanto a name): commento sotto i ##
 ## cambiamenti, con "Note dello sviluppatore: " davanti ##
+## Cambiamento su una riga sola: {name, type, text}     ##
+## Titolo in oro tra le righe: {title:"…"}              ##
 ## Le sezioni senza righe non si vedono; senza nessuna  ##
 ## riga Arena non compare tra i giochi cambiati         ##
 ##########################################################
@@ -22,15 +24,20 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             "NPC nella stanza di spawn: cliccalo per riaprire il menu e cambiare abilità fino a 5 secondi prima che si aprano i cancelli."\
         ]},\
         {name:"Bilanciamento", lines:[\
+            {title:"Generale"},\
             "Attacchi corpo a corpo: 20 → 10 danni.",\
             "Combo: ogni 3 colpi di fila ottieni +2 XP e infliggi +10 danni.",\
             "Resistenza al knockback: 50% → 0%.",\
             "Overtime, inizio: 100 → 120 secondi.",\
             "Overtime, veleno: 20 HP → 2% della vita attuale al secondo (minimo 5 HP).",\
             "Overtime, aumento dei danni: 50% → 33%.",\
+            {title:"Power-up"},\
             "Berserk ora si chiama Furia: durata 10 → 7 secondi.",\
             "I power-up non compaiono più durante l'overtime.",\
-            "Rigenerazione: cura più velocemente, ogni 0,25 → 0,2 secondi.",\
+            {title:"Effetti"},\
+            {name:"Rigenerazione", type:"buff", text:"cura più velocemente, ogni 0,25 → 0,2 secondi."},\
+            {name:"Immobilizzazione", type:"buff", text:"ora impedisce l'uso di abilità basate sul movimento."},\
+            {title:"Abilità"},\
             {name:"Spara Biscotto", note:"Lo Spara Biscotto era forte, e aveva bisogno di un piccolo ritocco.", changes:[\
                 {type:"nerf", text:"danni per biscotto 12 → 11"}\
             ]},\

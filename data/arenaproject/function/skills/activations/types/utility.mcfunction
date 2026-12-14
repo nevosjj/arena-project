@@ -3,6 +3,10 @@
 ## ADVANCEMENT: arenaproject:skills/utility ##
 ##############################################
 
+## Immobilizzato: niente abilità di movimento
+execute if score @s ap.effect.immobilized matches 1.. run data modify storage arenaproject:game_memory movement_check set value {skillTYPE_txt:"utility"}
+execute if score @s ap.effect.immobilized matches 1.. if function arenaproject:effects/immobilize/check run return fail
+
 ## Preparazione datapath specifico
 data modify storage arenaproject:game_memory temporary.cd_check.skillTYPE_txt set value "utility"
 

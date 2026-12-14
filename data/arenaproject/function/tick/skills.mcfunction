@@ -2,6 +2,10 @@
 ## Lista tick utile alle abilità ##
 ###################################
 
+# Effetti comuni (arenaproject:effects/*)
+execute as @a[scores={ap.effect.immobilized=0..}] at @s run function arenaproject:effects/immobilize/tick
+execute as @a[scores={ap.effect.stunned=0..}] at @s run function arenaproject:effects/stun/tick
+
 # Interaction (Evocazioni)
 execute as @e[type=interaction,tag=player_summon] at @s run function arenaproject:summon/tick
 
@@ -15,18 +19,11 @@ execute as @e[type=item,tag=cookie.projectile,tag=ready] at @s run function aren
 # Freeze breath
 execute as @a[tag=freeze_breath.slowed] at @s run function arenaproject:skills/list/offensive/freeze_breath/remove
 
-# Magnetic impulse
-execute as @a[tag=magnetic_impulse.immobilized] at @s run function arenaproject:skills/list/utility/magnetic_impulse/remove
-
-# Switch
-execute as @a[tag=switch.stunned] at @s run function arenaproject:skills/list/utility/switch/remove
-
 # End teleport
 execute as @a[tag=end_teleport.speed] run function arenaproject:skills/list/utility/end_teleport/remove
 
 # Lightning strike
 execute as @e[type=marker,tag=lightning_strike.loading] at @s run function arenaproject:skills/list/offensive/lightning_strike/tick with entity @s data
-execute as @a[tag=lightning_strike.immobilized] at @s run function arenaproject:skills/list/offensive/lightning_strike/remove
 
 # Flame sword
 execute as @a[tag=flame_sword.energy] at @s run function arenaproject:skills/list/offensive/flame_sword/tick

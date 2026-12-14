@@ -26,11 +26,7 @@ scoreboard players reset @s ap.stat.melee_defense
 
 ## Effetti subiti
 tag @s remove freeze_breath.slowed
-tag @s remove magnetic_impulse.immobilized
-tag @s remove lightning_strike.immobilized
-tag @s remove switch.stunned
 tag @s remove switch.stun_pending
-scoreboard players reset @s ap.switch.counter
 tag @s remove end_teleport.player
 tag @s remove end_teleport.speed
 scoreboard players reset @s ap.end_teleport.counter
@@ -40,10 +36,7 @@ tag @s remove flame_sword.p2
 tag @s remove flame_sword.ring_skip
 attribute @s minecraft:movement_speed modifier remove arenaproject:freeze_breath/slow
 attribute @s minecraft:jump_strength modifier remove arenaproject:freeze_breath/jump_slow
-attribute @s minecraft:jump_strength modifier remove arenaproject:lightning_strike/jump_slow
-attribute @s minecraft:movement_speed modifier remove arenaproject:lightning_strike/slow
-attribute @s minecraft:movement_speed modifier remove arenaproject:magnetic_impulse/immobilize
 attribute @s minecraft:movement_speed modifier remove arenaproject:end_teleport/speed
-attribute @s minecraft:jump_strength modifier remove arenaproject:magnetic_impulse/immobilize
-attribute @s minecraft:movement_speed modifier remove arenaproject:switch/stun
-attribute @s minecraft:jump_strength modifier remove arenaproject:switch/stun
+# Effetti comuni (stun/clear e non end: gli oggetti non vanno rimessi)
+function arenaproject:effects/immobilize/end
+function arenaproject:effects/stun/clear

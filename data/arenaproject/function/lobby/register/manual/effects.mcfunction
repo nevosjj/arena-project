@@ -40,7 +40,8 @@ data modify storage nevlobby:games list[-1].manual.sections[1].entries append va
         summary:"Non puoi muoverti né saltare",\
         description:[\
             "Blocca il movimento e il salto",\
-            "Puoi comunque attaccare e usare le abilità"\
+            "Non puoi usare le abilità di movimento, come il Teletrasporto dell'End",\
+            "Puoi comunque attaccare e usare le altre abilità"\
         ]}
 
 data modify storage nevlobby:games list[-1].manual.sections[1].entries append value {name:"Silenziamento",color:"red",kind:"Effetto negativo",\
@@ -53,8 +54,9 @@ data modify storage nevlobby:games list[-1].manual.sections[1].entries append va
 
 data modify storage nevlobby:games list[-1].manual.sections[1].entries append value {name:"Stordimento",color:"red",kind:"Effetto negativo",\
         icon:{type:"object",object:"atlas",atlas:"minecraft:gui",sprite:"mob_effect/nausea"},\
-        summary:"Immobilizzazione e Silenziamento insieme",\
+        summary:"Non puoi fare niente",\
         description:[\
             "Non puoi muoverti né saltare",\
-            "Non puoi usare le abilità"\
+            "Non puoi attaccare né usare le abilità",\
+            "Le abilità che avevi già attivato continuano"\
         ]}

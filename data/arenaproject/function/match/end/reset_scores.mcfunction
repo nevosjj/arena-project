@@ -170,10 +170,11 @@ scoreboard players reset * ap.counter.selection
 
 # Sensibili alle abilità
 scoreboard players reset * ap.freeze_breath.counter
-scoreboard players reset * ap.lightning_strike.counter
-scoreboard players reset * ap.magnetic_impulse.counter
-scoreboard players reset * ap.switch.counter
 scoreboard players reset * ap.end_teleport.counter
+
+# Effetti comuni
+scoreboard players reset * ap.effect.immobilized
+scoreboard players reset * ap.effect.stunned
 
 # Impostazioni del giocatore
 scoreboard players reset * ap.pref.bar_health

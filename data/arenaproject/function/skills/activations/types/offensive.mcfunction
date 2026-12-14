@@ -6,6 +6,10 @@
 ## Revocazione advancement
 advancement revoke @s only arenaproject:skills/offensive
 
+## Immobilizzato: niente abilità di movimento
+execute if score @s ap.effect.immobilized matches 1.. run data modify storage arenaproject:game_memory movement_check set value {skillTYPE_txt:"offensive"}
+execute if score @s ap.effect.immobilized matches 1.. if function arenaproject:effects/immobilize/check run return fail
+
 # Check tra un uso e l'altro (Il cui feedback NON viene restituito al player per evitare spam)
 execute if score @s ap.cooldown.offensive matches 1.. run return fail
 

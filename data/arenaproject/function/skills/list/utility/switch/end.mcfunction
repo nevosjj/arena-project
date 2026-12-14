@@ -17,7 +17,8 @@ $execute as @a[limit=1,sort=nearest,tag=switch_target.$(ID)] at @a[limit=1,sort=
 $execute as @a[limit=1,sort=nearest,tag=switch_user.$(ID)] at @e[type=marker,limit=1,sort=nearest,tag=switch_teleport.marker.$(ID)] run tp @s ~ ~ ~
 
 # Applicazione stordimento (dopo il teletrasporto)
-$execute as @a[tag=switch.stun_pending] at @s run function arenaproject:skills/list/utility/switch/stun {duration:$(duration)}
+$execute as @a[tag=switch.stun_pending] at @s run function arenaproject:effects/stun/apply {duration:$(duration)}
+tag @a[tag=switch.stun_pending] remove switch.stun_pending
 
 # Ricarica del caster
 $execute as @a[tag=in_game,scores={ap.ID=$(ID)},limit=1] run function arenaproject:skills/cooldowns/delayed/start {skillTYPE_txt:"utility",hotbarIndex:1}
