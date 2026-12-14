@@ -99,7 +99,7 @@ data modify storage nevlobby:games list[-1].manual.sections[3].entries append va
             {label:"Inizio",value:"dopo 120 secondi"},\
             {label:"Danni",value:"+33%"},\
             {label:"Veleno",value:"2% della vita attuale al secondo, minimo 5 punti salute"},\
-            {label:"Velocità dell'anello",value:"1 blocco al secondo per lato"},\
+            {label:"Velocità dell'anello",value:"1 blocco ogni 2 secondi per lato"},\
             {label:"Dimensione finale",value:"3x3 blocchi"}\
         ]}
 

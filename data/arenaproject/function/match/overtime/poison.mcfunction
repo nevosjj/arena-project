@@ -1,5 +1,5 @@
 #####################################################################
-## Chiamata da arenaproject:match/overtime/ring/poison             ##
+## Chiamata da arenaproject:match/overtime/ring/step               ##
 ## Esecutore: un giocatore fuori dall'anello con almeno 2 HP       ##
 ## Avvelena il giocatore ogni secondo di overtimePoison%           ##
 ## della vita attuale, minimo overtimePoisonMin                    ##

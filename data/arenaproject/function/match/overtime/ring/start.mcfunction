@@ -1,13 +1,13 @@
-############################################################
-## Chiamata da arenaproject:match/overtime/start          ##
-## Anello dell'overtime: quadrato grande quanto la mappa  ##
-## che si stringe di 1 blocco al secondo per lato attorno ##
-## a un punto a caso (ring_centers), fino a 3x3.          ##
-## Stato in arenaproject:game_memory ring: x, z (blocco   ##
-## centrale), w, e, n, s (distanza delle pareti dal bordo ##
-## ovest/nord del blocco centrale), poi i valori delle    ##
-## pareti calcolati da ring/draw                          ##
-############################################################
+##############################################################
+## Chiamata da arenaproject:match/overtime/start            ##
+## Anello dell'overtime: quadrato grande quanto la mappa    ##
+## che si stringe di mezzo blocco al secondo per lato       ##
+## attorno a un punto a caso (ring_centers), fino a 3x3.    ##
+## Stato in arenaproject:game_memory ring: x, z (blocco     ##
+## centrale), w, e, n, s (distanza delle pareti dall'angolo ##
+## nord-ovest del blocco centrale, in MEZZI blocchi), poi   ##
+## i valori calcolati da ring/draw e ring/box               ##
+##############################################################
 
 # Dati della mappa, poi il punto (4 per mappa)
 data remove storage arenaproject:game_memory ring
@@ -24,3 +24,4 @@ execute store result storage arenaproject:game_memory ring.s int 1 run compute d
 # Pareti
 function arenaproject:match/overtime/ring/summon with storage arenaproject:game_memory ring
 function arenaproject:match/overtime/ring/draw
+function arenaproject:match/overtime/ring/box

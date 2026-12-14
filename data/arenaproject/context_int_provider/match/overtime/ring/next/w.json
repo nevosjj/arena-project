@@ -1,7 +1,7 @@
 {
   "type": "minecraft:max",
   "inputs": [
-    1,
+    2,
     {
       "type": "minecraft:sub",
       "left": {
