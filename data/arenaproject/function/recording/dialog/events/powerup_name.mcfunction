@@ -5,5 +5,5 @@
 
 data modify storage arenaproject:recording_view line append value {text:"",color:"light_purple"}
 data modify storage arenaproject:recording_view line[-1].text set from storage arenaproject:recording_view loop.entry.powerup
-execute if data storage arenaproject:recording_view loop.entry{powerup:"heal"} run data modify storage arenaproject:recording_view line[-1].text set value "Cura"
+execute if data storage arenaproject:recording_view loop.entry{powerup:"heal"} run data modify storage arenaproject:recording_view line[-1].text set value "Ringiovanimento"
 execute if data storage arenaproject:recording_view loop.entry{powerup:"berserk"} run data modify storage arenaproject:recording_view line[-1].text set value "Furia"

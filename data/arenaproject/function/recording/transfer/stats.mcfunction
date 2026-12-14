@@ -16,6 +16,7 @@ execute store result storage arenaproject:match_recorder player.stats.melee_dama
 execute store result storage arenaproject:match_recorder player.stats.ability_damage_received int 1.0 run scoreboard players get @s ap.poststat.ability_damage_received
 execute store result storage arenaproject:match_recorder player.stats.total_damage_received int 1.0 run scoreboard players get @s ap.poststat.total_damage_received
 execute store result storage arenaproject:match_recorder player.stats.damage_halved int 1.0 run scoreboard players get @s ap.poststat.damage_halved
+execute store result storage arenaproject:match_recorder player.stats.barrier_absorbed int 1.0 run scoreboard players get @s ap.poststat.barrier_absorbed
 
 # Guarigione
 execute store result storage arenaproject:match_recorder player.stats.instant_heal_received int 1.0 run scoreboard players get @s ap.poststat.instant_heal_received

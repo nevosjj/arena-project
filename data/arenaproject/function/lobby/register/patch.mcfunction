@@ -33,8 +33,10 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             "Overtime, aumento dei danni: 50% → 33%.",\
             {title:"Power-up"},\
             "Berserk ora si chiama Furia: durata 10 → 7 secondi.",\
+            "Cura ora si chiama Ringiovanimento: 250 HP rigenerativi → 200 HP rigenerativi e una barriera da 100 HP per 7 secondi.",\
             "I power-up non compaiono più durante l'overtime.",\
             {title:"Effetti"},\
+            {name:"Barriera", type:"new", text:"subisce i danni al posto della tua vita, finché dura."},\
             {name:"Rigenerazione", type:"buff", text:"cura più velocemente, ogni 0,25 → 0,2 secondi."},\
             {name:"Immobilizzazione", type:"buff", text:"ora impedisce l'uso di abilità basate sul movimento."},\
             {title:"Abilità"},\

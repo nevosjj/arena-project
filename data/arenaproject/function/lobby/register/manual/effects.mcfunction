@@ -21,6 +21,18 @@ data modify storage nevlobby:games list[-1].manual.sections[1].entries append va
             {label:"Riserva persa per colpo",value:"10 punti salute"}\
         ]}
 
+data modify storage nevlobby:games list[-1].manual.sections[1].entries append value {name:"Barriera",color:"green",kind:"Effetto positivo",\
+        icon:{type:"object",object:"atlas",atlas:"minecraft:gui",sprite:"mob_effect/absorption"},\
+        summary:"Subisce i danni al posto tuo",\
+        description:[\
+            "Finché dura, i colpi tolgono punti salute alla barriera e non a te",\
+            "Il danno in eccesso si perde: anche l'ultimo colpo che la rompe non ti ferisce",\
+            "I colpi assorbiti non riducono la Rigenerazione",\
+            "Non si somma: una nuova barriera sostituisce quella che hai, se non è più piccola",\
+            "Non protegge dal veleno dell'overtime",\
+            "Sparisce quando muori e a fine round"\
+        ]}
+
 data modify storage nevlobby:games list[-1].manual.sections[1].entries append value {name:"Velocità",color:"green",kind:"Effetto positivo",\
         icon:{type:"object",object:"atlas",atlas:"minecraft:gui",sprite:"mob_effect/speed"},\
         summary:"Ti muovi più in fretta",\

@@ -7,6 +7,9 @@
 ## Timer non impostato = impulso subito (pool appena riempita).                  ##
 ###################################################################################
 
+# Rosa pastello, dal torso (come arenaproject:effects/barrier/tick). A round finito non cura: niente particelle
+execute unless score #round_ended ap.bool matches 1 at @s run particle entity_effect{color:[0.969,0.714,0.824,1.00]} ~ ~1 ~ 0.2 0.25 0.2 0 1 force
+
 scoreboard players remove @s ap.stat.regeneration_timer 1
 execute if score @s ap.stat.regeneration_timer matches 1.. run return fail
 

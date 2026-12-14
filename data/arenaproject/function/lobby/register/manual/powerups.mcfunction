@@ -5,17 +5,19 @@
 ## lì, vanno cambiati anche qui                       ##
 ########################################################
 
-data modify storage nevlobby:games list[-1].manual.sections[2].entries append value {name:"Cura",color:"green",kind:"Potenziamento",\
+data modify storage nevlobby:games list[-1].manual.sections[2].entries append value {name:"Ringiovanimento",color:"green",kind:"Potenziamento",\
         icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/emerald_block"},\
         item:"emerald_block",\
-        summary:"Ti dà Rigenerazione",\
+        summary:"Ti dà Barriera e Rigenerazione",\
         description:[\
-            "Ottieni una cura rigenerativa",\
-            "Si somma alla Rigenerazione che hai già",\
-            "I colpi che subisci ne riducono una parte"\
+            "Ottieni una barriera per una breve durata e una cura rigenerativa",\
+            "La cura si somma alla Rigenerazione che hai già",\
+            "La barriera non si somma a quella che hai già"\
         ],\
         stats:[\
-            {label:"Rigenerazione",value:"250 punti salute"}\
+            {label:"Barriera",value:"100 punti salute"},\
+            {label:"Durata barriera",value:"7 secondi"},\
+            {label:"Rigenerazione",value:"200 punti salute"}\
         ]}
 
 data modify storage nevlobby:games list[-1].manual.sections[2].entries append value {name:"Furia",color:"dark_red",kind:"Potenziamento",\

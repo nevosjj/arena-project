@@ -145,7 +145,7 @@ The datapack is organized into multiple subsystems, including:
 * `lobby/` — Functions called by the lobby datapack, which handles queues and rooms.
 * `skills/` — Ability activation, cooldowns and individual ability implementations.
 * `health/` — Custom health, damage calculation and related mechanics.
-* `effects/` — Shared status effects (immobilize, stun).
+* `effects/` — Shared status effects (immobilize, stun, barrier).
 * `selection/` — Player and ability selection systems.
 * `recording/` — Match recording and stored match data.
 * `experience/` — Experience-related mechanics.

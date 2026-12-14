@@ -32,6 +32,7 @@ scoreboard players set @a[tag=in_game] ap.poststat.total_damage_received 0
 scoreboard players set @a[tag=in_game] ap.poststat.melee_damage_received 0
 scoreboard players set @a[tag=in_game] ap.poststat.ability_damage_received 0
 scoreboard players set @a[tag=in_game] ap.poststat.damage_halved 0
+scoreboard players set @a[tag=in_game] ap.poststat.barrier_absorbed 0
 # Cure
 scoreboard players set @a[tag=in_game] ap.poststat.instant_heal_received 0
 scoreboard players set @a[tag=in_game] ap.poststat.regen_healed 0

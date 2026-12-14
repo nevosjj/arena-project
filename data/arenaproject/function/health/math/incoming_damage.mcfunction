@@ -17,6 +17,9 @@ execute store result score @s ap.incoming_damage run compute entity @s integer a
 # Rimozione danni resistenza danni
 execute unless score @s ap.stat.defense matches 0 run function arenaproject:health/math/halve_damage
 
+# Barriera: il colpo va su di lei, il resto della funzione si salta
+execute if score @s ap.incoming_damage matches 1.. if score @s ap.stat.barrier matches 1.. run return run function arenaproject:effects/barrier/absorb with storage arenaproject:game_memory damageFeedback
+
 # Feedback
 $execute if score @s ap.ability_damage matches 1.. if score @s ap.pref.chat_damage matches 1 run \
     tellraw @s [ \

@@ -25,6 +25,7 @@ scoreboard objectives add ap.stat.combo dummy
 scoreboard objectives add ap.stat.regeneration_pool dummy
 scoreboard objectives add ap.stat.regeneration_timer dummy
 scoreboard objectives add ap.stat.regeneration_frequency dummy
+scoreboard objectives add ap.stat.barrier dummy
 scoreboard objectives add ap.stat.hunger food
 
 # Operazioni vita
@@ -129,6 +130,7 @@ scoreboard objectives add ap.poststat.summon_damage_inflicted dummy
 scoreboard objectives add ap.poststat.total_damage_received dummy
 scoreboard objectives add ap.poststat.melee_damage_received dummy
 scoreboard objectives add ap.poststat.damage_halved dummy
+scoreboard objectives add ap.poststat.barrier_absorbed dummy
 scoreboard objectives add ap.poststat.ability_damage_received dummy
 # Cure
 scoreboard objectives add ap.poststat.instant_heal_received dummy
@@ -168,6 +170,7 @@ scoreboard objectives add ap.end_teleport.counter dummy
 # Effetti comuni (arenaproject:effects/*): tick rimasti
 scoreboard objectives add ap.effect.immobilized dummy
 scoreboard objectives add ap.effect.stunned dummy
+scoreboard objectives add ap.effect.barrier dummy
 
 # Impostazioni del giocatore (arenaproject:lobby/start/prefs)
 scoreboard objectives add ap.pref.bar_health dummy

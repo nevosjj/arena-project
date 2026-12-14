@@ -32,6 +32,7 @@ scoreboard players reset * ap.stat.combo
 scoreboard players reset * ap.stat.regeneration_pool
 scoreboard players reset * ap.stat.regeneration_timer
 scoreboard players reset * ap.stat.regeneration_frequency
+scoreboard players reset * ap.stat.barrier
 scoreboard players reset * ap.stat.hunger
 
 # Operazioni vita
@@ -136,6 +137,7 @@ scoreboard players reset * ap.poststat.summon_damage_inflicted
 scoreboard players reset * ap.poststat.total_damage_received
 scoreboard players reset * ap.poststat.melee_damage_received
 scoreboard players reset * ap.poststat.damage_halved
+scoreboard players reset * ap.poststat.barrier_absorbed
 scoreboard players reset * ap.poststat.ability_damage_received
 # Cure
 scoreboard players reset * ap.poststat.instant_heal_received
@@ -175,6 +177,7 @@ scoreboard players reset * ap.end_teleport.counter
 # Effetti comuni
 scoreboard players reset * ap.effect.immobilized
 scoreboard players reset * ap.effect.stunned
+scoreboard players reset * ap.effect.barrier
 
 # Impostazioni del giocatore
 scoreboard players reset * ap.pref.bar_health

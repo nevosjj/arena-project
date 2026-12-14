@@ -40,3 +40,4 @@ attribute @s minecraft:movement_speed modifier remove arenaproject:end_teleport/
 # Effetti comuni (stun/clear e non end: gli oggetti non vanno rimessi)
 function arenaproject:effects/immobilize/end
 function arenaproject:effects/stun/clear
+function arenaproject:effects/barrier/end

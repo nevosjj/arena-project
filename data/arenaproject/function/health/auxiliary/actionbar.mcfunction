@@ -3,8 +3,9 @@
 ## arenaproject:health/regeneration/heal, auxiliary/attack_hurt,      ##
 ## recent_damage, arenaproject:admin/main/heal_all                    ##
 ## Esecutore: un giocatore della partita                              ##
-## Actionbar: vita, (danni recenti), (rigenerazione),                 ##
-## (colpi combo), poi le ricariche. Le prime quattro                  ##
+## Actionbar: vita, (barriera), (danni recenti),                      ##
+## (rigenerazione), (colpi combo), poi le ricariche.                  ##
+## La barriera si vede solo quando c'è, le altre quattro              ##
 ## parti seguono le impostazioni del giocatore                        ##
 ## (ap.pref.*). Si monta in game_memory bar.parts                     ##
 ########################################################################
@@ -16,6 +17,9 @@ data modify storage arenaproject:game_memory bar.parts set value [{text:""}]
 
 # Vita
 execute if score @s ap.pref.bar_health matches 1 run data modify storage arenaproject:game_memory bar.parts append value {text:"",extra:[{type:"object",object:"atlas",atlas:"minecraft:particles",sprite:"heart"},{text:" "},{score:{name:"@s",objective:"ap.stat.current_health"},color:"dark_green",shadow_color:-11184811},{text:" "}]}
+
+# Barriera
+execute if score @s ap.stat.barrier matches 1.. run data modify storage arenaproject:game_memory bar.parts append value {text:"",color:"dark_gray",extra:[{text:"("},{score:{name:"@s",objective:"ap.stat.barrier"},color:"#ffee99",shadow_color:-11184811},{text:") "}]}
 
 # Danni recenti
 execute if score @s ap.pref.bar_recent matches 1 run data modify storage arenaproject:game_memory bar.parts append value {text:"",color:"dark_gray",extra:[{text:"("},{score:{name:"@s",objective:"ap.recent_damage"},color:"#c47777",shadow_color:-11184811},{text:") "}]}

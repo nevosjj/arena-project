@@ -10,6 +10,9 @@ function arenaproject:match/overtime/stop
 # Ferma i potenziamenti (e i berserk attivi)
 function arenaproject:powerup/logic/clean
 
+# Barriere: spariscono a fine round, anche a chi ha vinto
+execute as @a[tag=in_game] run function arenaproject:effects/barrier/end
+
 # Registrazione: fine del round
 function arenaproject:recording/rounds/end
 

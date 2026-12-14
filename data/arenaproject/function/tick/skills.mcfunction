@@ -5,6 +5,7 @@
 # Effetti comuni (arenaproject:effects/*)
 execute as @a[scores={ap.effect.immobilized=0..}] at @s run function arenaproject:effects/immobilize/tick
 execute as @a[scores={ap.effect.stunned=0..}] at @s run function arenaproject:effects/stun/tick
+execute as @a[scores={ap.effect.barrier=0..}] at @s run function arenaproject:effects/barrier/tick
 
 # Interaction (Evocazioni)
 execute as @e[type=interaction,tag=player_summon] at @s run function arenaproject:summon/tick

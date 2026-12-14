@@ -20,7 +20,7 @@ data modify storage arenaproject:recording_view dialog.title[0].text set from st
 execute if data storage arenaproject:recording_view player{winner:1b} run data modify storage arenaproject:recording_view dialog.title append value {text:" ♛",color:"gold"}
 
 # Statistiche (0 dove mancano)
-data modify storage arenaproject:recording_view stats set value {melee_inflicted:0,best_combo:0,ability_inflicted:0,summon_damage_inflicted:0,melee_damage_received:0,ability_damage_received:0,total_damage_received:0,damage_halved:0,instant_heal_received:0,regen_healed:0,regen_lost:0,total_heal_received:0,total_xp_generated:0,timer_xp_generated:0,melee_xp_generated:0,xp_wasted:0,powerup_picked:0}
+data modify storage arenaproject:recording_view stats set value {melee_inflicted:0,best_combo:0,ability_inflicted:0,summon_damage_inflicted:0,melee_damage_received:0,ability_damage_received:0,total_damage_received:0,damage_halved:0,barrier_absorbed:0,instant_heal_received:0,regen_healed:0,regen_lost:0,total_heal_received:0,total_xp_generated:0,timer_xp_generated:0,melee_xp_generated:0,xp_wasted:0,powerup_picked:0}
 data modify storage arenaproject:recording_view stats merge from storage arenaproject:recording_view player.stats
 function arenaproject:recording/dialog/pages/player_body with storage arenaproject:recording_view stats
 
