@@ -28,17 +28,26 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             "Attacchi corpo a corpo: 20 → 10 danni.",\
             "Combo: ogni 3 colpi di fila ottieni +2 XP e infliggi +10 danni.",\
             "Resistenza al knockback: 50% → 0%.",\
-            "Overtime, inizio: 100 → 120 secondi.",\
-            "Overtime, veleno: 20 HP → 2% della vita attuale al secondo (minimo 5 HP).",\
-            "Overtime, aumento dei danni: 50% → 33%.",\
-            {name:"Anello dell'overtime", type:"new", text:"durante l'overtime un anello si stringe, e il veleno colpisce solo chi è fuori."},\
-            {name:"Anti-camp", type:"new", text:"se non dai né ricevi colpi per 10 secondi, il tuo contorno diventa visibile a tutti."},\
+            {name:"Anti-camp", type:"new", text:"se non dai né ricevi colpi per 10 secondi, il tuo contorno diventa visibile a tutti, anche attraverso i muri. Torni nascosto appena combatti."},\
+            {title:"Overtime"},\
+            {name:"Anello", type:"new", text:"una zona rossa parte dai bordi della mappa e si stringe di 1 blocco ogni 2 secondi, fino a 3x3."},\
+            {name:"Veleno", changes:[\
+                {type:"rework", text:"colpisce solo chi è fuori dall'anello"},\
+                {type:"rework", text:"20 HP → 2% della vita attuale al secondo (minimo 5 HP)"}\
+            ]},\
+            "Inizio: 100 → 120 secondi.",\
+            "Aumento dei danni: 50% → 33%.",\
             {title:"Power-up"},\
-            "Berserk ora si chiama Furia: durata 10 → 7 secondi.",\
-            "Cura ora si chiama Ringiovanimento: 250 HP rigenerativi → 200 HP rigenerativi e una barriera da 100 HP per 7 secondi.",\
+            {name:"Ringiovanimento (prima Cura)", changes:[\
+                {type:"nerf", text:"cura rigenerativa 250 → 200 HP"},\
+                {type:"new", text:"dà anche una barriera da 100 HP per 7 secondi"}\
+            ]},\
+            {name:"Furia (prima Berserk)", changes:[\
+                {type:"nerf", text:"durata 10 → 7 secondi"}\
+            ]},\
             "I power-up non compaiono più durante l'overtime.",\
             {title:"Effetti"},\
-            {name:"Barriera", type:"new", text:"subisce i danni al posto della tua vita, finché dura."},\
+            {name:"Barriera", type:"new", text:"assorbe i colpi al posto della tua vita. Il danno in eccesso dell'ultimo colpo si perde, ma non ferma il veleno dell'overtime."},\
             {name:"Rigenerazione", type:"buff", text:"cura più velocemente, ogni 0,25 → 0,2 secondi."},\
             {name:"Immobilizzazione", type:"buff", text:"ora impedisce l'uso di abilità basate sul movimento."},\
             {title:"Abilità"},\
@@ -81,7 +90,10 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             "Power-up: la zona di comparsa è illuminata e più visibile, con un conto alla rovescia sonoro negli ultimi 3 secondi.",\
             "Nuovi suoni dei colpi: corpo a corpo e abilità ora si distinguono, e la combo ha un suono tutto suo.",\
             "A fine round e a fine partita viene annunciato il nome del vincitore sopra la barra degli oggetti.",\
-            "Le abilità di Utilità ora si chiamano abilità di Controllo."\
+            "Le abilità di Utilità ora si chiamano abilità di Controllo.",\
+            "Barriera e Rigenerazione si riconoscono dalle particelle: gialle per la prima, rosa per la seconda.",\
+            "Statistiche della partita: aggiunti i danni assorbiti dalla barriera.",\
+            "Manuale: nuova sezione Meccaniche, con le regole su round, XP, combo, ricariche, overtime e anti-camp."\
         ]},\
         {name:"Bugfix", lines:[\
             "Risolto: l'overtime a volte restava attivo nel round successivo.",\
