@@ -22,6 +22,10 @@ data modify storage nevlobby:games list[-1].manual set value {sections:[\
             "Lo prende chi ci passa sopra per primo, e l'effetto è immediato",\
             "Se nessuno lo prende, sparisce dopo 5 secondi",\
             "In overtime non ne compaiono altri"\
+        ]},\
+    {name:"Meccaniche", description:"Le regole della partita: round, XP, combo, overtime e altro.", entries:[],\
+        lines:[\
+            "Nelle stanze custom il master può cambiare alcuni di questi valori"\
         ]}\
 ]}
 
@@ -34,3 +38,4 @@ function arenaproject:lobby/register/manual/ultimates
 
 function arenaproject:lobby/register/manual/effects
 function arenaproject:lobby/register/manual/powerups
+function arenaproject:lobby/register/manual/mechanics

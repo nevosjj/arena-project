@@ -3,7 +3,9 @@
 ## Valori di default della modalità 1v1. Quelli che il  ##
 ## master di una custom può cambiare sono dichiarati    ##
 ## anche in arenaproject:lobby/register (options): se   ##
-## si cambia un default qui, va cambiato anche lì       ##
+## si cambia un default qui, va cambiato anche lì.      ##
+## campTime: tick senza combattere prima di illuminarsi ##
+## (arenaproject:match/anticamp/tick)                   ##
 ##########################################################
 
 data modify storage arenaproject:match_data/1v1 list set value {\
@@ -18,6 +20,7 @@ data modify storage arenaproject:match_data/1v1 list set value {\
             overtimeDamage:33,\
             overtimePoison:2,\
             overtimePoisonMin:5,\
+            campTime:200,\
             maxHealth:2000,\
             attack:10,\
             defense:0,\

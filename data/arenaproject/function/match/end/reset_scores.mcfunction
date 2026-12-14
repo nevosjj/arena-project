@@ -117,6 +117,7 @@ scoreboard players reset * ap.multiplier
 scoreboard players reset * ap.sound
 scoreboard players reset * ap.range
 scoreboard players reset * ap.raycast
+scoreboard players reset * ap.anticamp
 
 # Info partita
 scoreboard players reset * ap.player.amount

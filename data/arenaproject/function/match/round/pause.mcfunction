@@ -13,6 +13,9 @@ function arenaproject:powerup/logic/clean
 # Barriere: spariscono a fine round, anche a chi ha vinto
 execute as @a[tag=in_game] run function arenaproject:effects/barrier/end
 
+# Anti-camp: contorno tolto a fine round
+execute as @a[tag=in_game] run function arenaproject:match/anticamp/reset
+
 # Registrazione: fine del round
 function arenaproject:recording/rounds/end
 

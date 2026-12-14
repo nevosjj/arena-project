@@ -6,6 +6,12 @@
 # Ignora completamente se il round è finito
 execute if score #round_ended ap.bool matches 1 run function arenaproject:health/math/nullify
 
+# Anti-camp: riparte da zero per chi subisce e per chi colpisce, anche se la barriera assorbe
+# (a round finito nullify ha già tolto gli score)
+execute if score @s ap.incoming_damage matches 0.. run function arenaproject:match/anticamp/reset
+execute if score @s ap.melee_damage matches 0.. as @a[tag=damage.dealer] run function arenaproject:match/anticamp/reset
+$execute if score @s ap.ability_damage matches 0.. as @a[name="$(playerName)"] run function arenaproject:match/anticamp/reset
+
 # Berserk dell'attaccante: ap.incoming_damage * (100 + bonus) / 100
     # Melee: l'attaccante ha il tag damage.dealer | Abilità: l'attaccante si trova dal nome (playerName)
 execute if score @s ap.melee_damage matches 1.. if entity @a[tag=damage.dealer,tag=powerup.berserk] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/berserk

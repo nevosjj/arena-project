@@ -110,6 +110,7 @@ scoreboard objectives add ap.multiplier dummy
 scoreboard objectives add ap.sound dummy
 scoreboard objectives add ap.range dummy
 scoreboard objectives add ap.raycast dummy
+scoreboard objectives add ap.anticamp dummy
 
 # Info partita
 scoreboard objectives add ap.player.amount dummy

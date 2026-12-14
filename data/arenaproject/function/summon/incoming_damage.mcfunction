@@ -9,6 +9,9 @@
 # Round finito: danno annullato
 execute if score #round_ended ap.bool matches 1 run return run function arenaproject:health/math/nullify
 
+# Anti-camp: riparte da zero solo per chi colpisce
+execute as @a[tag=summon.attacker] run function arenaproject:match/anticamp/reset
+
 # Berserk dell'attaccante (tag summon.attacker, melee e abilità): ap.incoming_damage * (100 + bonus) / 100
 execute if entity @s[tag=!summon.hits] if entity @a[tag=summon.attacker,tag=powerup.berserk] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/berserk
 

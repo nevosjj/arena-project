@@ -32,6 +32,9 @@ tag @s add round.dead
 # Rigenerazione: la pool rimasta si perde
 function arenaproject:health/regeneration/remove
 
+# Anti-camp
+function arenaproject:match/anticamp/reset
+
 # Fine del berserk (potenziamento)
 execute if entity @s[tag=powerup.berserk] run function arenaproject:powerup/types/berserk/end
 
