@@ -8,6 +8,8 @@
 ## Al posto di un testo, nome con i suoi cambiamenti:   ##
 ## {name:"…",changes:[{type:"nerf",text:"…"}]}          ##
 ## type: nerf | buff | rework | removed | new           ##
+## note (facoltativa, accanto a name): commento sotto i ##
+## cambiamenti, con "Note dello sviluppatore: " davanti ##
 ## Le sezioni senza righe non si vedono; senza nessuna  ##
 ## riga Arena non compare tra i giochi cambiati         ##
 ##########################################################
@@ -29,31 +31,37 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             "Berserk ora si chiama Furia: durata 10 → 7 secondi.",\
             "I power-up non compaiono più durante l'overtime.",\
             "Rigenerazione: cura più velocemente, ogni 0,25 → 0,2 secondi.",\
-            {name:"Spara Biscotto", changes:[\
+            {name:"Spara Biscotto", note:"Lo Spara Biscotto era forte, e aveva bisogno di un piccolo ritocco.", changes:[\
                 {type:"nerf", text:"danni per biscotto 12 → 11"}\
             ]},\
-            {name:"Respiro congelante", changes:[\
+            {name:"Respiro congelante", note:"Il danno era molto affidabile, ora con un nerf al danno ma con un debuff nuovo dovrebbe creare situazioni interessanti.", changes:[\
                 {type:"nerf", text:"danni 125 → 110"},\
                 {type:"buff", text:"rallentamento 35% → 40%"},\
                 {type:"buff", text:"colpisce più facilmente da vicino"},\
                 {type:"new", text:"riduce anche il salto del 40% per 3 secondi"}\
             ]},\
-            {name:"Distributore rigenerativo", changes:[\
+            {name:"Distributore rigenerativo", note:"L'abilità era ok, ma stiamo testando come potrebbe essere questo nuovo tipo di salute.", changes:[\
                 {type:"rework", text:"la salute ora si conta in colpi, 140 HP → 7 colpi"}\
             ]},\
-            {name:"Scudo osseo", changes:[\
+            {name:"Scudo osseo", note:"L'abilità non dava un vero senso di protezione, e ora dovresti essere al sicuro da danni abilità per un bel po', ma bisogna attivarla al momento giusto o rimani senza difese né cure per molto.", changes:[\
                 {type:"buff", text:"teschi 5 → 6"},\
                 {type:"buff", text:"durata 7 → 10 secondi"},\
                 {type:"nerf", text:"cura per teschio 30 → 25 HP"},\
                 {type:"nerf", text:"ricarica 17 → 30 secondi"},\
                 {type:"removed", text:"riduzione del 50% dei danni corpo a corpo"}\
             ]},\
-            {name:"Teletrasporto dell'End", changes:[\
+            {name:"Teletrasporto dell'End", note:"Abilità molto semplice ma popolare, un piccolo nerf per compensare ai ritmi frenetici che crea.", changes:[\
                 {type:"nerf", text:"ricarica 15 → 18 secondi"}\
             ]},\
-            {name:"Impulso magnetico", changes:[\
+            {name:"Impulso magnetico", note:"Abilità molto affidabile, ma il range era troppo piccolo. Inoltre il piccolo ritocco all'attivazione dovrebbe migliorare il feeling all'uso.", changes:[\
                 {type:"buff", text:"raggio 6 → 7 blocchi"},\
                 {type:"rework", text:"non si attiva se non ci sono nemici vicini"}\
+            ]},\
+            {name:"Colpo folgorante", note:"L'abilità tendeva ad essere awkward, era studiata per le lunghe distanze ma paradossalmente era meglio usarla da vicino.", changes:[\
+                {type:"removed", text:"Abilità rimossa."}\
+            ]},\
+            {name:"Scambio", note:"L'abilità è estremamente situazionale, ma potrebbe fare ritorno nelle 2v2.", changes:[\
+                {type:"removed", text:"Abilità rimossa."}\
             ]}\
         ]},\
         {name:"QOL", lines:[\
