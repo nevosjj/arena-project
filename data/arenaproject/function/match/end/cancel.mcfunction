@@ -18,6 +18,10 @@ function arenaproject:powerup/logic/clean
 stopwatch remove arenaproject:match/first_timer
 stopwatch remove arenaproject:map/opening
 stopwatch remove arenaproject:match/win_break
+stopwatch remove arenaproject:match/stand
+
+# Presentazione sullo stand (testi, orologio, danni bloccati); lo stand lo toglie close
+function arenaproject:match/intro/stop
 
 # Bossbar (selezione / apertura cancelli)
 bossbar remove arenaproject:match/timer

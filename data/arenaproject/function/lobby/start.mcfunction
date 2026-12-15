@@ -4,7 +4,9 @@
 ## Legge: nevlobby:outbox request (players)             ##
 ## Giocatori: tag nevlobby.handoff, controllati sul pid ##
 ## Avvia la partita: memoria, squadre, score,           ##
-## attributi, teletrasporto, cancelli, selezione.       ##
+## attributi, poi la presentazione sullo stand          ##
+## (arenaproject:match/intro/start). Teletrasporto,     ##
+## cancelli e selezione dopo, in match/intro/end.       ##
 ## Copia modalità e giocatori in arenaproject:lobby     ##
 ## match (per il risultato), poi toglie pacchetto e     ##
 ## tag nevlobby.handoff.                                ##
@@ -33,14 +35,8 @@ execute as @a[tag=in_game] run function arenaproject:lobby/start/prefs
 # Attributi (vite già raddoppiate in setup)
 execute as @a[tag=in_game] run function arenaproject:match/setup/attributes with storage arenaproject:match_data/1v1 list.1v1
 
-# Teletrasporto
-function arenaproject:map/teleport with storage arenaproject:map_data/1v1 temporary
-
-# Cancelli
-function arenaproject:map/bars with storage arenaproject:map_data/1v1 temporary
-
-# Inizio partita (selezione delle abilità)
-function arenaproject:match/start
+# Presentazione sullo stand (poi mappa, teletrasporto, cancelli e selezione: arenaproject:match/intro/end)
+function arenaproject:match/intro/start
 
 # Per il pacchetto di risultato (arenaproject:lobby/result): modalità e giocatori della partita
 data modify storage arenaproject:lobby match.mode set from storage nevlobby:outbox request.mode

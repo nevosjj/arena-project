@@ -12,6 +12,10 @@
 
 # Partita già finita: il risultato è scritto, manca solo il ritorno
 execute if stopwatch arenaproject:match/win_break 0.. run return 0
+execute if stopwatch arenaproject:match/stand 0.. run return 0
+
+# Presentazione sullo stand (prima della selezione)
+execute if stopwatch arenaproject:match/intro 0.. run return run function arenaproject:lobby/leave/cancel
 
 # Nessuno rimasto in partita
 execute unless entity @a[tag=in_game] run return run function arenaproject:lobby/leave/cancel

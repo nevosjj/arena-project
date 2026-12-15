@@ -1,0 +1,35 @@
+##########################################################
+## Chiamata da arenaproject:lobby/start                 ##
+## Presentazione della partita, prima della mappa:      ##
+## stand piazzato (origine 110 0 20, centro x 114 z 24, ##
+## pavimento a quota 8), giocatori sopra, danni         ##
+## bloccati, nomi delle squadre pronti in               ##
+## arenaproject:stand intro. Il resto lo fa             ##
+## arenaproject:match/intro/tick (stopwatch             ##
+## arenaproject:match/intro), poi match/intro/end       ##
+##########################################################
+
+# Inventario della lobby via (match/start lo rifà comunque)
+clear @a[tag=in_game]
+
+# Danni bloccati sullo stand (come nella pausa tra i round), adventure
+effect give @a[tag=in_game] resistance infinite 4 true
+gamemode adventure @a[tag=in_game]
+
+# Stand
+place template arenaproject:props/playerstand 110 0 20
+
+# Sullo stand, girati verso i nomi (a nord, in cielo): squadra 1 a sinistra, squadra 2 a destra
+execute as @a[tag=in_game] if score @s ap.teamID matches 1 run tp @s 113.5 8 24.5 facing 114.5 14 4.5
+execute as @a[tag=in_game] if score @s ap.teamID matches 2 run tp @s 115.5 8 24.5 facing 114.5 14 4.5
+
+# Nomi delle squadre: ciano la prima, rosso la seconda (in 2v2 tutti i nomi della squadra, separati da " & ")
+data modify storage arenaproject:stand intro set value {step:0,line1:{text:"",color:"aqua",bold:true,extra:[]},line2:{text:"",color:"red",bold:true,extra:[]}}
+execute as @a[tag=in_game] if score @s ap.teamID matches 1 run function arenaproject:match/intro/name {team:1}
+execute as @a[tag=in_game] if score @s ap.teamID matches 2 run function arenaproject:match/intro/name {team:2}
+# Squadra senza nessuno (non dovrebbe succedere): extra vuoto non è un testo valido
+execute unless data storage arenaproject:stand intro.line1.extra[0] run data modify storage arenaproject:stand intro.line1.extra set value ["?"]
+execute unless data storage arenaproject:stand intro.line2.extra[0] run data modify storage arenaproject:stand intro.line2.extra set value ["?"]
+
+# Orologio della presentazione
+stopwatch create arenaproject:match/intro

@@ -1,6 +1,8 @@
 ###########################################################
 ## Chiamata da arenaproject:tick/match_stopwatches       ##
-## (arenaproject:match/round_break, ogni 10 tick)        ##
+## (arenaproject:match/round_break, ogni 10 tick) ||     ##
+## arenaproject:tick/stopwatches (win_break: l'ultimo    ##
+## round passa da match/end/win, non da round/pause)     ##
 ## Esecutore e posizione: un vincitore del round         ##
 ## Prepara un punto a caso tra 8 e 16 blocchi dal        ##
 ## vincitore e ci fa partire un fuoco d'artificio        ##
@@ -16,10 +18,7 @@ execute store result storage arenaproject:game_memory fireworks.distance int 1 r
 execute store result storage arenaproject:game_memory fireworks.life int 1 run random value 15..30
 
 # Colore a caso: rosso acceso, verde chiaro o giallo ambrato
-execute store result storage arenaproject:game_memory fireworks.pick int 1 run random value 0..2
-execute if data storage arenaproject:game_memory fireworks{pick:0} run data modify storage arenaproject:game_memory fireworks.color set value 16718362
-execute if data storage arenaproject:game_memory fireworks{pick:1} run data modify storage arenaproject:game_memory fireworks.color set value 9502608
-execute if data storage arenaproject:game_memory fireworks{pick:2} run data modify storage arenaproject:game_memory fireworks.color set value 16760576
+function arenaproject:match/fireworks/color
 
 # Spostamento, appoggio a terra e lancio
 execute as @e[type=marker,tag=fireworks.point,limit=1] run function arenaproject:match/fireworks/place with storage arenaproject:game_memory fireworks

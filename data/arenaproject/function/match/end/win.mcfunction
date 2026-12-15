@@ -28,6 +28,15 @@ tellraw @a [{"text":"VINCITORE","bold":true,"color":"dark_gray"},{"text":" >> ",
     {"selector":"@a[tag=game.winner]","color":"gold","bold":false},\
     {"text":"!","color":"gray","bold":false}]
 
+## STAND DELLA VITTORIA (arenaproject:match/stand/start, dopo i 5s di win_break)
+# Tag che il cleanup non toglie: chi giocava (ap.finalist) e chi ha vinto (ap.champion, fuochi durante l'annuncio)
+tag @a[tag=in_game] add ap.finalist
+tag @a[tag=game.winner] add ap.champion
+# Nomi dei vincitori per i mannequin
+execute as @a[tag=game.winner] run function arenaproject:match/stand/winner_name
+# Fuochi dell'ultimo round attorno ai vincitori (arenaproject:tick/stopwatches): le esplosioni non tolgono vite
+effect give @a[tag=ap.champion] resistance 6 4 true
+
 ## REGISTRAZIONE PARTITA
 # Fine dell'ultimo round
 function arenaproject:recording/rounds/end

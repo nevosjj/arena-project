@@ -17,7 +17,16 @@ kill @e[type=mannequin,tag=death_mannequin]
 # Anello dell'overtime
 function arenaproject:match/overtime/ring/stop
 
-# Mappa
+# Presentazione (testi giganti) e stand della vittoria (mannequin, orologio, nomi, tag)
+function arenaproject:match/intro/stop
+kill @e[type=mannequin,tag=ap.stand.winner]
+stopwatch remove arenaproject:match/stand
+data remove storage arenaproject:stand winners
+tag @a remove ap.finalist
+tag @a remove ap.champion
+tag @a remove ap.spectator
+
+# Mappa (e stand: sta nella stessa zona)
 fill 89 -30 -1 141 16 50 air
 
 # Dati di setup

@@ -3,7 +3,8 @@
 ## Legge: nevlobby:outbox request (mode, options)       ##
 ## Prepara l'arena senza giocatori: dati del gioco      ##
 ## (ripartono puliti a ogni partita), mappa casuale,    ##
-## record della partita, piazzamento della mappa.       ##
+## record della partita. La mappa la piazza             ##
+## arenaproject:match/intro/end, dopo la presentazione. ##
 ## Accende il tick di Arena (arenaproject:lobby active) ##
 ##########################################################
 
@@ -35,5 +36,4 @@ function arenaproject:match/setup/extract_info with storage arenaproject:map_dat
 function arenaproject:recording/actions/new
 data modify storage arenaproject:match_recorder actual_match.type set from storage nevlobby:outbox request.mode
 
-# Piazzamento della mappa
-function arenaproject:map/place with storage arenaproject:map_data/1v1 temporary
+# La mappa si piazza dopo la presentazione (arenaproject:match/intro/end): lo stand sta nella stessa zona
