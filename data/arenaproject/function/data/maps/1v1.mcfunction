@@ -3,20 +3,20 @@ data modify storage arenaproject:map_data/1v1 list set value [\
         modeName: "1v1", \
         map: [ \
             { \
-                mapName: "Antithetical", \
+                mapName: "Oshanbridges", \
                 mapID: 0, \
-                mapItem: "minecraft:quartz_pillar", \
-                mapStructure: "antithetical",\
+                mapItem: "minecraft:prismarine", \
+                mapStructure: "oshanbridges",\
                 mapBars: "waxed_oxidized_copper_bars",\
-                spawn1: "94 -29 24 -90 0", \
-                spawn2: "134 -29 24 90 0", \
-                bars1: "96 -29 23 96 -27 25",\
-                bars2: "132 -27 23 132 -29 25",\
-                powerup_spawns: ["114 -29 9", "114 -29 39"],\
-                spectate: "114 -20 2 0 30",\
+                spawn1: "94 -28 24 -90 0", \
+                spawn2: "134 -28 24 90 0", \
+                bars1: "131 -28 23 131 -25 25",\
+                bars2: "97 -28 23 97 -25 25",\
+                powerup_spawns: ["129 -21 24", "99 -21 24"],\
+                spectate: "114 -17 2 0 30",\
                 ring: {x1:90,x2:138,z1:0,z2:48,y:-30,height:48},\
-                ring_centers: [{x:114,z:24}, {x:114,z:24}, {x:114,z:24}, {x:114,z:24}],\
-                npcDistance: 1,\
+                ring_centers: [{x:114,z:41}, {x:114,z:7}, {x:125,z:24}, {x:103,z:24}],\
+                npcDistance: 2,\
             }, \
             { \
                 mapName: "Claydusk", \
@@ -31,7 +31,7 @@ data modify storage arenaproject:map_data/1v1 list set value [\
                 powerup_spawns: ["114 -26 36", "114 -26 4"],\
                 spectate: "114 -14 2 0 30",\
                 ring: {x1:90,x2:138,z1:0,z2:41,y:-30,height:48},\
-                ring_centers: [{x:114,z:20}, {x:114,z:20}, {x:114,z:20}, {x:114,z:20}],\
+                ring_centers: [{x:114,z:15}, {x:114,z:25}, {x:129,z:4}, {x:99,z:36}],\
                 npcDistance: 2,\
             } \
         ] \

@@ -21,7 +21,8 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
         {name:"Nuovi contenuti", lines:[\
             "Selezione delle abilità: nuovo menu con icone, descrizioni e statistiche di ogni abilità.",\
             "Puoi scegliere un'abilità a caso, per un solo tipo o per tutti.",\
-            "NPC nella stanza di spawn: cliccalo per riaprire il menu e cambiare abilità fino a 5 secondi prima che si aprano i cancelli."\
+            "NPC nella stanza di spawn: cliccalo per riaprire il menu e cambiare abilità fino a 5 secondi prima che si aprano i cancelli.",\
+            "Nuova mappa: Oshanbridges."\
         ]},\
         {name:"Bilanciamento", lines:[\
             {title:"Generale"},\
@@ -30,13 +31,15 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             "Resistenza al knockback: 50% → 0%.",\
             {name:"Anti-camp", type:"new", text:"se non dai né ricevi colpi per 10 secondi, il tuo contorno diventa visibile a tutti, anche attraverso i muri. Torni nascosto appena combatti."},\
             {title:"Overtime"},\
-            {name:"Anello", type:"new", text:"una zona rossa parte dai bordi della mappa e si stringe di 1 blocco ogni 2 secondi, fino a 3x3."},\
+            {name:"Anello", type:"new", text:"una zona rossa parte dai bordi della mappa e si stringe di 1 blocco ogni 2 secondi verso un punto scelto a caso, fino a 3x3."},\
             {name:"Veleno", changes:[\
                 {type:"rework", text:"colpisce solo chi è fuori dall'anello"},\
                 {type:"rework", text:"20 HP → 2% della vita attuale al secondo (minimo 5 HP)"}\
             ]},\
             "Inizio: 100 → 120 secondi.",\
             "Aumento dei danni: 50% → 33%.",\
+            {title:"Mappe"},\
+            {name:"Antithetical", type:"removed", text:"mappa rimossa, al suo posto arriva Oshanbridges."},\
             {title:"Power-up"},\
             {name:"Ringiovanimento (prima Cura)", changes:[\
                 {type:"nerf", text:"cura rigenerativa 250 → 200 HP"},\
