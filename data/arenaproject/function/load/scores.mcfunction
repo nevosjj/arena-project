@@ -1,5 +1,5 @@
 # Scoreboards.
-tellraw @a [{"text":"[","color":"dark_gray"},{"text":"Scoreboard","color":"#f5ace5","bold":true},\
+tellraw @a [{"text":" │ ├─ ","color":"dark_gray"},{"text":"[","color":"dark_gray"},{"text":"Scoreboard","color":"#f5ace5","bold":false},\
     {"text":"]","color":"dark_gray","bold":false},{"text":" Scoreboards..","color":"gray"}]
 
 # Temporanee
