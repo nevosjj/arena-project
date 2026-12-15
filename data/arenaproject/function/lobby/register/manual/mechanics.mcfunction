@@ -91,14 +91,14 @@ data modify storage nevlobby:games list[-1].manual.sections[3].entries append va
             "Comincia un po' di tempo dopo l'apertura dei cancelli e dura fino a fine round",\
             "Aumenta tutti i danni di colpi e abilità",\
             "Un anello rosso parte dai bordi della mappa e si stringe fino a lasciare poco spazio",\
-            "Chi è fuori dall'anello perde punti salute ogni secondo per il veleno, anche con una Barriera",\
+            "Chi è fuori dall'anello perde punti salute ogni mezzo secondo per il veleno, anche con una Barriera",\
             "Il veleno non uccide: ti lascia almeno 1 punto salute",\
             "Non compaiono altri power-up"\
         ],\
         stats:[\
             {label:"Inizio",value:"dopo 120 secondi"},\
             {label:"Danni",value:"+33%"},\
-            {label:"Veleno",value:"2% della vita attuale al secondo, minimo 5 punti salute"},\
+            {label:"Veleno",value:"2% della vita attuale ogni mezzo secondo, minimo 5 punti salute"},\
             {label:"Velocità dell'anello",value:"1 blocco ogni 2 secondi per lato"},\
             {label:"Dimensione finale",value:"3x3 blocchi"}\
         ]}

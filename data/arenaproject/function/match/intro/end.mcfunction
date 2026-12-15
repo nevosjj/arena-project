@@ -1,5 +1,5 @@
 ##########################################################
-## Chiamata da arenaproject:match/intro/tick (11s)      ##
+## Chiamata da arenaproject:match/intro/tick (end)      ##
 ## Fine della presentazione: testi e stand tolti,       ##
 ## mappa piazzata, spettatori al loro punto, poi come   ##
 ## prima: tp agli spawn, cancelli, selezione            ##

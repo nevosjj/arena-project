@@ -23,8 +23,17 @@ place template arenaproject:props/playerstand 110 0 20
 execute as @a[tag=in_game] if score @s ap.teamID matches 1 run tp @s 113.5 8 24.5 facing 114.5 14 4.5
 execute as @a[tag=in_game] if score @s ap.teamID matches 2 run tp @s 115.5 8 24.5 facing 114.5 14 4.5
 
+# TEMPI DELLA PRESENTAZIONE (secondi dall'arrivo sullo stand): si cambiano solo qui.
+# announce "Ecco i partecipanti!", first prima squadra, versus VS, second seconda squadra, end inizio della partita.
+# Il conto alla rovescia (3 colpi, uno al secondo) segue end da solo: end-3, end-2, end-1
+data modify storage arenaproject:stand intro set value {step:0,beat:0,announce:1,first:4,versus:6,second:7,end:10}
+execute store result storage arenaproject:stand intro.count1 int 1 run compute default integer arenaproject:match/intro/countdown/1
+execute store result storage arenaproject:stand intro.count2 int 1 run compute default integer arenaproject:match/intro/countdown/2
+execute store result storage arenaproject:stand intro.count3 int 1 run compute default integer arenaproject:match/intro/countdown/3
+
 # Nomi delle squadre: ciano la prima, rosso la seconda (in 2v2 tutti i nomi della squadra, separati da " & ")
-data modify storage arenaproject:stand intro set value {step:0,line1:{text:"",color:"aqua",bold:true,extra:[]},line2:{text:"",color:"red",bold:true,extra:[]}}
+data modify storage arenaproject:stand intro.line1 set value {text:"",color:"aqua",bold:true,extra:[]}
+data modify storage arenaproject:stand intro.line2 set value {text:"",color:"red",bold:true,extra:[]}
 execute as @a[tag=in_game] if score @s ap.teamID matches 1 run function arenaproject:match/intro/name {team:1}
 execute as @a[tag=in_game] if score @s ap.teamID matches 2 run function arenaproject:match/intro/name {team:2}
 # Squadra senza nessuno (non dovrebbe succedere): extra vuoto non è un testo valido

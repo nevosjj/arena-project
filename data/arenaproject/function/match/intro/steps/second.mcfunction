@@ -1,5 +1,5 @@
 ##########################################################
-## Chiamata da arenaproject:match/intro/tick (8s)       ##
+## Chiamata da arenaproject:match/intro/tick (second)   ##
 ## Nome della seconda squadra sotto il VS (rosso),      ##
 ## con il suono grande                                  ##
 ##########################################################

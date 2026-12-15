@@ -1,15 +1,15 @@
 #################################################################
 ## Chiamata da arenaproject:match/overtime/neon (ogni secondo) ##
-## Veleno e avviso a chi è fuori, poi le pareti avanzano di    ##
-## mezzo blocco. Ogni parete si ferma a 3x3 attorno al blocco  ##
-## centrale                                                    ##
+## Avviso a chi è fuori, poi le pareti avanzano di mezzo       ##
+## blocco. Ogni parete si ferma a 3x3 attorno al blocco        ##
+## centrale. Il veleno è a parte:                              ##
+## arenaproject:match/overtime/poison_tick                     ##
 #################################################################
 
 # Dove sono arrivate le pareti
 function arenaproject:match/overtime/ring/box
 
-# Fuori: veleno, e avviso rinfrescato (dura poco più di un secondo)
-execute as @a[tag=overtime.outside] if score @s ap.stat.current_health matches 2.. at @s run function arenaproject:match/overtime/poison
+# Fuori: avviso rinfrescato (dura poco più di un secondo)
 execute as @a[tag=overtime.outside] run function arenaproject:match/overtime/ring/outside
 
 # Già 3x3

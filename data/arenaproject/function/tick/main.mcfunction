@@ -69,6 +69,8 @@ execute unless score #round_ended ap.bool matches 1 as @a[tag=in_game,tag=energy
 
 ## Anello dell'overtime: chi è fuori
 execute if data storage arenaproject:game_memory ring.dx run function arenaproject:match/overtime/ring/tick with storage arenaproject:game_memory ring
+# Veleno a chi è fuori, ogni overtimePoisonTicks tick
+execute if data storage arenaproject:game_memory ring.dx run function arenaproject:match/overtime/poison_tick with storage arenaproject:match_data/1v1 list.1v1
 
 ## Melodie degli avvisi (ricariche pronte, vita bassa)
 execute as @a[tag=in_game] at @s run function arenaproject:melody/tick

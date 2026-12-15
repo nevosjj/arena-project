@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:sub",
+  "left": { "type": "minecraft:storage", "storage": "arenaproject:stand", "path": "intro.end", "fallback": 10 },
+  "right": 3
+}

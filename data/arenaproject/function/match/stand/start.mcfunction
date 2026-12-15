@@ -1,10 +1,10 @@
 ##########################################################
 ## Chiamata da arenaproject:tick/stopwatches            ##
-## (arenaproject:match/win_break, dopo i 5s di annuncio)##
+## (arenaproject:match/win_break, dopo 3s di annuncio)  ##
 ## Stand della vittoria: mappa svuotata, stand di       ##
 ## nuovo (stessa posizione), giocatori (ap.finalist) e  ##
 ## spettatori sopra, tutti in spettatore, mannequin dei ##
-## vincitori al centro. Dura 5s (stopwatch              ##
+## vincitori al centro. Dura 7s (stopwatch              ##
 ## arenaproject:match/stand), poi                       ##
 ## arenaproject:match/end/teleport                      ##
 ##########################################################

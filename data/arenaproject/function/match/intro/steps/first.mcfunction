@@ -1,5 +1,5 @@
 ##########################################################
-## Chiamata da arenaproject:match/intro/tick (5s)       ##
+## Chiamata da arenaproject:match/intro/tick (first)    ##
 ## Nome della prima squadra in cielo (ciano), con il    ##
 ## suono grande                                         ##
 ##########################################################

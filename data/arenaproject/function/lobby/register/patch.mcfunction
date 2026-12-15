@@ -22,7 +22,12 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             "Selezione delle abilità: nuovo menu con icone, descrizioni e statistiche di ogni abilità.",\
             "Puoi scegliere un'abilità a caso, per un solo tipo o per tutti.",\
             "NPC nella stanza di spawn: cliccalo per riaprire il menu e cambiare abilità fino a 5 secondi prima che si aprano i cancelli.",\
-            "Nuova mappa: Oshanbridges."\
+            "Nuova mappa: Oshanbridges.",\
+            {title:"Festeggiamenti!"},\
+            {name:"Presentazione della partita", type:"new", text:"si parte da un palco sospeso in cielo! I nomi dei due sfidanti compaiono giganti uno dopo l'altro, ciano contro rosso, con tanto di VS tra i due. Poi tre colpi di conto alla rovescia... e si combatte!"},\
+            {name:"Fine round", type:"new", text:"chi vince il round si gode qualche secondo di fuochi d'artificio tutt'intorno."},\
+            {name:"Stand della vittoria", type:"new", text:"la vittoria si festeggia in grande! Dopo l'annuncio tutti tornano sul palco, dove la statua del vincitore, con la sua skin, gira su se stessa e tira pugni all'aria in mezzo a un'esplosione di fuochi d'artificio."},\
+            "Anche gli spettatori salgono sul palco: presentazione e festeggiamenti si guardano insieme a chi gioca."\
         ]},\
         {name:"Bilanciamento", lines:[\
             {title:"Generale"},\
@@ -34,7 +39,7 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             {name:"Anello", type:"new", text:"una zona rossa parte dai bordi della mappa e si stringe di 1 blocco ogni 2 secondi verso un punto scelto a caso, fino a 3x3."},\
             {name:"Veleno", changes:[\
                 {type:"rework", text:"colpisce solo chi è fuori dall'anello"},\
-                {type:"rework", text:"20 HP → 2% della vita attuale al secondo (minimo 5 HP)"}\
+                {type:"rework", text:"20 HP al secondo → 2% della vita attuale ogni mezzo secondo (minimo 5 HP)"}\
             ]},\
             "Inizio: 100 → 120 secondi.",\
             "Aumento dei danni: 50% → 33%.",\
@@ -89,6 +94,8 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
         ]},\
         {name:"QOL", lines:[\
             "Tempo per scegliere le abilità: 25 → 55 secondi.",\
+            "Pausa tra un round e l'altro: 3 → 5 secondi.",\
+            "Veleno dell'overtime: nuovo suono quando colpisce, e lo sentono anche i giocatori vicini.",\
             "Power-up: l'annuncio dice quale sta arrivando, con una melodia diversa per ogni tipo.",\
             "Power-up: la zona di comparsa è illuminata e più visibile, con un conto alla rovescia sonoro negli ultimi 3 secondi.",\
             "Nuovi suoni dei colpi: corpo a corpo e abilità ora si distinguono, e la combo ha un suono tutto suo.",\

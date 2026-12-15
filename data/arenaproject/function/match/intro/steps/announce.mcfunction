@@ -1,5 +1,5 @@
 ##########################################################
-## Chiamata da arenaproject:match/intro/tick (2s)       ##
+## Chiamata da arenaproject:match/intro/tick (announce) ##
 ## Title vuoto, subtitle "Ecco i partecipanti!" a chi   ##
 ## è sullo stand (giocatori e spettatori)               ##
 ##########################################################

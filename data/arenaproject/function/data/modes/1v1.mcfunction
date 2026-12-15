@@ -6,6 +6,8 @@
 ## si cambia un default qui, va cambiato anche lì.      ##
 ## campTime: tick senza combattere prima di illuminarsi ##
 ## (arenaproject:match/anticamp/tick)                   ##
+## overtimePoisonTicks: tick tra un colpo di veleno e   ##
+## l'altro (arenaproject:match/overtime/poison_tick)    ##
 ##########################################################
 
 data modify storage arenaproject:match_data/1v1 list set value {\
@@ -20,6 +22,7 @@ data modify storage arenaproject:match_data/1v1 list set value {\
             overtimeDamage:33,\
             overtimePoison:2,\
             overtimePoisonMin:5,\
+            overtimePoisonTicks:10,\
             campTime:200,\
             maxHealth:2000,\
             attack:10,\

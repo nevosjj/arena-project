@@ -1,14 +1,16 @@
-#####################################################################
-## Chiamata da arenaproject:match/overtime/ring/step               ##
-## Esecutore: un giocatore fuori dall'anello con almeno 2 HP       ##
-## Avvelena il giocatore ogni secondo di overtimePoison%           ##
-## della vita attuale, minimo overtimePoisonMin                    ##
-## (arenaproject:match/overtime/poison). Non uccide: la vita resta ##
-## almeno a 1.                                                     ##
-#####################################################################
+###############################################################
+## Chiamata da arenaproject:match/overtime/poison_tick       ##
+## Esecutore: un giocatore fuori dall'anello con almeno 2 HP ##
+## Un colpo di veleno: overtimePoison% della vita attuale,   ##
+## minimo overtimePoisonMin (provider                        ##
+## arenaproject:match/overtime/poison). Non uccide: la vita  ##
+## resta almeno a 1. Suoni: puntura e danno del giocatore    ##
+## a pitch 0.8, a volume 1 per tutti i giocatori vicini      ##
+###############################################################
 
-# Feedback
-playsound minecraft:entity.player.hurt_sweet_berry_bush ui @s ~ ~ ~ 0.1 2 0.1
+# Feedback: puntura e danno del giocatore, sentiti da tutti i giocatori vicini
+playsound entity.puffer_fish.sting player @a ~ ~ ~ 1 1
+playsound entity.player.hurt player @a ~ ~ ~ 1 0.8
 
 # Riduzione vita
 execute store result score @s ap.temp run compute entity @s integer arenaproject:match/overtime/poison
@@ -17,3 +19,6 @@ execute if score @s ap.stat.current_health matches ..0 run scoreboard players se
 
 # Update display
 function arenaproject:match/display/update
+
+# Actionbar subito con la vita nuova (non aspetta il secondo di arenaproject:tick/1second)
+function arenaproject:health/auxiliary/actionbar

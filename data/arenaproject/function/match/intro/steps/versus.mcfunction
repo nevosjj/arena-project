@@ -1,5 +1,5 @@
 ##########################################################
-## Chiamata da arenaproject:match/intro/tick (7s)       ##
+## Chiamata da arenaproject:match/intro/tick (versus)   ##
 ## "VS" sotto il primo nome                             ##
 ##########################################################
 
