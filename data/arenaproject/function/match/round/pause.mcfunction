@@ -1,6 +1,6 @@
 ################################################################################
 ## Chiamata da arenaproject:match/round/check_life                            ##
-## La funzione crea un stopwatch di 3 secondi prima di passare al nuovo round ##
+## La funzione crea un stopwatch di 5 secondi prima di passare al nuovo round ##
 ## annunciando chi ha vinto                                                   ##
 ################################################################################
 
@@ -39,6 +39,10 @@ stopwatch create arenaproject:match/round_break
 tag @s add round.loser
 # Vincitore
 execute as @a[tag=in_game] unless score @s ap.death matches 1.. run tag @s add round.winner
+
+# Festeggiamenti (arenaproject:match/fireworks/launch): i vincitori non subiscono le esplosioni dei fuochi
+# d'artificio, che toglierebbero cuori vanilla (le vite). Il perdente è in spettatore
+effect give @a[tag=round.winner] resistance 6 4 true
 
 # Annuncia vincitore
 playsound minecraft:block.beacon.power_select ui @a ~ ~ ~ 10 1

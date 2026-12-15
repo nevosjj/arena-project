@@ -37,6 +37,9 @@ bossbar set arenaproject:match/timer visible true
 function arenaproject:match/overtime/stop
 stopwatch remove arenaproject:match/round_break
 
+# Fuochi d'artificio dei festeggiamenti ancora in volo (non devono esplodere vicino a nessuno)
+kill @e[type=firework_rocket]
+
 # Evocazioni del round precedente
 function arenaproject:summon/cleanup
 
