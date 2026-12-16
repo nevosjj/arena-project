@@ -5,4 +5,4 @@
 ## sentito da tutti                                       ##
 ############################################################
 
-execute as @a at @s run playsound entity.piglin_brute.angry voice @s ~ ~ ~ 1 1
+execute as @a at @s run playsound entity.piglin_brute.angry voice @s ~ ~ ~ 1 1.5

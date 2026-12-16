@@ -5,4 +5,4 @@
 ## dell'annuncio, sentito da tutti                        ##
 ############################################################
 
-execute as @a at @s run playsound entity.wandering_trader.drink_milk voice @s ~ ~ ~ 1 1
+execute as @a at @s run playsound entity.wandering_trader.drink_milk voice @s ~ ~ ~ 1 0.9

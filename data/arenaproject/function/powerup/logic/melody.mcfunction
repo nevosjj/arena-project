@@ -9,11 +9,11 @@
 #############################################################
 
 execute if score @s ap.powerup.melody matches 1 as @a at @s run playsound block.note_block.snare voice @s ~ ~ ~ 1 1.2
-execute if score @s ap.powerup.melody matches 2 as @a at @s run playsound block.note_block.snare voice @s ~ ~ ~ 1 1
-execute if score @s ap.powerup.melody matches 3 as @a at @s run playsound block.note_block.snare voice @s ~ ~ ~ 1 0.9
-execute if score @s ap.powerup.melody matches 5 as @a at @s run playsound block.note_block.snare voice @s ~ ~ ~ 1 1.2
-execute if score @s ap.powerup.melody matches 6 as @a at @s run playsound block.note_block.snare voice @s ~ ~ ~ 1 1
-execute if score @s ap.powerup.melody matches 7 as @a at @s run playsound block.note_block.snare voice @s ~ ~ ~ 1 0.9
+execute if score @s ap.powerup.melody matches 3 as @a at @s run playsound block.note_block.snare voice @s ~ ~ ~ 1 1
+execute if score @s ap.powerup.melody matches 5 as @a at @s run playsound block.note_block.snare voice @s ~ ~ ~ 1 0.9
+execute if score @s ap.powerup.melody matches 9 as @a at @s run playsound block.note_block.snare voice @s ~ ~ ~ 1 1.2
+execute if score @s ap.powerup.melody matches 11 as @a at @s run playsound block.note_block.snare voice @s ~ ~ ~ 1 1
+execute if score @s ap.powerup.melody matches 13 as @a at @s run playsound block.note_block.snare voice @s ~ ~ ~ 1 0.9
 
 # Suono del tipo
-$execute if score @s ap.powerup.melody matches 8 run function arenaproject:powerup/types/$(type)/melody
+$execute if score @s ap.powerup.melody matches 15 run function arenaproject:powerup/types/$(type)/melody
