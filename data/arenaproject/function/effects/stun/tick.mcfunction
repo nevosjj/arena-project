@@ -17,3 +17,4 @@ execute if entity @s[tag=energy.activated] run function arenaproject:effects/stu
 
 scoreboard players remove @s ap.effect.stunned 1
 execute if score @s ap.effect.stunned matches ..0 run function arenaproject:effects/stun/end
+execute unless score @s ap.effect.stunned matches 0.. run function arenaproject:health/auxiliary/actionbar

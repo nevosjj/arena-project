@@ -17,3 +17,5 @@ $scoreboard players set @s ap.effect.immobilized $(duration)
 # -1 add_multiplied_total = x0: resta 0 qualunque altro modificatore ci sia
 attribute @s minecraft:movement_speed modifier add arenaproject:effect/immobilized -1 add_multiplied_total
 attribute @s minecraft:jump_strength modifier add arenaproject:effect/immobilized -1 add_multiplied_total
+
+function arenaproject:health/auxiliary/actionbar

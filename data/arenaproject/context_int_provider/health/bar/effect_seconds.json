@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:div",
+  "left": {
+    "type": "minecraft:add",
+    "inputs": [
+      { "type": "minecraft:storage", "storage": "arenaproject:game_memory", "path": "bar.effect.ticks", "fallback": 0 },
+      19
+    ]
+  },
+  "right": 20
+}

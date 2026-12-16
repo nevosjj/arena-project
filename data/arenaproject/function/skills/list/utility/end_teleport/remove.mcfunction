@@ -10,3 +10,4 @@ execute unless score @s ap.end_teleport.counter matches ..0 run return run score
 scoreboard players reset @s ap.end_teleport.counter
 attribute @s minecraft:movement_speed modifier remove arenaproject:end_teleport/speed
 tag @s remove end_teleport.speed
+function arenaproject:health/auxiliary/actionbar

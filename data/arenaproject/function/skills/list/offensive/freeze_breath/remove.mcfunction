@@ -5,3 +5,4 @@ scoreboard players reset @s ap.freeze_breath.counter
 attribute @s minecraft:movement_speed modifier remove arenaproject:freeze_breath/slow
 attribute @s minecraft:jump_strength modifier remove arenaproject:freeze_breath/jump_slow
 tag @s remove freeze_breath.slowed
+function arenaproject:health/auxiliary/actionbar

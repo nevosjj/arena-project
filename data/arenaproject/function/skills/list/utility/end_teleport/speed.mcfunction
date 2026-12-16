@@ -11,3 +11,4 @@ $scoreboard players set @p[tag=end_teleport.player] ap.end_teleport.counter $(du
 tag @p[tag=end_teleport.player] add end_teleport.speed
 execute as @p[tag=end_teleport.player] run attribute @s movement_speed modifier remove arenaproject:end_teleport/speed
 $execute as @p[tag=end_teleport.player] run attribute @s movement_speed modifier add arenaproject:end_teleport/speed $(speedFactor) add_multiplied_base
+execute as @p[tag=end_teleport.player] run function arenaproject:health/auxiliary/actionbar

@@ -11,3 +11,4 @@ execute unless entity @s[tag=powerup.berserk] run function arenaproject:powerup/
 
 # Durata
 $scoreboard players set @s ap.powerup.berserk_timer $(duration)
+function arenaproject:health/auxiliary/actionbar

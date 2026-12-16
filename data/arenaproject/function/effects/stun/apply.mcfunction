@@ -22,3 +22,4 @@ execute if entity @s[tag=energy.activated] run function arenaproject:effects/stu
 
 # Feedback
 execute at @s run playsound minecraft:item.trident.return voice @a ~ ~ ~ 2 0.8
+function arenaproject:health/auxiliary/actionbar
