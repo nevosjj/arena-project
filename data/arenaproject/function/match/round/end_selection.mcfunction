@@ -1,6 +1,14 @@
 # Rimozione cancelli
 function arenaproject:map/open with storage arenaproject:map_data/1v1 temporary
 
+# Ricarica iniziale (prima dei vetri: arenaproject:skills/activations/flow/unavailable ne legge i secondi)
+scoreboard players set @a[tag=in_game] ap.cooldown.support_timer 5
+scoreboard players set @a[tag=in_game] ap.cooldown.utility_timer 5
+execute as @a[tag=in_game] run scoreboard players operation @s ap.cooldown.ultimate_timer = @s ap.cooldown.ultimate
+tag @a[tag=in_game] add utility_down
+tag @a[tag=in_game] add support_down
+tag @a[tag=in_game] add ultimate_down
+
 # Distribuzione oggetti da combattimento
 execute as @a[tag=in_game] run function arenaproject:outfit/clear
 execute as @a[tag=in_game] run function arenaproject:skills/auxiliary/sword/give {reach:3.0}
@@ -12,14 +20,6 @@ execute as @a[tag=in_game] run function arenaproject:skills/activations/flow/una
 # La portata degli attacchi viene da attack_range solo sulla spada (arenaproject:skills/auxiliary/sword/give): abilità e vetri non colpiscono
 # Torna a 3.0 a fine round (arenaproject:match/round/pause, arenaproject:match/end/cleanup)
 execute as @a[tag=in_game] run attribute @s minecraft:entity_interaction_range base set 0.0
-
-# Ricarica iniziale
-scoreboard players set @a[tag=in_game] ap.cooldown.support_timer 5
-scoreboard players set @a[tag=in_game] ap.cooldown.utility_timer 5
-execute as @a[tag=in_game] run scoreboard players operation @s ap.cooldown.ultimate_timer = @s ap.cooldown.ultimate
-tag @a[tag=in_game] add utility_down
-tag @a[tag=in_game] add support_down
-tag @a[tag=in_game] add ultimate_down
 
 # Rimozione orologio
 stopwatch remove arenaproject:match/first_timer

@@ -1,9 +1,10 @@
-###########################################################
-## Chiamata da arenaproject:skills/auxiliary/slots/check ##
-## Esecutore: il giocatore | Macro: slot (0-3), type     ##
-## Toglie l'oggetto da dove è finito (inventario, mano   ##
-## sinistra, cursore, a terra) e rimette la copia        ##
-###########################################################
+##########################################################################
+## Chiamata da arenaproject:skills/auxiliary/slots/check ||             ##
+## arenaproject:effects/stun/end || arenaproject:skills/cooldowns/glass ##
+## Esecutore: il giocatore | Macro: slot (0-3), type                    ##
+## Toglie l'oggetto da dove è finito (inventario, mano                  ##
+## sinistra, cursore, a terra) e rimette la copia                       ##
+##########################################################################
 
 # Via l'originale
 $function arenaproject:skills/auxiliary/slots/clean {slot:$(slot),type:"$(type)"}
