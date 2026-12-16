@@ -1,11 +1,11 @@
-############################################################
-## Chiamata da arenaproject:health/auxiliary/actionbar    ##
-## Esecutore: un giocatore della partita                  ##
-## Macro: objective (durata in tick), sprite (atlante gui ##
-## mob_effect/*), color (secondi)                         ##
-## Secondi rimasti arrotondati per eccesso, poi la parte  ##
-## dell'effetto in game_memory bar.effects                ##
-############################################################
+#################################################################
+## Chiamata da arenaproject:health/auxiliary/actionbar_effects ##
+## Esecutore: un giocatore della partita                       ##
+## Macro: objective (durata in tick), sprite (atlante gui      ##
+## mob_effect/*), color (secondi)                              ##
+## Secondi rimasti arrotondati per difetto, poi la parte       ##
+## dell'effetto in game_memory bar.effects                     ##
+#################################################################
 
 $execute store result storage arenaproject:game_memory bar.effect.ticks int 1 run scoreboard players get @s $(objective)
 execute store result storage arenaproject:game_memory bar.effect.seconds int 1 run compute default integer arenaproject:health/bar/effect_seconds

@@ -2,7 +2,8 @@
 ## Chiamata da arenaproject:skills/cooldowns/{utility,    ##
 ## support,ultimate} || arenaproject:skills/activations/  ##
 ## flow/unavailable                                       ##
-## Esecutore: il giocatore | Macro: slot (1-3), type      ##
+## Esecutore: il giocatore con ap.pref.bar_cooldowns = 2  ##
+## Macro: slot (1-3), type                                ##
 ## Quantità del vetro IN RICARICA = secondi rimasti       ##
 ## (ap.cooldown.<type>_timer; sopra 99 resta 99, il       ##
 ## max_stack_size del vetro). Si cambia la copia in       ##

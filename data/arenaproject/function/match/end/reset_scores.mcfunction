@@ -187,6 +187,9 @@ scoreboard players reset * ap.pref.bar_recent
 scoreboard players reset * ap.pref.recent_ticks
 scoreboard players reset * ap.pref.bar_regen
 scoreboard players reset * ap.pref.bar_combo
+scoreboard players reset * ap.pref.bar_barrier
+scoreboard players reset * ap.pref.bar_effects
+scoreboard players reset * ap.pref.bar_cooldowns
 scoreboard players reset * ap.pref.chat_damage
 scoreboard players reset * ap.pref.chat_heal
 scoreboard players reset * ap.pref.ult_ready

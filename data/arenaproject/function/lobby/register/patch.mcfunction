@@ -103,7 +103,11 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             "Le abilità di Utilità ora si chiamano abilità di Controllo.",\
             "Barriera e Rigenerazione si riconoscono dalle particelle: gialle per la prima, rosa per la seconda.",\
             "Statistiche della partita: aggiunti i danni assorbiti dalla barriera.",\
-            "Manuale: nuova sezione Meccaniche, con le regole su round, XP, combo, ricariche, overtime e anti-camp."\
+            "Manuale: nuova sezione Meccaniche, con le regole su round, XP, combo, ricariche, overtime e anti-camp.",\
+            {title:"Actionbar"},\
+            {name:"Effetti attivi", type:"new", text:"in fondo all'actionbar compaiono le icone degli effetti che hai addosso, con i secondi che mancano alla fine."},\
+            {name:"Numeri sui vetri", type:"new", text:"durante la ricarica, la quantità del vetro al posto dell'abilità è il numero di secondi che mancano."},\
+            {name:"Impostazioni", type:"new", text:"nella sezione Actionbar puoi scegliere dove vedere le ricariche (actionbar lunghe, actionbar corte o numeri sui vetri) e se mostrare effetti e barriera."}\
         ]},\
         {name:"Bugfix", lines:[\
             "Risolto: l'overtime a volte restava attivo nel round successivo.",\

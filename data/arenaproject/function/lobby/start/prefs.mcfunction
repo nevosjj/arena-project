@@ -15,6 +15,12 @@ execute store result score @s ap.pref.bar_health run data get storage arenaproje
 execute store result score @s ap.pref.bar_recent run data get storage arenaproject:lobby temp.prefs.barRecent
 execute store result score @s ap.pref.bar_regen run data get storage arenaproject:lobby temp.prefs.barRegen
 execute store result score @s ap.pref.bar_combo run data get storage arenaproject:lobby temp.prefs.barCombo
+execute store result score @s ap.pref.bar_barrier run data get storage arenaproject:lobby temp.prefs.barBarrier
+execute store result score @s ap.pref.bar_effects run data get storage arenaproject:lobby temp.prefs.barEffects
+# Ricariche (choice, testo): 0 actionbar lunghe, 1 corte, 2 numeri sui vetri
+scoreboard players set @s ap.pref.bar_cooldowns 0
+execute if data storage arenaproject:lobby temp.prefs{barCooldowns:"short"} run scoreboard players set @s ap.pref.bar_cooldowns 1
+execute if data storage arenaproject:lobby temp.prefs{barCooldowns:"glass"} run scoreboard players set @s ap.pref.bar_cooldowns 2
 # Durata dei danni recenti: da secondi a tick
 execute store result score @s ap.pref.recent_ticks run data get storage arenaproject:lobby temp.prefs.barRecentTime 20
 

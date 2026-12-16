@@ -180,6 +180,9 @@ scoreboard objectives add ap.pref.bar_recent dummy
 scoreboard objectives add ap.pref.recent_ticks dummy
 scoreboard objectives add ap.pref.bar_regen dummy
 scoreboard objectives add ap.pref.bar_combo dummy
+scoreboard objectives add ap.pref.bar_barrier dummy
+scoreboard objectives add ap.pref.bar_effects dummy
+scoreboard objectives add ap.pref.bar_cooldowns dummy
 scoreboard objectives add ap.pref.chat_damage dummy
 scoreboard objectives add ap.pref.chat_heal dummy
 scoreboard objectives add ap.pref.ult_ready dummy

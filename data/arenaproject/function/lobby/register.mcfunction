@@ -60,10 +60,17 @@ data modify storage nevlobby:games list append value {\
     ],\
     prefs:[\
         {section:"actionbar", id:"barHealth", name:"HP", type:"bool", default:1, description:"La tua vita"},\
+        {section:"actionbar", id:"barBarrier", name:"Barriera", type:"bool", default:1, description:"Punti barriera rimasti, tra parentesi"},\
         {section:"actionbar", id:"barRecent", name:"Danni recenti", type:"bool", default:1, description:"Danni subiti da poco, tra parentesi"},\
         {section:"actionbar", id:"barRecentTime", name:"Durata danni recenti", prefix:"", suffix:" s", default:2, min:1, max:10, step:1, description:"Dopo quanti secondi senza danni si azzerano"},\
         {section:"actionbar", id:"barRegen", name:"Rigenerazione", type:"bool", default:1, description:"Vita rigenerativa rimasta, tra parentesi"},\
         {section:"actionbar", id:"barCombo", name:"Colpi combo XP", type:"bool", default:1, description:"Colpi consecutivi su quelli necessari per il bonus XP"},\
+        {section:"actionbar", id:"barCooldowns", name:"Ricariche", type:"choice", default:"long", description:"Dove vedere i secondi di ricarica delle abilità", choices:[\
+            {id:"long", name:"Actionbar lunghe", description:"CTRL, SUPP e ULT nell'actionbar"},\
+            {id:"short", name:"Actionbar corte", description:"C, S e U nell'actionbar"},\
+            {id:"glass", name:"Numeri sui vetri", description:"La quantità del vetro è il numero di secondi rimasti"}\
+        ]},\
+        {section:"actionbar", id:"barEffects", name:"Effetti", type:"bool", default:1, description:"Effetti attivi con i secondi rimasti, in fondo"},\
         {section:"alerts", id:"ultReady", name:"Suprema pronta", type:"bool", default:1, description:"Melodia quando l'abilità suprema è pronta"},\
         {section:"alerts", id:"utilReady", name:"Controllo pronta", type:"bool", default:1, description:"Melodia quando l'abilità di controllo è pronta"},\
         {section:"alerts", id:"suppReady", name:"Supporto pronta", type:"bool", default:1, description:"Melodia quando l'abilità di supporto è pronta"},\
