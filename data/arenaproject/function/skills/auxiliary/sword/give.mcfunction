@@ -1,5 +1,5 @@
 ###########################################################################################
-## Chiamata da arenaproject:match/round/end_selection || new e flame_sword (setup/reset) ##
+## Chiamata da arenaproject:match/round/end_selection || new e crimson_fangs (setup/end) ##
 ## Esecutore: il giocatore | Macro: reach (portata attacco, blocchi)                     ##
 ## La portata degli attacchi è data da attack_range sull'oggetto:                        ##
 ## entity_interaction_range è 0 durante il round (niente interazioni                     ##

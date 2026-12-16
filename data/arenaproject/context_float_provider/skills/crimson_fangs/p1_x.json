@@ -1,0 +1,67 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    {
+      "type": "minecraft:mul",
+      "inputs": [
+        {
+          "type": "minecraft:add",
+          "inputs": [
+            {
+              "type": "minecraft:storage",
+              "storage": "arenaproject:game_memory",
+              "path": "fangs.v0.x",
+              "fallback": 0
+            },
+            {
+              "type": "minecraft:storage",
+              "storage": "arenaproject:game_memory",
+              "path": "fangs.v2.x",
+              "fallback": 0
+            }
+          ]
+        },
+        0.5
+      ]
+    },
+    {
+      "type": "minecraft:mul",
+      "inputs": [
+        {
+          "type": "minecraft:add",
+          "inputs": [
+            {
+              "type": "minecraft:storage",
+              "storage": "arenaproject:game_memory",
+              "path": "fangs.r",
+              "fallback": 0
+            },
+            {
+              "type": "minecraft:mul",
+              "inputs": [
+                {
+                  "type": "minecraft:storage",
+                  "storage": "arenaproject:game_memory",
+                  "path": "fangs.k",
+                  "fallback": 0
+                },
+                {
+                  "type": "minecraft:storage",
+                  "storage": "arenaproject:game_memory",
+                  "path": "fangs.w1",
+                  "fallback": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "fangs.s.x",
+          "fallback": 0
+        }
+      ]
+    }
+  ]
+}

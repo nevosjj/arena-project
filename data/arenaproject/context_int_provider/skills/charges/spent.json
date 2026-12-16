@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:mul",
+  "inputs": [
+    {
+      "type": "minecraft:storage",
+      "storage": "arenaproject:game_memory",
+      "path": "charges.extra",
+      "fallback": 0
+    },
+    {
+      "type": "minecraft:storage",
+      "storage": "arenaproject:game_memory",
+      "path": "charges.cost",
+      "fallback": 0
+    }
+  ]
+}

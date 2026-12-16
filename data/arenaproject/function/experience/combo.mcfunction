@@ -7,9 +7,8 @@
 ## Quel colpo infligge anche ap.experience_combo_damage danni      ##
 ## extra (comboDamage), sommati a ap.melee_damage della vittima    ##
 ## (damage.victim): attack_hurt ci aggiunge poi l'attacco.         ##
-## I danni valgono anche con Spada di fiamme o XP del bonus a 0.   ##
+## I danni valgono anche con XP del bonus a 0.                     ##
 ## La vittima azzera il proprio contatore in attack_hurt.          ##
-## Con Spada di fiamme attiva l'energia non si genera.             ##
 #####################################################################
 
 # Contatore
@@ -19,8 +18,6 @@ scoreboard players set @s ap.experience_combo 0
 
 # Danni extra del colpo che completa la combo
 scoreboard players operation @a[tag=damage.victim] ap.melee_damage += @s ap.experience_combo_damage
-
-execute if entity @s[tag=flame_sword.energy] run return 0
 
 # XP del bonus a 0 (opzione della custom): niente scritta né suono
 execute if score @s ap.experience_combo_gain matches ..0 run return 0

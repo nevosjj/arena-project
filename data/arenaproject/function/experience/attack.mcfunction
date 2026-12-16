@@ -2,10 +2,7 @@
 ## Chiamata da arenaproject:health/auxiliary/attack_hurt      ##
 ## Esecutore: il giocatore che ha colpito (damage.dealer)     ##
 ## Aggiunge ap.experience_melee XP (expMelee della modalità). ##
-## Con Spada di fiamme attiva l'energia non si genera.        ##
 ################################################################
-
-execute if entity @s[tag=flame_sword.energy] run return 0
 
 # XP per colpo a 0 (opzione della custom)
 execute if score @s ap.experience_melee matches ..0 run return 0

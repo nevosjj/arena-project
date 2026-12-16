@@ -72,29 +72,36 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
     },\
     {\
         meta: {\
-            abilityName:"flame_sword",\
+            abilityName:"crimson_fangs",\
             abilityType:"offensive",\
             abilityEffect:"damage"\
         },\
         technical: {\
-            cost:80,\
-            duration:40,\
-            hit:2,\
-            max_hit:9,\
-            range: 3.0,\
+            cost:25,\
+            chargeCost:25,\
+            maxCharges:4,\
+            duration:60,\
+            power:30,\
+            range:1.0f\
         },\
         display: {\
-            name:"Spada di fiamme",\
-            item:"blaze_rod",\
-            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/blaze_rod"},\
-            summary:"I colpi di spada infliggono danno extra in base alla combo",\
+            name:"Zanne cremisi",\
+            item:"crimson_roots",\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/crimson_roots"},\
+            summary:"Trasforma l'energia in cariche che potenziano i prossimi colpi di spada",\
             description:[\
-                "I tuoi colpi di spada infliggono danno extra in base alla combo",\
-                "Aumenta la portata dei tuoi colpi"\
+                "Spende 25 energia per una carica, poi altre 25 per ogni carica in più che puoi permetterti",\
+                "Ogni colpo di spada consuma una carica e infligge anche danno abilità extra",\
+                "Finché hai cariche la tua portata aumenta",\
+                "Riattivandola le cariche si ricalcolano e la durata riparte"\
             ],\
             stats:[\
-                {label:"Costo",value:"80 energia"},\
-                {label:"Portata",value:"+3 blocchi"}\
+                {label:"Costo",value:"25 energia"},\
+                {label:"Cariche extra",value:"una ogni 25 energia rimasta, in automatico"},\
+                {label:"Cariche massime",value:"4"},\
+                {label:"Danno per carica",value:"+30 (abilità)"},\
+                {label:"Durata",value:"3 secondi, poi le cariche rimaste si perdono"},\
+                {label:"Portata",value:"+1 blocco"}\
             ]\
         }\
     }\

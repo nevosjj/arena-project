@@ -51,8 +51,8 @@ function arenaproject:summon/cleanup
 # Tutti i marker in partita sono di abilità
 kill @e[type=marker]
 kill @e[type=block_display,tag=bone_shield.visual]
-# Flame sword attiva a fine round: spada con portata normale (prima che skill_state tolga il tag)
-execute as @a[tag=in_game,tag=flame_sword.energy] run function arenaproject:skills/auxiliary/sword/give {reach:3.0}
+# Zanne cremisi attiva a fine round: spada con portata normale (prima che skill_state tolga il tag)
+execute as @a[tag=in_game,tag=crimson_fangs.active] run function arenaproject:skills/auxiliary/sword/give {reach:3.0}
 execute as @a[tag=in_game] run function arenaproject:match/clean/skill_state
 
 # Pulizia di game_memory: dati della pausa e dello scudo osseo (macro_tags toglie

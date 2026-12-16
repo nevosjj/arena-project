@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:max",
+  "inputs": [
+    0,
+    {
+      "type": "minecraft:min",
+      "inputs": [
+        {
+          "type": "minecraft:sub",
+          "left": {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "charges.max",
+            "fallback": 0
+          },
+          "right": 1
+        },
+        {
+          "type": "minecraft:div",
+          "left": {
+            "type": "minecraft:score",
+            "score": "ap.experience_level",
+            "target": {
+              "type": "context",
+              "target": "this"
+            },
+            "fallback": 0
+          },
+          "right": {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "charges.cost",
+            "fallback": 0
+          }
+        }
+      ]
+    }
+  ]
+}

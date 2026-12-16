@@ -4,7 +4,8 @@
 ## Effetti attivi in fondo all'actionbar: icona +       ##
 ## secondi rimasti (score in tick). Nuovo effetto = una ##
 ## riga qui. La rigenerazione non c'è: si vede già tra  ##
-## parentesi (vita rigenerativa rimasta)                ##
+## parentesi (vita rigenerativa rimasta). Zanne         ##
+## cremisi: cariche rimaste al posto dei secondi        ##
 ##########################################################
 
 data modify storage arenaproject:game_memory bar.effects set value {text:"",extra:[]}
@@ -14,6 +15,7 @@ execute if score @s ap.freeze_breath.counter matches 1.. run function arenaproje
 execute if score @s ap.effect.barrier matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.barrier",sprite:"absorption",color:"#b5e8a0"}
 execute if score @s ap.powerup.berserk_timer matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.powerup.berserk_timer",sprite:"strength",color:"#b5e8a0"}
 execute if score @s ap.end_teleport.counter matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.end_teleport.counter",sprite:"speed",color:"#b5e8a0"}
+execute if entity @s[tag=crimson_fangs.active] run data modify storage arenaproject:game_memory bar.effects.extra append value {text:"",extra:[{type:"object",object:"atlas",atlas:"minecraft:gui",sprite:"mob_effect/instant_damage"},{text:" "},{score:{name:"@s",objective:"ap.counter.offensive"},color:"#dc143c",shadow_color:-11184811},{text:"x ",color:"#dc143c",shadow_color:-11184811}]}
 execute if data storage arenaproject:game_memory bar.effects.extra[0] if data storage arenaproject:game_memory bar.parts[1] run data modify storage arenaproject:game_memory bar.parts append value {text:"|| ",color:"dark_gray",bold:true}
 execute if data storage arenaproject:game_memory bar.effects.extra[0] run data modify storage arenaproject:game_memory bar.parts append from storage arenaproject:game_memory bar.effects
 data remove storage arenaproject:game_memory bar.effects

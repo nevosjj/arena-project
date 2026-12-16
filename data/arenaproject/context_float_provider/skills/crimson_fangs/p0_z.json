@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    {
+      "type": "minecraft:storage",
+      "storage": "arenaproject:game_memory",
+      "path": "fangs.v0.z",
+      "fallback": 0
+    },
+    {
+      "type": "minecraft:mul",
+      "inputs": [
+        {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "fangs.k",
+          "fallback": 0
+        },
+        {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "fangs.w0",
+          "fallback": 0
+        },
+        {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "fangs.s.z",
+          "fallback": 0
+        }
+      ]
+    }
+  ]
+}

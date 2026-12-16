@@ -57,7 +57,6 @@ scoreboard players reset * ap.experience_combo_damage
 
 # Contatori abilità
 scoreboard players reset * ap.counter.offensive
-scoreboard players reset * ap.counter.offensive2
 scoreboard players reset * ap.counter.support
 scoreboard players reset * ap.counter.support2
 scoreboard players reset * ap.counter.utility
@@ -66,7 +65,6 @@ scoreboard players reset * ap.counter.utility2
 # Durata abilità
 scoreboard players reset * ap.duration.support
 scoreboard players reset * ap.duration.offensive
-scoreboard players reset * ap.duration.offensive2
 scoreboard players reset * ap.duration.utility
 
 # Condizioni abilità
@@ -204,6 +202,7 @@ scoreboard players reset * ap.melody.supp
 scoreboard players reset * ap.melody.ult
 scoreboard players reset * ap.melody.low
 scoreboard players reset * ap.melody.low_done
+scoreboard players reset * ap.melody.rebirth
 
 # Animazione
 scoreboard players reset * ap.animation

@@ -68,6 +68,14 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
                 {type:"buff", text:"colpisce più facilmente da vicino"},\
                 {type:"new", text:"riduce anche il salto del 40% per 3 secondi"}\
             ]},\
+            {name:"Spada di fiamme → Zanne cremisi", note:"L'effetto delle combo della Spada di fiamme era interessante, ma oltre ad essere difficile da bilanciare era anche macchinoso da usare. Un'abilità basata sul danno corpo a corpo extra però serve: Zanne cremisi è più semplice e premia chi tiene da parte l'energia.", changes:[\
+                {type:"rework", text:"Spada di fiamme sostituita da Zanne cremisi"},\
+                {type:"new", text:"costa 25 energia per una carica, poi ne compra in automatico una ogni 25 energia rimasta (massimo 4)"},\
+                {type:"new", text:"ogni colpo di spada consuma una carica e infligge +30 danni abilità"},\
+                {type:"new", text:"le cariche durano 3 secondi; riattivandola si ricalcolano e la durata riparte"},\
+                {type:"nerf", text:"portata extra +3 → +1 blocco"},\
+                {type:"buff", text:"l'energia si rigenera anche mentre è attiva"}\
+            ]},\
             {name:"Distributore rigenerativo", note:"L'abilità era ok, ma stiamo testando come potrebbe essere questo nuovo tipo di salute.", changes:[\
                 {type:"rework", text:"la salute ora si conta in colpi, 140 HP → 7 colpi"}\
             ]},\
@@ -107,7 +115,8 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             {title:"Actionbar"},\
             {name:"Effetti attivi", type:"new", text:"in fondo all'actionbar compaiono le icone degli effetti che hai addosso, con i secondi che mancano alla fine."},\
             {name:"Numeri sui vetri", type:"new", text:"durante la ricarica, la quantità del vetro al posto dell'abilità è il numero di secondi che mancano."},\
-            {name:"Impostazioni", type:"new", text:"nella sezione Actionbar puoi scegliere dove vedere le ricariche (actionbar lunghe, actionbar corte o numeri sui vetri) e se mostrare effetti e barriera."}\
+            {name:"Impostazioni", type:"new", text:"nella sezione Actionbar puoi scegliere dove vedere le ricariche (actionbar lunghe, actionbar corte o numeri sui vetri) e se mostrare effetti e barriera."},\
+            {name:"Cariche", type:"new", text:"tra gli effetti attivi compaiono anche le cariche rimaste di Zanne cremisi."}\
         ]},\
         {name:"Bugfix", lines:[\
             "Risolto: l'overtime a volte restava attivo nel round successivo.",\

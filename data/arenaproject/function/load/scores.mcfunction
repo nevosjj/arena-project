@@ -50,7 +50,6 @@ scoreboard objectives add ap.experience_combo_damage dummy
 
 # Contatori abilità
 scoreboard objectives add ap.counter.offensive dummy
-scoreboard objectives add ap.counter.offensive2 dummy
 scoreboard objectives add ap.counter.support dummy
 scoreboard objectives add ap.counter.support2 dummy
 scoreboard objectives add ap.counter.utility dummy
@@ -59,7 +58,6 @@ scoreboard objectives add ap.counter.utility2 dummy
 # Durata abilità
 scoreboard objectives add ap.duration.support dummy
 scoreboard objectives add ap.duration.offensive dummy
-scoreboard objectives add ap.duration.offensive2 dummy
 scoreboard objectives add ap.duration.utility dummy
 
 # Condizioni abilità
@@ -191,12 +189,13 @@ scoreboard objectives add ap.pref.supp_ready dummy
 scoreboard objectives add ap.pref.low_health dummy
 scoreboard objectives add ap.pref.low_at dummy
 
-# Melodie degli avvisi (arenaproject:melody/*): tick di ognuna, vita bassa già suonata
+# Melodie degli avvisi (arenaproject:melody/*): tick di ognuna, vita bassa già suonata, rinascita
 scoreboard objectives add ap.melody.util dummy
 scoreboard objectives add ap.melody.supp dummy
 scoreboard objectives add ap.melody.ult dummy
 scoreboard objectives add ap.melody.low dummy
 scoreboard objectives add ap.melody.low_done dummy
+scoreboard objectives add ap.melody.rebirth dummy
 
 # Animazione
 scoreboard objectives add ap.animation dummy

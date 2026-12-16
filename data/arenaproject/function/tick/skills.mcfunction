@@ -26,8 +26,8 @@ execute as @a[tag=end_teleport.speed] run function arenaproject:skills/list/util
 # Lightning strike
 execute as @e[type=marker,tag=lightning_strike.loading] at @s run function arenaproject:skills/list/offensive/lightning_strike/tick with entity @s data
 
-# Flame sword
-execute as @a[tag=flame_sword.energy] at @s run function arenaproject:skills/list/offensive/flame_sword/tick
+# Zanne cremisi
+execute as @a[tag=crimson_fangs.active] at @s run function arenaproject:skills/list/offensive/crimson_fangs/tick
 
 # Tornado
 execute as @e[type=marker,tag=tornado.marker] at @s run function arenaproject:skills/list/utility/tornado/tick with entity @s data

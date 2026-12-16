@@ -1,11 +1,20 @@
-##############################################################
-## Non chiamata da nessuno: archivio abilità ritirate       ##
-## Relitto: Colpo folgorante (lightning_strike)             ##
-## Aggiunge i suoi dati in fondo a                          ##
-## arenaproject:ability_data/offensive                      ##
-## Il codice resta in                                       ##
-## arenaproject:skills/list/offensive/lightning_strike      ##
-##############################################################
+###############################################################
+## Non chiamata da nessuno: archivio abilità ritirate        ##
+## Relitti: Colpo folgorante (lightning_strike) e            ##
+## Spada di fiamme (flame_sword)                             ##
+## Aggiunge i loro dati in fondo a                           ##
+## arenaproject:ability_data/offensive                       ##
+## Il codice resta in                                        ##
+## arenaproject:skills/list/offensive/<nome>                 ##
+## Spada di fiamme (ritirata il 2026-12-16, al suo posto     ##
+## Zanne cremisi): agganci tolti, da rimettere per usarla:   ##
+## riga in tick/skills, health/auxiliary/attack_hurt         ##
+## (get_damage, apply_damage), energia bloccata in           ##
+## experience/attack|combo|macro (tag flame_sword.energy),   ##
+## spada in match/round/new, tag in match/clean/skill_state, ##
+## objective ap.duration|counter.offensive2 in load/scores   ##
+## e match/end/reset_scores                                  ##
+###############################################################
 
 data modify storage arenaproject:ability_data/offensive skills append value {\
     meta: {\
@@ -34,6 +43,35 @@ data modify storage arenaproject:ability_data/offensive skills append value {\
             {label:"Costo",value:"75 energia"},\
             {label:"Danno",value:"100"},\
             {label:"Gittata",value:"24 blocchi"}\
+        ]\
+    }\
+}
+
+data modify storage arenaproject:ability_data/offensive skills append value {\
+    meta: {\
+        abilityName:"flame_sword",\
+        abilityType:"offensive",\
+        abilityEffect:"damage"\
+    },\
+    technical: {\
+        cost:80,\
+        duration:40,\
+        hit:2,\
+        max_hit:9,\
+        range: 3.0,\
+    },\
+    display: {\
+        name:"Spada di fiamme",\
+        item:"blaze_rod",\
+        icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/blaze_rod"},\
+        summary:"I colpi di spada infliggono danno extra in base alla combo",\
+        description:[\
+            "I tuoi colpi di spada infliggono danno extra in base alla combo",\
+            "Aumenta la portata dei tuoi colpi"\
+        ],\
+        stats:[\
+            {label:"Costo",value:"80 energia"},\
+            {label:"Portata",value:"+3 blocchi"}\
         ]\
     }\
 }

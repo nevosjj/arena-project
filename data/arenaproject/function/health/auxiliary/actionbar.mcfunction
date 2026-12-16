@@ -11,7 +11,7 @@
 ## e gli effetti solo quando ci sono. Ricariche: lunghe,              ##
 ## corte o niente (numeri sui vetri). Si aggiorna anche               ##
 ## da effects/*, powerup/types/berserk/*, freeze_breath,              ##
-## end_teleport. Si monta in game_memory bar.parts                    ##
+## end_teleport, crimson_fangs. Si monta in game_memory bar.parts     ##
 ########################################################################
 
 # Durante la pausa tra i round l'actionbar mostra il vincitore (arenaproject:match/round/pause)

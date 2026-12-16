@@ -22,18 +22,16 @@ execute as @a[tag=damage.dealer] run function arenaproject:experience/combo
 execute as @a[tag=damage.dealer] run function arenaproject:health/auxiliary/actionbar
 scoreboard players set @s ap.experience_combo 0
 
-## ABILITA
-## Flame sword
-# Ricevimento danno spada di fuoco
-execute if entity @s[tag=flame_sword.energy] run function arenaproject:skills/list/offensive/flame_sword/get_damage
-# Controlla se l'attaccante è un utente della spada di fuoco
-execute on attacker if entity @s[tag=flame_sword.energy] as @s run function arenaproject:skills/list/offensive/flame_sword/apply_damage
-
 ## MATEMATICA
 # Operazione
 scoreboard players operation @a[tag=damage.victim] ap.melee_damage += @a[tag=damage.dealer] ap.stat.attack
 # Chiamata funzione 
 function arenaproject:health/types/melee_damage
+
+## ABILITA
+# Zanne cremisi: dopo il corpo a corpo, una carica dell'attaccante diventa danno abilità
+execute if entity @a[tag=damage.dealer,tag=crimson_fangs.active] unless score #round_ended ap.bool matches 1 run function arenaproject:skills/list/offensive/crimson_fangs/hit
+
 # Reset tags
 execute on attacker run tag @s remove damage.dealer
 tag @s remove damage.victim

@@ -24,16 +24,17 @@ scoreboard players reset @s ap.duration.support
 scoreboard players reset @s ap.stat.ability_defense
 scoreboard players reset @s ap.stat.melee_defense
 
+## Zanne cremisi (la fonte dei colpi la toglie macro_tags)
+tag @s remove crimson_fangs.active
+scoreboard players reset @s ap.counter.offensive
+scoreboard players reset @s ap.duration.offensive
+
 ## Effetti subiti
 tag @s remove freeze_breath.slowed
 tag @s remove switch.stun_pending
 tag @s remove end_teleport.player
 tag @s remove end_teleport.speed
 scoreboard players reset @s ap.end_teleport.counter
-tag @s remove flame_sword.energy
-tag @s remove flame_sword.p0
-tag @s remove flame_sword.p2
-tag @s remove flame_sword.ring_skip
 attribute @s minecraft:movement_speed modifier remove arenaproject:freeze_breath/slow
 attribute @s minecraft:jump_strength modifier remove arenaproject:freeze_breath/jump_slow
 attribute @s minecraft:movement_speed modifier remove arenaproject:end_teleport/speed

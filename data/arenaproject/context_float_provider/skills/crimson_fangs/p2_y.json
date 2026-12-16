@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    {
+      "type": "minecraft:storage",
+      "storage": "arenaproject:game_memory",
+      "path": "fangs.v2.y",
+      "fallback": 0
+    },
+    1.2
+  ]
+}
