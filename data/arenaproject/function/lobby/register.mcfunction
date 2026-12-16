@@ -22,6 +22,9 @@
 ## (nevlobby:prefs/*). type:"bool" (1|0) oppure numero  ##
 ## con prefix, suffix, min, max, step. Arrivano tutte   ##
 ## (anche i default) in request.players[].prefs         ##
+## type:"choice": una voce di choices [{id, name,       ##
+## icon?, description?}], default e valore = id (parole ##
+## semplici, senza namespace)                           ##
 ## pref_sections: sezioni del dialog; section di ogni   ##
 ## preferenza = id della sezione                        ##
 ## patch: patch notes, in lobby/register/patch          ##
@@ -52,7 +55,8 @@ data modify storage nevlobby:games list append value {\
     pref_sections:[\
         {id:"actionbar", name:"Actionbar", description:"Cosa mostrare sopra la barra degli oggetti"},\
         {id:"alerts", name:"Avvisi", description:"Melodie di avviso"},\
-        {id:"chat", name:"Chat", description:"Messaggi durante la partita"}\
+        {id:"chat", name:"Chat", description:"Messaggi durante la partita"},\
+        {id:"look", name:"Aspetto", description:"Come ti vedono gli altri in partita"}\
     ],\
     prefs:[\
         {section:"actionbar", id:"barHealth", name:"HP", type:"bool", default:1, description:"La tua vita"},\
@@ -66,7 +70,15 @@ data modify storage nevlobby:games list append value {\
         {section:"alerts", id:"lowHealth", name:"Vita bassa", type:"bool", default:1, description:"Melodia quando la vita scende sotto la soglia"},\
         {section:"alerts", id:"lowHealthAt", name:"Soglia vita bassa", prefix:"", suffix:"%", default:25, min:5, max:75, step:5, description:"Percentuale della vita massima"},\
         {section:"chat", id:"chatDamage", name:"Danni da abilità", type:"bool", default:1, description:"Messaggio quando subisci danni da un'abilità"},\
-        {section:"chat", id:"chatHeal", name:"Cure istantanee", type:"bool", default:1, description:"Messaggio quando ricevi una cura istantanea"}\
+        {section:"chat", id:"chatHeal", name:"Cure istantanee", type:"bool", default:1, description:"Messaggio quando ricevi una cura istantanea"},\
+        {section:"look", id:"head", name:"Testa", type:"choice", default:"none", description:"Cosa porti in testa durante la partita", choices:[\
+            {id:"none", name:"Nessuna", icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/barrier"}},\
+            {id:"note_block", name:"Blocco sonoro", icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/note_block"}},\
+            {id:"diamond_ore", name:"Minerale di diamante", icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/diamond_ore"}},\
+            {id:"bricks", name:"Mattoni", icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/bricks"}},\
+            {id:"mossy_cobblestone", name:"Pietrisco muschioso", icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/mossy_cobblestone"}},\
+            {id:"glass", name:"Vetro", icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/glass"}}\
+        ]}\
     ],\
     api:{\
         setup:"arenaproject:lobby/setup",\

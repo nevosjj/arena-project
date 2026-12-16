@@ -6,7 +6,7 @@ gamerule log_admin_commands false
 gamerule send_command_feedback false
 
 # Pulizia inventario
-clear @a[tag=in_game]
+execute as @a[tag=in_game] run function arenaproject:outfit/clear
 
 # Morti vanilla (arenaproject:match/round/vanilla_death): si rinasce nella propria stanza di spawn, contatore da zero
 execute as @a[tag=in_game] at @s run spawnpoint @s ~ ~ ~

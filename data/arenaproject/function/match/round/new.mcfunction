@@ -11,7 +11,7 @@ function arenaproject:match/display/round
 $execute as @a[tag=in_game] if score @s ap.death matches 1.. run attribute @s max_health base set $(newLives)
 
 # Impostazione oggetti
-clear @a[tag=in_game]
+execute as @a[tag=in_game] run function arenaproject:outfit/clear
 
 # Modalità giusta
 gamemode adventure @a[tag=in_game]

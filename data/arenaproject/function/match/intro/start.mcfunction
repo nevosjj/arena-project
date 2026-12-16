@@ -9,8 +9,8 @@
 ## arenaproject:match/intro), poi match/intro/end       ##
 ##########################################################
 
-# Inventario della lobby via (match/start lo rifà comunque)
-clear @a[tag=in_game]
+# Inventario della lobby via, armatura e testa addosso (match/start lo rifà comunque)
+execute as @a[tag=in_game] run function arenaproject:outfit/clear
 
 # Danni bloccati sullo stand (come nella pausa tra i round), adventure
 effect give @a[tag=in_game] resistance infinite 4 true

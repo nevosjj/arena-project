@@ -30,4 +30,7 @@ execute store result score @s ap.pref.low_health run data get storage arenaproje
 # Soglia in HP: percentuale della vita massima
 execute store result score @s ap.pref.low_at run compute entity @s integer arenaproject:melody/low_at
 
+# Aspetto: armatura e testa nella memoria del giocatore (arenaproject:outfit/*)
+function arenaproject:outfit/setup
+
 data remove storage arenaproject:lobby temp

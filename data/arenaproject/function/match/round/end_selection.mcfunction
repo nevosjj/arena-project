@@ -2,7 +2,7 @@
 function arenaproject:map/open with storage arenaproject:map_data/1v1 temporary
 
 # Distribuzione oggetti da combattimento
-clear @a[tag=in_game]
+execute as @a[tag=in_game] run function arenaproject:outfit/clear
 execute as @a[tag=in_game] run function arenaproject:skills/auxiliary/sword/give {reach:3.0}
 execute as @a[tag=in_game] run function arenaproject:skills/activations/flow/unavailable {hotbarIndex:1,skillTYPE_txt:"utility",glassItem:"red_stained_glass_pane",glassName:"IN RICARICA",glassColor:"red"}
 execute as @a[tag=in_game] run function arenaproject:skills/activations/flow/unavailable {hotbarIndex:2,skillTYPE_txt:"support",glassItem:"red_stained_glass_pane",glassName:"IN RICARICA",glassColor:"red"}
