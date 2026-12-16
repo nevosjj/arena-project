@@ -1,7 +1,12 @@
 ###########################################################
 ## Chiamata da arenaproject:match/display/setup          ##
 ## || arenaproject:match/round/new                       ##
-## Sidebar: numero del round (#round ap.counter)         ##
+## Sidebar: numero del round (#round ap.counter),        ##
+## passato come macro (arenaproject:match/display/       ##
+## round_write): un testo score nel nome della riga non  ##
+## si aggiorna                                           ##
 ###########################################################
 
-scoreboard players display name .roundtitle ap.game_display [{"text":"ʀᴏᴜɴᴅ ","color":"aqua","bold":false},{"score":{"name":"#round","objective":"ap.counter"},"color":"aqua","bold":false}]
+execute store result storage arenaproject:game_memory sidebarRound.n int 1 run scoreboard players get #round ap.counter
+function arenaproject:match/display/round_write with storage arenaproject:game_memory sidebarRound
+data remove storage arenaproject:game_memory sidebarRound
