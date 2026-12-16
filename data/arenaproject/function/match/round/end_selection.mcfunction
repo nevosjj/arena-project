@@ -44,7 +44,7 @@ function arenaproject:powerup/logic/start
 function arenaproject:recording/rounds/start
 
 # Feedback
-tellraw @a [{"text":"\n> ","color":"gray","bold":true},{"text":"Combattete!","color":"red","bold":false}]
+tellraw @a [{"text":"ʀᴏᴜɴᴅ ","color":"red","bold":true},{"score":{"name":"#round","objective":"ap.counter"},"color":"red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Combattete!","color":"gray","bold":false}]
 execute as @a at @s run playsound entity.ender_dragon.ambient voice @s ~ ~ ~ 1 0.9
 
 # Permesso all'energia ai giocanti

@@ -7,8 +7,8 @@
 ####################################################################
 
 # Feedback
-tellraw @s [{"text":"CASUALE","color":"light_purple","bold":false}, \
-    {"text":" > ","color":"dark_gray","bold":true}, \
+tellraw @s [{"text":"ᴄᴀꜱᴜᴀʟᴇ","color":"light_purple","bold":true}, \
+    {"text":" > ","color":"dark_gray","bold":false}, \
         {"text":"Abilità uscite:","color":"gray","bold":false}]
 
 # Offensiva

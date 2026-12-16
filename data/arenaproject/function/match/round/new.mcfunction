@@ -3,6 +3,10 @@
 ## La funzione crea un ambiente per un nuovo round ##
 #####################################################
 
+# Sidebar: numero del round
+scoreboard players add #round ap.counter 1
+function arenaproject:match/display/round
+
 # Impostazione nuova vita dei giocatori morti
 $execute as @a[tag=in_game] if score @s ap.death matches 1.. run attribute @s max_health base set $(newLives)
 

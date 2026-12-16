@@ -3,7 +3,7 @@
 ####################################################################
 
 # Feedback
-tellraw @a [{"selector":"@s","color":"gold"},{"text":" ha finito di scegliere.","color":"gray"}]
+tellraw @a [{"text":"ꜱᴇʟᴇᴢɪᴏɴᴇ","color":"gold","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"selector":"@s","color":"white","bold":false},{"text":" ha finito di scegliere.","color":"gray","bold":false}]
 
 # Aumento di 1 la quantità di giocatori che hanno finito di scegliere (ap.temp = quantità giocatori)
 scoreboard players add #match ap.temp 1

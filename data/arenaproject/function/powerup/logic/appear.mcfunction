@@ -30,4 +30,4 @@ playsound block.trial_spawner.spawn_item ambient @a ~ ~ ~ 2 1.4
 $function arenaproject:recording/timestamps/powerup_spawn {type:"$(type)"}
 
 # Sidebar
-function arenaproject:powerup/display/field
+$function arenaproject:powerup/display/field with storage arenaproject:match_data/1v1 list.1v1.powerups[{name:"$(type)"}]

@@ -15,4 +15,4 @@ execute as @a[tag=in_game,tag=!round.dead,tag=!admin.self,limit=1] at @s run fun
 tag @s remove admin.self
 
 # Feedback
-tellraw @s [{"text":"ADMIN","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Round assegnato.","color":"gray","bold":false}]
+tellraw @s [{"text":"ᴀᴅᴍɪɴ","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Round assegnato.","color":"gray","bold":false}]

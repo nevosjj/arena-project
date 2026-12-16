@@ -3,5 +3,6 @@
 ## Sostituisce la vita nella sidebar con "MORTO"   ##
 #####################################################
 
-scoreboard players display name @s ap.game_display [{"selector":"@s","bold":false,"color":"#b4dadd"}," ",\
-    {"text":"MORTO","color":"dark_red","bold":true}]
+function arenaproject:match/display/dots
+function arenaproject:match/display/row_dead with storage arenaproject:game_memory sidebarDots
+data remove storage arenaproject:game_memory sidebarDots

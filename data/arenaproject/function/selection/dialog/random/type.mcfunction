@@ -7,7 +7,7 @@
 ############################################################
 
 # Feedback
-tellraw @s [{"text":"CASUALE","color":"light_purple"},{"text":" > ","color":"dark_gray","bold":true},{"text":"Abilità uscita:","color":"gray"}]
+tellraw @s [{"text":"ᴄᴀꜱᴜᴀʟᴇ","color":"light_purple","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Abilità uscita:","color":"gray","bold":false}]
 
 data remove storage arenaproject:game_memory temporary
 $data modify storage arenaproject:game_memory temporary.randomSelection.abilityType set value "$(id)"

@@ -24,9 +24,9 @@ execute as @a[tag=in_game] unless score @s ap.death matches 1.. run tag @s add g
 title @a title [{"text":"II ","obfuscated":true},{"selector":"@a[tag=game.winner]","color":"gold","bold":true,"obfuscated":false},{"text":" II","obfuscated":true}]
 title @a subtitle [{"text":"ha vinto la partita!","color":"dark_gray"}]
 title @a actionbar [{"text":"la partita è vinta da ","color":"gray","bold":false},{"selector":"@a[tag=game.winner,limit=1]","color":"gold","bold":true},{"text":"!","color":"gray","bold":false}]
-tellraw @a [{"text":"VINCITORE","bold":true,"color":"dark_gray"},{"text":" >> ","color":"gray","bold":false}, \
-    {"selector":"@a[tag=game.winner]","color":"gold","bold":false},\
-    {"text":"!","color":"gray","bold":false}]
+tellraw @a [{"text":"ᴠɪɴᴄɪᴛᴏʀᴇ","color":"gold","bold":true},{"text":" > ","color":"dark_gray","bold":false}, \
+    {"selector":"@a[tag=game.winner]","color":"white","bold":false},\
+    {"text":" ha vinto la partita!","color":"gray","bold":false}]
 
 ## STAND DELLA VITTORIA (arenaproject:match/stand/start, dopo 3s di win_break)
 # Tag che il cleanup non toglie: chi giocava (ap.finalist) e chi ha vinto (ap.champion, fuochi durante l'annuncio)

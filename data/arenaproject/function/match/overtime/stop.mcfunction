@@ -16,5 +16,5 @@ function arenaproject:match/overtime/ring/stop
 # Resetta il punteggio di overtime
 scoreboard players reset #overtime
 
-# Aggiunta del testo di overtime
-scoreboard players display name .overtime ap.game_display ""
+# Via la riga dell'overtime dalla sidebar
+scoreboard players reset .overtime ap.game_display

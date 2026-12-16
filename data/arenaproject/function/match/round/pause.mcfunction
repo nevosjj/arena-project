@@ -40,6 +40,10 @@ tag @s add round.loser
 # Vincitore
 execute as @a[tag=in_game] unless score @s ap.death matches 1.. run tag @s add round.winner
 
+# Sidebar: un pallino in più a chi ha vinto il round
+scoreboard players add @a[tag=round.winner] ap.round.wins 1
+execute as @a[tag=in_game] run function arenaproject:match/display/update
+
 # Festeggiamenti (arenaproject:match/fireworks/launch): i vincitori non subiscono le esplosioni dei fuochi
 # d'artificio, che toglierebbero cuori vanilla (le vite). Il perdente è in spettatore
 effect give @a[tag=round.winner] resistance 6 4 true

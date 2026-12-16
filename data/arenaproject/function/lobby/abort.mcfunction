@@ -6,7 +6,7 @@
 ## nevlobby.handoff e il pacchetto                      ##
 ##########################################################
 
-tellraw @a[tag=nevlobby.handoff] [{"text":"\n> ","color":"gray","bold":true},{"text":"Partita annullata: giocatori non validi.","color":"red","bold":false}]
+tellraw @a[tag=nevlobby.handoff] [{"text":"ᴘᴀʀᴛɪᴛᴀ","color":"red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Annullata: giocatori non validi.","color":"gray","bold":false}]
 
 # Mappa e dati di setup
 function arenaproject:lobby/close

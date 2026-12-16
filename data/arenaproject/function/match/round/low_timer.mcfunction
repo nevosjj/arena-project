@@ -15,9 +15,9 @@ stopwatch remove arenaproject:match/first_timer
 stopwatch create arenaproject:map/opening
 
 # Feedback di testo
-tellraw @a [{"text":"TIMER","color":"red","bold":false}, \
-    {"text":" > ","color":"dark_gray","bold":true}, \
-        {"text":" I cancelli aprono in 5s.","color":"gray","bold":false}]
+tellraw @a [{"text":"ᴛɪᴍᴇʀ","color":"red","bold":true}, \
+    {"text":" > ","color":"dark_gray","bold":false}, \
+        {"text":"I cancelli aprono in 5s.","color":"gray","bold":false}]
 title @a times 5 10 5
 title @a title [{"text":" "}]
 title @a subtitle [{"text":"Apertura in 5s","color":"red"}]

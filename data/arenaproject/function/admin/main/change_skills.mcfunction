@@ -8,7 +8,7 @@
 ##################################################################
 
 # Giocatore in partita (serve la memoria abilità: ID e players[])
-execute unless entity @s[type=player,tag=in_game] run return run tellraw @s [{"text":"ADMIN","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Devi essere un giocatore in partita.","color":"gray","bold":false}]
+execute unless entity @s[type=player,tag=in_game] run return run tellraw @s [{"text":"ᴀᴅᴍɪɴ","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Devi essere un giocatore in partita.","color":"gray","bold":false}]
 
 # Durante la selezione normale basta aprire l'Hub
 execute if entity @s[tag=selecting,tag=!selection.admin] at @s run return run function arenaproject:selection/dialog/pages/hub

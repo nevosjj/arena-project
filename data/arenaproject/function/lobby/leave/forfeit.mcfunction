@@ -6,7 +6,7 @@
 ## (risultato e record compresi)                                 ##
 ###################################################################
 
-tellraw @a[tag=in_game] [{"text":"\n> ","color":"gray","bold":true},{"text":"L'avversario è uscito: vittoria a tavolino.","color":"gold","bold":false}]
+tellraw @a[tag=in_game] [{"text":"ᴘᴀʀᴛɪᴛᴀ","color":"gold","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"L'avversario è uscito: vittoria a tavolino.","color":"gray","bold":false}]
 
 # Manichini della morte (a fine animazione chiamerebbero check_life)
 kill @e[type=mannequin,tag=death_mannequin]

@@ -8,6 +8,7 @@
 # Tipo
 $data modify storage arenaproject:game_memory temporary.powerup.type set from storage arenaproject:game_memory temporary.powerup.pool[-$(typeIndex)].name
 $data modify storage arenaproject:game_memory temporary.powerup.displayName set from storage arenaproject:game_memory temporary.powerup.pool[-$(typeIndex)].displayName
+$data modify storage arenaproject:game_memory temporary.powerup.smallName set from storage arenaproject:game_memory temporary.powerup.pool[-$(typeIndex)].smallName
 $data modify storage arenaproject:game_memory temporary.powerup.color set from storage arenaproject:game_memory temporary.powerup.pool[-$(typeIndex)].color
 $data modify storage arenaproject:game_memory temporary.powerup.glowColor set from storage arenaproject:game_memory temporary.powerup.pool[-$(typeIndex)].glowColor
 

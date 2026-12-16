@@ -12,7 +12,7 @@ scoreboard objectives add ap.ID dummy
 scoreboard objectives add ap.teamID dummy
 
 # Display di lato
-scoreboard objectives add ap.game_display dummy [{"text":"Arena Project","color":"#eee094"}]
+scoreboard objectives add ap.game_display dummy [{"text":"ᴀʀᴇɴᴀ ᴘʀᴏᴊᴇᴄᴛ","color":"#d8bb19","bold":true}]
 
 # Statistiche giocatore
 scoreboard objectives add ap.stat.defense dummy
@@ -120,6 +120,7 @@ scoreboard objectives add ap.match.minutes dummy
 scoreboard objectives add ap.round.seconds dummy
 scoreboard objectives add ap.round.minutes dummy
 scoreboard objectives add ap.player.hearts dummy
+scoreboard objectives add ap.round.wins dummy
 
 ## Statistiche post-partita
 # Danno

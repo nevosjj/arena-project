@@ -1,6 +1,6 @@
 # Apertura cancelli con le macro
 
-tellraw @a [{"text":"\n> ","color":"gray","bold":true},{"text":"Porte aperte!","color":"green","bold":false}]
+# Niente chat: "Combattete!" arriva insieme (arenaproject:match/round/end_selection)
 execute as @a at @s run playsound block.iron_door.open voice @s ~ ~ ~ 10 0.9
 $fill $(bars1) air replace #bars
 $fill $(bars2) air replace #bars

@@ -4,5 +4,5 @@
 ## rimasto nessuno): partita annullata                  ##
 ##########################################################
 
-tellraw @a[tag=in_game] [{"text":"\n> ","color":"gray","bold":true},{"text":"Partita annullata: un giocatore è uscito.","color":"red","bold":false}]
+tellraw @a[tag=in_game] [{"text":"ᴘᴀʀᴛɪᴛᴀ","color":"red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Annullata: un giocatore è uscito.","color":"gray","bold":false}]
 function arenaproject:match/end/cancel

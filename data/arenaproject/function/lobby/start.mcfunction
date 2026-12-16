@@ -16,8 +16,7 @@
 # Giocatori: in_game solo se il pid è nel pacchetto; se non tornano, partita annullata
 execute unless function arenaproject:lobby/start/verify run return run function arenaproject:lobby/abort
 
-# Feedback (dopo i tag: prima nessuno aveva in_game)
-tellraw @a[tag=in_game] [{"text":"\n> ","color":"gray","bold":true},{"text":"Partita cominciata.","color":"dark_green","bold":false}]
+# Feedback sonoro (dopo i tag: prima nessuno aveva in_game). Niente chat: la presentazione annuncia già la partita
 execute as @a[tag=in_game] at @s run playsound block.note_block.pling voice @s ~ ~ ~ 1 0.9
 
 # Memoria del gioco

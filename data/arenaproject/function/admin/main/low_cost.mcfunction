@@ -7,7 +7,7 @@
 ######################################################
 
 # Controllo partita in corso
-execute unless entity @a[tag=in_game] run return run tellraw @s [{"text":"ADMIN","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Nessuna partita in corso.","color":"gray","bold":false}]
+execute unless entity @a[tag=in_game] run return run tellraw @s [{"text":"ᴀᴅᴍɪɴ","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Nessuna partita in corso.","color":"gray","bold":false}]
 
 # Ricariche (valore copiato nel timer da arenaproject:skills/activations/trigger/general/down)
 scoreboard players set @a[tag=in_game] ap.cooldown.utility 1
@@ -23,4 +23,4 @@ execute as @a[tag=in_game] if score @s ap.cooldown.ultimate_timer matches 2.. ru
 scoreboard players set @a[tag=in_game] ap.experience_cost 1
 
 # Feedback
-tellraw @s [{"text":"ADMIN","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Tutto costa poco.","color":"gray","bold":false}]
+tellraw @s [{"text":"ᴀᴅᴍɪɴ","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Tutto costa poco.","color":"gray","bold":false}]

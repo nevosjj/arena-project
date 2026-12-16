@@ -3,7 +3,7 @@
 ###################################################################
 
 # Feedback
-tellraw @s [{"text":"DANNO ANNULLATO","color":"gold","bold":true}]
+tellraw @s [{"text":"ᴅᴀɴɴᴏ","color":"gold","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Annullato: il round è finito.","color":"gray","bold":false}]
 
 # Pulizia
 scoreboard players reset @s ap.melee_damage

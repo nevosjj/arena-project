@@ -17,10 +17,10 @@ execute if score @s ap.stat.current_health matches ..0 run return run function a
 # Clear temporaneo
 execute as @s run scoreboard players display numberformat @s ap.game_display
 
-# Aggiorna
-scoreboard players display name @s ap.game_display [{"selector":"@s","bold":false,"color":"#b4dadd"}," ",\
-    {"score":{name:"@s","objective":"ap.game_display"},"color":"green","bold":false},"",\
-    {"atlas":"minecraft:gui","sprite":"mob_effect/regeneration","bold":false}]
+# Aggiorna: nome, vita, pallini dei round vinti (arenaproject:match/display/dots)
+function arenaproject:match/display/dots
+function arenaproject:match/display/row with storage arenaproject:game_memory sidebarDots
+data remove storage arenaproject:game_memory sidebarDots
 
 # Reimmissione
 execute as @s run scoreboard players display numberformat @s ap.game_display blank

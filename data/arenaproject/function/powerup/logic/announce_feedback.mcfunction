@@ -1,7 +1,7 @@
 ##########################################################
 ## Chiamata da arenaproject:powerup/logic/announce      ##
 ## Macro: arenaproject:game_memory temporary.powerup    ##
-##        (displayName, color, warning)                 ##
+##        (displayName, smallName, color, warning)      ##
 ## Annuncia a tutti quale potenziamento arriva e quando ##
 ## (la melodia parte dal marker in anteprima).          ##
 ##########################################################
@@ -15,8 +15,8 @@ $tellraw @a [{"text":"ᴘᴏᴛᴇɴᴢɪᴀᴍᴇɴᴛᴏ","color":"light_purpl
 # Feedback titolo
 title @a times 1 16 1
 title @a title [{"text":""}]
-$title @a subtitle [{"text":"$(displayName)","color":"$(color)","bold":true}, \
+$title @a subtitle [{"text":"$(smallName)","color":"$(color)","bold":true}, \
     {"text":" ɪɴ ᴀʀʀɪᴠᴏ","color":"light_purple","bold":true}]
 
 # Sidebar
-function arenaproject:powerup/display/incoming
+function arenaproject:powerup/display/incoming with storage arenaproject:game_memory temporary.powerup

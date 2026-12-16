@@ -127,6 +127,7 @@ scoreboard players reset * ap.match.minutes
 scoreboard players reset * ap.round.seconds
 scoreboard players reset * ap.round.minutes
 scoreboard players reset * ap.player.hearts
+scoreboard players reset * ap.round.wins
 
 ## Statistiche post-partita
 # Danno

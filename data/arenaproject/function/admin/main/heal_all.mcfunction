@@ -6,7 +6,7 @@
 ######################################################
 
 # Controllo partita in corso
-execute unless entity @a[tag=in_game] run tellraw @s [{"text":"ADMIN","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Nessuna partita in corso.","color":"gray","bold":false}]
+execute unless entity @a[tag=in_game] run tellraw @s [{"text":"ᴀᴅᴍɪɴ","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Nessuna partita in corso.","color":"gray","bold":false}]
 execute unless entity @a[tag=in_game] run return fail
 
 # Cura
@@ -18,4 +18,4 @@ execute as @a[tag=in_game,tag=!round.dead] run function arenaproject:health/auxi
 
 # Feedback
 execute as @a[tag=in_game,tag=!round.dead] at @s run playsound entity.player.levelup ui @s ~ ~ ~ 0.5 1.5
-tellraw @s [{"text":"ADMIN","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Vita ripristinata a tutti.","color":"gray","bold":false}]
+tellraw @s [{"text":"ᴀᴅᴍɪɴ","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Vita ripristinata a tutti.","color":"gray","bold":false}]
