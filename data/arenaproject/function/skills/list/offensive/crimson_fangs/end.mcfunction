@@ -1,7 +1,7 @@
 ##################################################################################
 ## Chiamata da arenaproject:skills/list/offensive/crimson_fangs/tick || consume ##
 ## Esecutore: il giocatore, alla sua posizione                                  ##
-## Fine di Zanne cremisi: via cariche e portata extra                           ##
+## Fine di Zanne cremisi: via cariche, portata e velocità extra                 ##
 ## (a fine round ci pensano match/round/new e match/clean/*)                    ##
 ##################################################################################
 
@@ -11,6 +11,9 @@ tag @s remove crimson_fangs.active
 
 # Portata normale della spada
 function arenaproject:skills/auxiliary/sword/give {reach:3.0}
+
+# Velocità normale
+attribute @s minecraft:movement_speed modifier remove arenaproject:crimson_fangs/speed
 
 # Fonte dei colpi
 execute store result storage arenaproject:game_memory fangs_end.ID int 1 run scoreboard players get @s ap.ID

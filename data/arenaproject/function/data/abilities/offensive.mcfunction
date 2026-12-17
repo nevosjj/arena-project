@@ -81,7 +81,8 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
             chargeCost:25,\
             maxCharges:4,\
             duration:60,\
-            power:30,\
+            powers:[20,24,28,32],\
+            speed:0.1f,\
             range:1.0f\
         },\
         display: {\
@@ -91,17 +92,18 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
             summary:"Trasforma l'energia in cariche che potenziano i prossimi colpi di spada",\
             description:[\
                 "Spende 25 energia per una carica, poi altre 25 per ogni carica in più che puoi permetterti",\
-                "Ogni colpo di spada consuma una carica e infligge anche danno abilità extra",\
-                "Finché hai cariche la tua portata aumenta",\
+                "Ogni colpo di spada consuma una carica e infligge anche danno abilità extra, che cresce a ogni colpo",\
+                "Finché hai cariche la tua portata e la tua velocità aumentano",\
                 "Riattivandola le cariche si ricalcolano e la durata riparte"\
             ],\
             stats:[\
                 {label:"Costo",value:"25 energia"},\
                 {label:"Cariche extra",value:"una ogni 25 energia rimasta, in automatico"},\
                 {label:"Cariche massime",value:"4"},\
-                {label:"Danno per carica",value:"+30 (abilità)"},\
+                {label:"Danno per carica",value:"+20, +24, +28, +32 (abilità)"},\
                 {label:"Durata",value:"3 secondi, poi le cariche rimaste si perdono"},\
-                {label:"Portata",value:"+1 blocco"}\
+                {label:"Portata",value:"+1 blocco"},\
+                {label:"Velocità",value:"+10%"}\
             ]\
         }\
     }\

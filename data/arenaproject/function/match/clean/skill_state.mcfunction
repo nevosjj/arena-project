@@ -28,6 +28,7 @@ scoreboard players reset @s ap.stat.melee_defense
 tag @s remove crimson_fangs.active
 scoreboard players reset @s ap.counter.offensive
 scoreboard players reset @s ap.duration.offensive
+attribute @s minecraft:movement_speed modifier remove arenaproject:crimson_fangs/speed
 
 ## Effetti subiti
 tag @s remove freeze_breath.slowed

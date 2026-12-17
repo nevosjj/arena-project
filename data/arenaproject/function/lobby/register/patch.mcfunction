@@ -76,7 +76,8 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             {name:"Spada di fiamme → Zanne cremisi", note:"L'effetto delle combo della Spada di fiamme era interessante, ma oltre ad essere difficile da bilanciare era anche macchinoso da usare. Un'abilità basata sul danno corpo a corpo extra però serve: Zanne cremisi è più semplice e premia chi tiene da parte l'energia.", changes:[\
                 {type:"rework", text:"Spada di fiamme sostituita da Zanne cremisi"},\
                 {type:"new", text:"costa 25 energia per una carica, poi ne compra in automatico una ogni 25 energia rimasta (massimo 4)"},\
-                {type:"new", text:"ogni colpo di spada consuma una carica e infligge +30 danni abilità"},\
+                {type:"new", text:"ogni colpo di spada consuma una carica e infligge danni abilità crescenti: +20, +24, +28, +32. Conviene risparmiare energia, ma puoi attivarla anche prima"},\
+                {type:"new", text:"+10% di velocità di movimento finché è attiva, a prescindere dalle cariche"},\
                 {type:"new", text:"le cariche durano 3 secondi; riattivandola si ricalcolano e la durata riparte"},\
                 {type:"nerf", text:"portata extra +3 → +1 blocco"},\
                 {type:"buff", text:"l'energia si rigenera anche mentre è attiva"}\
