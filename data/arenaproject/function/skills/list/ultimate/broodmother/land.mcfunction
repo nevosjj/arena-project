@@ -6,7 +6,8 @@
 ## vita qui: da ora si possono colpire (tag player_summon)       ##
 ###################################################################
 
-execute as @e[type=item,tag=broodmother.this_item] run function arenaproject:summon/kill
+# Tutti gli item con lo stesso collegamento (niente item orfani)
+execute as @e[type=item,tag=broodmother.carrier] if score @s ap.summon.link = @e[type=interaction,tag=broodmother.current,limit=1] ap.summon.link run function arenaproject:summon/kill
 tag @s remove broodmother.flying
 tag @s remove broodmother.armed
 scoreboard players reset @s ap.counter.ultimate2

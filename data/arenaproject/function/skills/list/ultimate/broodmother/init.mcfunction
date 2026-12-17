@@ -7,7 +7,6 @@
 ##############################################################
 
 # Feedback sonoro
-playsound entity.evoker.prepare_summon hostile @a ~ ~ ~ 1.5 0.7
 playsound entity.spider.ambient hostile @a ~ ~ ~ 2 0.5
 
 # Setup (il marker muore alla fine: il ragno è un'evocazione autonoma)

@@ -49,7 +49,7 @@ function arenaproject:summon/cleanup
 
 # Abilità rimaste attive nel round precedente
 # Tutti i marker in partita sono di abilità
-kill @e[type=marker]
+kill @e[type=marker,tag=!nevlobby.melody]
 kill @e[type=block_display,tag=bone_shield.visual]
 # Zanne cremisi attiva a fine round: spada con portata normale (prima che skill_state tolga il tag)
 execute as @a[tag=in_game,tag=crimson_fangs.active] run function arenaproject:skills/auxiliary/sword/give {reach:3.0}

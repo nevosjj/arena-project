@@ -10,8 +10,8 @@
 
 scoreboard players add @s ap.counter.ultimate2 1
 
-# Item del salto (sparito: atterra dov'è)
-execute as @e[type=item,tag=broodmother.carrier,distance=..8] if score @s ap.summon.link = @e[type=interaction,tag=broodmother.current,limit=1] ap.summon.link run tag @s add broodmother.this_item
+# Item del salto (sparito: atterra dov'è). Cercato senza limite di distanza: dopo il Tornado può allontanarsi
+execute as @e[type=item,tag=broodmother.carrier] if score @s ap.summon.link = @e[type=interaction,tag=broodmother.current,limit=1] ap.summon.link run tag @s add broodmother.this_item
 execute unless entity @e[type=item,tag=broodmother.this_item] run return run function arenaproject:skills/list/ultimate/broodmother/land
 tp @s @e[type=item,tag=broodmother.this_item,limit=1]
 

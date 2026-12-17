@@ -1,6 +1,6 @@
 ##########################################################
-## Chiamata da arenaproject:melody/tick ||              ##
-## arenaproject:melody/debug/rebirth_tick               ##
+## Chiamata da arenaproject:melody/tick                 ##
+## Copia per la lobby: nevlobby:melody/songs/rebirth    ##
 ## Esecutore e posizione: il giocatore che rinasce      ##
 ## Rinascita dall'Uovo di fenice: esplosione, tre       ##
 ## gruppi di accordi di arpa che salgono e accelerano,  ##

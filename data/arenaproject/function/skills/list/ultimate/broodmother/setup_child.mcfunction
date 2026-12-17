@@ -24,7 +24,7 @@ function arenaproject:skills/list/ultimate/broodmother/link
 function arenaproject:skills/list/ultimate/broodmother/spider with entity @s data
 
 # Item del lancio
-summon item ~ ~ ~ {PickupDelay:32767,Invulnerable:1b,Age:-32768s,Tags:["summon.part","broodmother.carrier","broodmother.new_item"],Item:{id:"minecraft:string",count:1}}
+summon item ~ ~ ~ {PickupDelay:32767,Invulnerable:1b,Age:-32768s,Tags:["summon.part","broodmother.carrier","broodmother.new_item"],Item:{id:"minecraft:string",count:1,components:{"minecraft:item_model":"minecraft:air"}}}
 scoreboard players operation @e[type=item,tag=broodmother.new_item,distance=..0.1,limit=1] ap.summon.link = @s ap.summon.link
 $execute as @e[type=item,tag=broodmother.new_item,distance=..0.1,limit=1] positioned as @s run function arenaproject:skills/auxiliary/set_motion {motion:$(childLaunch)}
 tag @e[type=item,tag=broodmother.new_item] remove broodmother.new_item

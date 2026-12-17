@@ -9,7 +9,7 @@
 
 tag @s add broodmother.dying
 execute as @e[type=spider,tag=broodmother.spider,distance=..8] if score @s ap.summon.link = @e[type=interaction,tag=broodmother.dying,limit=1] ap.summon.link run tag @s add broodmother.dead_part
-execute as @e[type=item,tag=broodmother.carrier,distance=..8] if score @s ap.summon.link = @e[type=interaction,tag=broodmother.dying,limit=1] ap.summon.link run tag @s add broodmother.dead_part
+execute as @e[type=item,tag=broodmother.carrier] if score @s ap.summon.link = @e[type=interaction,tag=broodmother.dying,limit=1] ap.summon.link run tag @s add broodmother.dead_part
 
 # Madre: esplosione, melodia e figli
 execute if entity @s[tag=broodmother.mother] run function arenaproject:skills/list/ultimate/broodmother/brood

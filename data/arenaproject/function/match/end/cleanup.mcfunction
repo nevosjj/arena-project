@@ -14,7 +14,7 @@ stopwatch remove arenaproject:match/round_break
 
 # Uccisione entità
 function arenaproject:summon/cleanup
-kill @e[type=marker]
+kill @e[type=marker,tag=!nevlobby.melody]
 kill @e[type=block_display]
 function arenaproject:selection/npc/remove
 
