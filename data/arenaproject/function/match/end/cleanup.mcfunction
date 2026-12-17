@@ -15,7 +15,7 @@ stopwatch remove arenaproject:match/round_break
 # Uccisione entità
 function arenaproject:summon/cleanup
 kill @e[type=marker,tag=!nevlobby.melody]
-kill @e[type=block_display]
+kill @e[type=block_display,tag=!nevlobby.melody.part]
 function arenaproject:selection/npc/remove
 
 # Giocatore: inventario, squadra, energia, attributi, stato abilità, tag (stessa funzione del rientro dopo un'uscita)
