@@ -23,10 +23,15 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             "Puoi scegliere un'abilità a caso, per un solo tipo o per tutti.",\
             "NPC nella stanza di spawn: cliccalo per riaprire il menu e cambiare abilità fino a 5 secondi prima che si aprano i cancelli.",\
             "Nuova mappa: Oshanbridges.",\
+            {title:"2v2"},\
+            {name:"Modalità 2v2", type:"new", text:"si gioca due contro due, in coda rapida o in una stanza custom. Il round lo vince l'ultima squadra in piedi: se muori, guardi il tuo alleato da spettatore fino al round dopo."},\
+            {name:"Vite di squadra", type:"new", text:"le vite sono della squadra: ogni round perso ne toglie una a tutti e due."},\
+            {name:"Niente fuoco amico", type:"new", text:"non puoi colpire il tuo alleato, né con la spada né con le abilità."},\
+            "Se un giocatore esce la partita continua; se una squadra resta senza nessuno, l'altra vince a tavolino.",\
             {title:"Festeggiamenti!"},\
-            {name:"Presentazione della partita", type:"new", text:"si parte da un palco sospeso in cielo! I nomi dei due sfidanti compaiono giganti uno dopo l'altro, ciano contro rosso, con tanto di VS tra i due. Poi tre colpi di conto alla rovescia... e si combatte!"},\
+            {name:"Presentazione della partita", type:"new", text:"si parte da un palco sospeso in cielo! Una fanfara annuncia gli sfidanti, poi i nomi delle due squadre compaiono giganti uno dopo l'altro, ciano contro rosso, con tanto di VS tra le due. Poi tre colpi di conto alla rovescia... e si combatte!"},\
             {name:"Fine round", type:"new", text:"chi vince il round si gode qualche secondo di fuochi d'artificio tutt'intorno."},\
-            {name:"Stand della vittoria", type:"new", text:"la vittoria si festeggia in grande! Dopo l'annuncio tutti tornano sul palco, dove la statua del vincitore, con la sua skin, gira su se stessa e tira pugni all'aria in mezzo a un'esplosione di fuochi d'artificio."},\
+            {name:"Stand della vittoria", type:"new", text:"la vittoria si festeggia in grande! Dopo l'annuncio tutti tornano sul palco, dove la statua del vincitore (in 2v2 una per giocatore), con la sua skin, gira su se stessa e tira pugni all'aria in mezzo a un'esplosione di fuochi d'artificio."},\
             "Anche gli spettatori salgono sul palco: presentazione e festeggiamenti si guardano insieme a chi gioca."\
         ]},\
         {name:"Bilanciamento", lines:[\
@@ -109,6 +114,7 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             "Nuovi suoni dei colpi: corpo a corpo e abilità ora si distinguono, e la combo ha un suono tutto suo.",\
             "A fine round e a fine partita viene annunciato il nome del vincitore sopra la barra degli oggetti.",\
             "Le abilità di Utilità ora si chiamano abilità di Controllo.",\
+            "I nomi sopra la testa hanno il colore della propria squadra: ciano o rosso.",\
             "Barriera e Rigenerazione si riconoscono dalle particelle: gialle per la prima, rosa per la seconda.",\
             "Statistiche della partita: aggiunti i danni assorbiti dalla barriera.",\
             "Manuale: nuova sezione Meccaniche, con le regole su round, XP, combo, ricariche, overtime e anti-camp.",\
@@ -126,7 +132,8 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             "Risolto: a fine partita restava la barra dell'XP.",\
             "Risolto: spada e abilità si potevano buttare o spostare nell'inventario.",\
             "Risolto: usare le abilità dalla mano sinistra faceva sparire altri oggetti.",\
-            "Risolto: in certi casi, morendo in partita si rinasceva in lobby."\
+            "Risolto: in certi casi, morendo in partita si rinasceva in lobby.",\
+            "Risolto: durante la presentazione gli avversari potevano colpirsi e togliersi vita."\
         ]},\
         {name:"Performance", lines:[]}\
     ]}
