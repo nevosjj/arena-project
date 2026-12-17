@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:div",
+  "left": {
+    "type": "minecraft:mul",
+    "inputs": [
+      {
+        "type": "minecraft:storage",
+        "storage": "arenaproject:game_memory",
+        "path": "broodmother.child.jumpInterval",
+        "fallback": 20
+      },
+      100
+    ]
+  },
+  "right": {
+    "type": "minecraft:add",
+    "inputs": [
+      100,
+      {
+        "type": "minecraft:storage",
+        "storage": "arenaproject:game_memory",
+        "path": "broodmother.child.childJumpSpeed",
+        "fallback": 0
+      }
+    ]
+  }
+}

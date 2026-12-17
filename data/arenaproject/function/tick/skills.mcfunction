@@ -6,6 +6,7 @@
 execute as @a[scores={ap.effect.immobilized=0..}] at @s run function arenaproject:effects/immobilize/tick
 execute as @a[scores={ap.effect.stunned=0..}] at @s run function arenaproject:effects/stun/tick
 execute as @a[scores={ap.effect.barrier=0..}] at @s run function arenaproject:effects/barrier/tick
+execute as @a[scores={ap.effect.poisoned=0..}] at @s run function arenaproject:effects/poison/tick
 
 # Interaction (Evocazioni)
 execute as @e[type=interaction,tag=player_summon] at @s run function arenaproject:summon/tick
@@ -34,6 +35,10 @@ execute as @e[type=marker,tag=tornado.marker] at @s run function arenaproject:sk
 
 # Orda di mucche (l'evocazione è la hitbox, la mucca la segue)
 execute as @e[type=interaction,tag=cow_horde.summon] at @s run function arenaproject:skills/list/utility/cow_horde/tick with entity @s data
+
+# Ragno madre (l'evocazione è la hitbox, il ragno la segue) e melodia della sua morte
+execute as @e[type=interaction,tag=broodmother.summon] at @s run function arenaproject:skills/list/ultimate/broodmother/tick
+execute as @e[type=marker,tag=broodmother.dirge] at @s run function arenaproject:skills/list/ultimate/broodmother/dirge
 
 # Catena vampirica
 execute as @e[type=marker,tag=vampiric_chain.marker,tag=ready] at @s run function arenaproject:skills/list/support/vampiric_chain/tick with entity @s data

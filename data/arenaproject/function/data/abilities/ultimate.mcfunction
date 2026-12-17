@@ -33,10 +33,31 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
         meta: {\
             abilityName:"broodmother",\
             abilityType:"ultimate",\
-            abilityEffect:"buff"\
+            abilityEffect:"damage"\
         },\
         technical: {\
             cooldown:75,\
+            condition:{raycast:"true",range:10f},\
+            power:18,\
+            poison:1b,\
+            poisonDuration:60,\
+            jumpInterval:20,\
+            jumpOffset:750,\
+            range:1.6f,\
+            ignoreSummons:1b,\
+            health:9,\
+            healthType:"hits",\
+            width:1.9f,\
+            height:1.25f,\
+            scale:1.25f,\
+            childPower:6,\
+            childHealth:3,\
+            childJumpSpeed:100,\
+            childRange:1.0f,\
+            childWidth:0.6f,\
+            childHeight:0.45f,\
+            childScale:0.35f,\
+            childLaunch:6\
         },\
         display: {\
             name:"Ragno madre",\
@@ -44,17 +65,21 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/spider_spawn_egg"},\
             summary:"Evoca un ragno che salta sul bersaglio e si divide alla morte",\
             description:[\
-                "Evochi un ragno per una lunga durata",\
-                "Salta periodicamente sul bersaglio e lo danneggia",\
+                "Bersagli un nemico visibile davanti a te",\
+                "Ai tuoi piedi nasce un ragno madre, che resta fino alla fine del round",\
+                "Salta subito e poi periodicamente sul bersaglio, ovunque sia",\
+                "In volo è un proiettile: il primo nemico che tocca subisce danno e Veleno",\
                 "Può essere ucciso con abilità e colpi corpo a corpo",\
-                "Quando muore si divide in ragni più piccoli"\
+                "Quando muore si divide in tre ragni più piccoli e più rapidi, senza veleno"\
             ],\
             stats:[\
                 {label:"Ricarica",value:"75 secondi"},\
+                {label:"Gittata d'aggancio",value:"10 blocchi"},\
                 {label:"Danno",value:"18 per salto"},\
-                {label:"Intervallo di salto",value:"2 secondi"},\
-                {label:"Salute",value:"6 colpi"},\
-                {label:"Ragni figli",value:"1/3 di danno e salute"}\
+                {label:"Veleno",value:"3 secondi"},\
+                {label:"Intervallo di salto",value:"1 secondo"},\
+                {label:"Salute",value:"9 colpi"},\
+                {label:"Ragni figli",value:"3, con 6 di danno e 3 colpi di salute, un salto ogni mezzo secondo"}\
             ]\
         }\
     },\

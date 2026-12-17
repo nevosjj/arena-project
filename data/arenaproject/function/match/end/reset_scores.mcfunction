@@ -61,6 +61,8 @@ scoreboard players reset * ap.counter.support
 scoreboard players reset * ap.counter.support2
 scoreboard players reset * ap.counter.utility
 scoreboard players reset * ap.counter.utility2
+scoreboard players reset * ap.counter.ultimate
+scoreboard players reset * ap.counter.ultimate2
 
 # Durata abilità
 scoreboard players reset * ap.duration.support
@@ -105,6 +107,8 @@ scoreboard players reset * ap.antispam_target.ultimate
 # Statistiche summon
 scoreboard players reset * ap.summon.health
 scoreboard players reset * ap.summon.iframes
+scoreboard players reset * ap.summon.link
+scoreboard players reset * ap.target
 
 # Utilità
 scoreboard players reset * ap.bool
@@ -178,6 +182,8 @@ scoreboard players reset * ap.end_teleport.counter
 scoreboard players reset * ap.effect.immobilized
 scoreboard players reset * ap.effect.stunned
 scoreboard players reset * ap.effect.barrier
+scoreboard players reset * ap.effect.poisoned
+scoreboard players reset * ap.effect.poison_source
 
 # Impostazioni del giocatore
 scoreboard players reset * ap.pref.bar_health

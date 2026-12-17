@@ -3,7 +3,8 @@
 ## Effetti del manuale: solo cosa fanno, senza dire chi ##
 ## li provoca (andrebbe aggiornato a ogni cambio). I    ##
 ## numeri della Rigenerazione vengono da                ##
-## arenaproject:data/modes/1v1 (regen*)                 ##
+## arenaproject:data/modes/1v1 (regen*), quelli del     ##
+## Veleno da poisonDamage                               ##
 ##########################################################
 
 data modify storage nevlobby:games list[-1].manual.sections[1].entries append value {name:"Rigenerazione",color:"green",kind:"Effetto positivo",\
@@ -71,4 +72,17 @@ data modify storage nevlobby:games list[-1].manual.sections[1].entries append va
             "Non puoi muoverti né saltare",\
             "Non puoi attaccare né usare le abilità",\
             "Le abilità che avevi già attivato continuano"\
+        ]}
+
+data modify storage nevlobby:games list[-1].manual.sections[1].entries append value {name:"Veleno",color:"red",kind:"Effetto negativo",\
+        icon:{type:"object",object:"atlas",atlas:"minecraft:gui",sprite:"mob_effect/poison"},\
+        summary:"Perdi vita un po' alla volta",\
+        description:[\
+            "Ogni secondo subisci danno, finché dura",\
+            "Il danno conta come danno da abilità di chi ti ha avvelenato, e la barriera lo assorbe",\
+            "Non si somma: un nuovo veleno vale solo se dura più di quello che hai",\
+            "Sparisce quando muori e a fine round"\
+        ],\
+        stats:[\
+            {label:"Danno",value:"7 punti salute al secondo"}\
         ]}

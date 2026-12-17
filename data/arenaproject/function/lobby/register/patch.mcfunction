@@ -26,6 +26,8 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             {title:"Nuove abilità"},\
             {name:"Tornado", type:"new", text:"nuova abilità offensiva da 75 energia! Evoca davanti a te un tornado che per 4 secondi avanza lentamente dove guardi, seguendo il terreno. Ogni mezzo secondo infligge 20 danni ai nemici nel suo raggio di 3 blocchi, segnato a terra da un cerchio rosso, e rimanda indietro i proiettili nemici che lo raggiungono."},\
             {name:"Orda di mucche", type:"new", text:"nuova abilità di controllo (36 secondi di ricarica)! Evoca davanti a te un'orda di 5 mucche a V, che caricano dove guardi. Appena nate sono vitellini innocui, ma dopo un secondo e mezzo crescono e partono a tutta velocità. Se una mucca tocca un nemico esplode: 20 danni e 3 secondi di stordimento. Distruggono all'istante qualsiasi evocazione nemica, esplodono contro i muri e si possono abbattere con 3 colpi."},\
+            {title:"Abilità supreme"},\
+            {name:"Ragno madre", type:"new", text:"la prima abilità suprema! Aggancia un nemico entro 10 blocchi davanti a te e ai tuoi piedi nasce un ragno madre gigante, che resta fino alla fine del round. Non cammina: ogni secondo balza sul suo bersaglio, ovunque si trovi. Il primo nemico che tocca in volo subisce 18 danni e viene avvelenato, quindi mettersi in mezzo costa caro. Si abbatte con 9 colpi, ma quando muore esplode in tre ragnetti velocissimi che continuano la caccia."},\
             {title:"2v2"},\
             {name:"Modalità 2v2", type:"new", text:"si gioca due contro due, in coda rapida o in una stanza custom. Il round lo vince l'ultima squadra in piedi: se muori, guardi il tuo alleato da spettatore fino al round dopo."},\
             {name:"Vite di squadra", type:"new", text:"le vite sono della squadra: ogni round perso ne toglie una a tutti e due."},\
@@ -66,6 +68,7 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             {name:"Barriera", type:"new", text:"assorbe i colpi al posto della tua vita. Il danno in eccesso dell'ultimo colpo si perde, ma non ferma il veleno dell'overtime."},\
             {name:"Rigenerazione", type:"buff", text:"cura più velocemente, ogni 0,25 → 0,2 secondi."},\
             {name:"Immobilizzazione", type:"buff", text:"ora impedisce l'uso di abilità basate sul movimento."},\
+            {name:"Veleno", type:"new", text:"nuovo effetto: finché dura perdi 7 punti salute al secondo. La barriera lo assorbe e la Mela d'oro lo toglie. Se vieni avvelenato di nuovo, resta il veleno che dura di più."},\
             {title:"Abilità"},\
             {name:"Spara Biscotto", note:"Lo Spara Biscotto era forte, e aveva bisogno di un piccolo ritocco.", changes:[\
                 {type:"nerf", text:"danni per biscotto 12 → 11"}\

@@ -12,17 +12,19 @@ data modify storage nevlobby:games list[-1].manual.sections[0].entries append va
         item:"spider_spawn_egg",\
         summary:"Evoca un ragno che salta sul bersaglio e si divide alla morte",\
         description:[\
-            "Bersaglia un nemico visibile davanti a te",\
-            "Evochi un ragno per una lunga durata",\
-            "Salta periodicamente contro il bersaglio",\
-            "Ogni salto andato a segno lo danneggia",\
+            "Bersagli un nemico visibile davanti a te",\
+            "Ai tuoi piedi nasce un ragno madre, che resta fino alla fine del round",\
+            "Salta subito e poi periodicamente sul bersaglio, ovunque sia",\
+            "In volo è un proiettile: il primo nemico che tocca subisce danno e Veleno",\
             "Può essere ucciso con abilità e colpi corpo a corpo",\
-            "Quando muore si divide in ragni più piccoli"\
+            "Quando muore si divide in tre ragni più piccoli e più rapidi, senza veleno"\
         ],\
         stats:[\
-            {label:"Ricarica",value:"70 secondi"},\
+            {label:"Ricarica",value:"75 secondi"},\
+            {label:"Gittata d'aggancio",value:"10 blocchi"},\
             {label:"Danno",value:"18 per salto"},\
-            {label:"Intervallo di salto",value:"2 secondi"},\
-            {label:"Salute",value:"6 colpi"},\
-            {label:"Ragni figli",value:"1/3 di danno e salute"}\
+            {label:"Veleno",value:"3 secondi"},\
+            {label:"Intervallo di salto",value:"1 secondo"},\
+            {label:"Salute",value:"9 colpi"},\
+            {label:"Ragni figli",value:"3, con 6 di danno e 3 colpi di salute, un salto ogni mezzo secondo"}\
         ]}

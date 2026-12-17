@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:mod",
+  "left": {
+    "type": "minecraft:score",
+    "score": "ap.effect.poisoned",
+    "target": {
+      "type": "context",
+      "target": "this"
+    },
+    "fallback": 0
+  },
+  "right": 20
+}

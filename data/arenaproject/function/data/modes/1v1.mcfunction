@@ -10,6 +10,8 @@
 ## (arenaproject:match/anticamp/tick)                   ##
 ## overtimePoisonTicks: tick tra un colpo di veleno e   ##
 ## l'altro (arenaproject:match/overtime/poison_tick)    ##
+## poisonDamage: danno al secondo dell'effetto Veleno   ##
+## (arenaproject:effects/poison/pulse)                  ##
 ##########################################################
 
 data modify storage arenaproject:match_data mode set value {\
@@ -24,6 +26,7 @@ data modify storage arenaproject:match_data mode set value {\
     overtimePoison:2,\
     overtimePoisonMin:5,\
     overtimePoisonTicks:10,\
+    poisonDamage:7,\
     campTime:200,\
     maxHealth:2000,\
     attack:10,\

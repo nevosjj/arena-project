@@ -43,6 +43,7 @@ attribute @s minecraft:movement_speed modifier remove arenaproject:end_teleport/
 function arenaproject:effects/immobilize/end
 function arenaproject:effects/stun/clear
 function arenaproject:effects/barrier/end
+function arenaproject:effects/poison/end
 
 ## Anti-camp
 function arenaproject:match/anticamp/reset

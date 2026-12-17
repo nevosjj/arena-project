@@ -54,6 +54,8 @@ scoreboard objectives add ap.counter.support dummy
 scoreboard objectives add ap.counter.support2 dummy
 scoreboard objectives add ap.counter.utility dummy
 scoreboard objectives add ap.counter.utility2 dummy
+scoreboard objectives add ap.counter.ultimate dummy
+scoreboard objectives add ap.counter.ultimate2 dummy
 
 # Durata abilità
 scoreboard objectives add ap.duration.support dummy
@@ -98,6 +100,9 @@ scoreboard objectives add ap.antispam_target.ultimate dummy
 # Statistiche summon
 scoreboard objectives add ap.summon.health dummy
 scoreboard objectives add ap.summon.iframes dummy
+# Evocazioni con più parti da tenere insieme (Ragno madre: hitbox, ragno visivo, item del salto) e bersaglio (ap.ID)
+scoreboard objectives add ap.summon.link dummy
+scoreboard objectives add ap.target dummy
 
 # Utilità
 scoreboard objectives add ap.bool dummy
@@ -171,6 +176,9 @@ scoreboard objectives add ap.end_teleport.counter dummy
 scoreboard objectives add ap.effect.immobilized dummy
 scoreboard objectives add ap.effect.stunned dummy
 scoreboard objectives add ap.effect.barrier dummy
+scoreboard objectives add ap.effect.poisoned dummy
+# Veleno: ap.ID di chi avvelena
+scoreboard objectives add ap.effect.poison_source dummy
 
 # Impostazioni del giocatore (arenaproject:lobby/start/prefs)
 scoreboard objectives add ap.pref.bar_health dummy
