@@ -25,6 +25,7 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             "Nuova mappa: Oshanbridges.",\
             {title:"Nuove abilità"},\
             {name:"Tornado", type:"new", text:"nuova abilità offensiva da 75 energia! Evoca davanti a te un tornado che per 4 secondi avanza lentamente dove guardi, seguendo il terreno. Ogni mezzo secondo infligge 20 danni ai nemici nel suo raggio di 3 blocchi, segnato a terra da un cerchio rosso, e rimanda indietro i proiettili nemici che lo raggiungono."},\
+            {name:"Orda di mucche", type:"new", text:"nuova abilità di controllo (36 secondi di ricarica)! Evoca davanti a te un'orda di 5 mucche a V, che caricano dove guardi. Appena nate sono vitellini innocui, ma dopo un secondo e mezzo crescono e partono a tutta velocità. Se una mucca tocca un nemico esplode: 20 danni e 3 secondi di stordimento. Distruggono all'istante qualsiasi evocazione nemica, esplodono contro i muri e si possono abbattere con 3 colpi."},\
             {title:"2v2"},\
             {name:"Modalità 2v2", type:"new", text:"si gioca due contro due, in coda rapida o in una stanza custom. Il round lo vince l'ultima squadra in piedi: se muori, guardi il tuo alleato da spettatore fino al round dopo."},\
             {name:"Vite di squadra", type:"new", text:"le vite sono della squadra: ogni round perso ne toglie una a tutti e due."},\

@@ -58,4 +58,55 @@ data modify storage arenaproject:ability_data/utility skills set value [\
             ]\
         }\
     },\
+    {\
+        meta: {\
+            abilityName:"cow_horde",\
+            abilityType:"utility",\
+            abilityEffect:"control"\
+        },\
+        technical: {\
+            cooldown:36,\
+            duration:160,\
+            growth:30,\
+            power:20,\
+            stun:60,\
+            speed:0.1f,\
+            probe:0.45f,\
+            adultSpeed:0.32f,\
+            adultProbe:0.77f,\
+            stepInterval:10,\
+            count:5,\
+            spacing:1.0f,\
+            depth:0.3f,\
+            forward:0.8f,\
+            health:3,\
+            healthType:"hits",\
+            width:0.6f,\
+            height:0.8f,\
+            adultWidth:1.0f,\
+            adultHeight:1.5f\
+        },\
+        display: {\
+            name:"Orda di mucche",\
+            item:"milk_bucket",\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/milk_bucket"},\
+            summary:"Evoca un'orda di mucche che travolge i nemici",\
+            description:[\
+                "Evoca un'orda di mucche davanti a te, che avanza nella direzione in cui guardi",\
+                "Appena nate sono piccole e innocue, poi crescono e accelerano",\
+                "Se incontrano un nemico esplodono, danneggiandolo e stordendolo",\
+                "Distruggono all'istante qualsiasi evocazione nemica",\
+                "Esplodono contro i muri e possono essere uccise da colpi corpo a corpo e abilità"\
+            ],\
+            stats:[\
+                {label:"Ricarica",value:"36 secondi"},\
+                {label:"Mucche",value:"5"},\
+                {label:"Danno",value:"20"},\
+                {label:"Stordimento",value:"3 secondi"},\
+                {label:"Durata",value:"8 secondi"},\
+                {label:"Velocità",value:"2 blocchi al secondo, 6,4 da adulte"},\
+                {label:"Salute",value:"3 colpi"}\
+            ]\
+        }\
+    },\
 ]

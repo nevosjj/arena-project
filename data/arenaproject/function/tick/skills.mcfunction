@@ -32,6 +32,9 @@ execute as @a[tag=crimson_fangs.active] at @s run function arenaproject:skills/l
 # Tornado
 execute as @e[type=marker,tag=tornado.marker] at @s run function arenaproject:skills/list/offensive/tornado/tick with entity @s data
 
+# Orda di mucche (l'evocazione è la hitbox, la mucca la segue)
+execute as @e[type=interaction,tag=cow_horde.summon] at @s run function arenaproject:skills/list/utility/cow_horde/tick with entity @s data
+
 # Catena vampirica
 execute as @e[type=marker,tag=vampiric_chain.marker,tag=ready] at @s run function arenaproject:skills/list/support/vampiric_chain/tick with entity @s data
 

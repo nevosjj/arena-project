@@ -1,6 +1,6 @@
 ##############################################################
 ## Chiamata da arenaproject:skills/list/utility/switch/end, ##
-## o da comando                                             ##
+## cow_horde/damage_consequence, o da comando               ##
 ## Esecutore: il giocatore colpito                          ##
 ## Macro: duration (tick)                                   ##
 ## Stordimento: niente movimento, attacchi né abilità (al   ##
