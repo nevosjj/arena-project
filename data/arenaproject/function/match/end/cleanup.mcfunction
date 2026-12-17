@@ -25,7 +25,8 @@ function arenaproject:match/end/player
 effect give @s regeneration 10 10 true
 
 ## Squadre
-team remove in_game
+team remove ap.team1
+team remove ap.team2
 
 ## Obiettivi
 # Non qui: arenaproject:match/end/reset_scores, una volta sola dopo il cleanup di tutti
@@ -38,11 +39,12 @@ team remove in_game
 data remove storage arenaproject:match_recorder actual_match
 
 # Dati mappa
-data remove storage arenaproject:map_data/1v1 temporary
-data remove storage arenaproject:map_data/1v1 list
+data remove storage arenaproject:map_data current
+data remove storage arenaproject:map_data list
 
 # Impostazione match
-data remove storage arenaproject:match_data/1v1 list
+data remove storage arenaproject:match_data mode
+data remove storage arenaproject:match_data id
 
 # Memoria partita
 # Tutte le chiavi: vuoto, lo storage sparisce
@@ -51,7 +53,8 @@ data remove storage arenaproject:game_memory temp
 data remove storage arenaproject:game_memory temporary
 data remove storage arenaproject:game_memory temporary_exp
 data remove storage arenaproject:game_memory animationTemp
-data remove storage arenaproject:game_memory roundbreakTemp
+data remove storage arenaproject:game_memory round
+data remove storage arenaproject:game_memory adminOff
 data remove storage arenaproject:game_memory bone_shield
 data remove storage arenaproject:game_memory bezier
 data remove storage arenaproject:game_memory sword

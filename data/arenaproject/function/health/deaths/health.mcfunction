@@ -17,17 +17,17 @@ scoreboard players add @s ap.death 1
 # Modalità spettatore per il perdente
 gamemode spectator @s
 
-# Imposta score globale per prevenire tutti i danni in incoming_damage
-## INCOMPATIBILE PER 2V2, BISOGNERA RIPENSARE AL SISTEMA IN BASE A QUANTI GIOCATORI SONO MORTI IN UN TEAM ##
-## Bisogna far si che 
-## Se sono vivi in un team, per esempio, 2v1, il team con 2 membri può ancora ricevere danni e il team con 1 membro pure
-## ma quello che è morto non più.
-## Ma se la situazione è tipo 2v0/1v0, quindi se in un team ci sono al più 0 players, tutti i danni sono disabilitati
-scoreboard players set #round_ended ap.bool 1
-
 # Inserimento tag della morte per evitare di chiamare più di una volta questo flusso
 # La prevenzione viene fatta in arenaproject:health/math/incoming_damage
 tag @s add round.dead
+
+# Fine del round se resta in vita una squadra sola (da lì incoming_damage annulla tutti i danni).
+# In 2v2 con l'alleato ancora vivo il round continua: il morto resta spettatore fino al prossimo
+function arenaproject:match/round/team_check
+
+# Niente più XP né anello dell'overtime per il morto (il round può continuare)
+tag @s remove energy.activated
+execute if entity @s[tag=overtime.outside] run function arenaproject:match/overtime/ring/inside
 
 # Rigenerazione: la pool rimasta si perde
 function arenaproject:health/regeneration/remove
@@ -40,9 +40,6 @@ execute if entity @s[tag=powerup.berserk] run function arenaproject:powerup/type
 
 # Aggiornamento sidebar (mostra "MORTO")
 function arenaproject:match/display/update
-
-# Ottenimento cuori giocatori in uno score
-execute store result score @s ap.player.hearts run attribute @s max_health base get
 
 ## Inserimento dati animazione morte
 # ID

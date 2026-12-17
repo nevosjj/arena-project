@@ -3,7 +3,8 @@
 ## dopo arenaproject:lobby/setup                        ##
 ## Legge: nevlobby:outbox request (players)             ##
 ## Giocatori: tag nevlobby.handoff, controllati sul pid ##
-## Avvia la partita: memoria, squadre, score,           ##
+## Avvia la partita: memoria, squadre (campo team del   ##
+## pacchetto, arenaproject:lobby/start/team), score,    ##
 ## attributi, poi la presentazione sullo stand          ##
 ## (arenaproject:match/intro/start). Teletrasporto,     ##
 ## cancelli e selezione dopo, in match/intro/end.       ##
@@ -22,8 +23,12 @@ execute as @a[tag=in_game] at @s run playsound block.note_block.pling voice @s ~
 # Memoria del gioco
 execute as @a[tag=in_game] run function arenaproject:selection/memory/create
 
-# teamID
-execute as @a[tag=in_game] run scoreboard players operation @s ap.teamID = @s ap.ID
+# Squadre (ap.teamID 1 o 2): dal pacchetto (custom con i team), se no nella squadra con meno giocatori.
+# Poi il team di ognuno torna nel pacchetto, così arriva anche nel risultato (arenaproject:lobby/result)
+scoreboard players reset @a[tag=in_game] ap.teamID
+execute as @a[tag=in_game] run function arenaproject:lobby/start/team
+execute as @a[tag=in_game,sort=random] unless score @s ap.teamID matches 1.. run function arenaproject:lobby/start/team_fill
+execute as @a[tag=in_game] run function arenaproject:lobby/start/team_save
 
 # Score della partita
 function arenaproject:match/setup/objectives
@@ -32,7 +37,7 @@ function arenaproject:match/setup/objectives
 execute as @a[tag=in_game] run function arenaproject:lobby/start/prefs
 
 # Attributi (vite già raddoppiate in setup)
-execute as @a[tag=in_game] run function arenaproject:match/setup/attributes with storage arenaproject:match_data/1v1 list.1v1
+execute as @a[tag=in_game] run function arenaproject:match/setup/attributes with storage arenaproject:match_data mode
 
 # Presentazione sullo stand (poi mappa, teletrasporto, cancelli e selezione: arenaproject:match/intro/end)
 function arenaproject:match/intro/start

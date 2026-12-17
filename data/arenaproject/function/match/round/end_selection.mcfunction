@@ -1,5 +1,5 @@
 # Rimozione cancelli
-function arenaproject:map/open with storage arenaproject:map_data/1v1 temporary
+function arenaproject:map/open with storage arenaproject:map_data current
 
 # Ricarica iniziale (prima dei vetri: arenaproject:skills/activations/flow/unavailable ne legge i secondi)
 scoreboard players set @a[tag=in_game] ap.cooldown.support_timer 5
@@ -34,11 +34,11 @@ scoreboard players reset #match ap.temp
 # Rimozione bossbar
 bossbar remove arenaproject:match/timer
 
-# Aggiunta orologio overtime
-stopwatch create arenaproject:match/overtime
+# Aggiunta orologio overtime (non se un admin l'ha tolto: arenaproject:admin/main/no_overtime)
+execute unless data storage arenaproject:game_memory adminOff{overtime:1b} run stopwatch create arenaproject:match/overtime
 
-# Ciclo dei potenziamenti
-function arenaproject:powerup/logic/start
+# Ciclo dei potenziamenti (non se un admin li ha tolti: arenaproject:admin/main/no_powerups)
+execute unless data storage arenaproject:game_memory adminOff{powerups:1b} run function arenaproject:powerup/logic/start
 
 # Registrazione: inizio del round
 function arenaproject:recording/rounds/start

@@ -1,6 +1,6 @@
 ##########################################################
 ## Chiamata da arenaproject:tick/main (anello attivo)   ##
-## Macro: arenaproject:match_data/1v1 list.1v1          ##
+## Macro: arenaproject:match_data mode                  ##
 ## (overtimePoisonTicks)                                ##
 ## Veleno a chi è fuori dall'anello con almeno 2 HP,    ##
 ## ogni overtimePoisonTicks tick (il ritmo lo dà l'età  ##

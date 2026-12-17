@@ -1,7 +1,7 @@
 #######################################################################
 ## Chiamata da arenaproject:powerup/logic/pick                       ##
 ## Esecutore: il giocatore                                           ##
-## Macro: arenaproject:match_data/1v1 powerups[heal]                 ##
+## Macro: arenaproject:match_data mode.powerups[heal]                ##
 ##        (power, barrier, barrierDuration)                          ##
 ## Ringiovanimento. Cura rigenerativa: $(power) nella pool di        ##
 ## ap.stat.regeneration_pool (arenaproject:health/regeneration/add). ##

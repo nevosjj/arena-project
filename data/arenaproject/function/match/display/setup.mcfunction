@@ -58,7 +58,7 @@ scoreboard players display name .playerstitle ap.game_display [{"text":"> ","col
 scoreboard players display numberformat .playerstitle ap.game_display blank
 
 # Round vinti: pallini accanto ai giocatori, tanti quante le vite (playerLives, già raddoppiata in lobby/setup)
-execute store result score #round_target ap.counter run data get storage arenaproject:match_data/1v1 list.1v1.playerLives 0.5
+execute store result score #round_target ap.counter run data get storage arenaproject:match_data mode.playerLives 0.5
 scoreboard players set @a[tag=in_game] ap.round.wins 0
 
 # Giocatori: score = vita

@@ -1,8 +1,10 @@
 #############################################################################
 ## Chiamata da arenaproject:lobby/setup                                    ##
-## Macro: storage arenaproject:map_data/1v1 temporary (mapIndex)           ##
-## Copia i dati della mappa scelta in arenaproject:map_data/1v1 temporary. ##
+## Macro: arenaproject:map_data current (count = mappe                     ##
+## della modalità)                                                         ##
+## Sceglie una mappa a caso in arenaproject:map_data                       ##
+## list e la copia in arenaproject:map_data current                        ##
 #############################################################################
 
-# Estrazione dei dati nella temporary di arenaproject:map_data/1v1 (1v1)
-$data modify storage arenaproject:map_data/1v1 temporary merge from storage arenaproject:map_data/1v1 list[0].map[$(mapIndex)]
+$execute store result storage arenaproject:map_data current.pick int 1 run random value 1..$(count)
+function arenaproject:match/setup/extract_map with storage arenaproject:map_data current

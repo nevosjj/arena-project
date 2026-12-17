@@ -1,16 +1,16 @@
-##########################################################################
-## Chiamata da arenaproject:powerup/logic/tick                          ##
-## Esecutore: il giocatore | Posizione: il potenziamento                ##
-## Macro: i data del marker del potenziamento (type)                    ##
-## Legge i parametri del tipo da arenaproject:match_data/1v1 e li passa ##
-## alla funzione pick del tipo via with storage.                        ##
-## Annuncia la raccolta, applica l'effetto del tipo, poi                ##
-## rimuove il potenziamento. In overtime il ciclo non                   ##
-## riparte.                                                             ##
-##########################################################################
+###########################################################################
+## Chiamata da arenaproject:powerup/logic/tick                           ##
+## Esecutore: il giocatore | Posizione: il potenziamento                 ##
+## Macro: i data del marker del potenziamento (type)                     ##
+## Legge i parametri del tipo da arenaproject:match_data mode e li passa ##
+## alla funzione pick del tipo via with storage.                         ##
+## Annuncia la raccolta, applica l'effetto del tipo, poi                 ##
+## rimuove il potenziamento. In overtime il ciclo non                    ##
+## riparte.                                                              ##
+###########################################################################
 
 # Annuncio ed effetto del tipo
-$data modify storage arenaproject:game_memory temporary.powerup_config set from storage arenaproject:match_data/1v1 list.1v1.powerups[{name:"$(type)"}]
+$data modify storage arenaproject:game_memory temporary.powerup_config set from storage arenaproject:match_data mode.powerups[{name:"$(type)"}]
 function arenaproject:powerup/logic/pick_feedback with storage arenaproject:game_memory temporary.powerup_config
 $function arenaproject:powerup/types/$(type)/pick with storage arenaproject:game_memory temporary.powerup_config
 data remove storage arenaproject:game_memory temporary.powerup_config

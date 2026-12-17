@@ -30,7 +30,7 @@ function arenaproject:health/types/melee_damage
 
 ## ABILITA
 # Zanne cremisi: dopo il corpo a corpo, una carica dell'attaccante diventa danno abilità
-execute if entity @a[tag=damage.dealer,tag=crimson_fangs.active] unless score #round_ended ap.bool matches 1 run function arenaproject:skills/list/offensive/crimson_fangs/hit
+execute if entity @a[tag=damage.dealer,tag=crimson_fangs.active] unless data storage arenaproject:game_memory round{ended:1b} run function arenaproject:skills/list/offensive/crimson_fangs/hit
 
 # Reset tags
 execute on attacker run tag @s remove damage.dealer

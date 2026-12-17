@@ -1,10 +1,17 @@
-#############################################
-## La funzione imposta l'ambiente per celebrare la vittoria di un giocatore
-## Crea un stopwatch per ritardare il ritorno in lobby
-##############################################
+#########################################################
+## Chiamata da arenaproject:match/round/check_life ||  ##
+## arenaproject:lobby/leave/forfeit                    ##
+## Vittoria della squadra con round.winner (messo da   ##
+## arenaproject:match/round/team_check o dal forfeit): ##
+## game.winner a tutti i suoi membri, anche ai morti.  ##
+## Squadra vincente in arenaproject:lobby match.winner ##
+## (pacchetto di risultato). Crea uno stopwatch per    ##
+## ritardare il ritorno in lobby                       ##
+#########################################################
 
-# Identificazione vincitore
-## NON FUNZIONA BENE, SOLO 1V1
+# Vincitori: la squadra che ha vinto l'ultimo round
+tag @a[tag=in_game,tag=round.winner] add game.winner
+execute if data storage arenaproject:lobby match as @a[tag=game.winner,limit=1] store result storage arenaproject:lobby match.winner int 1 run scoreboard players get @s ap.teamID
 
 # Ferma l'overtime
 function arenaproject:match/overtime/stop
@@ -20,13 +27,19 @@ execute as @a at @s run playsound ui.toast.challenge_complete voice @s ~ ~ ~ 1 0
 
 # Feedback testo
 title @a times 10 40 10
-execute as @a[tag=in_game] unless score @s ap.death matches 1.. run tag @s add game.winner
 title @a title [{"text":"II ","obfuscated":true},{"selector":"@a[tag=game.winner]","color":"gold","bold":true,"obfuscated":false},{"text":" II","obfuscated":true}]
-title @a subtitle [{"text":"ha vinto la partita!","color":"dark_gray"}]
-title @a actionbar [{"text":"la partita è vinta da ","color":"gray","bold":false},{"selector":"@a[tag=game.winner,limit=1]","color":"gold","bold":true},{"text":"!","color":"gray","bold":false}]
-tellraw @a [{"text":"ᴠɪɴᴄɪᴛᴏʀᴇ","color":"gold","bold":true},{"text":" > ","color":"dark_gray","bold":false}, \
+title @a actionbar [{"text":"la partita è vinta da ","color":"gray","bold":false},{"selector":"@a[tag=game.winner]","color":"gold","bold":true},{"text":"!","color":"gray","bold":false}]
+# Più vincitori (2v2): verbo al plurale
+execute store result score #winners ap.temp if entity @a[tag=game.winner]
+execute if score #winners ap.temp matches ..1 run title @a subtitle [{"text":"ha vinto la partita!","color":"dark_gray"}]
+execute if score #winners ap.temp matches 2.. run title @a subtitle [{"text":"hanno vinto la partita!","color":"dark_gray"}]
+execute if score #winners ap.temp matches ..1 run tellraw @a [{"text":"ᴠɪɴᴄɪᴛᴏʀᴇ","color":"gold","bold":true},{"text":" > ","color":"dark_gray","bold":false}, \
     {"selector":"@a[tag=game.winner]","color":"white","bold":false},\
     {"text":" ha vinto la partita!","color":"gray","bold":false}]
+execute if score #winners ap.temp matches 2.. run tellraw @a [{"text":"ᴠɪɴᴄɪᴛᴏʀɪ","color":"gold","bold":true},{"text":" > ","color":"dark_gray","bold":false}, \
+    {"selector":"@a[tag=game.winner]","color":"white","bold":false},\
+    {"text":" hanno vinto la partita!","color":"gray","bold":false}]
+scoreboard players reset #winners ap.temp
 
 ## STAND DELLA VITTORIA (arenaproject:match/stand/start, dopo 3s di win_break)
 # Tag che il cleanup non toglie: chi giocava (ap.finalist) e chi ha vinto (ap.champion, fuochi durante l'annuncio)

@@ -129,7 +129,7 @@ la pagina del tipo, i codici e la scelta casuale si adattano da soli.
 
 --- NPC
 
-arenaproject:selection/npc/spawn (macro: arenaproject:map_data/1v1 temporary)
+arenaproject:selection/npc/spawn (macro: arenaproject:map_data current)
   Per spawn1 e spawn2 ("x y z yaw pitch"): un marker si mette sullo spawn con la sua
   rotazione, avanza di npcDistance blocchi dove guarda il giocatore, si gira di 180°
   e si centra sul blocco. Lì vengono evocati:

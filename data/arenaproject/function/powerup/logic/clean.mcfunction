@@ -3,6 +3,7 @@
 ## arenaproject:match/round/pause                               ##
 ## arenaproject:match/end/win                                   ##
 ## arenaproject:admin/main/cancel_match                         ##
+## arenaproject:admin/main/no_powerups                          ##
 ## Ferma il ciclo (stopwatch arenaproject:powerup/*): anteprima ##
 ## e potenziamento in campo spariscono, i berserk attivi        ##
 ## finiscono.                                                   ##

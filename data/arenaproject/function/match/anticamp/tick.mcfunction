@@ -2,7 +2,7 @@
 ## Chiamata da arenaproject:tick/main (ogni tick, a round in ##
 ## corso, per chi è vivo)                                    ##
 ## Esecutore: un giocatore in combattimento                  ##
-## Macro: arenaproject:match_data/1v1 list.1v1 (campTime)    ##
+## Macro: arenaproject:match_data mode (campTime)            ##
 ## Conta in ap.anticamp i tick senza colpi dati o ricevuti.  ##
 ## A campTime il giocatore si illumina, finché non torna a   ##
 ## combattere (match/anticamp/reset)                         ##

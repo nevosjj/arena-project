@@ -1,6 +1,6 @@
 ##########################################################
 ## Chiamata da arenaproject:selection/phase/start       ##
-## Macro: arenaproject:map_data/1v1 temporary           ##
+## Macro: arenaproject:map_data current                 ##
 ## (spawn1, spawn2, npcDistance)                        ##
 ## Un NPC per stanza di spawn                           ##
 ##########################################################

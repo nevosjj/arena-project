@@ -7,7 +7,7 @@
 #################################################################
 
 # Round finito: nessuno è fuori
-execute if score #round_ended ap.bool matches 1 run return run execute as @a[tag=overtime.outside] run function arenaproject:match/overtime/ring/inside
+execute if data storage arenaproject:game_memory round{ended:1b} run return run execute as @a[tag=overtime.outside] run function arenaproject:match/overtime/ring/inside
 
 # Appena uscito
 $execute positioned $(x).0 -64.0 $(z).0 positioned ~-$(bw) ~ ~-$(bn) as @a[tag=in_game,tag=!round.dead,tag=!overtime.outside] unless entity @s[dx=$(dx),dy=400,dz=$(dz)] run function arenaproject:match/overtime/ring/outside

@@ -7,7 +7,7 @@
 ##################################################################################################
 
 # Round finito: danno annullato
-execute if score #round_ended ap.bool matches 1 run return run function arenaproject:health/math/nullify
+execute if data storage arenaproject:game_memory round{ended:1b} run return run function arenaproject:health/math/nullify
 
 # Anti-camp: riparte da zero solo per chi colpisce
 execute as @a[tag=summon.attacker] run function arenaproject:match/anticamp/reset

@@ -1,7 +1,7 @@
 #######################################################################################
 ## Chiamata da arenaproject:tick/match_stopwatches (se arenaproject:powerup/incoming ##
 ## esiste)                                                                           ##
-## Macro: arenaproject:match_data/1v1 list.1v1 (powerupWarning,                      ##
+## Macro: arenaproject:match_data mode (powerupWarning,                              ##
 ##        powerupCountdown1/2/3 = powerupWarning - 3/- 2/- 1)                        ##
 ## Conto alla rovescia negli ultimi 3 secondi dell'anteprima, poi                    ##
 ## comparsa a powerupWarning secondi. ap.powerup.countdown sul marker                ##

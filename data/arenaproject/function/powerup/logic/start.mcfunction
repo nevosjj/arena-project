@@ -11,12 +11,12 @@
 
 # Attesa prima dell'annuncio: powerupTimer - powerupWarning
 # (powerupTimer = secondi tra la fine di un potenziamento e la comparsa del successivo)
-data modify storage arenaproject:match_data/1v1 list.1v1.powerupWait set compute default integer arenaproject:powerup/wait
+data modify storage arenaproject:match_data mode.powerupWait set compute default integer arenaproject:powerup/wait
 
 # Conto alla rovescia dell'anteprima: powerupWarning - 3, - 2, - 1
-data modify storage arenaproject:match_data/1v1 list.1v1.powerupCountdown1 set compute default integer arenaproject:powerup/countdown/1
-data modify storage arenaproject:match_data/1v1 list.1v1.powerupCountdown2 set compute default integer arenaproject:powerup/countdown/2
-data modify storage arenaproject:match_data/1v1 list.1v1.powerupCountdown3 set compute default integer arenaproject:powerup/countdown/3
+data modify storage arenaproject:match_data mode.powerupCountdown1 set compute default integer arenaproject:powerup/countdown/1
+data modify storage arenaproject:match_data mode.powerupCountdown2 set compute default integer arenaproject:powerup/countdown/2
+data modify storage arenaproject:match_data mode.powerupCountdown3 set compute default integer arenaproject:powerup/countdown/3
 
 # Stopwatch
 stopwatch remove arenaproject:powerup/cycle

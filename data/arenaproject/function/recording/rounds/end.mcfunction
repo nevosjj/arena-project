@@ -13,8 +13,8 @@ execute store result storage arenaproject:match_recorder actual_match.rounds[-1]
 data modify storage arenaproject:match_recorder actual_match.rounds_seconds set compute default integer arenaproject:recording/round/total_seconds
 
 # Vincitore e fine del round (timestamps)
-# I tag round.winner non ci sono ancora: arenaproject:match/round/pause li mette dopo
+# round.winner: tutta la squadra vincente (arenaproject:match/round/team_check o forfeit)
 data modify storage arenaproject:match_recorder event set value {event:"round_end"}
-execute as @a[tag=in_game] unless score @s ap.death matches 1.. run function arenaproject:recording/timestamps/winner
+execute as @a[tag=in_game,tag=round.winner] run function arenaproject:recording/timestamps/winner
 function arenaproject:recording/timestamps/add
 data remove storage arenaproject:match_recorder name

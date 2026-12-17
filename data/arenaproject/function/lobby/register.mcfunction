@@ -17,7 +17,9 @@
 ## arenaproject:data/modes/<modalità> (setup li         ##
 ## unisce a quei dati), prefix e suffix = testo attorno ##
 ## al valore. I default vanno tenuti uguali a quelli    ##
-## di arenaproject:data/modes                           ##
+## di arenaproject:data/modes (oggi 1v1 e 2v2 uguali)   ##
+## Ogni modalità vuole i suoi arenaproject:data/modes,  ##
+## maps e powerups (lobby/setup/data)                   ##
 ## prefs: preferenze del giocatore, salvate dalla lobby ##
 ## (nevlobby:prefs/*). type:"bool" (1|0) oppure numero  ##
 ## con prefix, suffix, min, max, step. Arrivano tutte   ##
@@ -42,6 +44,17 @@ data modify storage nevlobby:games list append value {\
     modes:[\
         {id:"1v1", name:"1v1", players:2, teams:2, quick:1b,\
             description:"Uno contro uno: scegli le abilità, sopravvivi e abbatti l'avversario.",\
+            options:[\
+                {id:"maxHealth", name:"Vita", prefix:"", suffix:" HP", default:2000, min:500, max:5000, step:100},\
+                {id:"attack", name:"Attacco", prefix:"", suffix:"", default:10, min:0, max:100, step:5},\
+                {id:"overtime", name:"Inizio overtime", prefix:"", suffix:" s", default:120, min:30, max:300, step:10},\
+                {id:"overtimeDamage", name:"Danno overtime", prefix:"+", suffix:"%", default:33, min:0, max:200, step:1},\
+                {id:"expGain", name:"XP al secondo", prefix:"", suffix:" XP", default:8, min:0, max:20, step:1},\
+                {id:"expMelee", name:"XP per colpo", prefix:"", suffix:" XP", default:4, min:0, max:20, step:1},\
+                {id:"comboXPgain", name:"XP bonus combo", prefix:"", suffix:" XP", default:2, min:0, max:20, step:1}\
+            ]},\
+        {id:"2v2", name:"2v2", players:4, teams:2, quick:1b,\
+            description:"Due contro due: vite di squadra, niente fuoco amico. Il round lo vince l'ultima squadra in piedi.",\
             options:[\
                 {id:"maxHealth", name:"Vita", prefix:"", suffix:" HP", default:2000, min:500, max:5000, step:100},\
                 {id:"attack", name:"Attacco", prefix:"", suffix:"", default:10, min:0, max:100, step:5},\

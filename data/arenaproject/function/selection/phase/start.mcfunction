@@ -9,7 +9,7 @@
 scoreboard players enable @a[tag=in_game] ap.selection.nav
 
 # NPC nelle stanze di spawn
-function arenaproject:selection/npc/spawn with storage arenaproject:map_data/1v1 temporary
+function arenaproject:selection/npc/spawn with storage arenaproject:map_data current
 
 # Hub
 execute as @a[tag=in_game] at @s run function arenaproject:selection/dialog/pages/hub

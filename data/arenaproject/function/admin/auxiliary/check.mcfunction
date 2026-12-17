@@ -1,8 +1,9 @@
 ################################################################
 ## Chiamata da arenaproject:admin/main/round_win || match_win ##
 ## Controlla che il round sia in combattimento,               ##
-## che l'esecutore sia un giocatore vivo in game              ##
-## e che esista un avversario vivo                            ##
+## e che l'esecutore sia un giocatore vivo in game.           ##
+## L'avversario non serve: senza avversari vivi la vittoria   ##
+## si assegna direttamente (admin/auxiliary/force_*)          ##
 ## Ritorna 1 se si può procedere, fail altrimenti             ##
 ################################################################
 
@@ -15,17 +16,7 @@ execute unless entity @s[tag=energy.activated] run tellraw @s [{"text":"ᴀᴅ�
 execute unless entity @s[tag=energy.activated] run return fail
 
 # Round già concluso
-execute if score #round_ended ap.bool matches 1 run tellraw @s [{"text":"ᴀᴅᴍɪɴ","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Il round è già concluso.","color":"gray","bold":false}]
-execute if score #round_ended ap.bool matches 1 run return fail
-
-# Avversario presente
-tag @s add admin.self
-execute store success storage arenaproject:game_memory temporary.admin.opponent byte 1 if entity @a[tag=in_game,tag=!round.dead,tag=!admin.self]
-tag @s remove admin.self
-execute if data storage arenaproject:game_memory temporary.admin{opponent:0b} run tellraw @s [{"text":"ᴀᴅᴍɪɴ","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Nessun avversario vivo.","color":"gray","bold":false}]
-execute if data storage arenaproject:game_memory temporary.admin{opponent:0b} run return fail
-
-# Reset
-data remove storage arenaproject:game_memory temporary.admin
+execute if data storage arenaproject:game_memory round{ended:1b} run tellraw @s [{"text":"ᴀᴅᴍɪɴ","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Il round è già concluso.","color":"gray","bold":false}]
+execute if data storage arenaproject:game_memory round{ended:1b} run return fail
 
 return 1

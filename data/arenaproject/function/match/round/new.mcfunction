@@ -7,8 +7,8 @@
 scoreboard players add #round ap.counter 1
 function arenaproject:match/display/round
 
-# Impostazione nuova vita dei giocatori morti
-$execute as @a[tag=in_game] if score @s ap.death matches 1.. run attribute @s max_health base set $(newLives)
+# Una vita in meno a chi ha perso il round (tutta la squadra, vite di squadra: arenaproject:match/round/check_life)
+execute as @a[tag=in_game,tag=round.loser] run function arenaproject:match/round/set_lives
 
 # Impostazione oggetti
 execute as @a[tag=in_game] run function arenaproject:outfit/clear
@@ -17,10 +17,10 @@ execute as @a[tag=in_game] run function arenaproject:outfit/clear
 gamemode adventure @a[tag=in_game]
 
 # Teletrasporto
-function arenaproject:map/teleport with storage arenaproject:map_data/1v1 temporary
+function arenaproject:map/teleport with storage arenaproject:map_data current
 
 # Chiusura cancelli
-function arenaproject:map/bars with storage arenaproject:map_data/1v1 temporary
+function arenaproject:map/bars with storage arenaproject:map_data current
 
 # Stopwatch apertura cancelli
 stopwatch create arenaproject:match/break
@@ -55,16 +55,15 @@ kill @e[type=block_display,tag=bone_shield.visual]
 execute as @a[tag=in_game,tag=crimson_fangs.active] run function arenaproject:skills/auxiliary/sword/give {reach:3.0}
 execute as @a[tag=in_game] run function arenaproject:match/clean/skill_state
 
-# Pulizia di game_memory: dati della pausa e dello scudo osseo (macro_tags toglie
+# Pulizia di game_memory: dati dello scudo osseo (macro_tags toglie
 # bone_shield.id<ID>, ma il compound bone_shield vuoto restava e teneva in vita lo storage)
-data remove storage arenaproject:game_memory roundbreakTemp
 data remove storage arenaproject:game_memory bone_shield
 
 # Storage della selezione (pagina e tipi)
 function arenaproject:selection/phase/clean
 
 # Reset
-scoreboard players reset #round_ended
+data remove storage arenaproject:game_memory round
 scoreboard players reset @a ap.death
 scoreboard players reset @a ap.cooldown.support_timer
 scoreboard players reset @a ap.cooldown.utility_timer

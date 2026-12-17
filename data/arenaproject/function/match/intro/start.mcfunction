@@ -19,9 +19,15 @@ gamemode adventure @a[tag=in_game]
 # Stand
 place template arenaproject:props/playerstand 110 0 20
 
-# Sullo stand, girati verso i nomi (a nord, in cielo): squadra 1 a sinistra, squadra 2 a destra
-execute as @a[tag=in_game] if score @s ap.teamID matches 1 run tp @s 113.5 8 24.5 facing 114.5 14 4.5
-execute as @a[tag=in_game] if score @s ap.teamID matches 2 run tp @s 115.5 8 24.5 facing 114.5 14 4.5
+# Sullo stand, girati verso i nomi (a nord, in cielo): squadra 1 a sinistra, squadra 2 a destra.
+# In 2v2 il secondo della squadra un blocco più in fuori (pavimento dello stand: x 111..117, z 21..27)
+execute as @a[tag=in_game,scores={ap.teamID=1},limit=1] run tag @s add ap.intro.first
+execute as @a[tag=in_game,scores={ap.teamID=2},limit=1] run tag @s add ap.intro.first
+tp @a[tag=in_game,scores={ap.teamID=1},tag=ap.intro.first] 113.5 8 24.5 facing 114.5 14 4.5
+tp @a[tag=in_game,scores={ap.teamID=1},tag=!ap.intro.first] 112.5 8 24.5 facing 114.5 14 4.5
+tp @a[tag=in_game,scores={ap.teamID=2},tag=ap.intro.first] 115.5 8 24.5 facing 114.5 14 4.5
+tp @a[tag=in_game,scores={ap.teamID=2},tag=!ap.intro.first] 116.5 8 24.5 facing 114.5 14 4.5
+tag @a remove ap.intro.first
 
 # TEMPI DELLA PRESENTAZIONE (secondi dall'arrivo sullo stand): si cambiano solo qui.
 # announce "Ecco i partecipanti!", first prima squadra, versus VS, second seconda squadra, end inizio della partita.

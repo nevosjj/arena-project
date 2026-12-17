@@ -4,10 +4,12 @@
 ## ora non serve: l'uscito non ha più in_game online)   ##
 ## Partita già finita (festeggiamenti): niente.         ##
 ## Selezione in corso (prima dei cancelli) o nessuno    ##
-## rimasto: partita annullata. Altrimenti chi resta     ##
-## vince a tavolino (1v1). Con le draft anche l'uscita  ##
-## in selezione sarà sconfitta a tavolino; con i team   ##
-## si vincerà quando un team resta senza giocatori      ##
+## rimasto: partita annullata. Squadra rimasta senza    ##
+## giocatori online: l'altra vince a tavolino. Se no    ##
+## la partita continua (2v2), e se l'uscito era         ##
+## l'ultimo vivo della sua squadra il round finisce.    ##
+## Con le draft anche l'uscita in selezione sarà        ##
+## sconfitta a tavolino                                 ##
 ##########################################################
 
 # Partita già finita: il risultato è scritto, manca solo il ritorno
@@ -25,5 +27,9 @@ execute if stopwatch arenaproject:match/first_timer 0.. run return run function 
 execute if stopwatch arenaproject:map/opening 0.. run return run function arenaproject:lobby/leave/cancel
 execute if stopwatch arenaproject:match/break 0.. run return run function arenaproject:lobby/leave/cancel
 
-# Dopo la selezione: vittoria a tavolino
-function arenaproject:lobby/leave/forfeit
+# Dopo la selezione: una squadra senza nessuno, vittoria a tavolino dell'altra
+execute unless entity @a[tag=in_game,scores={ap.teamID=1}] run return run function arenaproject:lobby/leave/forfeit
+execute unless entity @a[tag=in_game,scores={ap.teamID=2}] run return run function arenaproject:lobby/leave/forfeit
+
+# Tutte e due le squadre hanno ancora qualcuno: si continua
+function arenaproject:lobby/leave/continue

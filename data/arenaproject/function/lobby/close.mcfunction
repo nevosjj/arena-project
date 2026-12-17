@@ -26,14 +26,22 @@ tag @a remove ap.finalist
 tag @a remove ap.champion
 tag @a remove ap.spectator
 
+# Squadre vanilla (se la partita finisce senza nessuno in_game online, il cleanup non le toglie)
+team remove ap.team1
+team remove ap.team2
+
 # Mappa (e stand: sta nella stessa zona)
 fill 89 -30 -1 141 16 50 air
 
+# Comandi admin della partita (overtime e potenziamenti tolti)
+data remove storage arenaproject:game_memory adminOff
+
 # Dati di setup
 data remove storage arenaproject:match_recorder actual_match
-data remove storage arenaproject:map_data/1v1 temporary
-data remove storage arenaproject:map_data/1v1 list
-data remove storage arenaproject:match_data/1v1 list
+data remove storage arenaproject:map_data current
+data remove storage arenaproject:map_data list
+data remove storage arenaproject:match_data mode
+data remove storage arenaproject:match_data id
 data remove storage arenaproject:ability_data/offensive skills
 data remove storage arenaproject:ability_data/support skills
 data remove storage arenaproject:ability_data/utility skills

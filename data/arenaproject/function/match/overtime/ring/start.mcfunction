@@ -11,7 +11,7 @@
 
 # Dati della mappa, poi il punto (4 per mappa)
 data remove storage arenaproject:game_memory ring
-data modify storage arenaproject:game_memory ring set from storage arenaproject:map_data/1v1 temporary.ring
+data modify storage arenaproject:game_memory ring set from storage arenaproject:map_data current.ring
 execute store result storage arenaproject:game_memory ring.i int 1 run random value 0..3
 function arenaproject:match/overtime/ring/center with storage arenaproject:game_memory ring
 

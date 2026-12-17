@@ -22,13 +22,13 @@
     "actions": [
         {
             "label": {"text": "Vittoria round", "color": "aqua"},
-            "tooltip": {"text": "L'avversario muore e vinci il round corrente"},
+            "tooltip": {"text": "Gli avversari vivi muoiono e la tua squadra vince il round (anche senza avversari)"},
             "width": 150,
             "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/round_win"}
         },
         {
             "label": {"text": "Vittoria partita", "color": "gold"},
-            "tooltip": {"text": "L'avversario perde tutte le vite e vinci la partita"},
+            "tooltip": {"text": "Gli avversari perdono tutte le vite e la tua squadra vince la partita (anche senza avversari)"},
             "width": 150,
             "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/match_win"}
         },
@@ -51,10 +51,22 @@
             "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/change_skills"}
         },
         {
+            "label": {"text": "Niente overtime", "color": "dark_red"},
+            "tooltip": {"text": "Ferma l'overtime se è attivo e lo toglie per il resto della partita"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/no_overtime"}
+        },
+        {
+            "label": {"text": "Niente power-up", "color": "dark_aqua"},
+            "tooltip": {"text": "Toglie il power-up in arrivo o in campo e li disattiva per il resto della partita"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/no_powerups"}
+        },
+        {
             "label": {"text": "Annulla partita", "color": "red"},
             "tooltip": {"text": "Chiude la partita senza vincitore e senza registrarla"},
             "width": 150,
-            "action": {"type": "minecraft:show_dialog", "dialog": "arenaproject:admin/confirm_cancel"}
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/cancel_match"}
         }
     ],
     "exit_action": {

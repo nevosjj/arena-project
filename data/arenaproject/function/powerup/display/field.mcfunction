@@ -1,6 +1,6 @@
 ###################################################
 ## Chiamata da arenaproject:powerup/logic/appear ##
-## Macro: arenaproject:match_data/1v1            ##
+## Macro: arenaproject:match_data mode           ##
 ##        powerups[tipo] (smallName, color)      ##
 ## Sidebar: potenziamento in campo.              ##
 ###################################################

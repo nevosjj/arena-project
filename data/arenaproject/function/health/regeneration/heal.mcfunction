@@ -7,7 +7,7 @@
 ###############################################################################
 
 # Round finito: niente cure
-execute if score #round_ended ap.bool matches 1 run return fail
+execute if data storage arenaproject:game_memory round{ended:1b} run return fail
 
 # Quantità dell'impulso (step) e cura effettiva (healed)
 execute store result storage arenaproject:game_memory regen.step int 1 run compute entity @s integer arenaproject:health/regen/step

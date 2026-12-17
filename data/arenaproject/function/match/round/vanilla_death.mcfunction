@@ -15,7 +15,7 @@ execute if entity @s[tag=round.dead] run return 0
 # Fuori dal combattimento (selezione, cancelli)
 execute unless entity @s[tag=energy.activated] run return 0
 # Round già finito (l'altro è morto prima)
-execute if score #round_ended ap.bool matches 1 run return 0
+execute if data storage arenaproject:game_memory round{ended:1b} run return 0
 
 # Round perso
 scoreboard players set @s ap.stat.current_health 0

@@ -16,11 +16,11 @@ execute if stopwatch arenaproject:match/first_timer 55.. run function arenaproje
 execute if stopwatch arenaproject:map/opening 5.. run function arenaproject:match/round/end_selection
 
 # Check overtime DINAMICO
-execute if stopwatch arenaproject:match/overtime 0.. run function arenaproject:match/overtime/check with storage arenaproject:match_data/1v1 list.1v1
+execute if stopwatch arenaproject:match/overtime 0.. run function arenaproject:match/overtime/check with storage arenaproject:match_data mode
 
 # Potenziamenti: attesa -> anteprima (powerupWarning) -> in campo (5s) -> attesa
-execute if stopwatch arenaproject:powerup/cycle 0.. run function arenaproject:powerup/logic/cycle with storage arenaproject:match_data/1v1 list.1v1
-execute if stopwatch arenaproject:powerup/incoming 0.. run function arenaproject:powerup/logic/preview with storage arenaproject:match_data/1v1 list.1v1
+execute if stopwatch arenaproject:powerup/cycle 0.. run function arenaproject:powerup/logic/cycle with storage arenaproject:match_data mode
+execute if stopwatch arenaproject:powerup/incoming 0.. run function arenaproject:powerup/logic/preview with storage arenaproject:match_data mode
 execute if stopwatch arenaproject:powerup/life 5.. run function arenaproject:powerup/logic/despawn
 
 # Festeggiamenti: un fuoco d'artificio ogni 10 tick attorno a ogni vincitore del round
@@ -28,4 +28,4 @@ execute if stopwatch arenaproject:match/round_break 0.. as @a[tag=round.winner] 
 
 # Pausa dopo che un round è finito al seguito della morte di qualcuno
 # Dopo crea un nuovo round, se disponibile
-execute if stopwatch arenaproject:match/round_break 5.. run function arenaproject:match/round/new with storage arenaproject:game_memory roundbreakTemp
+execute if stopwatch arenaproject:match/round_break 5.. run function arenaproject:match/round/new

@@ -1,7 +1,7 @@
 ################################################################################
 ## Chiamata da arenaproject:match/round/check_life                            ##
 ## La funzione crea un stopwatch di 5 secondi prima di passare al nuovo round ##
-## annunciando chi ha vinto                                                   ##
+## annunciando chi ha vinto (round.winner, tutta la squadra)                  ##
 ################################################################################
 
 # Ferma l'overtime
@@ -34,23 +34,23 @@ execute as @a[tag=in_game] run attribute @s minecraft:entity_interaction_range b
 # Stopwatch
 stopwatch create arenaproject:match/round_break
 
-# Distribuzione tag
-# Perdente
-tag @s add round.loser
-# Vincitore
-execute as @a[tag=in_game] unless score @s ap.death matches 1.. run tag @s add round.winner
+# Tag round.winner e round.loser: già messi da arenaproject:match/round/team_check (squadre intere)
 
 # Sidebar: un pallino in più a chi ha vinto il round
 scoreboard players add @a[tag=round.winner] ap.round.wins 1
 execute as @a[tag=in_game] run function arenaproject:match/display/update
 
 # Festeggiamenti (arenaproject:match/fireworks/launch): i vincitori non subiscono le esplosioni dei fuochi
-# d'artificio, che toglierebbero cuori vanilla (le vite). Il perdente è in spettatore
+# d'artificio, che toglierebbero cuori vanilla (le vite). I perdenti sono in spettatore
 effect give @a[tag=round.winner] resistance 6 4 true
 
 # Annuncia vincitore
 playsound minecraft:block.beacon.power_select ui @a ~ ~ ~ 10 1
 title @a times 10 40 10
-title @a title [{"selector":"@a[tag=round.winner,limit=1,sort=nearest]","bold":true,"color":"#b1def8"}]
-title @a subtitle [{"text":"ha vinto il round!","color":"gray","bold":false}]
-title @a actionbar [{"text":"il round è vinto da ","color":"gray","bold":false},{"selector":"@a[tag=round.winner,limit=1]","color":"aqua","bold":true},{"text":"!","color":"gray","bold":false}]
+# Più vincitori (2v2): nomi separati da virgole, verbo al plurale
+title @a title [{"selector":"@a[tag=round.winner]","bold":true,"color":"#b1def8"}]
+execute store result score #winners ap.temp if entity @a[tag=round.winner]
+execute if score #winners ap.temp matches ..1 run title @a subtitle [{"text":"ha vinto il round!","color":"gray","bold":false}]
+execute if score #winners ap.temp matches 2.. run title @a subtitle [{"text":"hanno vinto il round!","color":"gray","bold":false}]
+scoreboard players reset #winners ap.temp
+title @a actionbar [{"text":"il round è vinto da ","color":"gray","bold":false},{"selector":"@a[tag=round.winner]","color":"aqua","bold":true},{"text":"!","color":"gray","bold":false}]

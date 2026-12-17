@@ -9,4 +9,4 @@
 $execute if data storage arenaproject:game_memory temporary.powerup.pool[1] store result storage arenaproject:game_memory temporary.powerup.typeIndex int 1 run random value 1..$(poolSize)
 
 # Punto
-$execute if data storage arenaproject:map_data/1v1 temporary.powerup_spawns[1] store result storage arenaproject:game_memory temporary.powerup.spawnIndex int 1 run random value 1..$(spawnSize)
+$execute if data storage arenaproject:map_data current.powerup_spawns[1] store result storage arenaproject:game_memory temporary.powerup.spawnIndex int 1 run random value 1..$(spawnSize)

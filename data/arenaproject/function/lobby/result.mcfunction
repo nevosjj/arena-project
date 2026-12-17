@@ -5,9 +5,10 @@
 ## arenaproject:match_recorder actual_match (record di Arena)         ##
 ## Scrive il pacchetto di risultato per la lobby:                     ##
 ## nevlobby:inbox result {game, mode, players:[{pid,                  ##
-## UUID, name, winner}], record}. Ci sono tutti i                     ##
-## giocatori della partita, anche gli offline (perdenti).             ##
-## Vince chi ha il tag game.winner. Il record lo archivia             ##
+## UUID, name, team, winner}], record}. Ci sono tutti i               ##
+## giocatori della partita, anche gli offline. Vince tutta            ##
+## la squadra match.winner (arenaproject:match/end/win),              ##
+## anche chi è uscito prima della fine. Il record lo archivia         ##
 ## la lobby (api/match_end) e lo legge solo Arena.                    ##
 ## Poi toglie arenaproject:lobby match                                ##
 ########################################################################
@@ -20,8 +21,8 @@ data modify storage nevlobby:inbox result.mode set from storage arenaproject:lob
 # Tutti i giocatori, perdenti
 function arenaproject:lobby/result/players
 
-# Vincitori
-execute as @a[tag=in_game,tag=game.winner] run function arenaproject:lobby/result/winner
+# Vincitori: la squadra che ha vinto
+execute if data storage arenaproject:lobby match.winner run function arenaproject:lobby/result/winner with storage arenaproject:lobby match
 
 # Record della partita (round, eventi, statistiche, abilità)
 data modify storage nevlobby:inbox result.record set from storage arenaproject:match_recorder actual_match

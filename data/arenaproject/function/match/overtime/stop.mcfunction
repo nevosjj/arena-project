@@ -1,7 +1,8 @@
 ###############################################################
 ## Chiamata da arenaproject:match/round/pause,               ##
 ## arenaproject:match/round/new, arenaproject:match/end/win, ##
-## arenaproject:admin/main/cancel_match                      ##
+## arenaproject:admin/main/cancel_match,                     ##
+## arenaproject:admin/main/no_overtime                       ##
 ## La funzione ferma le cose inerenti                        ##
 ## all'overtime                                              ##
 ###############################################################

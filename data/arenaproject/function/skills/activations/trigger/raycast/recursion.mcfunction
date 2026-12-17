@@ -10,9 +10,9 @@ execute if score @s ap.temp matches ..0 run return run function arenaproject:ski
 ## Muro
 execute unless block ~ ~ ~ #arenaproject:skills/raycast run return run function arenaproject:skills/activations/trigger/raycast/fail with entity @s data
 
-## Controllo nemico
-execute if entity @a[limit=1,sort=nearest,distance=..1.5,tag=in_game] \
-    unless score @s ap.teamID = @a[limit=1,sort=nearest,distance=..1.5,tag=in_game] ap.teamID run \ 
+## Controllo nemico (non i morti in spettatore: in 2v2 restano in campo fino alla fine del round)
+execute if entity @a[limit=1,sort=nearest,distance=..1.5,tag=in_game,gamemode=!spectator] \
+    unless score @s ap.teamID = @a[limit=1,sort=nearest,distance=..1.5,tag=in_game,gamemode=!spectator] ap.teamID run \ 
     return run function arenaproject:skills/activations/trigger/raycast/success with entity @s data
 
 ## Teletrasporto

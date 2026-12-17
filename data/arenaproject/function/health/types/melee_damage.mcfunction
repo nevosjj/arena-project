@@ -24,4 +24,4 @@ function arenaproject:health/math/incoming_damage with storage arenaproject:game
 
 ## Abilità che reagiscono al colpo (dopo il danno: la cura del teschio non va sprecata a vita piena)
 # Scudo osseo: consuma un teschio e cura
-execute if entity @s[tag=skill.bone_shield] unless score #round_ended ap.bool matches 1 run function arenaproject:skills/list/support/bone_shield/marker
+execute if entity @s[tag=skill.bone_shield] unless data storage arenaproject:game_memory round{ended:1b} run function arenaproject:skills/list/support/bone_shield/marker

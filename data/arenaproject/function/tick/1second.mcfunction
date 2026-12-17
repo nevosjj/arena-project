@@ -7,7 +7,7 @@ execute as @a[tag=in_game,tag=ultimate_down] run function arenaproject:skills/co
 function arenaproject:match/display/time/check
 
 # Controllo colore overtime
-execute if score #overtime ap.bool matches 1 run function arenaproject:match/overtime/neon with storage arenaproject:match_data/1v1 list.1v1
+execute if score #overtime ap.bool matches 1 run function arenaproject:match/overtime/neon with storage arenaproject:match_data mode
 
 # Actionbar in-game
 execute as @a[tag=in_game] run function arenaproject:health/auxiliary/actionbar

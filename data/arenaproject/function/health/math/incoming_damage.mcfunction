@@ -4,7 +4,7 @@
 ##########################################################################
 
 # Ignora completamente se il round è finito
-execute if score #round_ended ap.bool matches 1 run function arenaproject:health/math/nullify
+execute if data storage arenaproject:game_memory round{ended:1b} run function arenaproject:health/math/nullify
 
 # Anti-camp: riparte da zero per chi subisce e per chi colpisce, anche se la barriera assorbe
 # (a round finito nullify ha già tolto gli score)

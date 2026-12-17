@@ -11,16 +11,16 @@ function arenaproject:match/intro/stop
 
 # Stand tolto, poi mappa
 fill 110 0 20 118 11 28 air
-function arenaproject:map/place with storage arenaproject:map_data/1v1 temporary
+function arenaproject:map/place with storage arenaproject:map_data current
 
 # Spettatori: punto spectate della mappa
-execute as @a[tag=ap.spectator,gamemode=spectator] run function arenaproject:lobby/spectate_tp with storage arenaproject:map_data/1v1 temporary
+execute as @a[tag=ap.spectator,gamemode=spectator] run function arenaproject:lobby/spectate_tp with storage arenaproject:map_data current
 
 # Teletrasporto
-function arenaproject:map/teleport with storage arenaproject:map_data/1v1 temporary
+function arenaproject:map/teleport with storage arenaproject:map_data current
 
 # Cancelli
-function arenaproject:map/bars with storage arenaproject:map_data/1v1 temporary
+function arenaproject:map/bars with storage arenaproject:map_data current
 
 # Inizio partita (selezione delle abilità)
 function arenaproject:match/start

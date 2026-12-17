@@ -12,7 +12,7 @@ execute if score @s ap.melody.low_done matches 1 run return 0
 # Morto, o round finito
 execute if score @s ap.stat.current_health matches ..0 run return 0
 execute if entity @s[tag=round.dead] run return 0
-execute if score #round_ended ap.bool matches 1 run return 0
+execute if data storage arenaproject:game_memory round{ended:1b} run return 0
 
 # Interrompe le altre melodie
 scoreboard players reset @s ap.melody.util

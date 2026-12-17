@@ -1,16 +1,26 @@
 ##############################################################
 ## Chiamata da arenaproject:animation/deaths/general/end    ##
-## La funzione cerca di capire se far continuare la partita ##
+## (esecutore: il morto) || arenaproject:lobby/on_leave     ##
+## A round finito (arenaproject:match/round/team_check)     ##
+## la squadra perdente (round.loser) perde una vita:        ##
+## 2 cuori vanilla a ogni membro (vite di squadra).         ##
+## Senza più vite fine partita, se no pausa. Una volta      ##
+## sola per round (round.closed): in 2v2 i manichini        ##
+## dei morti finiscono in momenti diversi                   ##
 ##############################################################
 
-# Simula la perdita di una vita (un round, quindi 2 cuori vanilla)
-scoreboard players remove @s ap.player.hearts 2
+# Round ancora in corso (è morto un alleato, l'altro combatte ancora)
+execute unless data storage arenaproject:game_memory round{ended:1b} run return 0
+# Round già chiuso dall'animazione di un altro morto
+execute if data storage arenaproject:game_memory round{closed:1b} run return 0
+data modify storage arenaproject:game_memory round.closed set value 1b
 
-# Nel caso che la partita debba continuare, si inserisce lo score in uno storage per applicare la nuova vita
-execute store result storage arenaproject:game_memory roundbreakTemp.newLives float 1.0 run scoreboard players get @s ap.player.hearts
+# Una vita in meno ai perdenti: nuova vita in ap.player.hearts (la mette arenaproject:match/round/new)
+execute as @a[tag=in_game,tag=round.loser] store result score @s ap.player.hearts run attribute @s max_health base get
+scoreboard players remove @a[tag=in_game,tag=round.loser] ap.player.hearts 2
 
-# Caso in cui il giocatore ha ancora vita
-execute if score @s ap.player.hearts matches 1.. run return run function arenaproject:match/round/pause
+# Squadra senza più vite: fine partita
+execute if entity @a[tag=in_game,tag=round.loser,scores={ap.player.hearts=..0}] run return run function arenaproject:match/end/win
 
-# Caso in cui il giocatore non ha più vita
-execute if score @s ap.player.hearts matches ..0 run return run function arenaproject:match/end/win
+# Altrimenti pausa e nuovo round
+function arenaproject:match/round/pause

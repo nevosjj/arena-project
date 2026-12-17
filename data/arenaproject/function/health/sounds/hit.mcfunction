@@ -9,7 +9,7 @@
 ## A round finito il danno è annullato: niente suoni                  ##
 ########################################################################
 
-execute if score #round_ended ap.bool matches 1 run return 0
+execute if data storage arenaproject:game_memory round{ended:1b} run return 0
 
 # Suono vanilla
 stopsound @a player entity.player.hurt

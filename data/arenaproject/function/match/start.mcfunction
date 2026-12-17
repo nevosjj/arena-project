@@ -32,13 +32,20 @@ bossbar set arenaproject:match/timer visible true
 function arenaproject:match/display/setup
 execute as @a[tag=in_game] run function arenaproject:match/display/update
 
-# Team
-team add in_game "In gioco"
-team modify in_game collisionRule never
-team modify in_game color red
-team modify in_game friendlyFire true
-team modify in_game nametagVisibility always
-team join in_game @a[tag=in_game]
+# Squadre vanilla (ap.teamID 1 e 2, da arenaproject:lobby/start): colori della presentazione,
+# niente fuoco amico tra alleati (il colpo vanilla non parte, quindi niente advancement del corpo a corpo)
+team add ap.team1 "Squadra 1"
+team modify ap.team1 color aqua
+team add ap.team2 "Squadra 2"
+team modify ap.team2 color red
+team modify ap.team1 collisionRule never
+team modify ap.team2 collisionRule never
+team modify ap.team1 friendlyFire false
+team modify ap.team2 friendlyFire false
+team modify ap.team1 nametagVisibility always
+team modify ap.team2 nametagVisibility always
+team join ap.team1 @a[tag=in_game,scores={ap.teamID=1}]
+team join ap.team2 @a[tag=in_game,scores={ap.teamID=2}]
 
 # Quantità giocatori
 execute as @a[tag=in_game] run scoreboard players add #match ap.player.amount 1

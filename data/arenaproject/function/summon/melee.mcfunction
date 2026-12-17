@@ -11,7 +11,7 @@ execute on attacker if entity @s[tag=in_game] unless score @s ap.teamID = @e[typ
 tag @s remove summon.victim
 
 # Colpo (successo)
-execute unless score #round_ended ap.bool matches 1 unless score @s ap.summon.iframes matches 1.. if entity @a[tag=summon.attacker] run function arenaproject:summon/melee_hit
+execute unless data storage arenaproject:game_memory round{ended:1b} unless score @s ap.summon.iframes matches 1.. if entity @a[tag=summon.attacker] run function arenaproject:summon/melee_hit
 
 # Pulizia
 tag @a[tag=summon.attacker] remove summon.attacker

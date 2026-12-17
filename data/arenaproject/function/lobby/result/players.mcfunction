@@ -2,7 +2,7 @@
 ## Chiamata da arenaproject:lobby/result, poi da sé       ##
 ## stessa                                                 ##
 ## Legge: arenaproject:lobby match.players                ##
-## Per ogni giocatore aggiunge {pid, UUID, name,          ##
+## Per ogni giocatore aggiunge {pid, UUID, name, team,    ##
 ## winner:0b} al risultato, consumando la lista uno alla  ##
 ## volta                                                  ##
 ############################################################
@@ -13,6 +13,7 @@ data modify storage arenaproject:lobby temp.player set value {winner:0b}
 data modify storage arenaproject:lobby temp.player.pid set from storage arenaproject:lobby match.players[0].pid
 data modify storage arenaproject:lobby temp.player.UUID set from storage arenaproject:lobby match.players[0].UUID
 data modify storage arenaproject:lobby temp.player.name set from storage arenaproject:lobby match.players[0].name
+data modify storage arenaproject:lobby temp.player.team set from storage arenaproject:lobby match.players[0].team
 data modify storage nevlobby:inbox result.players append from storage arenaproject:lobby temp.player
 data remove storage arenaproject:lobby temp
 data remove storage arenaproject:lobby match.players[0]
