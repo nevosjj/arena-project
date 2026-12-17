@@ -106,5 +106,40 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
                 {label:"Velocità",value:"+10%"}\
             ]\
         }\
+    },\
+    {\
+        meta: {\
+            abilityName:"tornado",\
+            abilityType:"offensive",\
+            abilityEffect:"damage"\
+        },\
+        technical: {\
+            cost:75,\
+            duration:80,\
+            power:20,\
+            interval:10,\
+            range:3f,\
+            speed:0.05f,\
+            deflectOffset:30\
+        },\
+        display: {\
+            name:"Tornado",\
+            item:"wind_charge",\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/wind_charge"},\
+            summary:"Evoca un tornado che avanza lentamente e danneggia i nemici",\
+            description:[\
+                "Evoca un tornado davanti a te, che avanza lentamente nella direzione in cui guardi",\
+                "Danneggia a intervalli i nemici nel suo raggio",\
+                "Respinge i proiettili nemici che lo raggiungono",\
+                "Segue il terreno e si ferma contro i muri"\
+            ],\
+            stats:[\
+                {label:"Costo",value:"75 energia"},\
+                {label:"Danno",value:"20 ogni 0,5 secondi"},\
+                {label:"Durata",value:"4 secondi"},\
+                {label:"Raggio",value:"3 blocchi"},\
+                {label:"Velocità",value:"1 blocco al secondo"}\
+            ]\
+        }\
     }\
 ]

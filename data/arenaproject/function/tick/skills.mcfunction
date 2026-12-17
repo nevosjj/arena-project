@@ -30,7 +30,7 @@ execute as @e[type=marker,tag=lightning_strike.loading] at @s run function arena
 execute as @a[tag=crimson_fangs.active] at @s run function arenaproject:skills/list/offensive/crimson_fangs/tick
 
 # Tornado
-execute as @e[type=marker,tag=tornado.marker] at @s run function arenaproject:skills/list/utility/tornado/tick with entity @s data
+execute as @e[type=marker,tag=tornado.marker] at @s run function arenaproject:skills/list/offensive/tornado/tick with entity @s data
 
 # Catena vampirica
 execute as @e[type=marker,tag=vampiric_chain.marker,tag=ready] at @s run function arenaproject:skills/list/support/vampiric_chain/tick with entity @s data

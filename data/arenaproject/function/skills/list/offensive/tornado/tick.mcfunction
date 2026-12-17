@@ -1,19 +1,35 @@
+#####################################################################
+## Chiamata da arenaproject:tick/skills                            ##
+## Esecutore e posizione: il marker | Macro: i suoi data           ##
+## Ogni tick: grafica, suono ogni 10 tick, danno a intervalli,     ##
+## proiettili respinti e avanzamento (fermo se ha toccato un muro) ##
+#####################################################################
+
 ## Caso base
-execute if score @s ap.duration.utility matches ..0 run return run function arenaproject:skills/list/utility/tornado/end with entity @s data
+execute if score @s ap.duration.offensive matches ..0 run return run function arenaproject:skills/list/offensive/tornado/end
 
 # Aggiornamento punteggi
-scoreboard players remove @s ap.duration.utility 1
-scoreboard players remove @s ap.counter.utility 1
-scoreboard players remove @s ap.counter.utility2 1
+scoreboard players remove @s ap.duration.offensive 1
+scoreboard players remove @s ap.counter.offensive 1
+scoreboard players remove @s ap.temp 1
 
-# Controllo suono
-execute if score @s ap.counter.utility2 matches ..0 run function arenaproject:skills/list/utility/tornado/sound with entity @s data
+# Grafica: angolo che gira di 24° a tick (avanti per metà anelli, indietro per gli altri)
+scoreboard players add @s ap.temp2 24
+execute if score @s ap.temp2 matches 360.. run scoreboard players remove @s ap.temp2 360
+execute store result entity @s data.spin int 1 run scoreboard players get @s ap.temp2
+execute store result entity @s data.spinBack int -1 run scoreboard players get @s ap.temp2
+function arenaproject:skills/list/offensive/tornado/visual with entity @s data
 
-# Controllo danni
-execute if score @s ap.counter.utility matches ..0 run function arenaproject:skills/list/utility/tornado/damage with entity @s data
+# Suono
+execute if score @s ap.temp matches ..0 run function arenaproject:skills/list/offensive/tornado/sound
 
-# Rotazione e feedback visivo
-function arenaproject:skills/list/utility/tornado/rotation with entity @s data
+# Danno (con il cerchio del raggio)
+execute if score @s ap.counter.offensive matches ..0 run function arenaproject:skills/list/offensive/tornado/damage with entity @s data
 
-# Disorientamento proiettili
-$execute as @e[tag=projectile,distance=..$(range)] run data modify entity @s Motion[1] set value 2.5
+# Proiettili nemici nel raggio: respinti una volta sola
+tag @s add tornado.current
+$execute as @e[type=item,tag=projectile,tag=!tornado.deflected,distance=..$(range)] at @s run function arenaproject:skills/list/offensive/tornado/deflect {offset:$(deflectOffset)}
+tag @s remove tornado.current
+
+# Avanzamento (per ultimo: il resto del tick usa ancora la posizione di partenza)
+execute unless entity @s[tag=tornado.stopped] run function arenaproject:skills/list/offensive/tornado/move with entity @s data
