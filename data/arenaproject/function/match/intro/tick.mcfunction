@@ -15,6 +15,9 @@ execute as @e[type=text_display,tag=ap.intro.grow_vs] run data merge entity @s {
 tag @e[type=text_display,tag=ap.intro.grow_name] remove ap.intro.grow_name
 tag @e[type=text_display,tag=ap.intro.grow_vs] remove ap.intro.grow_vs
 
+# Fanfara di "Ecco gli sfidanti..." (parte da arenaproject:match/intro/steps/announce)
+execute as @a[scores={ap.melody.intro=0..}] at @s run function arenaproject:match/intro/sounds/fanfare
+
 # Conto alla rovescia: note_block.hat che sale (come quello dei power-up)
 $execute if data storage arenaproject:stand intro{beat:0} if stopwatch arenaproject:match/intro $(count1).. run function arenaproject:match/intro/countdown {beat:1,pitch:1.0}
 $execute if data storage arenaproject:stand intro{beat:1} if stopwatch arenaproject:match/intro $(count2).. run function arenaproject:match/intro/countdown {beat:2,pitch:1.12}

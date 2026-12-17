@@ -196,6 +196,7 @@ scoreboard objectives add ap.melody.ult dummy
 scoreboard objectives add ap.melody.low dummy
 scoreboard objectives add ap.melody.low_done dummy
 scoreboard objectives add ap.melody.rebirth dummy
+scoreboard objectives add ap.melody.intro dummy
 
 # Animazione
 scoreboard objectives add ap.animation dummy

@@ -2,6 +2,9 @@
 # Rimozione advancement
 advancement revoke @s only arenaproject:health/attack
 
+# Presentazione sullo stand: i colpi non contano (Resistenza V blocca solo il danno vanilla, non questo flusso)
+execute if stopwatch arenaproject:match/intro 0.. run return 0
+
 # Assegnazione tags
 tag @s add damage.victim
 execute on attacker run tag @s add damage.dealer

@@ -203,6 +203,7 @@ scoreboard players reset * ap.melody.ult
 scoreboard players reset * ap.melody.low
 scoreboard players reset * ap.melody.low_done
 scoreboard players reset * ap.melody.rebirth
+scoreboard players reset * ap.melody.intro
 
 # Animazione
 scoreboard players reset * ap.animation

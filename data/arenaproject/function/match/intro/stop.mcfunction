@@ -11,3 +11,5 @@ kill @e[type=text_display,tag=ap.intro.text]
 stopwatch remove arenaproject:match/intro
 data remove storage arenaproject:stand intro
 effect clear @a[tag=in_game] resistance
+# Fanfara interrotta a metà (presentazione annullata)
+scoreboard players reset * ap.melody.intro
