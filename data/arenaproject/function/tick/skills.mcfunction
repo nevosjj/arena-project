@@ -53,6 +53,10 @@ execute as @e[type=marker,tag=vampiric_chain.marker,tag=ready] at @s run functio
 execute as @e[type=interaction,tag=regen_dispenser.summon] at @s positioned ~ ~0.3 ~ run function arenaproject:skills/list/support/regen_dispenser/tick with entity @s data
 execute as @e[type=item,tag=regen_dispenser.projectile] at @s run function arenaproject:skills/list/support/regen_dispenser/projectile_tick with entity @s data
 
+# Portale: prima il proprietario (durata e chiusura), poi la grafica
+execute as @a[tag=portal.active] at @s run function arenaproject:skills/list/support/portal/tick
+execute as @e[type=marker,tag=portal.marker] at @s run function arenaproject:skills/list/support/portal/visual with entity @s data
+
 # Switch
 execute as @e[type=marker,tag=switch.marker,tag=ready] at @s run function arenaproject:skills/list/utility/switch/tick with entity @s data
 

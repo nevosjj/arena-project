@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:div",
+  "left": {
+    "type": "minecraft:mul",
+    "inputs": [
+      { "type": "minecraft:storage", "storage": "arenaproject:game_memory", "path": "portal_heal.power", "fallback": 0 },
+      {
+        "type": "minecraft:sub",
+        "left": { "type": "minecraft:storage", "storage": "arenaproject:game_memory", "path": "portal_heal.duration", "fallback": 0 },
+        "right": { "type": "minecraft:score", "score": "ap.duration.support", "target": { "type": "minecraft:context", "target": "this" }, "fallback": 0 }
+      }
+    ]
+  },
+  "right": 20
+}

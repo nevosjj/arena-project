@@ -26,6 +26,7 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             {title:"Nuove abilità"},\
             {name:"Tornado", type:"new", text:"abilità offensiva. Evoca un tornado che avanza dove guardi, danneggia i nemici vicini e respinge i loro proiettili."},\
             {name:"Sputo di seppia", type:"new", text:"abilità offensiva. Tieni premuto per caricarla e rilascia per spruzzare inchiostro davanti a te. Se colpisci abbastanza volte, diventa arcobaleno e infligge danni puri."},\
+            {name:"Portale", type:"new", text:"abilità di supporto. Genera un portale sulla tua posizione, visibile solo alla tua squadra. Riattivala per tornarci e curarti: più a lungo è rimasto aperto, più salute recuperi."},\
             {name:"Orda di mucche", type:"new", text:"abilità di controllo. Evoca un'orda di mucche che carica davanti a te: esplodono al contatto con i nemici, danneggiandoli e stordendoli."},\
             {title:"Abilità supreme"},\
             {name:"Ragno madre", type:"new", text:"evoca un ragno che salta verso il bersaglio e lo avvelena. Quando muore si divide in ragni più piccoli."},\

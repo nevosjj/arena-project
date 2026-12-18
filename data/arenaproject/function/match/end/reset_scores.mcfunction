@@ -179,6 +179,7 @@ scoreboard players reset * ap.freeze_breath.counter
 scoreboard players reset * ap.end_teleport.counter
 scoreboard players reset * ap.phoenix_egg.weakness
 scoreboard players reset * ap.squid_ink.hits
+scoreboard players reset * ap.portal.hold
 
 # Abilità a carica
 scoreboard players reset * ap.charging.amount

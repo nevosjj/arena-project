@@ -24,6 +24,11 @@ scoreboard players reset @s ap.duration.support
 scoreboard players reset @s ap.stat.ability_defense
 scoreboard players reset @s ap.stat.melee_defense
 
+## Portale (il marker lo toglie match/round/new o match/end/cleanup)
+tag @s remove portal.active
+tag @s remove portal.armed
+scoreboard players reset @s ap.portal.hold
+
 ## Zanne cremisi (la fonte dei colpi la toglie macro_tags)
 tag @s remove crimson_fangs.active
 scoreboard players reset @s ap.counter.offensive
