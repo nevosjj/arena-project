@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:div",
+  "left": {
+    "type": "minecraft:mul",
+    "inputs": [
+      {
+        "type": "minecraft:score",
+        "score": "ap.incoming_damage",
+        "target": {
+          "type": "context",
+          "target": "this"
+        },
+        "fallback": 0
+      },
+      {
+        "type": "minecraft:storage",
+        "storage": "arenaproject:ability_data/ultimate",
+        "path": "skills[{meta:{abilityName:\"cactus_shield\"}}].technical.absorb",
+        "fallback": 0
+      }
+    ]
+  },
+  "right": 100
+}

@@ -32,6 +32,7 @@ data modify storage nevlobby:games list[-1].patch set value {version:"",\
             {title:"Abilità supreme"},\
             {name:"Ragno madre", type:"new", text:"evoca un ragno che salta verso il bersaglio e lo avvelena. Quando muore si divide in ragni più piccoli."},\
             {name:"Uovo di fenice", type:"new", text:"evoca un uovo che ti fa rinascere se muori, indebolito e con poca vita. I nemici possono distruggerlo."},\
+            {name:"Scudo cactus", type:"new", text:"ti ricopri di spine che assorbono parte dei danni e crescono a ogni colpo subito. Quando ti sboccia un fiore sulla testa, riattivala per spararle ai nemici vicini. I danni puri la ignorano."},\
             {title:"2v2"},\
             {name:"Modalità 2v2", type:"new", text:"si gioca due contro due, in coda rapida o in una stanza custom. Il round lo vince l'ultima squadra in piedi: se muori, guardi il tuo alleato da spettatore fino al round dopo."},\
             {name:"Vite di squadra", type:"new", text:"le vite sono della squadra: ogni round perso ne toglie una a tutti e due."},\

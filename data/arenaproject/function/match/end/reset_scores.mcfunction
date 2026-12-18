@@ -180,6 +180,10 @@ scoreboard players reset * ap.end_teleport.counter
 scoreboard players reset * ap.phoenix_egg.weakness
 scoreboard players reset * ap.squid_ink.hits
 scoreboard players reset * ap.portal.hold
+scoreboard players reset * ap.cactus.time
+scoreboard players reset * ap.cactus.spines
+scoreboard players reset * ap.cactus.pulse
+scoreboard players reset * ap.cactus.hold
 
 # Abilità a carica
 scoreboard players reset * ap.charging.amount

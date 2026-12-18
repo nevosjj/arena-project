@@ -174,6 +174,10 @@ scoreboard objectives add ap.end_teleport.counter dummy
 scoreboard objectives add ap.phoenix_egg.weakness dummy
 scoreboard objectives add ap.squid_ink.hits dummy
 scoreboard objectives add ap.portal.hold dummy
+scoreboard objectives add ap.cactus.time dummy
+scoreboard objectives add ap.cactus.spines dummy
+scoreboard objectives add ap.cactus.pulse dummy
+scoreboard objectives add ap.cactus.hold dummy
 
 # Abilità a carica (arenaproject:skills/auxiliary/charging/*): cariche, tasto premuto, tick alla prossima
 scoreboard objectives add ap.charging.amount dummy

@@ -29,6 +29,9 @@ execute unless entity @s[tag=damage.pure] store result score @s ap.incoming_dama
 # Rimozione danni resistenza danni
 execute unless entity @s[tag=damage.pure] unless score @s ap.stat.defense matches 0 run function arenaproject:health/math/halve_damage
 
+# Scudo cactus: metà del colpo diventa spine (il danno puro lo ignora)
+execute unless entity @s[tag=damage.pure] if score @s ap.incoming_damage matches 1.. if entity @s[tag=cactus_shield.active] run function arenaproject:skills/list/ultimate/cactus_shield/absorb
+
 # Barriera: il colpo va su di lei, il resto della funzione si salta (il danno puro la ignora)
 execute unless entity @s[tag=damage.pure] if score @s ap.incoming_damage matches 1.. if score @s ap.stat.barrier matches 1.. run return run function arenaproject:effects/barrier/absorb with storage arenaproject:game_memory damageFeedback
 

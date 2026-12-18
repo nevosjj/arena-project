@@ -96,5 +96,44 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
                 {label:"Salute",value:"18 colpi"}\
             ]\
         }\
+    },\
+    {\
+        meta: {\
+            abilityName:"cactus_shield",\
+            abilityType:"ultimate",\
+            abilityEffect:"buff"\
+        },\
+        technical: {\
+            cooldown:70,\
+            duration:240,\
+            readyDelay:80,\
+            absorb:50,\
+            growth:5,\
+            maxSpines:200,\
+            range:5\
+        },\
+        display: {\
+            name:"Scudo cactus",\
+            item:"cactus",\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/cactus_side"},\
+            summary:"Trasforma in spine parte dei danni che subisci, poi sparale tutte insieme",\
+            description:[\
+                "Ti ricopri di spine per una durata: subisci meno danni, e la parte assorbita le fa crescere",\
+                "Le spine crescono lentamente anche da sole, fino a un massimo",\
+                "Quando ti sboccia un fiore sulla testa, riattiva l'abilità per sparare le spine ai nemici vicini",\
+                "Più sono cresciute, più danni infliggono. Alla fine della durata partono da sole",\
+                "I danni puri ignorano lo scudo e non fanno crescere le spine",\
+                "Se muori prima di spararle, le spine si perdono"\
+            ],\
+            stats:[\
+                {label:"Ricarica",value:"70 secondi"},\
+                {label:"Durata",value:"12 secondi"},\
+                {label:"Danni assorbiti",value:"50%, abilità e corpo a corpo"},\
+                {label:"Crescita delle spine",value:"10 danni al secondo"},\
+                {label:"Danno massimo",value:"200"},\
+                {label:"Fiore",value:"dopo 4 secondi"},\
+                {label:"Raggio",value:"5 blocchi"}\
+            ]\
+        }\
     }\
 ]

@@ -66,6 +66,12 @@ execute as @e[type=marker,tag=portal.marker] at @s run function arenaproject:ski
 # Switch
 execute as @e[type=marker,tag=switch.marker,tag=ready] at @s run function arenaproject:skills/list/utility/switch/tick with entity @s data
 
+# Scudo cactus: il proprietario, poi marker rimasti senza, fiore che si apre e spine in volo
+execute as @a[tag=cactus_shield.active] at @s run function arenaproject:skills/list/ultimate/cactus_shield/tick
+execute as @e[type=marker,tag=cactus_shield.marker] at @s run function arenaproject:skills/list/ultimate/cactus_shield/owner_check with entity @s data
+execute as @e[type=block_display,tag=cactus_shield.flower,tag=!cactus_shield.open] run function arenaproject:skills/list/ultimate/cactus_shield/petals
+execute as @e[type=block_display,tag=cactus_shield.flying] run function arenaproject:skills/list/ultimate/cactus_shield/flight
+
 # Uovo di fenice (in fondo: una morte di questo tick conta subito per la rinascita)
 execute as @e[type=interaction,tag=phoenix_egg.summon] at @s run function arenaproject:skills/list/ultimate/phoenix_egg/tick with entity @s data
 execute as @a[tag=phoenix_egg.rebirth] at @s run function arenaproject:skills/list/ultimate/phoenix_egg/guard

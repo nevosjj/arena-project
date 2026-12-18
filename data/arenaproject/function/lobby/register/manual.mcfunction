@@ -33,8 +33,7 @@ data modify storage nevlobby:games list[-1].manual set value {sections:[\
 function arenaproject:lobby/register/manual/type {id:"offensive",color:"red",kind:"Abilità offensiva"}
 function arenaproject:lobby/register/manual/type {id:"utility",color:"yellow",kind:"Abilità di controllo"}
 function arenaproject:lobby/register/manual/type {id:"support",color:"green",kind:"Abilità di supporto"}
-# Supreme: scritte a parte, finché quelle della partita non sono pronte
-function arenaproject:lobby/register/manual/ultimates
+function arenaproject:lobby/register/manual/type {id:"ultimate",color:"gold",kind:"Abilità suprema"}
 
 function arenaproject:lobby/register/manual/effects
 function arenaproject:lobby/register/manual/powerups

@@ -57,6 +57,15 @@ tag @s remove phoenix_egg.rebirth
 scoreboard players reset @s ap.phoenix_egg.weakness
 scoreboard players reset @s ap.melody.rebirth
 
+## Scudo cactus (marker e spine li toglie match/round/new o match/end/cleanup)
+tag @s remove cactus_shield.active
+tag @s remove cactus_shield.ready
+tag @s remove cactus_shield.armed
+scoreboard players reset @s ap.cactus.time
+scoreboard players reset @s ap.cactus.spines
+scoreboard players reset @s ap.cactus.pulse
+scoreboard players reset @s ap.cactus.hold
+
 ## Effetti subiti
 tag @s remove freeze_breath.slowed
 tag @s remove switch.stun_pending
