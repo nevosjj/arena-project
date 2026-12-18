@@ -177,6 +177,7 @@ scoreboard players reset * ap.counter.selection
 # Sensibili alle abilità
 scoreboard players reset * ap.freeze_breath.counter
 scoreboard players reset * ap.end_teleport.counter
+scoreboard players reset * ap.phoenix_egg.weakness
 
 # Effetti comuni
 scoreboard players reset * ap.effect.immobilized
@@ -209,6 +210,7 @@ scoreboard players reset * ap.melody.ult
 scoreboard players reset * ap.melody.low
 scoreboard players reset * ap.melody.low_done
 scoreboard players reset * ap.melody.rebirth
+scoreboard players reset * ap.melody.phoenix
 scoreboard players reset * ap.melody.intro
 
 # Animazione

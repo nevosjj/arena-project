@@ -50,3 +50,8 @@ execute as @e[type=item,tag=regen_dispenser.projectile] at @s run function arena
 
 # Switch
 execute as @e[type=marker,tag=switch.marker,tag=ready] at @s run function arenaproject:skills/list/utility/switch/tick with entity @s data
+
+# Uovo di fenice (in fondo: una morte di questo tick conta subito per la rinascita)
+execute as @e[type=interaction,tag=phoenix_egg.summon] at @s run function arenaproject:skills/list/ultimate/phoenix_egg/tick with entity @s data
+execute as @a[tag=phoenix_egg.rebirth] at @s run function arenaproject:skills/list/ultimate/phoenix_egg/guard
+execute as @a[scores={ap.phoenix_egg.weakness=0..}] at @s run function arenaproject:skills/list/ultimate/phoenix_egg/weakness_tick

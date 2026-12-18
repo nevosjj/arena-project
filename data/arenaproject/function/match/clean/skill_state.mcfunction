@@ -30,6 +30,11 @@ scoreboard players reset @s ap.counter.offensive
 scoreboard players reset @s ap.duration.offensive
 attribute @s minecraft:movement_speed modifier remove arenaproject:crimson_fangs/speed
 
+## Uovo di fenice (rinascita in corso e danni ridotti)
+tag @s remove phoenix_egg.rebirth
+scoreboard players reset @s ap.phoenix_egg.weakness
+scoreboard players reset @s ap.melody.rebirth
+
 ## Effetti subiti
 tag @s remove freeze_breath.slowed
 tag @s remove switch.stun_pending

@@ -13,6 +13,7 @@ execute if score @s ap.effect.stunned matches 1.. run function arenaproject:heal
 execute if score @s ap.effect.immobilized matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.immobilized",sprite:"weaving",color:"#c47777"}
 execute if score @s ap.effect.poisoned matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.poisoned",sprite:"poison",color:"#c47777"}
 execute if score @s ap.freeze_breath.counter matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.freeze_breath.counter",sprite:"slowness",color:"#c47777"}
+execute if score @s ap.phoenix_egg.weakness matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.phoenix_egg.weakness",sprite:"weakness",color:"#c47777"}
 execute if score @s ap.effect.barrier matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.barrier",sprite:"absorption",color:"#b5e8a0"}
 execute if score @s ap.powerup.berserk_timer matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.powerup.berserk_timer",sprite:"strength",color:"#b5e8a0"}
 execute if score @s ap.end_teleport.counter matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.end_teleport.counter",sprite:"speed",color:"#b5e8a0"}

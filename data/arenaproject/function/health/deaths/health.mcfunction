@@ -21,6 +21,11 @@ gamemode spectator @s
 # La prevenzione viene fatta in arenaproject:health/math/incoming_damage
 tag @s add round.dead
 
+# Rinascita interrotta (uovo distrutto, comandi admin): è una morte vera
+execute if entity @s[tag=phoenix_egg.rebirth] at @s run function arenaproject:skills/list/ultimate/phoenix_egg/interrupted
+tag @s remove phoenix_egg.rebirth
+scoreboard players reset @s ap.melody.rebirth
+
 # Fine del round se resta in vita una squadra sola (da lì incoming_damage annulla tutti i danni).
 # In 2v2 con l'alleato ancora vivo il round continua: il morto resta spettatore fino al prossimo
 function arenaproject:match/round/team_check

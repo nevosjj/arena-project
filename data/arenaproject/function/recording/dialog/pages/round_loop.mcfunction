@@ -22,6 +22,7 @@ execute if data storage arenaproject:recording_view loop.entry{event:"ultimate"}
 execute if data storage arenaproject:recording_view loop.entry{event:"powerup_spawn"} run function arenaproject:recording/dialog/events/powerup_spawn
 execute if data storage arenaproject:recording_view loop.entry{event:"powerup_pick"} run function arenaproject:recording/dialog/events/powerup_pick
 execute if data storage arenaproject:recording_view loop.entry{event:"kill"} run function arenaproject:recording/dialog/events/kill
+execute if data storage arenaproject:recording_view loop.entry{event:"rebirth"} run function arenaproject:recording/dialog/events/rebirth
 execute if data storage arenaproject:recording_view loop.entry{event:"overtime"} run function arenaproject:recording/dialog/events/overtime
 execute if data storage arenaproject:recording_view loop.entry{event:"round_end"} run function arenaproject:recording/dialog/events/round_end
 

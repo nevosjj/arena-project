@@ -15,6 +15,9 @@ execute as @a[tag=summon.attacker] run function arenaproject:match/anticamp/rese
 # Berserk dell'attaccante (tag summon.attacker, melee e abilità): ap.incoming_damage * (100 + bonus) / 100
 execute if entity @s[tag=!summon.hits] if entity @a[tag=summon.attacker,tag=powerup.berserk] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/berserk
 
+# Attaccante rinato dall'Uovo di fenice: danni ridotti (almeno 1)
+execute if entity @s[tag=!summon.hits] if score @s ap.incoming_damage matches 1.. if entity @a[tag=summon.attacker,scores={ap.phoenix_egg.weakness=1..}] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/weakness
+
 # Moltiplicatore overtime: ap.incoming_damage * (100 + #overtime ap.multiplier) / 100
 execute if entity @s[tag=!summon.hits] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/overtime
 

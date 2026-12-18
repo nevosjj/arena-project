@@ -15,11 +15,15 @@
 execute if data storage arenaproject:game_memory round{ended:1b} run return 0
 
 # Una squadra ancora in vita (la prima trovata)
+# Chi sta rinascendo (phoenix_egg.rebirth, Uovo di fenice) ha round.dead ma conta come vivo
 scoreboard players set #alive ap.temp 0
+execute as @a[tag=in_game,tag=phoenix_egg.rebirth,limit=1] run scoreboard players operation #alive ap.temp = @s ap.teamID
 execute as @a[tag=in_game,tag=!round.dead,limit=1] run scoreboard players operation #alive ap.temp = @s ap.teamID
 
 # C'è in vita anche un'altra squadra: il round continua
 execute as @a[tag=in_game,tag=!round.dead] unless score @s ap.teamID = #alive ap.temp run return run scoreboard players reset #alive ap.temp
+
+execute as @a[tag=in_game,tag=phoenix_egg.rebirth] unless score @s ap.teamID = #alive ap.temp run return run scoreboard players reset #alive ap.temp
 
 # Round finito: da qui incoming_damage annulla tutti i danni
 data modify storage arenaproject:game_memory round set value {ended:1b}

@@ -57,6 +57,8 @@ data remove storage arenaproject:game_memory round
 data remove storage arenaproject:game_memory adminOff
 data remove storage arenaproject:game_memory bone_shield
 data remove storage arenaproject:game_memory broodmother
+data remove storage arenaproject:game_memory phoenix
+data remove storage arenaproject:game_memory phoenix_reset
 data remove storage arenaproject:game_memory bezier
 data remove storage arenaproject:game_memory sword
 data remove storage arenaproject:game_memory cookieTemp

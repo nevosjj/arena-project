@@ -91,48 +91,35 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
         },\
         technical: {\
             cooldown:90,\
+            duration:400,\
+            health:18,\
+            healthType:"hits",\
+            width:0.85f,\
+            height:1.25f,\
+            rebirthDelay:41,\
+            rebirthHealth:10,\
+            weaknessPower:80,\
+            weaknessDuration:140\
         },\
         display: {\
             name:"Uovo di fenice",\
             item:"gunpowder",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/gunpowder"},\
-            summary:"Se muori mentre l'uovo esiste, rinasci sull'uovo",\
+            summary:"Se muori mentre l'uovo esiste, rinasci nella sua posizione",\
             description:[\
-                "Evochi un uovo di fenice personale per una durata",\
-                "Se muori mentre l'uovo esiste, rinasci sull'uovo dopo un breve ritardo",\
-                "Dopo la rinascita i tuoi danni sono ridotti per una breve durata",\
-                "L'uovo può essere distrutto con abilità e colpi corpo a corpo"\
+                "All'altezza della tua testa nasce un uovo di fenice personale, che resta fermo lì per una durata",\
+                "Se muori mentre l'uovo esiste, dopo un breve ritardo rinasci nella sua posizione con poca vita",\
+                "Alla rinascita si azzera tutto: XP, effetti, barriera, rigenerazione e abilità attive. Restano solo le ricariche",\
+                "Dopo la rinascita infliggi molti meno danni, con abilità e corpo a corpo, per una breve durata",\
+                "L'uovo può essere distrutto con abilità e colpi corpo a corpo, anche durante il ritardo: in quel caso muori davvero"\
             ],\
             stats:[\
                 {label:"Ricarica",value:"90 secondi"},\
                 {label:"Durata",value:"20 secondi"},\
+                {label:"Ritardo della rinascita",value:"2 secondi"},\
                 {label:"Vita alla rinascita",value:"10% della vita massima"},\
-                {label:"Riduzione danni",value:"-80% per 7 secondi"},\
+                {label:"Danni inflitti dopo la rinascita",value:"-80% per 7 secondi"},\
                 {label:"Salute",value:"18 colpi"}\
-            ]\
-        }\
-    },\
-    {\
-        meta: {\
-            abilityName:"steal_chest",\
-            abilityType:"ultimate",\
-            abilityEffect:"buff"\
-        },\
-        technical: {\
-            cooldown:40,\
-        },\
-        display: {\
-            name:"Cassa del furto",\
-            item:"ender_chest",\
-            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/ender_eye"},\
-            summary:"Copia e potenzia l'ultima abilità usata dal nemico",\
-            description:[\
-                "Copi l'ultima abilità usata dal nemico più vicino",\
-                "L'abilità copiata ha statistiche potenziate"\
-            ],\
-            stats:[\
-                {label:"Ricarica",value:"40 secondi"},\
-                {label:"Potenziamento",value:"+10%"}\
             ]\
         }\
     }\

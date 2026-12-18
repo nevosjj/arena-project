@@ -171,6 +171,7 @@ scoreboard objectives add ap.counter.selection dummy
 # Sensibili alle abilità
 scoreboard objectives add ap.freeze_breath.counter dummy
 scoreboard objectives add ap.end_teleport.counter dummy
+scoreboard objectives add ap.phoenix_egg.weakness dummy
 
 # Effetti comuni (arenaproject:effects/*): tick rimasti
 scoreboard objectives add ap.effect.immobilized dummy
@@ -204,6 +205,7 @@ scoreboard objectives add ap.melody.ult dummy
 scoreboard objectives add ap.melody.low dummy
 scoreboard objectives add ap.melody.low_done dummy
 scoreboard objectives add ap.melody.rebirth dummy
+scoreboard objectives add ap.melody.phoenix dummy
 scoreboard objectives add ap.melody.intro dummy
 
 # Animazione

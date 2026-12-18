@@ -1,0 +1,38 @@
+###############################################################
+## Chiamata da phoenix_egg/start || phoenix_egg/rebirth      ##
+## Esecutore e posizione: il giocatore che rinasce           ##
+## Azzera XP, effetti, potenziamenti e abilità attive. Le    ##
+## ricariche no: un'abilità IN USO finisce con la sua end,   ##
+## così la ricarica parte. Le evocazioni restano in campo.   ##
+## Due volte: alla rinascita toglie gli effetti arrivati con ##
+## il colpo mortale (le damage_consequence girano dopo)      ##
+###############################################################
+
+# Effetti
+function arenaproject:skills/auxiliary/remove_debuff
+execute if score @s ap.effect.barrier matches 0.. run function arenaproject:effects/barrier/end
+execute if entity @s[tag=end_teleport.speed] run scoreboard players set @s ap.end_teleport.counter 0
+execute if entity @s[tag=end_teleport.speed] run function arenaproject:skills/list/utility/end_teleport/remove
+execute if entity @s[tag=powerup.berserk] run function arenaproject:powerup/types/berserk/end
+function arenaproject:health/regeneration/remove
+function arenaproject:match/anticamp/reset
+
+# Abilità attive
+execute if entity @s[tag=crimson_fangs.active] run function arenaproject:skills/list/offensive/crimson_fangs/end
+execute store result storage arenaproject:game_memory phoenix_reset.ID int 1 run scoreboard players get @s ap.ID
+execute if entity @s[tag=skill.bone_shield] run function arenaproject:skills/list/support/bone_shield/end with storage arenaproject:game_memory phoenix_reset
+data remove storage arenaproject:game_memory phoenix_reset
+
+# Catene vampiriche: la sua e quelle che lo tengono agganciato
+tag @s add phoenix_egg.reset
+execute as @e[type=marker,tag=vampiric_chain.marker] at @s run function arenaproject:skills/list/ultimate/phoenix_egg/chain_end with entity @s data
+tag @s remove phoenix_egg.reset
+
+# XP, combo e danni recenti
+scoreboard players set @s ap.experience_timer 0
+scoreboard players set @s ap.experience_level 0
+scoreboard players set @s ap.experience_combo 0
+scoreboard players set @s ap.stat.combo 0
+experience set @s 0 levels
+experience set @s 0 points
+function arenaproject:health/auxiliary/reset_rdmg

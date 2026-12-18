@@ -17,6 +17,10 @@ $execute if score @s ap.ability_damage matches 0.. as @a[name="$(playerName)"] r
 execute if score @s ap.melee_damage matches 1.. if entity @a[tag=damage.dealer,tag=powerup.berserk] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/berserk
 $execute if score @s ap.ability_damage matches 1.. if entity @a[name="$(playerName)",tag=powerup.berserk] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/berserk
 
+# Rinato dall'Uovo di fenice: danni inflitti ridotti (almeno 1), attaccante come sopra
+execute if score @s ap.incoming_damage matches 1.. if score @s ap.melee_damage matches 1.. if entity @a[tag=damage.dealer,scores={ap.phoenix_egg.weakness=1..}] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/weakness
+$execute if score @s ap.incoming_damage matches 1.. if score @s ap.ability_damage matches 1.. if entity @a[name="$(playerName)",scores={ap.phoenix_egg.weakness=1..}] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/weakness
+
 # Moltiplicatore overtime: ap.incoming_damage * (100 + #overtime ap.multiplier) / 100
 execute store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/overtime
 
@@ -82,6 +86,9 @@ function arenaproject:health/auxiliary/actionbar
 
 # Registrazione: uccisione (timestamps), prima del flusso di morte
 execute if score @s[tag=!round.dead] ap.stat.current_health matches ..0 run function arenaproject:recording/timestamps/kill
+
+# Uovo di fenice: se ne ha uno parte la rinascita (mette round.dead, e la morte normale qui sotto si salta)
+execute if score @s[tag=!round.dead] ap.stat.current_health matches ..0 at @s run function arenaproject:skills/list/ultimate/phoenix_egg/check_death
 
 # Controllo morte
 execute if score @s[tag=!round.dead] ap.stat.current_health matches ..0 at @s run function arenaproject:health/deaths/health
