@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    {
+      "type": "minecraft:score",
+      "score": "ap.melee_damage",
+      "target": {
+        "type": "minecraft:context",
+        "target": "this"
+      },
+      "fallback": 0
+    },
+    {
+      "type": "minecraft:div",
+      "left": {
+        "type": "minecraft:mul",
+        "inputs": [
+          {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "slime_punch.attack",
+            "fallback": 0
+          },
+          {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "slime_punch.bonus",
+            "fallback": 0
+          }
+        ]
+      },
+      "right": 100
+    }
+  ]
+}

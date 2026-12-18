@@ -1,6 +1,7 @@
 ##############################################################
 ## Chiamata da arenaproject:skills/list/utility/switch/end, ##
-## cow_horde/damage_consequence, o da comando               ##
+## cow_horde/damage_consequence,                            ##
+## slime_punch/damage_consequence, o da comando             ##
 ## Esecutore: il giocatore colpito                          ##
 ## Macro: duration (tick)                                   ##
 ## Stordimento: niente movimento, attacchi né abilità (al   ##

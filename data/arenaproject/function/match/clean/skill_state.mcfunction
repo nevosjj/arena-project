@@ -35,6 +35,16 @@ scoreboard players reset @s ap.counter.offensive
 scoreboard players reset @s ap.duration.offensive
 attribute @s minecraft:movement_speed modifier remove arenaproject:crimson_fangs/speed
 
+## Pugno dello slime, carico o subito (il marker lo toglie match/round/new o match/end/cleanup)
+tag @s remove slime_punch.active
+tag @s remove slime_punch.spent
+tag @s remove slime_punch.target
+tag @s remove slime_punch.struck
+scoreboard players reset @s ap.duration.utility
+attribute @s minecraft:attack_knockback modifier remove arenaproject:slime_punch/knockback
+attribute @s minecraft:scale modifier remove arenaproject:slime_punch/growth
+attribute @s minecraft:bounciness modifier remove arenaproject:slime_punch/bounce
+
 ## Abilità a carica e Sputo di seppia (i dati li toglie macro_tags)
 function arenaproject:skills/auxiliary/charging/clear
 tag @s remove squid_ink.active

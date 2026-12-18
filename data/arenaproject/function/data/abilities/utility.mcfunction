@@ -109,4 +109,43 @@ data modify storage arenaproject:ability_data/utility skills set value [\
             ]\
         }\
     },\
+    {\
+        meta: {\
+            abilityName:"slime_punch",\
+            abilityType:"utility",\
+            abilityEffect:"control"\
+        },\
+        technical: {\
+            cooldown:20,\
+            delayedCooldown:1b,\
+            duration:60,\
+            attackBonus:50,\
+            knockback:2.8f,\
+            bounce:0.3f,\
+            growth:0.25f,\
+            power:40,\
+            stun:60\
+        },\
+        display: {\
+            name:"Pugno dello slime",\
+            item:"slime_ball",\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/slime_ball"},\
+            summary:"Il tuo prossimo colpo scaraventa via il nemico",\
+            description:[\
+                "Ti gonfi e carichi il tuo prossimo colpo di spada, che infligge più danni e scaraventa via il nemico",\
+                "Se in volo sbatte contro un muro rimbalza, subisce danni e viene stordito",\
+                "Se in volo sbatte contro un altro giocatore nemico, vale per tutti e due. Le evocazioni non contano",\
+                "Perdi il colpo se muori o se vieni stordito",\
+                "La ricarica parte quando colpisci o quando il tempo scade"\
+            ],\
+            stats:[\
+                {label:"Ricarica",value:"20 secondi"},\
+                {label:"Durata",value:"3 secondi"},\
+                {label:"Attacco",value:"+50%"},\
+                {label:"Spinta",value:"+300%"},\
+                {label:"Danno all'impatto",value:"40"},\
+                {label:"Stordimento",value:"3 secondi"}\
+            ]\
+        }\
+    },\
 ]

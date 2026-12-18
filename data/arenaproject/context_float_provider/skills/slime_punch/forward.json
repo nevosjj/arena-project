@@ -1,0 +1,73 @@
+{
+  "type": "minecraft:sub",
+  "left": {
+    "type": "minecraft:mul",
+    "inputs": [
+      {
+        "type": "minecraft:sub",
+        "left": {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "slime_flight.z1",
+          "fallback": 0
+        },
+        "right": {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "slime_flight.z0",
+          "fallback": 0
+        }
+      },
+      {
+        "type": "minecraft:cos",
+        "input": {
+          "type": "minecraft:mul",
+          "inputs": [
+            {
+              "type": "minecraft:storage",
+              "storage": "arenaproject:game_memory",
+              "path": "slime_flight.yaw",
+              "fallback": 0
+            },
+            0.017453292
+          ]
+        }
+      }
+    ]
+  },
+  "right": {
+    "type": "minecraft:mul",
+    "inputs": [
+      {
+        "type": "minecraft:sub",
+        "left": {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "slime_flight.x1",
+          "fallback": 0
+        },
+        "right": {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "slime_flight.x0",
+          "fallback": 0
+        }
+      },
+      {
+        "type": "minecraft:sin",
+        "input": {
+          "type": "minecraft:mul",
+          "inputs": [
+            {
+              "type": "minecraft:storage",
+              "storage": "arenaproject:game_memory",
+              "path": "slime_flight.yaw",
+              "fallback": 0
+            },
+            0.017453292
+          ]
+        }
+      }
+    ]
+  }
+}

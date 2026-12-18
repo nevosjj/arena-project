@@ -41,6 +41,12 @@ execute as @e[type=marker,tag=tornado.marker] at @s run function arenaproject:sk
 # Orda di mucche (l'evocazione è la hitbox, la mucca la segue)
 execute as @e[type=interaction,tag=cow_horde.summon] at @s run function arenaproject:skills/list/utility/cow_horde/tick with entity @s data
 
+# Pugno dello slime: spinta extra da togliere, pugno carico, volo, schizzo sul muro
+execute as @a[tag=slime_punch.spent] run function arenaproject:skills/list/utility/slime_punch/settle
+execute as @a[tag=slime_punch.active] at @s run function arenaproject:skills/list/utility/slime_punch/tick
+execute as @e[type=marker,tag=slime_punch.flight] at @s run function arenaproject:skills/list/utility/slime_punch/flight/tick with entity @s data
+execute as @e[type=block_display,tag=slime_punch.splat] run function arenaproject:skills/list/utility/slime_punch/splat/tick
+
 # Ragno madre (l'evocazione è la hitbox, il ragno la segue) e melodia della sua morte
 execute as @e[type=interaction,tag=broodmother.summon] at @s run function arenaproject:skills/list/ultimate/broodmother/tick
 execute as @e[type=marker,tag=broodmother.dirge] at @s run function arenaproject:skills/list/ultimate/broodmother/dirge
