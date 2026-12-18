@@ -12,31 +12,46 @@ execute if score @s ap.incoming_damage matches 0.. run function arenaproject:mat
 execute if score @s ap.melee_damage matches 0.. as @a[tag=damage.dealer] run function arenaproject:match/anticamp/reset
 $execute if score @s ap.ability_damage matches 0.. as @a[name="$(playerName)"] run function arenaproject:match/anticamp/reset
 
+# DANNO PURO (tag damage.pure, da arenaproject:health/types/ability_damage): niente moltiplicatori, difese né barriera
+
 # Berserk dell'attaccante: ap.incoming_damage * (100 + bonus) / 100
     # Melee: l'attaccante ha il tag damage.dealer | Abilità: l'attaccante si trova dal nome (playerName)
-execute if score @s ap.melee_damage matches 1.. if entity @a[tag=damage.dealer,tag=powerup.berserk] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/berserk
-$execute if score @s ap.ability_damage matches 1.. if entity @a[name="$(playerName)",tag=powerup.berserk] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/berserk
+execute unless entity @s[tag=damage.pure] if score @s ap.melee_damage matches 1.. if entity @a[tag=damage.dealer,tag=powerup.berserk] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/berserk
+$execute unless entity @s[tag=damage.pure] if score @s ap.ability_damage matches 1.. if entity @a[name="$(playerName)",tag=powerup.berserk] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/berserk
 
 # Rinato dall'Uovo di fenice: danni inflitti ridotti (almeno 1), attaccante come sopra
-execute if score @s ap.incoming_damage matches 1.. if score @s ap.melee_damage matches 1.. if entity @a[tag=damage.dealer,scores={ap.phoenix_egg.weakness=1..}] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/weakness
-$execute if score @s ap.incoming_damage matches 1.. if score @s ap.ability_damage matches 1.. if entity @a[name="$(playerName)",scores={ap.phoenix_egg.weakness=1..}] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/weakness
+execute unless entity @s[tag=damage.pure] if score @s ap.incoming_damage matches 1.. if score @s ap.melee_damage matches 1.. if entity @a[tag=damage.dealer,scores={ap.phoenix_egg.weakness=1..}] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/weakness
+$execute unless entity @s[tag=damage.pure] if score @s ap.incoming_damage matches 1.. if score @s ap.ability_damage matches 1.. if entity @a[name="$(playerName)",scores={ap.phoenix_egg.weakness=1..}] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/weakness
 
 # Moltiplicatore overtime: ap.incoming_damage * (100 + #overtime ap.multiplier) / 100
-execute store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/overtime
+execute unless entity @s[tag=damage.pure] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/overtime
 
 # Rimozione danni resistenza danni
-execute unless score @s ap.stat.defense matches 0 run function arenaproject:health/math/halve_damage
+execute unless entity @s[tag=damage.pure] unless score @s ap.stat.defense matches 0 run function arenaproject:health/math/halve_damage
 
-# Barriera: il colpo va su di lei, il resto della funzione si salta
-execute if score @s ap.incoming_damage matches 1.. if score @s ap.stat.barrier matches 1.. run return run function arenaproject:effects/barrier/absorb with storage arenaproject:game_memory damageFeedback
+# Barriera: il colpo va su di lei, il resto della funzione si salta (il danno puro la ignora)
+execute unless entity @s[tag=damage.pure] if score @s ap.incoming_damage matches 1.. if score @s ap.stat.barrier matches 1.. run return run function arenaproject:effects/barrier/absorb with storage arenaproject:game_memory damageFeedback
 
 # Feedback
-$execute if score @s ap.ability_damage matches 1.. if score @s ap.pref.chat_damage matches 1 run \
+$execute unless entity @s[tag=damage.pure] if score @s ap.ability_damage matches 1.. if score @s ap.pref.chat_damage matches 1 run \
     tellraw @s [ \
     {"atlas":"minecraft:gui","sprite":"mob_effect/wither"},\
     {"text":" > ","color":"dark_gray","bold":false},\
     {"text":"-","color":"red","bold":false},\
     {"score":{objective:"ap.incoming_damage","name":"@s"},"color":"dark_red","bold":false},\
+    {"text":" da ","color":"gray","bold":false},\
+    {"text":"$(abilitySource)"},\
+    {"text":" di ","color":"gray","bold":false},\
+    {"text":"$(playerName)"},\
+    {"text":"!","color":"gray","bold":false},\
+    ]
+# Danno puro: numero bianco
+$execute if entity @s[tag=damage.pure] if score @s ap.ability_damage matches 1.. if score @s ap.pref.chat_damage matches 1 run \
+    tellraw @s [ \
+    {"atlas":"minecraft:gui","sprite":"mob_effect/wither"},\
+    {"text":" > ","color":"dark_gray","bold":false},\
+    {"text":"-","color":"white","bold":false},\
+    {"score":{objective:"ap.incoming_damage","name":"@s"},"color":"white","bold":false},\
     {"text":" da ","color":"gray","bold":false},\
     {"text":"$(abilitySource)"},\
     {"text":" di ","color":"gray","bold":false},\

@@ -30,6 +30,11 @@ execute as @e[type=marker,tag=lightning_strike.loading] at @s run function arena
 # Zanne cremisi
 execute as @a[tag=crimson_fangs.active] at @s run function arenaproject:skills/list/offensive/crimson_fangs/tick
 
+# Abilità a carica (tasto premuto) e Sputo di seppia. Proiettili prima dello spruzzo: quelli nuovi volano per un tick
+execute as @e[type=item,tag=squid_ink.projectile] at @s run function arenaproject:skills/list/offensive/squid_ink/projectile_tick with entity @s data
+execute as @a[tag=charging.active] at @s run function arenaproject:skills/auxiliary/charging/tick
+execute as @a[tag=squid_ink.active] at @s run function arenaproject:skills/list/offensive/squid_ink/tick
+
 # Tornado
 execute as @e[type=marker,tag=tornado.marker] at @s run function arenaproject:skills/list/offensive/tornado/tick with entity @s data
 

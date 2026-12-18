@@ -1,5 +1,5 @@
 ###################################################################################
-## Chiamata da cookie_blaster/aim, regen_dispenser/projectile                    ##
+## Chiamata da cookie_blaster/aim, squid_ink/aim, regen_dispenser/projectile     ##
 ## e broodmother/launch                                                          ##
 ## Esecutore e posizione: il proiettile, ruotato nella direzione di lancio       ##
 ## Uso: function arenaproject:skills/auxiliary/set_motion {motion:<int>}         ##

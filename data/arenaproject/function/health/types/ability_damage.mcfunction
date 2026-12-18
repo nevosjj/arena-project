@@ -4,6 +4,10 @@
 ######################################################################
 
 
+## DANNO PURO (pure:1b nei data della fonte, es. inchiostro arcobaleno): il numero esatto, senza moltiplicatori,
+## difese né barriera (arenaproject:health/math/incoming_damage); lo Scudo osseo non reagisce. Testo bianco
+execute if data storage arenaproject:game_memory targetSource{pure:1b} run tag @s add damage.pure
+
 # Trasformazione danni
 scoreboard players operation @s ap.incoming_damage += @s ap.ability_damage
 
@@ -11,8 +15,8 @@ scoreboard players operation @s ap.incoming_damage += @s ap.ability_damage
 # Positivi (debuff di chi subisce): nessuno per ora
 # Negativi (buff di chi subisce)
     # Difesa abilità: danno assorbito (poststat) PRIMA di ridurre, poi ap.incoming_damage * max(0, 100 - ap.stat.ability_defense) / 100
-execute if score @s ap.stat.ability_defense matches 1.. store result score @s ap.poststat.damage_halved run compute entity @s integer arenaproject:health/damage/ability_halved_total
-execute if score @s ap.stat.ability_defense matches 1.. store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/ability_defense
+execute unless entity @s[tag=damage.pure] if score @s ap.stat.ability_defense matches 1.. store result score @s ap.poststat.damage_halved run compute entity @s integer arenaproject:health/damage/ability_halved_total
+execute unless entity @s[tag=damage.pure] if score @s ap.stat.ability_defense matches 1.. store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/ability_defense
 
 # Display danno
 damage @s 0.0000001 generic
@@ -32,4 +36,6 @@ function arenaproject:health/math/incoming_damage with storage arenaproject:game
 
 ## Abilità che reagiscono al colpo (dopo il danno: la cura del teschio non va sprecata a vita piena)
 # Scudo osseo: consuma un teschio e cura
-execute if entity @s[tag=skill.bone_shield] unless data storage arenaproject:game_memory round{ended:1b} run function arenaproject:skills/list/support/bone_shield/marker
+execute if entity @s[tag=skill.bone_shield,tag=!damage.pure] unless data storage arenaproject:game_memory round{ended:1b} run function arenaproject:skills/list/support/bone_shield/marker
+
+tag @s remove damage.pure

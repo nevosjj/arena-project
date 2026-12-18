@@ -172,6 +172,12 @@ scoreboard objectives add ap.counter.selection dummy
 scoreboard objectives add ap.freeze_breath.counter dummy
 scoreboard objectives add ap.end_teleport.counter dummy
 scoreboard objectives add ap.phoenix_egg.weakness dummy
+scoreboard objectives add ap.squid_ink.hits dummy
+
+# Abilità a carica (arenaproject:skills/auxiliary/charging/*): cariche, tasto premuto, tick alla prossima
+scoreboard objectives add ap.charging.amount dummy
+scoreboard objectives add ap.charging.hold dummy
+scoreboard objectives add ap.charging.timer dummy
 
 # Effetti comuni (arenaproject:effects/*): tick rimasti
 scoreboard objectives add ap.effect.immobilized dummy

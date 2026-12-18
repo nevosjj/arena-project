@@ -141,5 +141,51 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
                 {label:"Velocità",value:"1 blocco al secondo"}\
             ]\
         }\
+    },\
+    {\
+        meta: {\
+            abilityName:"squid_ink",\
+            abilityType:"offensive",\
+            abilityEffect:"damage"\
+        },\
+        technical: {\
+            cost:20,\
+            chargeCost:20,\
+            maxCharges:5,\
+            chargeTicks:8,\
+            chargeSound:"entity.squid.hurt",\
+            chargePitch:1.0f,\
+            chargePitchStep:0.2f,\
+            durationPerCharge:20,\
+            interval:2,\
+            power:4,\
+            motion:18,\
+            distance:3,\
+            spread:5,\
+            range:1.1f,\
+            rainbowHits:10\
+        },\
+        display: {\
+            name:"Sputo di seppia",\
+            item:"ink_sac",\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/ink_sac"},\
+            summary:"Tieni premuto per caricare, rilascia per spruzzare inchiostro",\
+            description:[\
+                "Tieni premuto per accumulare cariche: più ne hai, più dura lo spruzzo",\
+                "Al rilascio spruzzi inchiostro dove guardi",\
+                "Dopo abbastanza colpi a segno diventa arcobaleno e infligge danni puri, che ignorano difese e barriera",\
+                "Finché la usi l'energia non si rigenera col tempo, e se vieni stordito si interrompe"\
+            ],\
+            stats:[\
+                {label:"Costo",value:"20 energia per carica"},\
+                {label:"Cariche massime",value:"5"},\
+                {label:"Tempo di carica",value:"una ogni 0,4 secondi"},\
+                {label:"Durata",value:"1 secondo per carica"},\
+                {label:"Danno",value:"4 ogni 0,1 secondi"},\
+                {label:"Gittata",value:"6 blocchi"},\
+                {label:"Deviazione",value:"5° rispetto alla visuale"},\
+                {label:"Arcobaleno",value:"dopo 10 colpi a segno sui giocatori"}\
+            ]\
+        }\
     }\
 ]

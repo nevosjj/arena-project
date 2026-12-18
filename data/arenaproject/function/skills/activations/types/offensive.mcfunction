@@ -6,6 +6,12 @@
 ## Revocazione advancement
 advancement revoke @s only arenaproject:skills/offensive
 
+## Sta caricando un'abilità a carica: il tasto è ancora premuto (arenaproject:skills/auxiliary/charging/tick)
+execute if entity @s[tag=offensive.charging] run return run scoreboard players set @s ap.charging.hold 1
+
+## Sputo di seppia in corso: niente altre offensive
+execute if entity @s[tag=squid_ink.active] run return fail
+
 ## Immobilizzato: niente abilità di movimento
 execute if score @s ap.effect.immobilized matches 1.. run data modify storage arenaproject:game_memory movement_check set value {skillTYPE_txt:"offensive"}
 execute if score @s ap.effect.immobilized matches 1.. if function arenaproject:effects/immobilize/check run return fail

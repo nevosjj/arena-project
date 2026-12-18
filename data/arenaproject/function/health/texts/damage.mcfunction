@@ -4,7 +4,10 @@
 ##########################################################
 
 # Danno abilità
-$execute if score @s ap.ability_damage matches 1.. run summon text_display ~ ~1 ~ {interpolation_duration:10,Tags:["text.damage","feedback_text","new_text"],billboard:"center",teleport_duration:15,text_opacity:220,shadow:0b,see_through:1b,alignment:"center",text:{"bold":true,"color":"#F9A3FF","italic":false,"text":"$(text)"},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.0f,1.0f,1.0f]}}
+$execute unless entity @s[tag=damage.pure] if score @s ap.ability_damage matches 1.. run summon text_display ~ ~1 ~ {interpolation_duration:10,Tags:["text.damage","feedback_text","new_text"],billboard:"center",teleport_duration:15,text_opacity:220,shadow:0b,see_through:1b,alignment:"center",text:{"bold":true,"color":"#F9A3FF","italic":false,"text":"$(text)"},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.0f,1.0f,1.0f]}}
+
+# Danno puro (abilità): bianco
+$execute if entity @s[tag=damage.pure] if score @s ap.ability_damage matches 1.. run summon text_display ~ ~1 ~ {interpolation_duration:10,Tags:["text.damage","feedback_text","new_text"],billboard:"center",teleport_duration:15,text_opacity:220,shadow:0b,see_through:1b,alignment:"center",text:{"bold":true,"color":"#FFFFFF","italic":false,"text":"$(text)"},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.0f,1.0f,1.0f]}}
 
 # Danno melee
 $execute if score @s ap.melee_damage matches 1.. run summon text_display ~ ~1 ~ {interpolation_duration:10,Tags:["text.damage","feedback_text","new_text"],billboard:"center",teleport_duration:15,text_opacity:220,shadow:0b,see_through:1b,alignment:"center",text:{"bold":true,"color":"#FFC78F","italic":false,"text":"$(text)"},transformation:{left_rotation:[0f,0f,0f,1f],right_rotation:[0f,0f,0f,1f],translation:[0f,0f,0f],scale:[1.0f,1.0f,1.0f]}}

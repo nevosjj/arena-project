@@ -21,6 +21,8 @@ $tag @a remove ultimate.skill_target.$(ID)
 # Offensive
 $tag @a remove freeze_breath_$(ID).victim
 $data remove storage arenaproject:game_memory players[{ID:$(ID)}].fangs
+$data remove storage arenaproject:game_memory players[{ID:$(ID)}].charging
+$data remove storage arenaproject:game_memory players[{ID:$(ID)}].ink
 
 # Support
 $tag @a remove vampiric_chain_user.$(ID)

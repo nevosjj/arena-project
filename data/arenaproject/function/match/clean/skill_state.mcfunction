@@ -30,6 +30,13 @@ scoreboard players reset @s ap.counter.offensive
 scoreboard players reset @s ap.duration.offensive
 attribute @s minecraft:movement_speed modifier remove arenaproject:crimson_fangs/speed
 
+## Abilità a carica e Sputo di seppia (i dati li toglie macro_tags)
+function arenaproject:skills/auxiliary/charging/clear
+tag @s remove squid_ink.active
+tag @s remove squid_ink.rainbow
+tag @s remove energy.paused
+scoreboard players reset @s ap.squid_ink.hits
+
 ## Uovo di fenice (rinascita in corso e danni ridotti)
 tag @s remove phoenix_egg.rebirth
 scoreboard players reset @s ap.phoenix_egg.weakness
