@@ -1,5 +1,5 @@
 #########################################################################
-## Chiamata dalle evocazioni che cambiano dimensione (es. doom_shroom) ##
+## Chiamata dalle evocazioni che cambiano dimensione (es. cow_horde)   ##
 ## Uso: function arenaproject:summon/resize {width, height}            ##
 ## Esecutore: l'evocazione (hitbox)                                    ##
 #########################################################################

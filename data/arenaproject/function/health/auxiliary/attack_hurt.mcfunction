@@ -2,7 +2,7 @@
 # Rimozione advancement
 advancement revoke @s only arenaproject:health/attack
 
-# Presentazione sullo stand: i colpi non contano (Resistenza V blocca solo il danno vanilla, non questo flusso)
+# Presentazione sullo stand: i colpi non contano (di norma non arrivano nemmeno: squadra ap.intro senza fuoco amico)
 execute if stopwatch arenaproject:match/intro 0.. run return 0
 
 # Assegnazione tags

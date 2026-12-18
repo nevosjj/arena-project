@@ -1,36 +1,6 @@
 data modify storage arenaproject:ability_data/ultimate skills set value [\
     {\
         meta: {\
-            abilityName:"doom_shroom",\
-            abilityType:"ultimate",\
-            abilityEffect:"damage"\
-        },\
-        technical: {\
-            cooldown:60,\
-        },\
-        display: {\
-            name:"Fungo Apocalittico",\
-            item:"brown_mushroom",\
-            icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/brown_mushroom"},\
-            summary:"Pianta un fungo che cresce, danneggia nel raggio ed esplode",\
-            description:[\
-                "Pianti un fungo sulla tua posizione",\
-                "Cresce nel tempo e danneggia i nemici nel raggio",\
-                "Alla fine della crescita esplode",\
-                "Può essere distrutto dai nemici"\
-            ],\
-            stats:[\
-                {label:"Ricarica",value:"60 secondi"},\
-                {label:"Durata della crescita",value:"20 secondi"},\
-                {label:"Raggio",value:"15 blocchi"},\
-                {label:"Danno",value:"10 al secondo"},\
-                {label:"Danno dell'esplosione",value:"500"},\
-                {label:"Salute",value:"500"}\
-            ]\
-        }\
-    },\
-    {\
-        meta: {\
             abilityName:"broodmother",\
             abilityType:"ultimate",\
             abilityEffect:"damage"\

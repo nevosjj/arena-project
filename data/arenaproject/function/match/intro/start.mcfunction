@@ -16,6 +16,12 @@ execute as @a[tag=in_game] run function arenaproject:outfit/clear
 effect give @a[tag=in_game] resistance infinite 4 true
 gamemode adventure @a[tag=in_game]
 
+# Niente colpi sullo stand: tutti nella stessa squadra vanilla senza fuoco amico, così il colpo non parte nemmeno
+# (né spinta né rosso). La toglie match/intro/stop, poi match/start dà le squadre vere
+team add ap.intro
+team modify ap.intro friendlyFire false
+team join ap.intro @a[tag=in_game]
+
 # Stand
 place template arenaproject:props/playerstand 110 0 20
 
