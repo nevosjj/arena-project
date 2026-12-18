@@ -1,5 +1,5 @@
 ###################################################################
-## Chiamata da broodmother/jump e broodmother/follow             ##
+## Chiamata da broodmother/jump e broodmother/face               ##
 ## Esecutore e posizione: l'evocazione (tag broodmother.current) ##
 ## Dà il tag broodmother.aim al bersaglio (ap.target). Se non    ##
 ## c'è più (morto, uscito), il nemico più vicino diventa il      ##

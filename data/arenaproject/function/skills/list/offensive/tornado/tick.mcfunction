@@ -26,9 +26,9 @@ execute if score @s ap.temp matches ..0 run function arenaproject:skills/list/of
 # Danno (con il cerchio del raggio)
 execute if score @s ap.counter.offensive matches ..0 run function arenaproject:skills/list/offensive/tornado/damage with entity @s data
 
-# Proiettili nemici nel raggio: respinti una volta sola
+# Proiettili nemici (item e Ragno madre in volo) nel raggio: respinti una volta sola
 tag @s add tornado.current
-$execute as @e[type=item,tag=projectile,tag=!tornado.deflected,distance=..$(range)] at @s run function arenaproject:skills/list/offensive/tornado/deflect {offset:$(deflectOffset)}
+$execute as @e[tag=projectile,tag=!tornado.deflected,distance=..$(range)] at @s run function arenaproject:skills/list/offensive/tornado/deflect {offset:$(deflectOffset)}
 tag @s remove tornado.current
 
 # Avanzamento (per ultimo: il resto del tick usa ancora la posizione di partenza)

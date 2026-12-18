@@ -26,9 +26,11 @@ data modify storage arenaproject:game_memory broodmother.child.range set from en
 data modify storage arenaproject:game_memory broodmother.child.width set from entity @s data.childWidth
 data modify storage arenaproject:game_memory broodmother.child.height set from entity @s data.childHeight
 data modify storage arenaproject:game_memory broodmother.child.scale set from entity @s data.childScale
+data modify storage arenaproject:game_memory broodmother.child.spawnScale set from entity @s data.childScale
+data modify storage arenaproject:game_memory broodmother.child.mob set from entity @s data.childMob
 execute store result storage arenaproject:game_memory broodmother.child.jumpInterval int 1 run compute default integer arenaproject:skills/broodmother/child_jump
 data modify storage arenaproject:game_memory broodmother.child.yaw set value 0f
-execute store result storage arenaproject:game_memory broodmother.child.yaw float 1 run data get entity @e[type=spider,tag=broodmother.dead_part,limit=1] Rotation[0]
+execute store result storage arenaproject:game_memory broodmother.child.yaw float 1 run data get entity @e[type=#arenaproject:skills/broodmother,tag=broodmother.dead_part,limit=1] Rotation[0]
 
 # Figli
 data modify storage arenaproject:game_memory broodmother.child.turn set value 0

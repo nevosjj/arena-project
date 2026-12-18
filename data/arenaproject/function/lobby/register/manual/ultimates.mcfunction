@@ -10,11 +10,11 @@
 data modify storage nevlobby:games list[-1].manual.sections[0].entries append value {name:"Ragno madre",color:"gold",kind:"Abilità suprema",\
         icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/spider_spawn_egg"},\
         item:"spider_spawn_egg",\
-        summary:"Evoca un ragno che salta sul bersaglio e si divide alla morte",\
+        summary:"Evoca un ragno che salta verso il bersaglio e si divide alla morte",\
         description:[\
             "Bersagli un nemico visibile davanti a te",\
             "Ai tuoi piedi nasce un ragno madre, che resta fino alla fine del round",\
-            "Salta subito e poi periodicamente sul bersaglio, ovunque sia",\
+            "Salta subito e poi periodicamente verso il bersaglio, ovunque sia",\
             "In volo è un proiettile: il primo nemico che tocca subisce danno e Veleno",\
             "Può essere ucciso con abilità e colpi corpo a corpo",\
             "Quando muore si divide in tre ragni più piccoli e più rapidi, senza veleno"\

@@ -3,7 +3,7 @@
 ## Esecutore: il marker | Posizione: i piedi del caster           ##
 ## Macro: i suoi data (ID)                                        ##
 ## Bersaglio (ap.ID del nemico) in ap.target, poi evocazione      ##
-## (hitbox, vita a colpi) e ragno visivo                          ##
+## (hitbox, vita a colpi) e ragno                                 ##
 ####################################################################
 
 # Bersaglio del raycast

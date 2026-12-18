@@ -1,5 +1,6 @@
 ###################################################################################
-## Chiamata da cookie_blaster/aim e regen_dispenser/projectile                   ##
+## Chiamata da cookie_blaster/aim, regen_dispenser/projectile                    ##
+## e broodmother/launch                                                          ##
 ## Esecutore e posizione: il proiettile, ruotato nella direzione di lancio       ##
 ## Uso: function arenaproject:skills/auxiliary/set_motion {motion:<int>}         ##
 ## Velocità finale = motion / 10 blocchi per tick (es. 17 -> 1.7, 9 -> 0.9)      ##

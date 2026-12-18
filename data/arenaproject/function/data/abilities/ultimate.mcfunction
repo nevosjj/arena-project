@@ -42,32 +42,36 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
             poison:1b,\
             poisonDuration:60,\
             jumpInterval:20,\
-            jumpOffset:750,\
+            jumpMotion:8,\
+            jumpPitch:-30,\
             range:1.6f,\
             ignoreSummons:1b,\
             health:9,\
             healthType:"hits",\
-            width:1.9f,\
-            height:1.25f,\
-            scale:1.25f,\
+            width:1.5f,\
+            height:1.0f,\
+            mob:"spider",\
+            scale:1.0f,\
+            spawnScale:0.35f,\
             childPower:6,\
             childHealth:3,\
             childJumpSpeed:100,\
             childRange:1.0f,\
             childWidth:0.6f,\
             childHeight:0.45f,\
-            childScale:0.35f,\
-            childLaunch:6\
+            childMob:"cave_spider",\
+            childScale:0.5f,\
+            childLaunch:8\
         },\
         display: {\
             name:"Ragno madre",\
             item:"spider_spawn_egg",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/spider_spawn_egg"},\
-            summary:"Evoca un ragno che salta sul bersaglio e si divide alla morte",\
+            summary:"Evoca un ragno che salta verso il bersaglio e si divide alla morte",\
             description:[\
                 "Bersagli un nemico visibile davanti a te",\
                 "Ai tuoi piedi nasce un ragno madre, che resta fino alla fine del round",\
-                "Salta subito e poi periodicamente sul bersaglio, ovunque sia",\
+                "Salta subito e poi periodicamente verso il bersaglio, ovunque sia",\
                 "In volo è un proiettile: il primo nemico che tocca subisce danno e Veleno",\
                 "Può essere ucciso con abilità e colpi corpo a corpo",\
                 "Quando muore si divide in tre ragni più piccoli e più rapidi, senza veleno"\

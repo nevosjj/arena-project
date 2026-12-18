@@ -100,7 +100,7 @@ scoreboard objectives add ap.antispam_target.ultimate dummy
 # Statistiche summon
 scoreboard objectives add ap.summon.health dummy
 scoreboard objectives add ap.summon.iframes dummy
-# Evocazioni con più parti da tenere insieme (Ragno madre: hitbox, ragno visivo, item del salto) e bersaglio (ap.ID)
+# Evocazioni con più parti da tenere insieme (Ragno madre: hitbox e ragno) e bersaglio (ap.ID)
 scoreboard objectives add ap.summon.link dummy
 scoreboard objectives add ap.target dummy
 

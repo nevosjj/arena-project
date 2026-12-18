@@ -1,9 +1,9 @@
 ####################################################################
 ## Chiamata da broodmother/setup_mother e broodmother/setup_child ##
 ## Esecutore: l'evocazione                                        ##
-## Numero di collegamento (ap.summon.link) con il ragno visivo e  ##
-## l'item del salto: i ragni possono stare uno sopra l'altro,     ##
-## la distanza non basta. Contatore in game_memory broodmother    ##
+## Numero di collegamento (ap.summon.link) fra hitbox e ragno:    ##
+## i ragni possono stare uno sopra l'altro, la distanza non       ##
+## basta. Contatore in game_memory broodmother                    ##
 ## (tolto a fine partita da arenaproject:match/end/cleanup)       ##
 ####################################################################
 

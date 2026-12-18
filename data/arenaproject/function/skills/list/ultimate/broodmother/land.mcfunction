@@ -1,13 +1,18 @@
 ###################################################################
 ## Chiamata da arenaproject:skills/list/ultimate/broodmother/fly ##
-## Esecutore: l'evocazione | Posizione: dov'era prima del tick   ##
-## Fine del salto: via l'item, niente più colpo, prossimo salto  ##
-## fra jumpInterval tick. I figli appena lanciati prendono       ##
-## vita qui: da ora si possono colpire (tag player_summon)       ##
+## Esecutore: l'evocazione                                       ##
+## Fine del salto: il ragno (tag broodmother.this) si ferma,     ##
+## niente più colpo, prossimo salto fra jumpInterval tick.       ##
+## I figli appena lanciati prendono vita qui: da ora si possono  ##
+## colpire (tag player_summon)                                   ##
 ###################################################################
 
-# Tutti gli item con lo stesso collegamento (niente item orfani)
-execute as @e[type=item,tag=broodmother.carrier] if score @s ap.summon.link = @e[type=interaction,tag=broodmother.current,limit=1] ap.summon.link run function arenaproject:summon/kill
+# Ragno: fermo (senza attrito scivolerebbe) e non più proiettile
+data modify entity @e[type=#arenaproject:skills/broodmother,tag=broodmother.this,limit=1] Motion set value [0.0d,0.0d,0.0d]
+tag @e[type=#arenaproject:skills/broodmother,tag=broodmother.this] remove projectile
+tag @e[type=#arenaproject:skills/broodmother,tag=broodmother.this] remove tornado.deflected
+
+# Stato: a terra
 tag @s remove broodmother.flying
 tag @s remove broodmother.armed
 scoreboard players reset @s ap.counter.ultimate2
