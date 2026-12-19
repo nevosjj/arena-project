@@ -137,6 +137,7 @@ data modify storage nevlobby:games list[-1].patches set value [\
             "Le abilità di Utilità ora si chiamano abilità di Controllo.",\
             "I nomi sopra la testa hanno il colore della propria squadra: ciano o rosso.",\
             "Gli effetti si riconoscono dal colore delle particelle: ognuno ha il suo.",\
+            "Abilità che agganciano un nemico: una linea mostra la mira. Se puoi agganciarlo diventa verde, con un cerchio ai suoi piedi e un suono.",\
             "Statistiche della partita: aggiunti i danni assorbiti dalla barriera.",\
             "Manuale: nuova sezione Meccaniche, con le regole su round, XP, combo, ricariche, overtime e anti-camp.",\
             {title:"Actionbar"},\

@@ -73,6 +73,13 @@ scoreboard objectives add ap.condition_range.offensive dummy
 scoreboard objectives add ap.condition_range.support dummy
 scoreboard objectives add ap.condition_range.utility dummy
 scoreboard objectives add ap.condition_range.ultimate dummy
+# Anteprima dell'aggancio (arenaproject:skills/auxiliary/range_preview/show)
+scoreboard objectives add ap.preview.phase dummy
+scoreboard objectives add ap.preview.dot dummy
+scoreboard objectives add ap.preview.target dummy
+scoreboard objectives add ap.preview.lock dummy
+scoreboard objectives add ap.preview.memory dummy
+scoreboard objectives add ap.preview.spin dummy
 
 # Cooldown abilità (Quanto ci mette a ricaricarsi in secondi, per settare i timer delle cooldown)
 scoreboard objectives add ap.cooldown.offensive dummy

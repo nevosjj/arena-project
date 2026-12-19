@@ -80,6 +80,13 @@ scoreboard players reset * ap.condition_range.offensive
 scoreboard players reset * ap.condition_range.support
 scoreboard players reset * ap.condition_range.utility
 scoreboard players reset * ap.condition_range.ultimate
+# Anteprima dell'aggancio (arenaproject:skills/auxiliary/range_preview/show)
+scoreboard players reset * ap.preview.phase
+scoreboard players reset * ap.preview.dot
+scoreboard players reset * ap.preview.target
+scoreboard players reset * ap.preview.lock
+scoreboard players reset * ap.preview.memory
+scoreboard players reset * ap.preview.spin
 
 # Cooldown abilità
 scoreboard players reset * ap.cooldown.offensive

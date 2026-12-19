@@ -59,7 +59,7 @@ execute as @e[type=marker,tag=powerup.band] at @s run function arenaproject:powe
 # Morte
 execute as @e[type=mannequin,tag=death_mannequin,tag=death_mannequin.tick] at @s run function arenaproject:animation/deaths/general/tick with entity @s data
 
-## Anteprima gittata delle abilità con condizione raycast (visibile solo al giocatore)
+## Anteprima dell'aggancio delle abilità con condizione raycast (visibile solo al giocatore)
 execute as @a[tag=in_game,tag=!round.dead] at @s run function arenaproject:skills/auxiliary/range_preview/check
 
 ## Rigenerazione

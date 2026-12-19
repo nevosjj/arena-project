@@ -44,6 +44,7 @@ tag @s remove ultimate_down
 tag @s remove powerup.berserk
 tag @s remove powerup.ice
 tag @s remove hit.silence
+tag @s remove range_preview.locked
 tag @s remove overtime.outside
 
 # Selezione (se la partita finisce durante la selezione)
