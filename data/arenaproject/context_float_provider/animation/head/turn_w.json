@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:cos",
+  "input": {
+    "type": "minecraft:storage",
+    "storage": "arenaproject:game_memory",
+    "path": "deathHead.angle",
+    "fallback": 0
+  }
+}

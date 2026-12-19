@@ -1,0 +1,52 @@
+{
+  "type": "minecraft:div",
+  "left": {
+    "type": "minecraft:mul",
+    "inputs": [
+      {
+        "type": "minecraft:storage",
+        "storage": "arenaproject:game_memory",
+        "path": "deathHead.axis[2]",
+        "fallback": 0
+      },
+      {
+        "type": "minecraft:sin",
+        "input": {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "deathHead.angle",
+          "fallback": 0
+        }
+      }
+    ]
+  },
+  "right": {
+    "type": "minecraft:max",
+    "inputs": [
+      0.0001,
+      {
+        "type": "minecraft:length",
+        "inputs": [
+          {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "deathHead.axis[0]",
+            "fallback": 0
+          },
+          {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "deathHead.axis[1]",
+            "fallback": 0
+          },
+          {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "deathHead.axis[2]",
+            "fallback": 0
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -5,7 +5,7 @@
 ## la squadra perdente (round.loser) perde una vita:        ##
 ## 2 cuori vanilla a ogni membro (vite di squadra).         ##
 ## Senza più vite fine partita, se no pausa. Una volta      ##
-## sola per round (round.closed): in 2v2 i manichini        ##
+## sola per round (round.closed): in 2v2 i timer            ##
 ## dei morti finiscono in momenti diversi                   ##
 ##############################################################
 

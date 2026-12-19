@@ -236,3 +236,4 @@ scoreboard players reset * ap.melody.intro
 
 # Animazione
 scoreboard players reset * ap.animation
+scoreboard players reset * ap.killer

@@ -46,15 +46,5 @@ execute if entity @s[tag=powerup.ice] run function arenaproject:powerup/types/ic
 # Aggiornamento sidebar (mostra "MORTO")
 function arenaproject:match/display/update
 
-## Inserimento dati animazione morte
-# ID
-execute store result storage arenaproject:game_memory animationTemp.ID int 1.0 run scoreboard players get @s ap.ID
-# Nome profilo
-loot replace entity @s enderchest.0 loot arenaproject:animation/player_name
-data modify storage arenaproject:game_memory animationTemp.profileName set from entity @s EnderItems[0].components."minecraft:custom_name".hover_event.name
-# Animazione equipaggiata
-## PER ORA L'ANIMAZIONE NON è DINAMICA E CE N'è SOLO UNA ##
-data modify storage arenaproject:game_memory animationTemp.death_animation set value "standard"
-
-# Animazione morte
-function arenaproject:animation/deaths/general/create_mannequin with storage arenaproject:game_memory animationTemp
+# Timer di fine round e giustiziamento (arenaproject:animation/deaths/<nome>)
+function arenaproject:animation/deaths/general/start

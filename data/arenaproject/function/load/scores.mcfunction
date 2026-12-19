@@ -232,6 +232,8 @@ scoreboard objectives add ap.melody.intro dummy
 
 # Animazione
 scoreboard objectives add ap.animation dummy
+# Morte: ap.ID di chi uccide (arenaproject:health/deaths/killer)
+scoreboard objectives add ap.killer dummy
 
 # Impostazioni
 scoreboard objectives modify ap.stat.current_health numberformat styled {"color":"#57f727","bold":false}

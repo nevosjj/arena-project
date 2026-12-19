@@ -12,6 +12,7 @@
 # Di nuovo in vita, sull'uovo
 tag @s remove phoenix_egg.rebirth
 tag @s remove round.dead
+scoreboard players reset @s ap.killer
 gamemode adventure @s
 tp @s ~ ~ ~
 title @s clear

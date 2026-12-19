@@ -44,6 +44,9 @@ stopwatch remove arenaproject:match/round_break
 # Fuochi d'artificio dei festeggiamenti ancora in volo (non devono esplodere vicino a nessuno)
 kill @e[type=firework_rocket]
 
+# Giustiziamenti rimasti (2v2: l'ultimo morto del round può averne uno ancora in corso)
+function arenaproject:animation/deaths/general/clean
+
 # Evocazioni del round precedente
 function arenaproject:summon/cleanup
 

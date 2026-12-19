@@ -107,6 +107,9 @@ function arenaproject:health/auxiliary/actionbar
 # Registrazione: uccisione (timestamps), prima del flusso di morte
 execute if score @s[tag=!round.dead] ap.stat.current_health matches ..0 run function arenaproject:recording/timestamps/kill
 
+# Uccisore (ap.killer), per il giustiziamento. Prima dell'uovo: se poi l'uovo si rompe, vale ancora
+execute if score @s[tag=!round.dead] ap.stat.current_health matches ..0 run function arenaproject:health/deaths/killer with storage arenaproject:game_memory damageFeedback
+
 # Uovo di fenice: se ne ha uno parte la rinascita (mette round.dead, e la morte normale qui sotto si salta)
 execute if score @s[tag=!round.dead] ap.stat.current_health matches ..0 at @s run function arenaproject:skills/list/ultimate/phoenix_egg/check_death
 

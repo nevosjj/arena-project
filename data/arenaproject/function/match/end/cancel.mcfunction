@@ -26,8 +26,8 @@ function arenaproject:match/intro/stop
 # Bossbar (selezione / apertura cancelli)
 bossbar remove arenaproject:match/timer
 
-# Manichini della morte (altrimenti a fine animazione chiamano check_life)
-kill @e[type=mannequin,tag=death_mannequin]
+# Timer della morte (altrimenti chiama check_life) e giustiziamenti
+function arenaproject:animation/deaths/general/clean
 
 
 ## CHIUSURA

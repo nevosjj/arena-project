@@ -9,11 +9,11 @@
 ## già gli stessi storage a fine partita)                           ##
 ######################################################################
 
-# Entità che spariscono da sole solo con il tick: testi di danni e cure, biscotti e inchiostro in volo, manichini della morte
+# Entità che spariscono da sole solo con il tick: testi di danni e cure, biscotti e inchiostro in volo, giustiziamenti
 kill @e[type=text_display,tag=feedback_text]
 kill @e[type=item,tag=cookie.projectile]
 kill @e[type=item,tag=squid_ink.projectile]
-kill @e[type=mannequin,tag=death_mannequin]
+function arenaproject:animation/deaths/general/clean
 
 # Anello dell'overtime
 function arenaproject:match/overtime/ring/stop

@@ -2,7 +2,7 @@
 ## Chiamata da arenaproject:match/stand/mannequin       ##
 ## Macro: arenaproject:stand args (x, name)             ##
 ## Mannequin del vincitore con la sua skin (profilo dal ##
-## nome, come i manichini della morte), Invulnerable:   ##
+## nome), Invulnerable:                                 ##
 ## le esplosioni dei fuochi fanno danno alle entità     ##
 ##########################################################
 

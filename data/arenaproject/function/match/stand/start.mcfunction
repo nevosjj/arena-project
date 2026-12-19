@@ -11,10 +11,10 @@
 
 stopwatch remove arenaproject:match/win_break
 
-# Mappa svuotata (stessa zona di arenaproject:lobby/close), razzi rimasti in volo e manichini della morte tolti
+# Mappa svuotata (stessa zona di arenaproject:lobby/close), razzi rimasti in volo e giustiziamenti tolti
 fill 89 -30 -1 141 16 50 air
 kill @e[type=firework_rocket,x=89,y=-30,z=-1,dx=52,dy=46,dz=51]
-kill @e[type=mannequin,tag=death_mannequin]
+function arenaproject:animation/deaths/general/clean
 
 # Stand
 place template arenaproject:props/playerstand 110 0 20

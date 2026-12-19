@@ -1,0 +1,82 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    {
+      "type": "minecraft:mul",
+      "inputs": [
+        {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "deathHead.turn[3]",
+          "fallback": 0
+        },
+        {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "deathHead.spin[3]",
+          "fallback": 0
+        }
+      ]
+    },
+    {
+      "type": "minecraft:negate",
+      "input": {
+        "type": "minecraft:mul",
+        "inputs": [
+          {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "deathHead.turn[0]",
+            "fallback": 0
+          },
+          {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "deathHead.spin[0]",
+            "fallback": 0
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:negate",
+      "input": {
+        "type": "minecraft:mul",
+        "inputs": [
+          {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "deathHead.turn[1]",
+            "fallback": 0
+          },
+          {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "deathHead.spin[1]",
+            "fallback": 0
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:negate",
+      "input": {
+        "type": "minecraft:mul",
+        "inputs": [
+          {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "deathHead.turn[2]",
+            "fallback": 0
+          },
+          {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "deathHead.spin[2]",
+            "fallback": 0
+          }
+        ]
+      }
+    }
+  ]
+}

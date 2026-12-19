@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:negate",
+  "input": {
+    "type": "minecraft:mul",
+    "inputs": [
+      {
+        "type": "minecraft:sin",
+        "input": {
+          "type": "minecraft:mul",
+          "inputs": [
+            {
+              "type": "minecraft:storage",
+              "storage": "arenaproject:game_memory",
+              "path": "deathHead.yaw",
+              "fallback": 0
+            },
+            0.017453292
+          ]
+        }
+      },
+      {
+        "type": "minecraft:storage",
+        "storage": "arenaproject:game_memory",
+        "path": "deathHead.speed",
+        "fallback": 0
+      }
+    ]
+  }
+}

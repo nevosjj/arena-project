@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    {
+      "type": "minecraft:abs",
+      "input": {
+        "type": "minecraft:score",
+        "score": "ap.motion.x2",
+        "target": {
+          "type": "minecraft:context",
+          "target": "this"
+        },
+        "fallback": 0
+      }
+    },
+    {
+      "type": "minecraft:abs",
+      "input": {
+        "type": "minecraft:score",
+        "score": "ap.motion.z2",
+        "target": {
+          "type": "minecraft:context",
+          "target": "this"
+        },
+        "fallback": 0
+      }
+    }
+  ]
+}
