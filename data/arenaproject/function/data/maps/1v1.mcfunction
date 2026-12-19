@@ -1,17 +1,18 @@
-#########################################################
-## Chiamata da arenaproject:lobby/setup (macro sulla   ##
-## modalità) || arenaproject:data/maps/2v2             ##
-## Mappe della 1v1 in arenaproject:map_data list: una  ##
-## voce per mappa, setup ne sceglie una a caso e la    ##
-## copia in arenaproject:map_data current              ##
-## spawn1, spawn2: stanza di spawn delle squadre 1 e 2 ##
-## (in 2v2 i due alleati partono dallo stesso punto)   ##
-#########################################################
+##########################################################
+## Chiamata da arenaproject:lobby/setup/data (macro     ##
+## sulla modalità) || arenaproject:data/maps/2v2        ##
+## Mappe della 1v1 in arenaproject:map_data list: una   ##
+## voce per mappa, setup ne sceglie una a caso e la     ##
+## copia in arenaproject:map_data current               ##
+## spawn1, spawn2: stanza di spawn delle squadre 1 e 2  ##
+## (in 2v2 i due alleati partono dallo stesso punto)    ##
+## mapItem: icona della mappa, non ancora usata (per la ##
+## scelta della mappa nelle custom)                     ##
+##########################################################
 
 data modify storage arenaproject:map_data list set value [\
     { \
         mapName: "Oshanbridges", \
-        mapID: 0, \
         mapItem: "minecraft:prismarine", \
         mapStructure: "oshanbridges",\
         mapBars: "waxed_oxidized_copper_bars",\
@@ -27,8 +28,7 @@ data modify storage arenaproject:map_data list set value [\
     }, \
     { \
         mapName: "Claydusk", \
-        mapID: 1, \
-        mapItem: "minecraft:red_sand", \
+        mapItem: "minecraft:red_sandstone", \
         mapStructure: "claydusk",\
         mapBars: "waxed_copper_bars",\
         spawn1: "93 -22 20 -90 0", \

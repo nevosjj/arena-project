@@ -1,7 +1,7 @@
-##########################################
-## Chiamata da arenaproject:lobby/setup ##
-## Piazza la mappa chiamando la macro   ##
-##########################################
+##############################################
+## Chiamata da arenaproject:match/intro/end ##
+## Piazza la mappa chiamando la macro       ##
+##############################################
 
 # Piazziamento struttura dalla macro
 $function arenaproject:map/list/$(mapStructure)

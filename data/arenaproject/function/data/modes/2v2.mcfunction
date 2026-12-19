@@ -1,6 +1,6 @@
 #########################################################
-## Chiamata da arenaproject:lobby/setup (macro sulla   ##
-## modalità)                                           ##
+## Chiamata da arenaproject:lobby/setup/data (macro    ##
+## sulla modalità)                                     ##
 ## Valori di default della modalità 2v2: oggi uguali   ##
 ## alla 1v1, si cambiano qui sotto i campi diversi.    ##
 ## playerLives = vite della squadra (vite di squadra:  ##

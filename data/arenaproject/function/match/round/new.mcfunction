@@ -66,7 +66,6 @@ function arenaproject:selection/phase/clean
 
 # Reset
 data remove storage arenaproject:game_memory round
-scoreboard players reset @a ap.death
 scoreboard players reset @a ap.cooldown.support_timer
 scoreboard players reset @a ap.cooldown.utility_timer
 scoreboard players reset @a ap.cooldown.ultimate_timer

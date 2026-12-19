@@ -1,6 +1,6 @@
 ####################################################################
-## Chiamata da arenaproject:lobby/setup (macro sulla              ##
-## modalità) || arenaproject:data/modes/2v2                       ##
+## Chiamata da arenaproject:lobby/setup/data (macro               ##
+## sulla modalità) || arenaproject:data/modes/2v2                 ##
 ## Valori di default della modalità 1v1, in                       ##
 ## arenaproject:match_data mode. Quelli che il                    ##
 ## master di una custom può cambiare sono dichiarati              ##

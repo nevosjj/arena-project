@@ -1,20 +1,25 @@
-###############################################################
-## Non chiamata da nessuno: archivio abilità ritirate        ##
-## Relitti: Colpo folgorante (lightning_strike) e            ##
-## Spada di fiamme (flame_sword)                             ##
-## Aggiunge i loro dati in fondo a                           ##
-## arenaproject:ability_data/offensive                       ##
-## Il codice resta in                                        ##
-## arenaproject:skills/list/offensive/<nome>                 ##
-## Spada di fiamme (ritirata il 2026-12-16, al suo posto     ##
-## Zanne cremisi): agganci tolti, da rimettere per usarla:   ##
-## riga in tick/skills, health/auxiliary/attack_hurt         ##
-## (get_damage, apply_damage), energia bloccata in           ##
-## experience/attack|combo|macro (tag flame_sword.energy),   ##
-## spada in match/round/new, tag in match/clean/skill_state, ##
-## objective ap.duration|counter.offensive2 in load/scores   ##
-## e match/end/reset_scores                                  ##
-###############################################################
+################################################################
+## Non chiamata da nessuno: archivio abilità ritirate         ##
+## Relitti: Colpo folgorante (lightning_strike) e             ##
+## Spada di fiamme (flame_sword)                              ##
+## Aggiunge i loro dati in fondo a                            ##
+## arenaproject:ability_data/offensive                        ##
+## Il codice resta in                                         ##
+## arenaproject:skills/list/offensive/<nome>                  ##
+## Spada di fiamme (ritirata il 2026-12-16, al suo posto      ##
+## Zanne cremisi): agganci tolti, da rimettere per usarla:    ##
+## riga in tick/skills, health/auxiliary/attack_hurt          ##
+## (get_damage, apply_damage), energia bloccata in            ##
+## experience/attack|combo|macro (tag flame_sword.energy),    ##
+## spada in match/round/new, tag in match/clean/skill_state,  ##
+## objective ap.duration|counter.offensive2 in load/scores    ##
+## e match/end/reset_scores                                   ##
+## Colpo folgorante: riga tolta da tick/skills il 2026-12-20, ##
+## da rimettere per usarla:                                   ##
+## execute as @e[type=marker,tag=lightning_strike.loading]    ##
+## at @s run function arenaproject:skills/list/offensive/     ##
+## lightning_strike/tick with entity @s data                  ##
+################################################################
 
 data modify storage arenaproject:ability_data/offensive skills append value {\
     meta: {\

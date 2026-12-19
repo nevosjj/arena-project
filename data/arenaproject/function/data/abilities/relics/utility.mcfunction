@@ -1,11 +1,16 @@
-##############################################################
-## Non chiamata da nessuno: archivio abilità ritirate       ##
-## Relitto: Scambio (switch)                                ##
-## Aggiunge i suoi dati in fondo a                          ##
-## arenaproject:ability_data/utility                        ##
-## Il codice resta in                                       ##
-## arenaproject:skills/list/utility/switch                  ##
-##############################################################
+###############################################################
+## Non chiamata da nessuno: archivio abilità ritirate        ##
+## Relitto: Scambio (switch)                                 ##
+## Aggiunge i suoi dati in fondo a                           ##
+## arenaproject:ability_data/utility                         ##
+## Il codice resta in                                        ##
+## arenaproject:skills/list/utility/switch                   ##
+## Riga tolta da tick/skills il 2026-12-20, da rimettere per ##
+## usarla:                                                   ##
+## execute as @e[type=marker,tag=switch.marker,tag=ready]    ##
+## at @s run function arenaproject:skills/list/utility/      ##
+## switch/tick with entity @s data                           ##
+###############################################################
 
 data modify storage arenaproject:ability_data/utility skills append value {\
     meta: {\

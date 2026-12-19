@@ -114,7 +114,6 @@ scoreboard objectives add ap.target dummy
 # Utilità
 scoreboard objectives add ap.bool dummy
 scoreboard objectives add ap.counter dummy
-scoreboard objectives add ap.death dummy
 scoreboard objectives add ap.deaths deathCount
 scoreboard objectives add ap.multiplier dummy
 scoreboard objectives add ap.sound dummy

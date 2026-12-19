@@ -120,7 +120,6 @@ scoreboard players reset * ap.target
 # Utilità
 scoreboard players reset * ap.bool
 scoreboard players reset * ap.counter
-scoreboard players reset * ap.death
 scoreboard players reset * ap.deaths
 scoreboard players reset * ap.multiplier
 scoreboard players reset * ap.sound

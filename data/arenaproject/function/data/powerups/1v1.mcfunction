@@ -1,17 +1,18 @@
-######################################################################################
-## Chiamata da arenaproject:lobby/setup                                             ##
-## Imposta i tempi e la lista dei potenziamenti in                                  ##
-## arenaproject:match_data mode. Chiamata DOPO arenaproject:data/modes/1v1.         ##
-## powerupTimer   secondi tra un potenziamento e la comparsa del dopo               ##
-## powerupWarning secondi di anteprima (conto alla rovescia negli                   ##
-##                ultimi 3)                                                         ##
-## powerupSize    lato della zona del potenziamento (anteprima)                     ##
-## Per tipo: name (ID interno), displayName, smallName (maiuscoletto, sidebar e     ##
-## titoli) e color (testi), glowColor                                               ##
-## (contorno della zona, RGB intero), liquid (blocco dentro la pozione), dust e      ##
-## dustTo (colori dei cerchi), enabled, poi i parametri usati                       ##
-## come macro in arenaproject:powerup/types/*.                                      ##
-######################################################################################
+##################################################################################
+## Chiamata da arenaproject:lobby/setup/data (macro sulla modalità)             ##
+## || arenaproject:data/powerups/2v2                                            ##
+## Imposta i tempi e la lista dei potenziamenti in                              ##
+## arenaproject:match_data mode. Chiamata DOPO arenaproject:data/modes/1v1.     ##
+## powerupTimer   secondi tra un potenziamento e la comparsa del dopo           ##
+## powerupWarning secondi di anteprima (conto alla rovescia negli               ##
+##                ultimi 3)                                                     ##
+## powerupSize    lato della zona del potenziamento (anteprima)                 ##
+## Per tipo: name (ID interno), displayName, smallName (maiuscoletto, sidebar e ##
+## titoli) e color (testi), glowColor                                           ##
+## (contorno della zona, RGB intero), liquid (blocco dentro la pozione), dust e ##
+## dustTo (colori dei cerchi), enabled, poi i parametri usati                   ##
+## come macro in arenaproject:powerup/types/*.                                  ##
+##################################################################################
 
 data modify storage arenaproject:match_data mode.powerupTimer set value 40
 data modify storage arenaproject:match_data mode.powerupWarning set value 10

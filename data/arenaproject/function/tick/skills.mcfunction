@@ -26,9 +26,6 @@ execute as @a[tag=freeze_breath.slowed] at @s run function arenaproject:skills/l
 # End teleport
 execute as @a[tag=end_teleport.speed] run function arenaproject:skills/list/utility/end_teleport/remove
 
-# Lightning strike
-execute as @e[type=marker,tag=lightning_strike.loading] at @s run function arenaproject:skills/list/offensive/lightning_strike/tick with entity @s data
-
 # Zanne cremisi
 execute as @a[tag=crimson_fangs.active] at @s run function arenaproject:skills/list/offensive/crimson_fangs/tick
 
@@ -64,9 +61,6 @@ execute as @e[type=item,tag=regen_dispenser.projectile] at @s run function arena
 # Portale: prima il proprietario (durata e chiusura), poi la grafica
 execute as @a[tag=portal.active] at @s run function arenaproject:skills/list/support/portal/tick
 execute as @e[type=marker,tag=portal.marker] at @s run function arenaproject:skills/list/support/portal/visual with entity @s data
-
-# Switch
-execute as @e[type=marker,tag=switch.marker,tag=ready] at @s run function arenaproject:skills/list/utility/switch/tick with entity @s data
 
 # Armatura cactus: il proprietario, poi marker rimasti senza, fiore che si apre e spine in volo
 execute as @a[tag=cactus_armor.active] at @s run function arenaproject:skills/list/ultimate/cactus_armor/tick

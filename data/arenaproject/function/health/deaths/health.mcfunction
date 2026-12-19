@@ -12,7 +12,6 @@ tellraw @a [\
 
 # Operazione
 scoreboard players operation @s ap.stat.current_health = @s ap.stat.max_health
-scoreboard players add @s ap.death 1
 
 # Modalità spettatore per il perdente
 gamemode spectator @s
