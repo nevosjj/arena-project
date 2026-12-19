@@ -12,8 +12,5 @@ execute if score #overtime ap.bool matches 1 run function arenaproject:match/ove
 # Actionbar in-game
 execute as @a[tag=in_game] run function arenaproject:health/auxiliary/actionbar
 
-# Durata partita++
-execute if score #match ap.bool matches 1 run scoreboard players add #match ap.match.duration 1
-
 # Debug fame, toglierò quando il gioco sarà completo
 execute as @a[tag=in_game] if score @s ap.stat.hunger matches ..19 run effect give @s saturation 1 0 true

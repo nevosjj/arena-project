@@ -123,7 +123,6 @@ scoreboard players reset * ap.anticamp
 
 # Info partita
 scoreboard players reset * ap.player.amount
-scoreboard players reset * ap.match.duration
 scoreboard players reset * ap.match.seconds
 scoreboard players reset * ap.match.minutes
 scoreboard players reset * ap.round.seconds

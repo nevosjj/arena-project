@@ -117,7 +117,6 @@ scoreboard objectives add ap.anticamp dummy
 
 # Info partita
 scoreboard objectives add ap.player.amount dummy
-scoreboard objectives add ap.match.duration dummy
 scoreboard objectives add ap.match.seconds dummy
 scoreboard objectives add ap.match.minutes dummy
 scoreboard objectives add ap.round.seconds dummy
