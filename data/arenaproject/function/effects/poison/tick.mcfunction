@@ -9,8 +9,8 @@
 execute if entity @s[tag=round.dead] run return run function arenaproject:effects/poison/end
 execute if data storage arenaproject:game_memory round{ended:1b} run return run function arenaproject:effects/poison/end
 
-# Verde veleno, dal torso
-particle entity_effect{color:[0.529,0.639,0.388,1.00]} ~ ~1 ~ 0.2 0.25 0.2 0 1 force
+# Verde veleno (stesso modello di arenaproject:effects/slow/tick)
+particle entity_effect{color:[0.529,0.639,0.388,0.40]} ~ ~1 ~ 0.05 0.5 0.05 0.05 1 force
 
 scoreboard players remove @s ap.effect.poisoned 1
 execute store result score @s ap.temp run compute entity @s integer arenaproject:effects/poison/phase

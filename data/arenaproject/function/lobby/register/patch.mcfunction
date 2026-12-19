@@ -39,6 +39,8 @@ data modify storage nevlobby:games list[-1].patches set value [\
             {name:"Ragno madre", type:"new", text:"un ragno che salta verso il bersaglio e lo avvelena. Alla morte si separa in tre ragnetti."},\
             {name:"Uovo di fenice", type:"new", text:"un uovo che fa rinascere chi muore mentre è in campo."},\
             {name:"Armatura cactus", type:"new", text:"spine che assorbono parte dei danni e si possono far esplodere."},\
+            {title:"Pozioni"},\
+            {name:"Pozione del Ghiaccio", type:"new", text:"i colpi di spada rallentano e indeboliscono chi viene colpito."},\
             {title:"2v2"},\
             {name:"Modalità 2v2", type:"new", text:"due contro due, in coda rapida o in una stanza custom. Vince il round l'ultima squadra in piedi."},\
             {name:"Vite di squadra", type:"new", text:"ogni round perso toglie una vita a tutta la squadra."},\
@@ -66,15 +68,15 @@ data modify storage nevlobby:games list[-1].patches set value [\
             "Aumento dei danni: 50% → 33%.",\
             {title:"Mappe"},\
             {name:"Antithetical", type:"removed", text:"sostituita da Oshanbridges."},\
-            {title:"Power-up"},\
-            {name:"Ringiovanimento (prima Cura)", changes:[\
+            {title:"Pozioni (prima Power-up)"},\
+            {name:"Pozione del Ringiovanimento (prima Cura)", changes:[\
                 {type:"nerf", text:"cura rigenerativa 250 → 200 HP"},\
                 {type:"new", text:"dà anche una barriera da 100 HP per 7 secondi"}\
             ]},\
-            {name:"Furia (prima Berserk)", changes:[\
+            {name:"Pozione della Furia (prima Berserk)", changes:[\
                 {type:"nerf", text:"durata 10 → 7 secondi"}\
             ]},\
-            "I power-up non compaiono più durante l'overtime.",\
+            "Le pozioni non compaiono più durante l'overtime.",\
             {title:"Effetti"},\
             {name:"Barriera", type:"new", text:"assorbe i danni al posto della vita. Non ferma i danni puri e il Danno Anello."},\
             {name:"Rigenerazione", type:"buff", text:"cura più velocemente, ogni 0,25 → 0,2 secondi."},\
@@ -128,13 +130,13 @@ data modify storage nevlobby:games list[-1].patches set value [\
             "Tempo per scegliere le abilità: 25 → 55 secondi.",\
             "Pausa tra un round e l'altro: 3 → 5 secondi.",\
             "Danno Anello: nuovo suono quando colpisce, e lo sentono anche i giocatori vicini.",\
-            "Power-up: l'annuncio dice quale sta arrivando, con una melodia diversa per ogni tipo.",\
-            "Power-up: la zona di comparsa è illuminata e più visibile, con un conto alla rovescia sonoro negli ultimi 3 secondi.",\
+            "I power-up ora si chiamano Pozioni, con un nuovo aspetto e un suono quando vengono bevute.",\
+            "Pozioni: l'annuncio dice quale sta arrivando. La zona di comparsa è illuminata, con cerchi del colore della pozione e un conto alla rovescia sonoro negli ultimi 3 secondi.",\
             "Nuovi suoni dei colpi: spada e abilità ora si distinguono, e la combo ha un suono tutto suo.",\
             "A fine round e a fine partita viene annunciato il nome del vincitore sopra la barra degli oggetti.",\
             "Le abilità di Utilità ora si chiamano abilità di Controllo.",\
             "I nomi sopra la testa hanno il colore della propria squadra: ciano o rosso.",\
-            "Barriera e Rigenerazione si riconoscono dalle particelle: gialle per la prima, rosa per la seconda.",\
+            "Gli effetti si riconoscono dal colore delle particelle: ognuno ha il suo.",\
             "Statistiche della partita: aggiunti i danni assorbiti dalla barriera.",\
             "Manuale: nuova sezione Meccaniche, con le regole su round, XP, combo, ricariche, overtime e anti-camp.",\
             {title:"Actionbar"},\
