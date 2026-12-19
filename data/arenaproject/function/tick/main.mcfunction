@@ -46,13 +46,14 @@ execute as @e[type=text_display,tag=feedback_text] at @s run function arenaproje
 function arenaproject:tick/skills
 
 ## Potenziamenti
-# Anteprima (vortice prima della comparsa)
+# Anteprima (cerchi e melodia prima della comparsa)
 execute as @e[type=marker,tag=powerup.incoming] at @s run function arenaproject:powerup/logic/preview_tick
-# In campo (fluttuazione, impulso, scadenza, raccolta)
+# In campo (fluttuazione, cerchi, raccolta)
 execute as @e[type=marker,tag=powerup.active] at @s run function arenaproject:powerup/logic/tick
-# Berserk: durata e anelli
+# Furia e Ghiaccio: durata, poi la fascia ai fianchi
 execute as @a[tag=powerup.berserk] run function arenaproject:powerup/types/berserk/tick
-execute as @e[type=marker,tag=powerup.berserk_visual] at @s run function arenaproject:powerup/types/berserk/rings with entity @s data
+execute as @a[tag=powerup.ice] run function arenaproject:powerup/types/ice/tick
+execute as @e[type=marker,tag=powerup.band] at @s run function arenaproject:powerup/band/tick with entity @s data
 
 ## Animazioni
 # Morte

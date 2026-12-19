@@ -40,8 +40,9 @@ function arenaproject:health/regeneration/remove
 # Anti-camp
 function arenaproject:match/anticamp/reset
 
-# Fine del berserk (potenziamento)
+# Fine delle pozioni attive
 execute if entity @s[tag=powerup.berserk] run function arenaproject:powerup/types/berserk/end
+execute if entity @s[tag=powerup.ice] run function arenaproject:powerup/types/ice/end
 
 # Aggiornamento sidebar (mostra "MORTO")
 function arenaproject:match/display/update

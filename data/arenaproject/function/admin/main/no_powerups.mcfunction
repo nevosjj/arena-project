@@ -17,4 +17,4 @@ data modify storage arenaproject:game_memory adminOff.powerups set value 1b
 # Ciclo, anteprima, potenziamento in campo e berserk
 function arenaproject:powerup/logic/clean
 
-tellraw @a[tag=in_game] [{"text":"ᴀᴅᴍɪɴ","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Potenziamenti disattivati per questa partita.","color":"gray","bold":false}]
+tellraw @a[tag=in_game] [{"text":"ᴀᴅᴍɪɴ","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Pozioni disattivate per questa partita.","color":"gray","bold":false}]

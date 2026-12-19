@@ -158,6 +158,8 @@ scoreboard players reset * ap.poststat.powerup_picked
 # Potenziamenti
 scoreboard players reset * ap.powerup.anim_timer
 scoreboard players reset * ap.powerup.berserk_timer
+scoreboard players reset * ap.powerup.ice_timer
+scoreboard players reset * ap.powerup.ring
 scoreboard players reset * ap.powerup.melody
 scoreboard players reset * ap.powerup.countdown
 
@@ -193,6 +195,7 @@ scoreboard players reset * ap.effect.immobilized
 scoreboard players reset * ap.effect.stunned
 scoreboard players reset * ap.effect.barrier
 scoreboard players reset * ap.effect.poisoned
+scoreboard players reset * ap.effect.slowed
 scoreboard players reset * ap.effect.poison_source
 scoreboard players reset * ap.effect.weakness
 scoreboard players reset * ap.effect.weakened

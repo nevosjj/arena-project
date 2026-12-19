@@ -16,11 +16,13 @@ execute if score @s ap.effect.stunned matches 1.. run function arenaproject:heal
 execute if score @s ap.effect.immobilized matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.immobilized",atlas:"gui",sprite:"mob_effect/weaving",color:"#c47777"}
 execute if score @s ap.effect.poisoned matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.poisoned",atlas:"gui",sprite:"mob_effect/poison",color:"#c47777"}
 execute if score @s ap.freeze_breath.counter matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.freeze_breath.counter",atlas:"gui",sprite:"mob_effect/slowness",color:"#c47777"}
+execute if score @s ap.effect.slowed matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.slowed",atlas:"gui",sprite:"mob_effect/slowness",color:"#c47777"}
 execute if score @s ap.effect.weakened matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.weakened",atlas:"gui",sprite:"mob_effect/weakness",color:"#c47777"}
 
 # Effetti positivi
 execute if score @s ap.effect.barrier matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.barrier",atlas:"gui",sprite:"mob_effect/absorption",color:"#b5e8a0"}
 execute if score @s ap.powerup.berserk_timer matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.powerup.berserk_timer",atlas:"gui",sprite:"mob_effect/strength",color:"#b5e8a0"}
+execute if score @s ap.powerup.ice_timer matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.powerup.ice_timer",atlas:"items",sprite:"item/snowball",color:"#b5e8a0"}
 execute if score @s ap.end_teleport.counter matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.end_teleport.counter",atlas:"gui",sprite:"mob_effect/speed",color:"#b5e8a0"}
 
 # Abilità attive

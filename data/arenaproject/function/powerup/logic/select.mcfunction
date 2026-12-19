@@ -11,6 +11,8 @@ $data modify storage arenaproject:game_memory temporary.powerup.displayName set 
 $data modify storage arenaproject:game_memory temporary.powerup.smallName set from storage arenaproject:game_memory temporary.powerup.pool[-$(typeIndex)].smallName
 $data modify storage arenaproject:game_memory temporary.powerup.color set from storage arenaproject:game_memory temporary.powerup.pool[-$(typeIndex)].color
 $data modify storage arenaproject:game_memory temporary.powerup.glowColor set from storage arenaproject:game_memory temporary.powerup.pool[-$(typeIndex)].glowColor
+$data modify storage arenaproject:game_memory temporary.powerup.dust set from storage arenaproject:game_memory temporary.powerup.pool[-$(typeIndex)].dust
+$data modify storage arenaproject:game_memory temporary.powerup.dustTo set from storage arenaproject:game_memory temporary.powerup.pool[-$(typeIndex)].dustTo
 
 # Punto
 $data modify storage arenaproject:game_memory temporary.powerup.pos set from storage arenaproject:map_data current.powerup_spawns[-$(spawnIndex)]

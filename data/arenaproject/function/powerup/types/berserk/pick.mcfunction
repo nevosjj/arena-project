@@ -6,7 +6,7 @@
 ## Se è già attivo riparte solo il timer (non si somma).                   ##
 #############################################################################
 
-# Primo berserk: stato e anelli
+# Primo berserk: stato e fascia
 execute unless entity @s[tag=powerup.berserk] run function arenaproject:powerup/types/berserk/start
 
 # Durata

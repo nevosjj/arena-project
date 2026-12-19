@@ -19,8 +19,8 @@ tag @s add powerup.active
 # Animazione (39: la fluttuazione parte al primo tick)
 scoreboard players set @s ap.powerup.anim_timer 39
 
-# Visual del tipo
-$function arenaproject:powerup/types/$(type)/visual
+# Pozione
+$function arenaproject:powerup/logic/visual with storage arenaproject:match_data mode.powerups[{name:"$(type)"}]
 
 # Feedback
 particle firework ~ ~0.8 ~ 0.1 0.1 0.1 0.15 40 force

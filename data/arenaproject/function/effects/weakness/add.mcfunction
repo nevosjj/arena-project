@@ -1,5 +1,5 @@
 #####################################################
-## Chiamata da arenaproject:effects/weakness/apply ##
+## Chiamata da effects/weakness/apply || renew     ##
 ## Macro: arenaproject:game_memory weakness (ID)   ##
 #####################################################
 

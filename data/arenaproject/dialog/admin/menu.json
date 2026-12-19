@@ -57,8 +57,8 @@
             "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/no_overtime"}
         },
         {
-            "label": {"text": "Niente power-up", "color": "dark_aqua"},
-            "tooltip": {"text": "Toglie il power-up in arrivo o in campo e li disattiva per il resto della partita"},
+            "label": {"text": "Niente pozioni", "color": "dark_aqua"},
+            "tooltip": {"text": "Toglie la pozione in arrivo o in campo e le disattiva per il resto della partita"},
             "width": 150,
             "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/no_powerups"}
         },

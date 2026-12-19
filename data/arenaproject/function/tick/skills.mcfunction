@@ -7,6 +7,7 @@ execute as @a[scores={ap.effect.immobilized=0..}] at @s run function arenaprojec
 execute as @a[scores={ap.effect.stunned=0..}] at @s run function arenaproject:effects/stun/tick
 execute as @a[scores={ap.effect.barrier=0..}] at @s run function arenaproject:effects/barrier/tick
 execute as @a[scores={ap.effect.poisoned=0..}] at @s run function arenaproject:effects/poison/tick
+execute as @a[scores={ap.effect.slowed=0..}] at @s run function arenaproject:effects/slow/tick
 execute as @a[scores={ap.effect.weakened=0..}] at @s run function arenaproject:effects/weakness/tick
 
 # Interaction (Evocazioni)

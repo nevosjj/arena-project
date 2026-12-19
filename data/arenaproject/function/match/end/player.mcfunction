@@ -42,6 +42,7 @@ tag @s remove support_down
 tag @s remove utility_down
 tag @s remove ultimate_down
 tag @s remove powerup.berserk
+tag @s remove powerup.ice
 tag @s remove hit.silence
 tag @s remove overtime.outside
 

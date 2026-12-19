@@ -152,6 +152,8 @@ scoreboard objectives add ap.poststat.powerup_picked dummy
 # Potenziamenti
 scoreboard objectives add ap.powerup.anim_timer dummy
 scoreboard objectives add ap.powerup.berserk_timer dummy
+scoreboard objectives add ap.powerup.ice_timer dummy
+scoreboard objectives add ap.powerup.ring dummy
 scoreboard objectives add ap.powerup.melody dummy
 scoreboard objectives add ap.powerup.countdown dummy
 
@@ -187,6 +189,7 @@ scoreboard objectives add ap.effect.immobilized dummy
 scoreboard objectives add ap.effect.stunned dummy
 scoreboard objectives add ap.effect.barrier dummy
 scoreboard objectives add ap.effect.poisoned dummy
+scoreboard objectives add ap.effect.slowed dummy
 # Veleno: ap.ID di chi avvelena
 scoreboard objectives add ap.effect.poison_source dummy
 # Debolezza: somma delle percentuali, tick rimasti, tick alla prossima scadenza

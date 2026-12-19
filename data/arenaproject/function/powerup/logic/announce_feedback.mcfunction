@@ -7,7 +7,7 @@
 ##########################################################
 
 # Feedback in chat
-$tellraw @a [{"text":"ᴘᴏᴛᴇɴᴢɪᴀᴍᴇɴᴛᴏ","color":"light_purple","bold":true}, \
+$tellraw @a [{"text":"ᴘᴏᴢɪᴏɴᴇ","color":"light_purple","bold":true}, \
     {"text":" > ","color":"dark_gray","bold":false}, \
         {"text":"$(displayName)","color":"$(color)","bold":false}, \
         {"text":" in arrivo tra $(warning)s!","color":"gray","bold":false}]

@@ -14,6 +14,7 @@ execute if score @s ap.effect.barrier matches 0.. run function arenaproject:effe
 execute if entity @s[tag=end_teleport.speed] run scoreboard players set @s ap.end_teleport.counter 0
 execute if entity @s[tag=end_teleport.speed] run function arenaproject:skills/list/utility/end_teleport/remove
 execute if entity @s[tag=powerup.berserk] run function arenaproject:powerup/types/berserk/end
+execute if entity @s[tag=powerup.ice] run function arenaproject:powerup/types/ice/end
 function arenaproject:health/regeneration/remove
 function arenaproject:match/anticamp/reset
 

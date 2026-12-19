@@ -85,21 +85,21 @@ data modify storage nevlobby:games list[-1].manual.sections[2].entries append va
             {label:"Controllo e supporto a inizio round",value:"5 secondi"}\
         ]}
 
-# Le schede dei singoli power-up le aggiunge arenaproject:lobby/register/manual/powerups
-data modify storage nevlobby:games list[-1].manual.sections[2].entries append value {name:"Power-up",color:"light_purple",kind:"Meccanica",\
-        icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/dragon_egg"},\
-        item:"dragon_egg",\
-        summary:"Potenziamenti che compaiono sulla mappa durante il round",\
+# Le schede delle singole pozioni le aggiunge arenaproject:lobby/register/manual/powerups
+data modify storage nevlobby:games list[-1].manual.sections[2].entries append value {name:"Pozioni",color:"light_purple",kind:"Meccanica",\
+        icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/dragon_breath"},\
+        item:"dragon_breath",\
+        summary:"Danno un vantaggio a chi le beve per primo",\
         description:[\
-            "Ne compare uno alla volta, di tipo e in un punto casuali",\
+            "Ne compare una alla volta, di tipo e in un punto casuali",\
             "Poco prima vengono annunciati il tipo e il punto",\
-            "Lo prende chi ci passa sopra per primo, con effetto immediato",\
-            "Se nessuno lo prende, sparisce",\
-            "In overtime non ne compaiono altri"\
+            "La beve chi ci passa sopra per primo, con effetto immediato",\
+            "Se nessuno la beve, sparisce",\
+            "In overtime non ne compaiono altre"\
         ],\
         stats:[\
-            {label:"Primo power-up",value:"40 secondi dopo l'apertura dei cancelli"},\
-            {label:"Successivi",value:"40 secondi dopo che il precedente è stato preso o è sparito"},\
+            {label:"Prima pozione",value:"40 secondi dopo l'apertura dei cancelli"},\
+            {label:"Successive",value:"40 secondi dopo che la precedente è stata bevuta o è sparita"},\
             {label:"Annuncio",value:"10 secondi prima"},\
             {label:"Permanenza",value:"5 secondi"}\
         ],\
@@ -114,7 +114,7 @@ data modify storage nevlobby:games list[-1].manual.sections[2].entries append va
             "Un anello rosso parte dai bordi della mappa e si stringe fino a lasciare poco spazio",\
             "Chi è fuori dall'anello subisce il Danno Anello ogni mezzo secondo, anche con una Barriera",\
             "Il Danno Anello non è letale",\
-            "Non compaiono altri power-up"\
+            "Non compaiono altre pozioni"\
         ],\
         stats:[\
             {label:"Inizio",value:"dopo 120 secondi"},\

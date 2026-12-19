@@ -80,6 +80,7 @@ function arenaproject:effects/stun/clear
 function arenaproject:effects/barrier/end
 function arenaproject:effects/poison/end
 function arenaproject:effects/weakness/end
+function arenaproject:effects/slow/end
 
 ## Anti-camp
 function arenaproject:match/anticamp/reset

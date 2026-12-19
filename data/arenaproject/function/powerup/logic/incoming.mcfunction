@@ -1,7 +1,7 @@
 ########################################################
 ## Chiamata da arenaproject:powerup/logic/announce    ##
 ## Macro: arenaproject:game_memory temporary.powerup  ##
-##        (pos, type, glowColor, size)                ##
+##        (pos, type, glowColor, size, dust, dustTo)  ##
 ## Evoca il marker del potenziamento in anteprima. Il ##
 ## marker fa da cervello fino alla raccolta.          ##
 ## Evoca anche la zona (quadrato di lato size,        ##
@@ -9,10 +9,12 @@
 ## comparsa.                                          ##
 ########################################################
 
-# Cervello (contatori di melodia e conto alla rovescia)
-$summon marker $(pos) {Tags:["powerup.brain","powerup.incoming"],data:{type:"$(type)"}}
+# Cervello (contatori di melodia, conto alla rovescia e cerchi)
+$summon marker $(pos) {Tags:["powerup.brain","powerup.incoming"],data:{type:"$(type)",dust:"$(dust)",dustTo:"$(dustTo)"}}
 scoreboard players set @e[type=marker,tag=powerup.incoming] ap.powerup.melody 0
 scoreboard players set @e[type=marker,tag=powerup.incoming] ap.powerup.countdown 0
+scoreboard players set @e[type=marker,tag=powerup.incoming] ap.powerup.ring 0
+scoreboard players set @e[type=marker,tag=powerup.incoming] ap.temp2 0
 
 # Zona: lastra sottile con contorno luminoso del colore del tipo
 kill @e[type=block_display,tag=powerup.zone]

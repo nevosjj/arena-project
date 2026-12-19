@@ -1,7 +1,7 @@
 ##########################################################
 ## Chiamata da arenaproject:tick/main                   ##
 ## Esecutore e posizione: il marker del potenziamento   ##
-## Fluttuazione, rotazione, impulso ad anello, suono di ##
+## Fluttuazione, rotazione, cerchi a terra, suono di   ##
 ## sottofondo e raccolta (solo vivi, entro 1 blocco).   ##
 ##########################################################
 
@@ -10,17 +10,16 @@ scoreboard players add @s ap.powerup.anim_timer 1
 execute if score @s ap.powerup.anim_timer matches 40.. run scoreboard players set @s ap.powerup.anim_timer 0
 
 # Fluttuazione: su per 20 tick, giù per 20 tick
-execute if score @s ap.powerup.anim_timer matches 0 run function arenaproject:powerup/logic/bob {y:0.75}
-execute if score @s ap.powerup.anim_timer matches 20 run function arenaproject:powerup/logic/bob {y:0.45}
+execute if score @s ap.powerup.anim_timer matches 0 run function arenaproject:powerup/logic/bob {body:0.75,liquid:0.79,neck:1.245,cork:1.35}
+execute if score @s ap.powerup.anim_timer matches 20 run function arenaproject:powerup/logic/bob {body:0.45,liquid:0.49,neck:0.945,cork:1.05}
 
 # Rotazione su sé stesso: +10° ogni 2 tick, il client interpola (teleport_duration:2)
-execute as @e[type=block_display,tag=powerup.visual,limit=1,sort=nearest] \
+execute as @e[type=block_display,tag=powerup.visual] \
     if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:periodic_tick":2}} \
     at @s run rotate @s ~10 ~
 
-# Impulso ad anello (ogni secondo)
-execute if score @s ap.powerup.anim_timer matches 0 run function arenaproject:powerup/logic/pulse
-execute if score @s ap.powerup.anim_timer matches 20 run function arenaproject:powerup/logic/pulse
+# Cerchi
+function arenaproject:powerup/ring/tick
 
 # Suono di sottofondo
 execute if score @s ap.powerup.anim_timer matches 0 run playsound block.beacon.ambient ambient @a ~ ~ ~ 2.5 1.6

@@ -1,8 +1,11 @@
-########################################################
-## Chiamata da arenaproject:powerup/logic/tick        ##
-## Posizione: il marker del potenziamento | Macro: y  ##
-## Sposta il blocco all'altezza y con interpolazione. ##
-########################################################
+#############################################################
+## Chiamata da arenaproject:powerup/logic/tick             ##
+## Macro: altezza di ogni pezzo (body, liquid, neck, cork) ##
+## Sposta la pozione con interpolazione                    ##
+#############################################################
 
-$data modify entity @e[type=block_display,tag=powerup.visual,limit=1,sort=nearest] transformation.translation set value [-0.25f,$(y)f,-0.25f]
-data modify entity @e[type=block_display,tag=powerup.visual,limit=1,sort=nearest] start_interpolation set value 0
+$data modify entity @e[type=block_display,tag=powerup.body,limit=1] transformation.translation[1] set value $(body)f
+$data modify entity @e[type=block_display,tag=powerup.liquid,limit=1] transformation.translation[1] set value $(liquid)f
+$data modify entity @e[type=block_display,tag=powerup.neck,limit=1] transformation.translation[1] set value $(neck)f
+$data modify entity @e[type=block_display,tag=powerup.cork,limit=1] transformation.translation[1] set value $(cork)f
+execute as @e[type=block_display,tag=powerup.visual] run data modify entity @s start_interpolation set value 0
