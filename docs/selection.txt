@@ -90,8 +90,8 @@ Hub (pages/hub)
   - Chiudi / ESC: codice 7
 
 Pagina del tipo (pages/type)
-  - un pulsante per abilità: icona, nome in grassetto, spunta se è quella scelta,
-    display.summary nel tooltip
+  - un tasto trasparente per abilità (testo cliccabile nel corpo): icona, nome in grassetto nel
+    colore del tipo, spunta se è quella scelta, display.summary nel tooltip
   - Casuale del tipo
   - Indietro / ESC: torna all'Hub
 
@@ -119,7 +119,7 @@ arenaproject:ability_data/<tipo> skills[i].display (arenaproject:data/abilities/
                item  -> {type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/<nome>"}
                blocco -> {type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/<texture>"}
   summary      una riga: cosa fa l'abilità, per chi legge in fretta (tooltip)
-  description  lista di stringhe: cosa fa, senza numeri
+  description  lista di stringhe: cosa fa, senza numeri. Una voce {sub:"testo"} è un sottopunto
   stats        lista di {label, value}: i numeri, nello stesso ordine della descrizione
                quando possibile. Scritti a mano: vanno aggiornati a ogni bilanciamento di technical.
 

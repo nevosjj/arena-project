@@ -2,8 +2,8 @@
 ## Chiamata da arenaproject:match/overtime/neon (ogni secondo) ##
 ## Avviso a chi è fuori, poi le pareti avanzano di mezzo       ##
 ## blocco. Ogni parete si ferma a 3x3 attorno al blocco        ##
-## centrale. Il veleno è a parte:                              ##
-## arenaproject:match/overtime/poison_tick                     ##
+## centrale. Il Danno Anello è a parte:                        ##
+## arenaproject:match/overtime/ring/damage_tick                ##
 #################################################################
 
 # Dove sono arrivate le pareti

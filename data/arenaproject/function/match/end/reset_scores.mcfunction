@@ -177,7 +177,6 @@ scoreboard players reset * ap.counter.selection
 # Sensibili alle abilità
 scoreboard players reset * ap.freeze_breath.counter
 scoreboard players reset * ap.end_teleport.counter
-scoreboard players reset * ap.phoenix_egg.weakness
 scoreboard players reset * ap.squid_ink.hits
 scoreboard players reset * ap.portal.hold
 scoreboard players reset * ap.cactus.time
@@ -196,6 +195,9 @@ scoreboard players reset * ap.effect.stunned
 scoreboard players reset * ap.effect.barrier
 scoreboard players reset * ap.effect.poisoned
 scoreboard players reset * ap.effect.poison_source
+scoreboard players reset * ap.effect.weakness
+scoreboard players reset * ap.effect.weakened
+scoreboard players reset * ap.effect.weakness_next
 
 # Impostazioni del giocatore
 scoreboard players reset * ap.pref.bar_health

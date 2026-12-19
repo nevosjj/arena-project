@@ -4,7 +4,7 @@
 ## Esecutore: il giocatore che riceve la barriera         ##
 ## Macro: amount (HP), duration (tick)                    ##
 ## Barriera: i colpi vanno su di lei e non sulla vita     ##
-## (effects/barrier/absorb). Il veleno dell'overtime la   ##
+## (effects/barrier/absorb). Il Danno Anello la           ##
 ## ignora. Non si somma: sostituisce HP e durata di       ##
 ## quella attuale solo se è maggiore o uguale agli HP che ##
 ## le restano                                             ##

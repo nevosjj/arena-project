@@ -124,7 +124,7 @@ data modify storage arenaproject:ability_data/support skills set value [\
             description:[\
                 "Evoca un distributore volante che mira all'alleato più vicino",\
                 "Spara periodicamente un proiettile che cura il primo alleato che colpisce",\
-                "Può essere distrutto con colpi corpo a corpo e abilità"\
+                "Può essere distrutto da abilità e colpi di spada"\
             ],\
             stats:[\
                 {label:"Ricarica",value:"20 secondi, dalla fine dell'effetto"},\
@@ -157,8 +157,9 @@ data modify storage arenaproject:ability_data/support skills set value [\
             description:[\
                 "Generi un portale sulla tua posizione, visibile solo alla tua squadra",\
                 "Riattiva l'abilità per tornarci, da qualsiasi distanza",\
-                "Al ritorno ti curi: più a lungo è rimasto aperto, più salute recuperi",\
-                "Se non lo usi in tempo, sparisce senza curarti"\
+                "Al teletrasporto, ti curi",\
+                "La cura aumenta in base al tempo di permanenza del portale",\
+                "Se scade senza utilizzo, non conferisce nulla"\
             ],\
             stats:[\
                 {label:"Ricarica",value:"26 secondi, dalla fine dell'effetto"},\

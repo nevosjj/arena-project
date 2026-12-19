@@ -4,7 +4,7 @@
 ## Posizione: 1 blocco sotto la base dell'uovo, cioè i piedi di    ##
 ## chi lo ha evocato                                               ##
 ## Macro: dati tecnici dell'abilità (rebirthHealth,                ##
-## weaknessDuration)                                               ##
+## weaknessPower, weaknessDuration)                                ##
 ## Torna in gioco anche se nel frattempo la sua squadra ha vinto   ##
 ## il round (l'ultimo nemico è morto durante l'attesa)             ##
 #####################################################################
@@ -25,8 +25,8 @@ $execute store result score @s ap.stat.current_health run compute entity @s inte
 # Di nuovo in combattimento (XP, oggetti)
 tag @s add energy.activated
 
-# Danni inflitti ridotti (arenaproject:health/damage/weakness)
-$scoreboard players set @s ap.phoenix_egg.weakness $(weaknessDuration)
+# Debolezza
+$function arenaproject:effects/weakness/apply {power:$(weaknessPower),duration:$(weaknessDuration)}
 
 # Registrazione
 execute unless data storage arenaproject:game_memory round{ended:1b} run function arenaproject:recording/timestamps/rebirth

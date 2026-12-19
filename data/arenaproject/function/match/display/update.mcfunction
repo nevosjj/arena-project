@@ -1,7 +1,7 @@
 ###################################################################################
 ## Chiamata da arenaproject:health/math/incoming_damage || incoming_heal         ##
 ## || arenaproject:health/deaths/health || arenaproject:health/regeneration/heal ##
-## || arenaproject:match/round/new || arenaproject:match/overtime/poison         ##
+## || arenaproject:match/round/new || arenaproject:match/overtime/ring/damage    ##
 ## || arenaproject:admin/main/heal_all                                           ##
 ## Aggiornamento informazioni del display giocatore usando gli storage.          ##
 ## Se il giocatore è morto mostra "MORTO" al posto della vita.                   ##

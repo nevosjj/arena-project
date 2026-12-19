@@ -34,7 +34,7 @@
         },
         {
             "label": {"text": "Tutto costa poco", "color": "light_purple"},
-            "tooltip": {"text": "Ricarica 1s e costo energia 1 per tutti (dopo la selezione)"},
+            "tooltip": {"text": "Ricarica 1s e costo XP 1 per tutti (dopo la selezione)"},
             "width": 150,
             "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/low_cost"}
         },

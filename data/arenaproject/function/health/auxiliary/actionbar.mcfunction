@@ -2,7 +2,7 @@
 ## Chiamata da arenaproject:tick/1second, arenaproject:health/math/*, ##
 ## arenaproject:health/regeneration/heal, auxiliary/attack_hurt,      ##
 ## recent_damage, arenaproject:admin/main/heal_all,                   ##
-## arenaproject:match/overtime/poison                                 ##
+## arenaproject:match/overtime/ring/damage                            ##
 ## Esecutore: un giocatore della partita                              ##
 ## Actionbar: vita, (barriera), (danni recenti),                      ##
 ## (rigenerazione), (colpi combo), || ricariche,                      ##

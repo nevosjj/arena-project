@@ -171,7 +171,6 @@ scoreboard objectives add ap.counter.selection dummy
 # Sensibili alle abilità
 scoreboard objectives add ap.freeze_breath.counter dummy
 scoreboard objectives add ap.end_teleport.counter dummy
-scoreboard objectives add ap.phoenix_egg.weakness dummy
 scoreboard objectives add ap.squid_ink.hits dummy
 scoreboard objectives add ap.portal.hold dummy
 scoreboard objectives add ap.cactus.time dummy
@@ -191,6 +190,10 @@ scoreboard objectives add ap.effect.barrier dummy
 scoreboard objectives add ap.effect.poisoned dummy
 # Veleno: ap.ID di chi avvelena
 scoreboard objectives add ap.effect.poison_source dummy
+# Debolezza: somma delle percentuali, tick rimasti, tick alla prossima scadenza
+scoreboard objectives add ap.effect.weakness dummy
+scoreboard objectives add ap.effect.weakened dummy
+scoreboard objectives add ap.effect.weakness_next dummy
 
 # Impostazioni del giocatore (arenaproject:lobby/start/prefs)
 scoreboard objectives add ap.pref.bar_health dummy

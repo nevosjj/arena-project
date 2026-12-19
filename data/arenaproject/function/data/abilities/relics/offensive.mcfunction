@@ -40,7 +40,7 @@ data modify storage arenaproject:ability_data/offensive skills append value {\
             "Dopo un breve ritardo esplode, danneggia e immobilizza"\
         ],\
         stats:[\
-            {label:"Costo",value:"75 energia"},\
+            {label:"Costo",value:"75 XP"},\
             {label:"Danno",value:"100"},\
             {label:"Gittata",value:"24 blocchi"}\
         ]\
@@ -70,7 +70,7 @@ data modify storage arenaproject:ability_data/offensive skills append value {\
             "Aumenta la portata dei tuoi colpi"\
         ],\
         stats:[\
-            {label:"Costo",value:"80 energia"},\
+            {label:"Costo",value:"80 XP"},\
             {label:"Portata",value:"+3 blocchi"}\
         ]\
     }\

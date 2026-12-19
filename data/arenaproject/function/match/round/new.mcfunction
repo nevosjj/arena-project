@@ -52,7 +52,7 @@ function arenaproject:summon/cleanup
 kill @e[type=marker,tag=!nevlobby.melody]
 kill @e[type=block_display,tag=bone_shield.visual]
 kill @e[type=block_display,tag=slime_punch.splat]
-kill @e[type=block_display,tag=cactus_shield.part]
+kill @e[type=block_display,tag=cactus_armor.part]
 # Zanne cremisi attiva a fine round: spada con portata normale (prima che skill_state tolga il tag)
 execute as @a[tag=in_game,tag=crimson_fangs.active] run function arenaproject:skills/auxiliary/sword/give {reach:3.0}
 execute as @a[tag=in_game] run function arenaproject:match/clean/skill_state

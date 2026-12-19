@@ -19,9 +19,11 @@ $execute if score @s ap.ability_damage matches 0.. as @a[name="$(playerName)"] r
 execute unless entity @s[tag=damage.pure] if score @s ap.melee_damage matches 1.. if entity @a[tag=damage.dealer,tag=powerup.berserk] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/berserk
 $execute unless entity @s[tag=damage.pure] if score @s ap.ability_damage matches 1.. if entity @a[name="$(playerName)",tag=powerup.berserk] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/berserk
 
-# Rinato dall'Uovo di fenice: danni inflitti ridotti (almeno 1), attaccante come sopra
-execute unless entity @s[tag=damage.pure] if score @s ap.incoming_damage matches 1.. if score @s ap.melee_damage matches 1.. if entity @a[tag=damage.dealer,scores={ap.phoenix_egg.weakness=1..}] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/weakness
-$execute unless entity @s[tag=damage.pure] if score @s ap.incoming_damage matches 1.. if score @s ap.ability_damage matches 1.. if entity @a[name="$(playerName)",scores={ap.phoenix_egg.weakness=1..}] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/weakness
+# Debolezza dell'attaccante: danni ridotti (almeno 1), attaccante come sopra
+tag @s add weakness.victim
+execute unless entity @s[tag=damage.pure] if score @s ap.incoming_damage matches 1.. if score @s ap.melee_damage matches 1.. as @a[tag=damage.dealer,scores={ap.effect.weakness=1..},limit=1] run function arenaproject:effects/weakness/reduce
+$execute unless entity @s[tag=damage.pure] if score @s ap.incoming_damage matches 1.. if score @s ap.ability_damage matches 1.. as @a[name="$(playerName)",scores={ap.effect.weakness=1..},limit=1] run function arenaproject:effects/weakness/reduce
+tag @s remove weakness.victim
 
 # Moltiplicatore overtime: ap.incoming_damage * (100 + #overtime ap.multiplier) / 100
 execute unless entity @s[tag=damage.pure] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/overtime
@@ -29,8 +31,8 @@ execute unless entity @s[tag=damage.pure] store result score @s ap.incoming_dama
 # Rimozione danni resistenza danni
 execute unless entity @s[tag=damage.pure] unless score @s ap.stat.defense matches 0 run function arenaproject:health/math/halve_damage
 
-# Scudo cactus: metà del colpo diventa spine (il danno puro lo ignora)
-execute unless entity @s[tag=damage.pure] if score @s ap.incoming_damage matches 1.. if entity @s[tag=cactus_shield.active] run function arenaproject:skills/list/ultimate/cactus_shield/absorb
+# Armatura cactus: metà del colpo diventa spine (il danno puro lo ignora)
+execute unless entity @s[tag=damage.pure] if score @s ap.incoming_damage matches 1.. if entity @s[tag=cactus_armor.active] run function arenaproject:skills/list/ultimate/cactus_armor/absorb
 
 # Barriera: il colpo va su di lei, il resto della funzione si salta (il danno puro la ignora)
 execute unless entity @s[tag=damage.pure] if score @s ap.incoming_damage matches 1.. if score @s ap.stat.barrier matches 1.. run return run function arenaproject:effects/barrier/absorb with storage arenaproject:game_memory damageFeedback

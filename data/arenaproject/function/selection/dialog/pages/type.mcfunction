@@ -2,7 +2,7 @@
 ## Chiamata da arenaproject:selection/dialog/route/type ##
 ## Esecutore: il giocatore                              ##
 ## Macro: arenaproject:selection view.type (id, random) ##
-## Pagina del tipo: un pulsante per abilità             ##
+## Pagina del tipo: un tasto trasparente per abilità    ##
 ## (icona, nome, riassunto nel tooltip), Casuale        ##
 ## del tipo e Indietro verso l'Hub                      ##
 ##########################################################
@@ -14,7 +14,7 @@ data modify storage arenaproject:selection view.dialog.title[2].text set from st
 data modify storage arenaproject:selection view.dialog.title[2].color set from storage arenaproject:selection view.type.color
 data modify storage arenaproject:selection view.dialog.body append value {type:"minecraft:plain_message",width:300,contents:{text:"Scegli un'abilità per vederne i dettagli.",color:"gray"}}
 
-# Pulsanti delle abilità (k = indice in ability_data)
+# Tasti delle abilità (k = indice in ability_data)
 $data modify storage arenaproject:selection view.skills set from storage arenaproject:ability_data/$(id) skills
 data modify storage arenaproject:selection view.loop set value {k:0}
 data modify storage arenaproject:selection view.loop.id set from storage arenaproject:selection view.type.id

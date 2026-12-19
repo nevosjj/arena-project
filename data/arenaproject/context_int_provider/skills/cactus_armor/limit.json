@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:min",
+  "inputs": [
+    {
+      "type": "minecraft:score",
+      "score": "ap.cactus.spines",
+      "target": {
+        "type": "context",
+        "target": "this"
+      },
+      "fallback": 0
+    },
+    {
+      "type": "minecraft:storage",
+      "storage": "arenaproject:ability_data/ultimate",
+      "path": "skills[{meta:{abilityName:\"cactus_armor\"}}].technical.maxSpines",
+      "fallback": 0
+    }
+  ]
+}

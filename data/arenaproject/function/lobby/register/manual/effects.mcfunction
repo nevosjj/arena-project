@@ -14,8 +14,7 @@ data modify storage nevlobby:games list[-1].manual.sections[1].entries append va
             "Ottieni una riserva di punti salute, che ti cura a piccoli impulsi",\
             "Più cure rigenerative si sommano nella stessa riserva",\
             "Ogni colpo che subisci ti toglie una parte della riserva",\
-            "A vita piena la riserva si consuma lo stesso",\
-            "La riserva si azzera quando muori e a ogni nuovo round"\
+            "A vita piena la riserva si consuma lo stesso"\
         ],\
         stats:[\
             {label:"Cura",value:"50 punti salute al secondo"},\
@@ -30,8 +29,7 @@ data modify storage nevlobby:games list[-1].manual.sections[1].entries append va
             "Il danno in eccesso si perde: anche l'ultimo colpo che la rompe non ti ferisce",\
             "I colpi assorbiti non riducono la Rigenerazione",\
             "Non si somma: una nuova barriera sostituisce quella che hai, se non è più piccola",\
-            "Non protegge dal veleno dell'overtime",\
-            "Sparisce quando muori e a fine round"\
+            "Non protegge dai danni puri e dal Danno Anello"\
         ]}
 
 data modify storage nevlobby:games list[-1].manual.sections[1].entries append value {name:"Velocità",color:"green",kind:"Effetto positivo",\
@@ -58,15 +56,15 @@ data modify storage nevlobby:games list[-1].manual.sections[1].entries append va
         ]}
 
 data modify storage nevlobby:games list[-1].manual.sections[1].entries append value {name:"Silenziamento",color:"red",kind:"Effetto negativo",\
-        icon:{type:"object",object:"atlas",atlas:"minecraft:gui",sprite:"mob_effect/darkness"},\
+        icon:{type:"object",object:"atlas",atlas:"minecraft:gui",sprite:"statistics/item_broken"},\
         summary:"Non puoi usare le abilità",\
         description:[\
             "Impedisce l'uso di tutte le abilità",\
-            "Puoi comunque muoverti e attaccare corpo a corpo"\
+            "Puoi comunque muoverti e usare la spada"\
         ]}
 
 data modify storage nevlobby:games list[-1].manual.sections[1].entries append value {name:"Stordimento",color:"red",kind:"Effetto negativo",\
-        icon:{type:"object",object:"atlas",atlas:"minecraft:gui",sprite:"mob_effect/nausea"},\
+        icon:{type:"object",object:"atlas",atlas:"minecraft:particles",sprite:"angry"},\
         summary:"Non puoi fare niente",\
         description:[\
             "Non puoi muoverti né saltare",\
@@ -79,10 +77,20 @@ data modify storage nevlobby:games list[-1].manual.sections[1].entries append va
         summary:"Perdi vita un po' alla volta",\
         description:[\
             "Ogni secondo subisci danno, finché dura",\
-            "Il danno conta come danno da abilità di chi ti ha avvelenato, e la barriera lo assorbe",\
-            "Non si somma: un nuovo veleno vale solo se dura più di quello che hai",\
-            "Sparisce quando muori e a fine round"\
+            "La durata si aggiorna se una nuova fonte di Veleno ha una durata maggiore di quella attuale"\
         ],\
         stats:[\
             {label:"Danno",value:"7 punti salute al secondo"}\
+        ]}
+
+data modify storage nevlobby:games list[-1].manual.sections[1].entries append value {name:"Debolezza",color:"red",kind:"Effetto negativo",\
+        icon:{type:"object",object:"atlas",atlas:"minecraft:gui",sprite:"mob_effect/weakness"},\
+        summary:"Infliggi meno danni",\
+        description:[\
+            "Riduce di una percentuale i danni che infliggi, con la spada e con le abilità",\
+            "Più fonti di Debolezza si sommano, ognuna con la sua durata",\
+            "Non riduce i danni puri"\
+        ],\
+        stats:[\
+            {label:"Riduzione massima",value:"99%"}\
         ]}

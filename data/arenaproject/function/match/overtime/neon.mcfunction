@@ -4,7 +4,7 @@
 ## ad intermittenza dell'overtime          ##
 #############################################
 
-# Anello: veleno a chi è fuori, poi si stringe
+# Anello: avviso a chi è fuori, poi si stringe
 function arenaproject:match/overtime/ring/step
 
 # Controllo (bianco)

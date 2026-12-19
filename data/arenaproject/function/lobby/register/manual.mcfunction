@@ -1,40 +1,31 @@
-##########################################################
-## Chiamata da arenaproject:lobby/register              ##
-## Manuale di Arena (NPC Informazioni della lobby),     ##
-## nell'ultima voce del registro (quella di Arena)      ##
-## La lobby disegna tutto da qui. Sezione: name,        ##
-## description, lines (spiegazione sopra i pulsanti),   ##
-## columns (colonne di pulsanti, se manca 1), entries.  ##
-## Scheda: name, color, kind (categoria),               ##
-## icon, item, summary, description [testi],            ##
-## stats [{label, value}]. Solo name, color, icon e     ##
-## summary sono obbligatori                             ##
-##########################################################
+######################################################################################################
+## Chiamata da arenaproject:lobby/register                                                          ##
+## Manuale di Arena (NPC Informazioni della lobby), nell'ultima voce del registro (quella di Arena) ##
+## La lobby disegna tutto da qui. Sezione: name, description, entries.                              ##
+## Scheda: name, color, kind (categoria), icon, item, summary,                                      ##
+## description [testi, o {sub:"…"} per un sottopunto], stats [{label, value}],                      ##
+## terms [{name, color, text}] (un elenco di "Nome: testo", col nome colorato),                     ##
+## entries (altre schede raccolte in questa, un solo livello).                                      ##
+## Solo name, color, icon e summary sono obbligatori.                                               ##
+## Con entries e senza description la scheda è una scelta di menu (es. i tipi di abilità)           ##
+## item: solo se è lo stesso oggetto di icon. Se manca, accanto al riassunto va icon                ##
+######################################################################################################
 
 data modify storage nevlobby:games list[-1].manual set value {sections:[\
-    {name:"Abilità", description:"Rosso: offensive. Giallo: controllo. Verde: supporto. Oro: supreme.", columns:2, entries:[]},\
+    {name:"Abilità", description:"Le abilità che puoi scegliere a inizio partita.", entries:[]},\
     {name:"Effetti", description:"Cosa può succedere a un giocatore durante la partita.", entries:[]},\
-    {name:"Power-up", description:"Potenziamenti che compaiono sulla mappa durante il round.", entries:[],\
-        lines:[\
-            "Ne compare uno alla volta, di tipo casuale, in uno dei punti della mappa",\
-            "Il primo arriva dopo 40 secondi, i successivi 40 secondi dopo che il precedente è stato preso o è sparito",\
-            "10 secondi prima vengono annunciati il tipo e il punto",\
-            "Lo prende chi ci passa sopra per primo, e l'effetto è immediato",\
-            "Se nessuno lo prende, sparisce dopo 5 secondi",\
-            "In overtime non ne compaiono altri"\
-        ]},\
-    {name:"Meccaniche", description:"Le regole della partita: round, XP, combo, overtime e altro.", entries:[],\
-        lines:[\
-            "Nelle stanze custom il master può cambiare alcuni di questi valori"\
-        ]}\
+    {name:"Meccaniche", description:"Le regole standard della partita.", entries:[]}\
 ]}
 
-# Abilità: i testi sono quelli della partita (arenaproject:data/abilities/*)
-function arenaproject:lobby/register/manual/type {id:"offensive",color:"red",kind:"Abilità offensiva"}
-function arenaproject:lobby/register/manual/type {id:"utility",color:"yellow",kind:"Abilità di controllo"}
-function arenaproject:lobby/register/manual/type {id:"support",color:"green",kind:"Abilità di supporto"}
-function arenaproject:lobby/register/manual/type {id:"ultimate",color:"gold",kind:"Abilità suprema"}
+# Abilità: i testi sono quelli della partita (arenaproject:data/abilities/*), colori e icone quelli
+# della selezione (arenaproject:data/selection_types: se servono, i dialog li ricaricano da soli)
+function arenaproject:data/selection_types
+function arenaproject:lobby/register/manual/type {id:"offensive",name:"Offensive",kind:"Abilità offensiva",summary:"Infliggono danni. Si usano spendendo XP"}
+function arenaproject:lobby/register/manual/type {id:"utility",name:"Controllo",kind:"Abilità di controllo",summary:"Ti aiutano a muoverti e a ostacolare i nemici"}
+function arenaproject:lobby/register/manual/type {id:"support",name:"Supporto",kind:"Abilità di supporto",summary:"Ti curano o ti proteggono"}
+function arenaproject:lobby/register/manual/type {id:"ultimate",name:"Supreme",kind:"Abilità suprema",summary:"Molto potenti. Si usano una volta per round"}
+data remove storage arenaproject:selection types
 
 function arenaproject:lobby/register/manual/effects
-function arenaproject:lobby/register/manual/powerups
 function arenaproject:lobby/register/manual/mechanics
+function arenaproject:lobby/register/manual/powerups

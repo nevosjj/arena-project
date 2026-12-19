@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    { "type": "minecraft:storage", "storage": "arenaproject:game_memory", "path": "weakness.now", "fallback": 0 },
+    { "type": "minecraft:storage", "storage": "arenaproject:game_memory", "path": "weakness.new.duration", "fallback": 0 }
+  ]
+}

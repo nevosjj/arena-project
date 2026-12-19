@@ -92,11 +92,13 @@ data modify storage arenaproject:ability_data/utility skills set value [\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/milk_bucket"},\
             summary:"Evoca un'orda di mucche che travolge i nemici",\
             description:[\
-                "Evoca un'orda di mucche davanti a te, che avanza nella direzione in cui guardi",\
-                "Appena nate sono piccole e innocue, poi crescono e accelerano",\
-                "Se incontrano un nemico esplodono, danneggiandolo e stordendolo",\
-                "Distruggono all'istante qualsiasi evocazione nemica",\
-                "Esplodono contro i muri e possono essere uccise da colpi corpo a corpo e abilità"\
+                "Evoca un'orda di mucche davanti a te",\
+                "Le mucche avanzano in avanti",\
+                "All'inizio sono piccole, dopo un breve ritardo crescono",\
+                "Le mucche adulte accelerano",\
+                "Si distruggono appena incontrano un giocatore nemico o un muro",\
+                "Al contatto con un nemico, lo stordiscono e lo danneggiano",\
+                "Distruggono all'istante qualsiasi evocazione nemica"\
             ],\
             stats:[\
                 {label:"Ricarica",value:"36 secondi"},\
@@ -132,11 +134,10 @@ data modify storage arenaproject:ability_data/utility skills set value [\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/slime_ball"},\
             summary:"Il tuo prossimo colpo scaraventa via il nemico",\
             description:[\
-                "Ti gonfi e carichi il tuo prossimo colpo di spada, che infligge più danni e scaraventa via il nemico",\
-                "Se in volo sbatte contro un muro rimbalza, subisce danni e viene stordito",\
-                "Se in volo sbatte contro un altro giocatore nemico, vale per tutti e due. Le evocazioni non contano",\
-                "Perdi il colpo se muori o se vieni stordito",\
-                "La ricarica parte quando colpisci o quando il tempo scade"\
+                "Potenzia il tuo prossimo colpo di spada",\
+                "Il potenziamento infligge più danno e scaraventa via il nemico colpito",\
+                "Se il nemico sbatte contro un muro, viene stordito e subisce danni",\
+                "Lo stesso accade se incontra un altro giocatore nemico, infliggendo l'effetto ad entrambi"\
             ],\
             stats:[\
                 {label:"Ricarica",value:"20 secondi"},\

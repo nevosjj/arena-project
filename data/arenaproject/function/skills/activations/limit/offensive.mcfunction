@@ -1,7 +1,7 @@
 tellraw @s [\
     {"atlas":"minecraft:gui","sprite":"icon/unseen_notification"},\
     {"text":" >","color":"red"},\
-    {"text":" Non hai abbastanza energia.","color":"gray"},\
+    {"text":" Non hai abbastanza XP.","color":"gray"},\
     ]
 
 tag @s remove offensive.cooldown.failed

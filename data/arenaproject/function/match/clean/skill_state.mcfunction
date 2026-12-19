@@ -52,15 +52,14 @@ tag @s remove squid_ink.rainbow
 tag @s remove energy.paused
 scoreboard players reset @s ap.squid_ink.hits
 
-## Uovo di fenice (rinascita in corso e danni ridotti)
+## Uovo di fenice (rinascita in corso)
 tag @s remove phoenix_egg.rebirth
-scoreboard players reset @s ap.phoenix_egg.weakness
 scoreboard players reset @s ap.melody.rebirth
 
-## Scudo cactus (marker e spine li toglie match/round/new o match/end/cleanup)
-tag @s remove cactus_shield.active
-tag @s remove cactus_shield.ready
-tag @s remove cactus_shield.armed
+## Armatura cactus (marker e spine li toglie match/round/new o match/end/cleanup)
+tag @s remove cactus_armor.active
+tag @s remove cactus_armor.ready
+tag @s remove cactus_armor.armed
 scoreboard players reset @s ap.cactus.time
 scoreboard players reset @s ap.cactus.spines
 scoreboard players reset @s ap.cactus.pulse
@@ -80,6 +79,7 @@ function arenaproject:effects/immobilize/end
 function arenaproject:effects/stun/clear
 function arenaproject:effects/barrier/end
 function arenaproject:effects/poison/end
+function arenaproject:effects/weakness/end
 
 ## Anti-camp
 function arenaproject:match/anticamp/reset

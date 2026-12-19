@@ -3,8 +3,8 @@
 ## ADVANCEMENT: arenaproject:skills/ultimate ##
 ###############################################
 
-## Scudo cactus attivo: lo stesso tasto spara le spine
-execute if entity @s[tag=cactus_shield.active] run return run function arenaproject:skills/list/ultimate/cactus_shield/press
+## Armatura cactus attivo: lo stesso tasto spara le spine
+execute if entity @s[tag=cactus_armor.active] run return run function arenaproject:skills/list/ultimate/cactus_armor/press
 
 ## Immobilizzato: niente abilità di movimento
 execute if score @s ap.effect.immobilized matches 1.. run data modify storage arenaproject:game_memory movement_check set value {skillTYPE_txt:"ultimate"}

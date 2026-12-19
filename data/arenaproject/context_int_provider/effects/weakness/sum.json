@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    { "type": "minecraft:score", "score": "ap.effect.weakness", "target": { "type": "context", "target": "this" }, "fallback": 0 },
+    { "type": "minecraft:storage", "storage": "arenaproject:game_memory", "path": "weakness.new.power", "fallback": 0 }
+  ]
+}
