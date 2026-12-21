@@ -30,6 +30,9 @@
 ## preferenza = id della sezione                                               ##
 ## patches: patch notes, in lobby/register/patch                               ##
 ## manual: manuale di gioco, in lobby/register/manual                          ##
+## picks_catalog: catalogo delle scelte per pick rate e win rate (le abilità), ##
+## {groups:[{name, color, icon, entries:[{id, name, icon}]}]}, id = quello     ##
+## di players[].picks nel risultato. In lobby/register/manual                  ##
 ## api: funzioni che la lobby chiama. Si aggiungono                            ##
 ## solo quando esistono                                                        ##
 #################################################################################

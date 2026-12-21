@@ -19,6 +19,8 @@ data modify storage nevlobby:games list[-1].manual set value {sections:[\
 
 # Abilità: i testi sono quelli della partita (arenaproject:data/abilities/*), colori e icone quelli
 # della selezione (arenaproject:data/selection_types: se servono, i dialog li ricaricano da soli)
+# Lo stesso giro riempie anche il catalogo delle scelte (pick rate e win rate: un gruppo per tipo)
+data modify storage nevlobby:games list[-1].picks_catalog set value {groups:[]}
 function arenaproject:data/selection_types
 function arenaproject:lobby/register/manual/type {id:"offensive",name:"Offensive",kind:"Abilità offensiva",summary:"Infliggono danni. Si usano spendendo XP"}
 function arenaproject:lobby/register/manual/type {id:"utility",name:"Controllo",kind:"Abilità di controllo",summary:"Ti aiutano a muoverti e a ostacolare i nemici"}
