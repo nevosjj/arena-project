@@ -153,16 +153,16 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
             cost:20,\
             chargeCost:20,\
             maxCharges:5,\
-            chargeTicks:8,\
+            chargeTicks:4,\
             chargeSound:"entity.squid.hurt",\
             chargePitch:1.0f,\
             chargePitchStep:0.2f,\
             durationPerCharge:20,\
             interval:2,\
             power:4,\
-            motion:18,\
-            distance:3,\
-            spread:5,\
+            motion:16,\
+            distance:5,\
+            spread:12,\
             range:1.1f,\
             rainbowHits:10\
         },\
@@ -182,11 +182,11 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
             stats:[\
                 {label:"Costo",value:"20 XP per carica"},\
                 {label:"Cariche massime",value:"5"},\
-                {label:"Tempo di carica",value:"una ogni 0,4 secondi"},\
+                {label:"Tempo di carica",value:"una ogni 0,2 secondi"},\
                 {label:"Durata",value:"1 secondo per carica"},\
                 {label:"Danno",value:"4 ogni 0,1 secondi"},\
-                {label:"Gittata",value:"6 blocchi"},\
-                {label:"Deviazione",value:"5° rispetto alla visuale"},\
+                {label:"Gittata",value:"8 blocchi"},\
+                {label:"Deviazione",value:"12° rispetto alla visuale"},\
                 {label:"Potenziamento",value:"dopo 10 colpi a segno sui giocatori"}\
             ]\
         }\

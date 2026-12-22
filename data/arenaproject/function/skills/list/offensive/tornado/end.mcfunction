@@ -5,7 +5,7 @@
 #################################################################
 
 # Feedback
-particle cloud ~ ~1 ~ 0.6 0.8 0.6 0.03 12
+particle poof ~ ~1.5 ~ 0.5 0.8 0.5 0.02 8
 
 # Pulizia
 scoreboard players reset @s

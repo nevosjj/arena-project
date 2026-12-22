@@ -13,11 +13,10 @@ scoreboard players remove @s ap.duration.offensive 1
 scoreboard players remove @s ap.counter.offensive 1
 scoreboard players remove @s ap.temp 1
 
-# Grafica: angolo che gira di 24° a tick (avanti per metà anelli, indietro per gli altri)
+# Grafica: angolo che gira di 24° a tick
 scoreboard players add @s ap.temp2 24
 execute if score @s ap.temp2 matches 360.. run scoreboard players remove @s ap.temp2 360
 execute store result entity @s data.spin int 1 run scoreboard players get @s ap.temp2
-execute store result entity @s data.spinBack int -1 run scoreboard players get @s ap.temp2
 function arenaproject:skills/list/offensive/tornado/visual with entity @s data
 
 # Suono

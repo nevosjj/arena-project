@@ -3,8 +3,10 @@
 ## Esecutore: il proiettile appena nato                             ##
 ## pure:1b -> danno puro (arenaproject:health/types/ability_damage) ##
 ## Un colore pastello a caso per proiettile                         ##
+## Tag squid_ink.rainbow_shot: scia e schizzo colorati              ##
 ######################################################################
 
+tag @s add squid_ink.rainbow_shot
 item replace entity @s contents with glow_ink_sac
 data modify entity @s data.pure set value 1b
 
