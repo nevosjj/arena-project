@@ -7,8 +7,8 @@
 ################################################################
 
 # Sbuffo
-particle poof ~ ~0.9 ~ 0.25 0.45 0.25 0.06 30 force
-particle cloud ~ ~0.9 ~ 0.2 0.4 0.2 0.04 12 force
+particle poof ~ ~0.9 ~ 0.25 0.45 0.25 0.06 12 force
+particle cloud ~ ~0.9 ~ 0.2 0.4 0.2 0.04 4 force
 
 # La testa si stappa
 playsound entity.chicken.egg player @a ~ ~ ~ 2 0.5

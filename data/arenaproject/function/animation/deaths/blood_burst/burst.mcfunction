@@ -1,8 +1,8 @@
 #############################################################
 ## Chiamata da animation/deaths/blood_burst/tick           ##
 ## Esecutore: il marker | Posizione: la testa (1.05 sopra) ##
-## Bagliore ed esplosione: via testa e raggi, sangue       ##
-## ovunque e i pezzi (blood_burst/gib). Poi via il marker  ##
+## Bagliore ed esplosione: via la testa, sangue ovunque    ##
+## e i pezzi (blood_burst/gib). Poi via il marker          ##
 #############################################################
 
 particle flash{color:[1.0,0.85,0.8,1.0]} ~ ~ ~ 0 0 0 0 1 force
@@ -16,7 +16,6 @@ playsound block.honey_block.break player @a ~ ~ ~ 2 0.6
 playsound entity.zombie.break_wooden_door player @a ~ ~ ~ 0.8 1.6
 
 execute positioned ~ ~-1.05 ~ run kill @e[type=item_display,tag=death.bb_head,distance=..0.1]
-execute positioned ~ ~-1.05 ~ run kill @e[type=item_display,tag=death.bb_ray,distance=..0.1]
 
 # Budella, cervella, occhio, ossa
 function arenaproject:animation/deaths/blood_burst/gib {item:"minecraft:beef",scale:0.55}
