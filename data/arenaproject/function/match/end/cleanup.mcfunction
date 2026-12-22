@@ -14,8 +14,9 @@ stopwatch remove arenaproject:match/round_break
 
 # Uccisione entità
 function arenaproject:summon/cleanup
-kill @e[type=marker,tag=!nevlobby.melody]
-kill @e[type=block_display,tag=!nevlobby.melody.part]
+# I giustiziamenti (death.part) restano: li toglie animation/deaths/general/clean allo stand
+kill @e[type=marker,tag=!nevlobby.melody,tag=!death.part]
+kill @e[type=block_display,tag=!nevlobby.melody.part,tag=!death.part]
 function arenaproject:selection/npc/remove
 
 # Giocatore: inventario, squadra, energia, attributi, stato abilità, tag (stessa funzione del rientro dopo un'uscita)

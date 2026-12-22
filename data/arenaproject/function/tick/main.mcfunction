@@ -59,6 +59,7 @@ execute as @e[type=marker,tag=powerup.band] at @s run function arenaproject:powe
 # Morte: timer del round, poi i giustiziamenti
 execute as @e[type=marker,tag=death.timer] run function arenaproject:animation/deaths/general/timer
 execute as @e[type=mannequin,tag=death.actor] at @s run function arenaproject:animation/deaths/general/actor with entity @s data
+execute as @e[type=marker,tag=death.actor] at @s run function arenaproject:animation/deaths/general/actor with entity @s data
 
 ## Anteprima dell'aggancio delle abilità con condizione raycast (visibile solo al giocatore)
 execute as @a[tag=in_game,tag=!round.dead] at @s run function arenaproject:skills/auxiliary/range_preview/check

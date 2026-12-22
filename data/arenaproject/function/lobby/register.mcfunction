@@ -33,9 +33,26 @@
 ## picks_catalog: catalogo delle scelte per pick rate e win rate (le abilità), ##
 ## {groups:[{name, color, icon, entries:[{id, name, icon}]}]}, id = quello     ##
 ## di players[].picks nel risultato. In lobby/register/manual                  ##
+## cosmetics: cosmetici, [{id, name, choices:[{id, name}]}], copia di            ##
+## arenaproject:cosmetics catalog (Arena li controlla da lì). Il giocatore       ##
+## ne ha uno per id nel suo record della lobby: arriva in                        ##
+## request.players[].cosmetics.<id>. Oggi li assegna solo l'admin                ##
+## (nevlobby:admin/cosmetics/set). execution = giustiziamento, vale quello       ##
+## di chi uccide (animation/deaths/<id>)                                         ##
 ## api: funzioni che la lobby chiama. Si aggiungono                            ##
 ## solo quando esistono                                                        ##
 #################################################################################
+
+# Cosmetici (catalogo di Arena, poi copiato nella voce del registro)
+data modify storage arenaproject:cosmetics catalog set value [\
+    {id:"execution", name:"Giustiziamento", choices:[\
+        {id:"standard", name:"Standard"},\
+        {id:"incineration", name:"Incenerimento"},\
+        {id:"blood_burst", name:"Esplosione di sangue"},\
+        {id:"impaled", name:"Impalato"},\
+        {id:"balloon", name:"Palloncino"}\
+    ]}\
+]
 
 data modify storage nevlobby:games list append value {\
     id:"arenaproject",\
@@ -111,6 +128,8 @@ data modify storage nevlobby:games list append value {\
         recording_page:"arenaproject:lobby/recording_page"\
     }\
 }
+
+data modify storage nevlobby:games list[{id:"arenaproject"}].cosmetics set from storage arenaproject:cosmetics catalog
 
 # Patch notes
 function arenaproject:lobby/register/patch

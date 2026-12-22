@@ -38,5 +38,7 @@ execute store result score @s ap.pref.low_at run compute entity @s integer arena
 
 # Aspetto: armatura e testa nella memoria del giocatore (arenaproject:outfit/*)
 function arenaproject:outfit/setup
+# Giustiziamento (cosmetico) nella memoria del giocatore
+function arenaproject:outfit/execution
 
 data remove storage arenaproject:lobby temp
