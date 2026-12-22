@@ -15,8 +15,8 @@ execute at @e[type=marker,tag=powerup.active,limit=1] run playsound block.glass.
 kill @e[type=block_display,tag=powerup.visual]
 kill @e[type=marker,tag=powerup.active]
 
-# Ciclo (non in overtime)
-execute unless score #overtime ap.bool matches 1 run stopwatch create arenaproject:powerup/cycle
+# Ciclo (non in overtime, né con le pozioni tolte da un admin: admin/main/powerup_now ne evoca una lo stesso)
+execute unless score #overtime ap.bool matches 1 unless data storage arenaproject:game_memory adminOff{powerups:1b} run stopwatch create arenaproject:powerup/cycle
 
 # Sidebar
 function arenaproject:powerup/display/none

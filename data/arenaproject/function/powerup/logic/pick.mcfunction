@@ -25,9 +25,10 @@ $function arenaproject:recording/timestamps/powerup_pick {type:"$(type)"}
 kill @e[type=block_display,tag=powerup.visual]
 kill @e[type=marker,tag=powerup.active]
 
-# Ciclo: riparte l'attesa (non in overtime)
+# Ciclo: riparte l'attesa (non in overtime, né con le pozioni tolte da un admin:
+# admin/main/powerup_now ne evoca una lo stesso)
 stopwatch remove arenaproject:powerup/life
-execute unless score #overtime ap.bool matches 1 run stopwatch create arenaproject:powerup/cycle
+execute unless score #overtime ap.bool matches 1 unless data storage arenaproject:game_memory adminOff{powerups:1b} run stopwatch create arenaproject:powerup/cycle
 
 # Sidebar
 function arenaproject:powerup/display/none

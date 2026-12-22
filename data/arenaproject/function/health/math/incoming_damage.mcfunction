@@ -89,6 +89,9 @@ scoreboard players operation @s ap.stat.current_health -= @s ap.incoming_damage
 # La vita non scende mai sotto lo zero
 execute if score @s ap.stat.current_health matches ..-1 run scoreboard players set @s ap.stat.current_health 0
 
+# Immortale dal menu admin (arenaproject:admin/main/immortal): i danni arrivano, la vita resta almeno a 1
+execute if entity @s[tag=admin.immortal] if score @s ap.stat.current_health matches ..0 run scoreboard players set @s ap.stat.current_health 1
+
 # Pool di rigenerazione: ogni colpo con danno > 0 toglie regenDrain (overtime escluso, non passa da qui)
 execute if score @s ap.incoming_damage matches 1.. if score @s ap.stat.regeneration_pool matches 1.. run function arenaproject:health/regeneration/drain
 

@@ -7,7 +7,9 @@
 ## prima dei festeggiamenti (arenaproject:match/win_break)             ##
 #########################################################################
 
-# Arena libera: niente da fare
+# Arena libera: niente da fare, salvo l'anteprima di un giustiziamento dal menu admin
+# (arenaproject:admin/execution/preview: con l'arena occupata i suoi attori li muove il tick qui sotto)
+execute unless data storage arenaproject:lobby {active:1b} if data storage arenaproject:admin preview run function arenaproject:admin/execution/tick
 execute unless data storage arenaproject:lobby {active:1b} run return 0
 
 ## Selezione abilità (dialog): i pulsanti usano /trigger ap.selection.nav (vedi docs/selection.txt)

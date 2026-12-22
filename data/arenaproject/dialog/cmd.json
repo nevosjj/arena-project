@@ -1,0 +1,116 @@
+{
+    "type": "minecraft:multi_action",
+    "title": [
+        {"text": "ᴄᴍᴅ ", "color": "gray"},
+        {"text": "ᴀʀᴇɴᴀ", "color": "dark_red", "bold": true}
+    ],
+    "external_title": {"text": "Comandi di Arena", "color": "dark_red"},
+    "body": [
+        {
+            "type": "minecraft:plain_message",
+            "width": 300,
+            "contents": [
+                {"text": "Vittorie ", "color": "gold"},
+                {"text": "Aiuti ", "color": "green"},
+                {"text": "Su di te ", "color": "aqua"},
+                {"text": "Interruttori ", "color": "yellow"},
+                {"text": "Adesso ", "color": "dark_aqua"},
+                {"text": "Cosmetici ", "color": "light_purple"},
+                {"text": "Annulla", "color": "red"}
+            ]
+        }
+    ],
+    "columns": 2,
+    "pause": false,
+    "after_action": "close",
+    "actions": [
+        {
+            "label": {"text": "Vittoria round", "color": "gold"},
+            "tooltip": {"text": "Gli avversari vivi muoiono e la tua squadra vince il round (anche senza avversari). Devi essere vivo in partita"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/round_win"}
+        },
+        {
+            "label": {"text": "Vittoria partita", "color": "gold"},
+            "tooltip": {"text": "Gli avversari perdono tutte le vite e la tua squadra vince la partita (anche senza avversari). Devi essere vivo in partita"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/match_win"}
+        },
+        {
+            "label": {"text": "Cura totale", "color": "green"},
+            "tooltip": {"text": "Vita al massimo a tutti i giocatori vivi"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/heal_all"}
+        },
+        {
+            "label": {"text": "Ricarica ora", "color": "green"},
+            "tooltip": {"text": "Una volta sola: le ricariche in corso di tutti finiscono subito. Le prossime durano come sempre"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/recharge"}
+        },
+        {
+            "label": {"text": "Tutto costa poco", "color": "green"},
+            "tooltip": {"text": "Ricarica 1s e costo XP 1 per tutti, fino alla fine della partita (dopo la selezione)"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/low_cost"}
+        },
+        {
+            "label": {"text": "Vita bassa a me", "color": "aqua"},
+            "tooltip": {"text": "La tua vita scende alla soglia della vita bassa: parte la melodia dell'avviso, se è accesa nelle tue impostazioni"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/low_health"}
+        },
+        {
+            "label": {"text": "Cambia abilità", "color": "aqua"},
+            "tooltip": {"text": "Apre la selezione abilità per te, in qualsiasi momento della partita"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/change_skills"}
+        },
+        {
+            "label": {"text": "Immortale", "color": "yellow"},
+            "tooltip": {"text": "Acceso/spento, solo per te: i danni arrivano ma la vita non scende sotto 1. Si spegne a fine partita"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/immortal"}
+        },
+        {
+            "label": {"text": "Pozione adesso", "color": "dark_aqua"},
+            "tooltip": {"text": "Annuncia subito una pozione, con la solita anteprima. Solo in combattimento e se non ce n'è già una"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/powerup_now"}
+        },
+        {
+            "label": {"text": "Niente pozioni", "color": "yellow"},
+            "tooltip": {"text": "Toglie la pozione in arrivo o in campo e le disattiva per il resto della partita"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/no_powerups"}
+        },
+        {
+            "label": {"text": "Overtime adesso", "color": "dark_aqua"},
+            "tooltip": {"text": "Fa partire subito l'overtime del round (danno extra, anello). Solo in combattimento"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/overtime_now"}
+        },
+        {
+            "label": {"text": "Niente overtime", "color": "yellow"},
+            "tooltip": {"text": "Ferma l'overtime se è attivo e lo toglie per il resto della partita"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/no_overtime"}
+        },
+        {
+            "label": {"text": "Giustiziamenti...", "color": "light_purple"},
+            "tooltip": {"text": "Anteprima dei giustiziamenti davanti a te, senza che nessuno muoia. Funziona anche in lobby"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/execution/menu"}
+        },
+        {
+            "label": {"text": "Annulla partita", "color": "red"},
+            "tooltip": {"text": "Chiude la partita senza vincitore e senza registrarla"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/cancel_match"}
+        }
+    ],
+    "exit_action": {
+        "label": {"text": "Chiudi", "color": "gray"},
+        "width": 150
+    }
+}
