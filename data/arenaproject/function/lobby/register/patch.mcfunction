@@ -36,6 +36,9 @@ data modify storage nevlobby:games list[-1].patches set value [\
             ]},\
             {name:"Tornado", changes:[\
                 {text:"Grafica meno invasiva."}\
+            ]},\
+            {name:"Armatura cactus", changes:[\
+                {text:"Nuovo aspetto: l'armatura diventa verde e due cactus ti seguono, crescendo con i danni accumulati."}\
             ]}\
         ]},\
         {name:"QOL", lines:[\
