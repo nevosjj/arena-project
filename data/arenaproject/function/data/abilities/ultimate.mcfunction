@@ -6,9 +6,9 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
             abilityEffect:"damage"\
         },\
         technical: {\
-            cooldown:75,\
+            cooldown:70,\
             condition:{raycast:"true",range:10f},\
-            power:18,\
+            power:24,\
             poison:1b,\
             poisonDuration:60,\
             jumpInterval:20,\
@@ -23,7 +23,7 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
             mob:"spider",\
             scale:1.0f,\
             spawnScale:0.35f,\
-            childPower:6,\
+            childPower:8,\
             childHealth:3,\
             childJumpSpeed:100,\
             childRange:1.0f,\
@@ -51,13 +51,13 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
                 "Possono essere uccisi da abilità e colpi di spada"\
             ],\
             stats:[\
-                {label:"Pronta dopo",value:"75 secondi dall'inizio del round"},\
+                {label:"Pronta dopo",value:"70 secondi dall'inizio del round"},\
                 {label:"Gittata d'aggancio",value:"10 blocchi"},\
-                {label:"Danno",value:"18 per salto"},\
+                {label:"Danno",value:"24 per salto"},\
                 {label:"Veleno",value:"3 secondi"},\
                 {label:"Intervallo di salto",value:"1 secondo"},\
                 {label:"Salute",value:"9 colpi"},\
-                {label:"Ragnetti",value:"3, con 6 di danno e 3 colpi di salute"}\
+                {label:"Ragnetti",value:"3, con 8 di danno e 3 colpi di salute"}\
             ]\
         }\
     },\
@@ -68,16 +68,17 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
             abilityEffect:"buff"\
         },\
         technical: {\
-            cooldown:90,\
+            cooldown:80,\
             duration:400,\
-            health:18,\
-            healthType:"hits",\
+            distance:8,\
+            destinationPreview:1b,\
+            health:250,\
             width:0.85f,\
             height:1.25f,\
             rebirthDelay:41,\
-            rebirthHealth:10,\
-            weaknessPower:80,\
-            weaknessDuration:140\
+            rebirthHealth:15,\
+            weaknessPower:25,\
+            weaknessDuration:100\
         },\
         display: {\
             name:"Uovo di fenice",\
@@ -87,20 +88,21 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/gunpowder"},\
             summary:"Se muori mentre l'uovo esiste, rinasci nella sua posizione",\
             description:[\
-                "Evoca un uovo di fenice su di te",\
+                "Evoca un uovo di fenice davanti a te, che si ferma contro i muri",\
                 "Rimane fermo per tutta la durata",\
                 "Se muori mentre c'è l'uovo, dopo un breve ritardo, rinasci sulla sua posizione",\
                 "La rinascita applica Debolezza e azzera certe statistiche",\
                 "Può essere distrutto da abilità e colpi di spada"\
             ],\
             stats:[\
-                {label:"Pronta dopo",value:"90 secondi dall'inizio del round"},\
+                {label:"Pronta dopo",value:"80 secondi dall'inizio del round"},\
+                {label:"Distanza",value:"8 blocchi"},\
                 {label:"Durata",value:"20 secondi"},\
                 {label:"Ritardo della rinascita",value:"2 secondi"},\
-                {label:"Vita alla rinascita",value:"10% della vita massima"},\
+                {label:"Vita alla rinascita",value:"15% della vita massima"},\
                 {label:"Azzera",value:"XP, effetti, barriera, rigenerazione e abilità attive"},\
-                {label:"Debolezza",value:"80% per 7 secondi"},\
-                {label:"Salute",value:"18 colpi"}\
+                {label:"Debolezza",value:"25% per 5 secondi"},\
+                {label:"Salute",value:"250 punti salute"}\
             ]\
         }\
     },\

@@ -15,9 +15,9 @@ data modify storage nevlobby:games list[-1].manual.sections[2].entries[{name:"Po
             "La barriera non si somma a quella che hai già"\
         ],\
         stats:[\
-            {label:"Barriera",value:"100 punti salute"},\
+            {label:"Barriera",value:"50 punti salute"},\
             {label:"Durata barriera",value:"7 secondi"},\
-            {label:"Rigenerazione",value:"200 punti salute"}\
+            {label:"Rigenerazione",value:"100 punti salute"}\
         ]}
 
 data modify storage nevlobby:games list[-1].manual.sections[2].entries[{name:"Pozioni"}].entries append value {name:"Pozione della Furia",color:"dark_red",kind:"Pozione",\

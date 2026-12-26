@@ -9,8 +9,16 @@
 # Attaccante (statistiche post-partita in arenaproject:summon/incoming_damage)
 $tag $(playerName) add summon.attacker
 
+# Danno moltiplicato sulle evocazioni (summonMultiplier nei data della fonte, es. cow_horde)
+execute if data storage arenaproject:game_memory targetSource.summonMultiplier store result score @s ap.temp run data get storage arenaproject:game_memory targetSource.summonMultiplier
+execute if data storage arenaproject:game_memory targetSource.summonMultiplier run scoreboard players operation @s ap.ability_damage *= @s ap.temp
+
 # Flusso danni
 scoreboard players operation @s ap.incoming_damage += @s ap.ability_damage
+
+# Difesa abilità dell'evocazione (summon/create, il danno puro la ignora)
+execute if score @s ap.stat.ability_defense matches 1.. unless data storage arenaproject:game_memory targetSource{pure:1b} store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/ability_defense
+
 function arenaproject:summon/incoming_damage
 
 # Pulizia

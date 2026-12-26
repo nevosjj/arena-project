@@ -11,7 +11,12 @@ tag @s add cow_horde.adult
 function arenaproject:skills/list/utility/cow_horde/resize with entity @s data
 data modify entity @s data.speed set from entity @s data.adultSpeed
 data modify entity @s data.probe set from entity @s data.adultProbe
-execute as @e[type=cow,tag=cow_horde.cow,distance=..0.6,sort=nearest,limit=1] run data merge entity @s {Age:0}
+
+# Mucca visiva: crescendo accanto a un gradino il gioco la sposta, quindi torna subito sulla hitbox
+tag @e[type=cow,tag=cow_horde.cow,distance=..0.1,sort=nearest,limit=1] add cow_horde.mine
+execute as @e[type=cow,tag=cow_horde.mine,limit=1] run data merge entity @s {Age:0}
+tp @e[type=cow,tag=cow_horde.mine,limit=1] ~ ~ ~
+tag @e[type=cow,tag=cow_horde.mine] remove cow_horde.mine
 
 # Feedback
 playsound entity.cow_moody.hurt neutral @a ~ ~ ~ 1.5 1

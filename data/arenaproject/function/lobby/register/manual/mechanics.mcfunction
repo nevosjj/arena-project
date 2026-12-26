@@ -101,7 +101,7 @@ data modify storage nevlobby:games list[-1].manual.sections[2].entries append va
             {label:"Prima pozione",value:"40 secondi dopo l'apertura dei cancelli"},\
             {label:"Successive",value:"40 secondi dopo che la precedente è stata bevuta o è sparita"},\
             {label:"Annuncio",value:"10 secondi prima"},\
-            {label:"Permanenza",value:"5 secondi"}\
+            {label:"Permanenza",value:"10 secondi"}\
         ],\
         entries:[]}
 
@@ -111,17 +111,17 @@ data modify storage nevlobby:games list[-1].manual.sections[2].entries append va
         description:[\
             "Comincia un po' di tempo dopo l'apertura dei cancelli e dura fino a fine round",\
             "Aumenta tutti i danni di colpi e abilità",\
-            "Un anello rosso parte dai bordi della mappa e si stringe fino a lasciare poco spazio",\
+            "Un anello rosso parte dai bordi della mappa e si stringe fino a chiudersi del tutto",\
             "Chi è fuori dall'anello subisce il Danno Anello ogni mezzo secondo, anche con una Barriera",\
-            "Il Danno Anello non è letale",\
+            "Il Danno Anello diventa letale solo quando l'anello si è chiuso",\
             "Non compaiono altre pozioni"\
         ],\
         stats:[\
             {label:"Inizio",value:"dopo 120 secondi"},\
             {label:"Danni",value:"+33%"},\
             {label:"Danno Anello",value:"2% della vita attuale ogni mezzo secondo, minimo 5 punti salute"},\
-            {label:"Velocità dell'anello",value:"1 blocco ogni 2 secondi per lato"},\
-            {label:"Dimensione finale",value:"3x3 blocchi"}\
+            {label:"Velocità dell'anello",value:"0,75 blocchi al secondo per lato"},\
+            {label:"Dimensione finale",value:"0x0 blocchi"}\
         ]}
 
 data modify storage nevlobby:games list[-1].manual.sections[2].entries append value {name:"Anti-camp",color:"white",kind:"Meccanica",\
@@ -157,7 +157,7 @@ data modify storage nevlobby:games list[-1].manual.sections[2].entries append va
         terms:[\
             {name:"Danni di spada",color:"#FFC78F",text:"vengono dai colpi di spada e dalle combo"},\
             {name:"Danni abilità",color:"#F9A3FF",text:"vengono dalle abilità, evocazioni ed effetti applicati con le abilità"},\
-            {name:"Danni puri",color:"#FFFFFF",text:"ignorano certi effetti (Barriera, Debolezza) e difese nemiche"},\
+            {name:"Danni puri",color:"#FFFFFF",text:"ignorano certi effetti (Barriera, Debolezza) e difese nemiche, ma l'overtime li aumenta"},\
             {name:"Danno Anello",color:"#D91E1E",text:"colpisce chi è fuori dall'anello, ignorando le difese e la Barriera"}\
         ]}
 
@@ -170,6 +170,5 @@ data modify storage nevlobby:games list[-1].manual.sections[2].entries append va
             "Esistono due tipi di salute: a colpi e a punti salute",\
             "A colpi: ogni colpo ne toglie uno, qualunque sia il danno",\
             "A punti salute: si riduce in base al danno subìto",\
-            "Per ora tutte le evocazioni hanno la salute a colpi",\
             "Colpirle non dà XP e non conta per le combo"\
         ]}

@@ -1,8 +1,7 @@
-######################################################################################
-## Chiamata da arenaproject:tick/match_stopwatches (arenaproject:powerup/life a 5s) ##
-## Nessuno l'ha raccolto: sparisce e riparte l'attesa (non in                       ##
-## overtime).                                                                       ##
-######################################################################################
+################################################################################
+## Chiamata da arenaproject:powerup/logic/life (dopo powerupDuration secondi) ##
+## Nessuno l'ha raccolto: sparisce e riparte l'attesa (non in overtime).      ##
+################################################################################
 
 stopwatch remove arenaproject:powerup/life
 

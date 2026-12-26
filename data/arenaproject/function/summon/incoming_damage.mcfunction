@@ -25,6 +25,8 @@ execute if entity @s[tag=!summon.hits] store result score @s ap.incoming_damage 
 
 # Vita a colpi: un'istanza di danno = 1 colpo
 execute if entity @s[tag=summon.hits] if score @s ap.incoming_damage matches 1.. run scoreboard players set @s ap.incoming_damage 1
+# Fonte con summonMultiplier (es. cow_horde): vale più colpi
+execute if entity @s[tag=summon.hits] if score @s ap.incoming_damage matches 1 if score @s ap.ability_damage matches 1.. if data storage arenaproject:game_memory targetSource.summonMultiplier store result score @s ap.incoming_damage run data get storage arenaproject:game_memory targetSource.summonMultiplier
 
 ## Statistiche post-partita (danno netto, dopo l'overtime)
 # Attaccante: tag summon.attacker (arenaproject:summon/melee || arenaproject:summon/ability_damage)

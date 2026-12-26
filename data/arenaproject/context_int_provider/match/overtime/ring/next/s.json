@@ -1,7 +1,7 @@
 {
   "type": "minecraft:max",
   "inputs": [
-    4,
+    2,
     {
       "type": "minecraft:sub",
       "left": {
@@ -10,7 +10,7 @@
         "path": "ring.s",
         "fallback": 0
       },
-      "right": 1
+      "right": 3
     }
   ]
 }

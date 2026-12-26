@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:min",
+  "inputs": [
+    "arenaproject:match/overtime/ring/size/x",
+    "arenaproject:match/overtime/ring/size/z"
+  ]
+}

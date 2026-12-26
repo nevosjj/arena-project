@@ -5,6 +5,7 @@
 # Effetti comuni (arenaproject:effects/*)
 execute as @a[scores={ap.effect.immobilized=0..}] at @s run function arenaproject:effects/immobilize/tick
 execute as @a[scores={ap.effect.stunned=0..}] at @s run function arenaproject:effects/stun/tick
+execute as @e[type=item_display,tag=stun.duck] at @s run function arenaproject:effects/stun/ducks/tick with entity @s data
 execute as @a[scores={ap.effect.barrier=0..}] at @s run function arenaproject:effects/barrier/tick
 execute as @a[scores={ap.effect.poisoned=0..}] at @s run function arenaproject:effects/poison/tick
 execute as @a[scores={ap.effect.slowed=0..}] at @s run function arenaproject:effects/slow/tick

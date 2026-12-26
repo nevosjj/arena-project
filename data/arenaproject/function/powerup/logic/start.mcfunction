@@ -4,7 +4,7 @@
 ## arenaproject:powerup/cycle    attesa, poi annuncio                  ##
 ## arenaproject:powerup/incoming powerupWarning secondi di anteprima,  ##
 ##                                     poi comparsa                    ##
-## arenaproject:powerup/life     5s in campo, poi scadenza             ##
+## arenaproject:powerup/life     powerupDuration secondi in campo      ##
 ## Dopo raccolta o scadenza riparte arenaproject:powerup/cycle (non in ##
 ## overtime).                                                          ##
 #########################################################################
@@ -13,8 +13,7 @@
 # (powerupTimer = secondi tra la fine di un potenziamento e la comparsa del successivo)
 data modify storage arenaproject:match_data mode.powerupWait set compute default integer arenaproject:powerup/wait
 
-# Ultimo secondo del round in cui si può annunciare: overtime - powerupWarning - permanenza
-# (i 5s di permanenza sono scritti in powerup/deadline e in tick/match_stopwatches: vanno cambiati insieme)
+# Ultimo secondo del round in cui si può annunciare: overtime - powerupWarning - powerupDuration
 data modify storage arenaproject:match_data mode.powerupDeadline set compute default integer arenaproject:powerup/deadline
 
 # Conto alla rovescia dell'anteprima: powerupWarning - 3, - 2, - 1

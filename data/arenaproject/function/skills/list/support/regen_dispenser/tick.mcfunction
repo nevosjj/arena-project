@@ -34,6 +34,6 @@ execute as @e[type=block_display,tag=regen_dispenser.visual,distance=..0.1,limit
 # Cerchio di bersagliamento (solo alleati)
 execute as @e[type=marker,tag=regen_dispenser.range,distance=..0.1,limit=1] at @s run function arenaproject:skills/list/support/regen_dispenser/range with entity @s data
 
-# Sparo: prima scala, a 0 spara (spari a 60, 120, 180 tick; senza bersaglio resta in attesa)
+# Sparo: prima scala, a 0 spara (spari ogni delay tick, l'ultimo a fine durata; senza bersaglio resta in attesa)
 scoreboard players remove @s ap.counter.support 1
 execute if score @s ap.counter.support matches ..0 run function arenaproject:skills/list/support/regen_dispenser/shoot with entity @s data

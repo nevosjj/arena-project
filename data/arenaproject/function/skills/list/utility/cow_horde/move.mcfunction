@@ -2,8 +2,8 @@
 ## Chiamata da arenaproject:skills/list/utility/cow_horde/tick     ##
 ## Esecutore e posizione: l'evocazione, girata nella sua direzione ##
 ## Macro: speed (blocchi per tick), probe (muso: metà larghezza)   ##
-## Segue il terreno: cade se sotto è vuoto, sale solo i mezzi      ##
-## gradini (lastre basse, o dalla lastra a un blocco pieno).       ##
+## Segue il terreno: cade se sotto è vuoto, sale lastre, scale     ##
+## e blocchi alti al massimo 1 blocco (cow_horde/check).           ##
 ## Contro qualsiasi altro ostacolo esplode                         ##
 #####################################################################
 
@@ -22,4 +22,5 @@ execute if score @s ap.temp matches 0 run return run function arenaproject:skill
 $execute positioned ^ ^ ^$(speed) store result score @s ap.temp run function arenaproject:skills/list/utility/cow_horde/check
 execute if score @s ap.temp matches 0 run return run function arenaproject:skills/list/utility/cow_horde/die
 $execute if score @s ap.temp matches 1 positioned ^ ^ ^$(speed) run return run tp @s ~ ~ ~
-$execute positioned ^ ^ ^$(speed) run tp @s ~ ~0.5 ~
+$execute if score @s ap.temp matches 2 positioned ^ ^ ^$(speed) run return run tp @s ~ ~0.5 ~
+$execute positioned ^ ^ ^$(speed) run tp @s ~ ~1 ~

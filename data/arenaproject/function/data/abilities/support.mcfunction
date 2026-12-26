@@ -6,9 +6,9 @@ data modify storage arenaproject:ability_data/support skills set value [\
             abilityEffect:"heal"\
         },\
         technical: {\
-            cooldown:25,\
+            cooldown:45,\
             range:4,\
-            power:250,\
+            power:180,\
             regen_heal:1b\
         },\
         display: {\
@@ -24,8 +24,8 @@ data modify storage arenaproject:ability_data/support skills set value [\
                 "Rimuove i depotenziamenti"\
             ],\
             stats:[\
-                {label:"Ricarica",value:"25 secondi"},\
-                {label:"Rigenerazione",value:"250 punti salute"},\
+                {label:"Ricarica",value:"45 secondi"},\
+                {label:"Rigenerazione",value:"180 punti salute"},\
                 {label:"Raggio alleati",value:"4 blocchi"}\
             ]\
         }\
@@ -37,7 +37,7 @@ data modify storage arenaproject:ability_data/support skills set value [\
             abilityEffect:"buff"\
         },\
         technical: {\
-            cooldown:30,\
+            cooldown:36,\
             delayedCooldown:1b,\
             count:6,\
             power:100,\
@@ -58,7 +58,7 @@ data modify storage arenaproject:ability_data/support skills set value [\
                 "Ogni colpo subito consuma un teschio e ti cura"\
             ],\
             stats:[\
-                {label:"Ricarica",value:"30 secondi, dalla fine dell'effetto"},\
+                {label:"Ricarica",value:"36 secondi, dalla fine dell'effetto"},\
                 {label:"Durata",value:"10 secondi"},\
                 {label:"Teschi",value:"6"},\
                 {label:"Riduzione danni abilità",value:"100%"},\
@@ -73,10 +73,10 @@ data modify storage arenaproject:ability_data/support skills set value [\
             abilityEffect:"heal"\
         },\
         technical: {\
-            cooldown:20,\
+            cooldown:40,\
             delayedCooldown:1b,\
-            range:10f,\
-            power:50,\
+            range:9f,\
+            power:40,\
             duration:160,\
             condition:{raycast:"true",range:5f},\
         },\
@@ -93,10 +93,10 @@ data modify storage arenaproject:ability_data/support skills set value [\
                 "La catena si spezza se il nemico si allontana troppo"\
             ],\
             stats:[\
-                {label:"Ricarica",value:"20 secondi, dalla fine dell'effetto"},\
+                {label:"Ricarica",value:"40 secondi, dalla fine dell'effetto"},\
                 {label:"Gittata d'aggancio",value:"5 blocchi"},\
-                {label:"Cura",value:"50% del danno inflitto"},\
-                {label:"Rottura della catena",value:"oltre 10 blocchi"},\
+                {label:"Cura",value:"40% del danno inflitto"},\
+                {label:"Rottura della catena",value:"oltre 9 blocchi"},\
                 {label:"Durata",value:"8 secondi"}\
             ]\
         }\
@@ -108,15 +108,15 @@ data modify storage arenaproject:ability_data/support skills set value [\
             abilityEffect:"buff",\
         },\
         technical: {\
-            cooldown:20,\
+            cooldown:50,\
             delayedCooldown:1b,\
-            duration:200,\
-            power:80,\
-            delay:50,\
-            health:7,\
-            healthType:"hits",\
+            duration:120,\
+            power:60,\
+            delay:30,\
+            health:60,\
+            abilityDefense:50,\
             motion:9,\
-            range:7f,\
+            range:3f,\
             projectileRange:1.3f,\
             distance:15,\
             width:0.5f,\
@@ -135,13 +135,14 @@ data modify storage arenaproject:ability_data/support skills set value [\
                 "Può essere distrutto da abilità e colpi di spada"\
             ],\
             stats:[\
-                {label:"Ricarica",value:"20 secondi, dalla fine dell'effetto"},\
-                {label:"Durata",value:"10 secondi"},\
-                {label:"Raggio di mira",value:"7 blocchi"},\
-                {label:"Intervallo di sparo",value:"2,5 secondi"},\
-                {label:"Cura",value:"80 punti salute per proiettile"},\
+                {label:"Ricarica",value:"50 secondi, dalla fine dell'effetto"},\
+                {label:"Durata",value:"6 secondi"},\
+                {label:"Raggio di mira",value:"3 blocchi"},\
+                {label:"Intervallo di sparo",value:"1,5 secondi"},\
+                {label:"Cura",value:"60 punti salute per proiettile"},\
                 {label:"Velocità proiettili",value:"9"},\
-                {label:"Salute",value:"7 colpi"}\
+                {label:"Salute",value:"60 punti salute"},\
+                {label:"Difesa",value:"50% dai danni abilità"}\
             ]\
         }\
     },\
@@ -152,10 +153,10 @@ data modify storage arenaproject:ability_data/support skills set value [\
             abilityEffect:"movement"\
         },\
         technical: {\
-            cooldown:26,\
+            cooldown:42,\
             delayedCooldown:1b,\
-            power:20,\
-            duration:200\
+            power:30,\
+            duration:160\
         },\
         display: {\
             name:"Portale",\
@@ -173,9 +174,9 @@ data modify storage arenaproject:ability_data/support skills set value [\
                 "Se scade senza utilizzo, non conferisce nulla"\
             ],\
             stats:[\
-                {label:"Ricarica",value:"26 secondi, dalla fine dell'effetto"},\
-                {label:"Durata",value:"10 secondi"},\
-                {label:"Cura",value:"20 punti salute per ogni secondo di apertura"}\
+                {label:"Ricarica",value:"42 secondi, dalla fine dell'effetto"},\
+                {label:"Durata",value:"8 secondi"},\
+                {label:"Cura",value:"30 punti salute per ogni secondo di apertura"}\
             ]\
         }\
     }\

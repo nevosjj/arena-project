@@ -16,7 +16,8 @@ execute unless data storage arenaproject:recap data.hits[0] run return run funct
 
 # Causa
 data modify storage arenaproject:recap cause set value [{text:"Sei morto",color:"gray"}]
-execute if data storage arenaproject:recap data.killer run function arenaproject:health/recap/cause with storage arenaproject:recap data.killer
+execute if data storage arenaproject:recap data.killer{ring:1b} run data modify storage arenaproject:recap cause set value [{text:"Ucciso dal ",color:"gray"},{text:"Danno Anello",color:"white"}]
+execute if data storage arenaproject:recap data.killer.who run function arenaproject:health/recap/cause with storage arenaproject:recap data.killer
 
 # Dialog: totale, poi una riga per fonte, dal danno più alto
 function arenaproject:health/recap/dialog with storage arenaproject:recap data

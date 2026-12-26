@@ -23,4 +23,15 @@ $scoreboard players set @s ap.counter.utility2 $(stepInterval)
 # Posto occupato
 execute if block ~ ~ ~ #minecraft:slabs[type=bottom] run tag @s add cow_horde.half
 execute store result score @s ap.temp run function arenaproject:skills/list/utility/cow_horde/check
-execute if score @s ap.temp matches 0 run function arenaproject:skills/list/utility/cow_horde/die
+
+# Nata dentro una lastra, una scala o un blocco basso: si appoggia sopra, con la mucca visiva
+tag @e[type=cow,tag=cow_horde.cow,distance=..0.1,sort=nearest,limit=1] add cow_horde.mine
+execute if score @s[tag=cow_horde.half] ap.temp matches 1 align y run tp @s ~ ~0.5 ~
+execute if score @s ap.temp matches 2 align y run tp @s ~ ~1 ~
+execute if score @s[tag=!cow_horde.half] ap.temp matches 3 align y run tp @s ~ ~1 ~
+execute if score @s[tag=cow_horde.half] ap.temp matches 3 align y run tp @s ~ ~1.5 ~
+execute at @s run tp @e[type=cow,tag=cow_horde.mine,limit=1] ~ ~ ~
+tag @e[type=cow,tag=cow_horde.mine] remove cow_horde.mine
+
+# Muro
+execute if score @s ap.temp matches 0 at @s run function arenaproject:skills/list/utility/cow_horde/die

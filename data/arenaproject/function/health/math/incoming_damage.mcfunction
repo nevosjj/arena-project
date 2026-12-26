@@ -12,7 +12,8 @@ execute if score @s ap.incoming_damage matches 0.. run function arenaproject:mat
 execute if score @s ap.melee_damage matches 0.. as @a[tag=damage.dealer] run function arenaproject:match/anticamp/reset
 $execute if score @s ap.ability_damage matches 0.. as @a[name="$(playerName)"] run function arenaproject:match/anticamp/reset
 
-# DANNO PURO (tag damage.pure, da arenaproject:health/types/ability_damage): niente moltiplicatori, difese né barriera
+# DANNO PURO (tag damage.pure, da arenaproject:health/types/ability_damage): niente difese, barriera, Furia né Debolezza.
+# L'Overtime invece lo amplifica
 
 # Berserk dell'attaccante: ap.incoming_damage * (100 + bonus) / 100
     # Melee: l'attaccante ha il tag damage.dealer | Abilità: l'attaccante si trova dal nome (playerName)
@@ -26,7 +27,7 @@ $execute unless entity @s[tag=damage.pure] if score @s ap.incoming_damage matche
 tag @s remove weakness.victim
 
 # Moltiplicatore overtime: ap.incoming_damage * (100 + #overtime ap.multiplier) / 100
-execute unless entity @s[tag=damage.pure] store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/overtime
+execute store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/overtime
 
 # Rimozione danni resistenza danni
 execute unless entity @s[tag=damage.pure] unless score @s ap.stat.defense matches 0 run function arenaproject:health/math/halve_damage

@@ -4,8 +4,8 @@
 ######################################################################
 
 
-## DANNO PURO (pure:1b nei data della fonte, es. inchiostro arcobaleno): il numero esatto, senza moltiplicatori,
-## difese né barriera (arenaproject:health/math/incoming_damage); lo Scudo osseo non reagisce. Testo bianco
+## DANNO PURO (pure:1b nei data della fonte, es. inchiostro arcobaleno): solo l'Overtime lo cambia,
+## niente difese, barriera, Furia né Debolezza (arenaproject:health/math/incoming_damage); lo Scudo osseo non reagisce. Testo bianco
 execute if data storage arenaproject:game_memory targetSource{pure:1b} run tag @s add damage.pure
 
 # Trasformazione danni

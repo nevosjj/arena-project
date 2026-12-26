@@ -70,17 +70,18 @@ data modify storage arenaproject:ability_data/utility skills set value [\
             abilityEffect:"control"\
         },\
         technical: {\
-            cooldown:36,\
+            cooldown:40,\
             duration:160,\
-            growth:30,\
-            power:20,\
+            growth:10,\
+            power:25,\
+            summonMultiplier:2,\
             stun:60,\
-            speed:0.1f,\
-            probe:0.45f,\
-            adultSpeed:0.32f,\
-            adultProbe:0.77f,\
+            speed:0.05f,\
+            probe:0.4f,\
+            adultSpeed:0.45f,\
+            adultProbe:0.9f,\
             stepInterval:10,\
-            count:5,\
+            count:7,\
             spacing:1.0f,\
             depth:0.3f,\
             forward:0.8f,\
@@ -103,17 +104,17 @@ data modify storage arenaproject:ability_data/utility skills set value [\
                 "Le mucche avanzano in avanti",\
                 "All'inizio sono piccole, dopo un breve ritardo crescono",\
                 "Le mucche adulte accelerano",\
-                "Si distruggono appena incontrano un giocatore nemico o un muro",\
+                "Si distruggono appena incontrano un nemico o un muro più alto di un blocco",\
                 "Al contatto con un nemico, lo stordiscono e lo danneggiano",\
-                "Distruggono all'istante qualsiasi evocazione nemica"\
+                "Infliggono danni doppi alle evocazioni nemiche"\
             ],\
             stats:[\
-                {label:"Ricarica",value:"36 secondi"},\
-                {label:"Mucche",value:"5"},\
-                {label:"Danno",value:"20"},\
+                {label:"Ricarica",value:"40 secondi"},\
+                {label:"Mucche",value:"7"},\
+                {label:"Danno",value:"25"},\
                 {label:"Stordimento",value:"3 secondi"},\
                 {label:"Durata",value:"8 secondi"},\
-                {label:"Velocità",value:"2 blocchi al secondo, 6,4 da adulte"},\
+                {label:"Velocità",value:"1 blocco al secondo, 9 da adulte"},\
                 {label:"Salute",value:"3 colpi"}\
             ]\
         }\

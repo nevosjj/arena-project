@@ -25,11 +25,11 @@ execute if score @s ap.powerup.berserk_timer matches 1.. run function arenaproje
 execute if score @s ap.powerup.ice_timer matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.powerup.ice_timer",atlas:"items",sprite:"item/snowball",color:"#b5e8a0"}
 execute if score @s ap.end_teleport.counter matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.end_teleport.counter",atlas:"gui",sprite:"mob_effect/speed",color:"#b5e8a0"}
 
-# Abilità attive
+# Abilità attive (Armatura cactus: icona, secondi, danni accumulati)
 execute if entity @s[tag=portal.active] run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.duration.support",atlas:"items",sprite:"item/clock_00",color:"#b5e8a0"}
 execute if entity @s[tag=slime_punch.active] run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.duration.utility",atlas:"items",sprite:"item/slime_ball",color:"#b5e8a0"}
-execute if entity @s[tag=cactus_armor.active] run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.cactus.time",atlas:"items",sprite:"item/clock_00",color:"#b5e8a0"}
-execute if entity @s[tag=cactus_armor.active] run data modify storage arenaproject:game_memory bar.effects.extra append value {text:"",extra:[{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/cactus_side"},{text:" "},{score:{name:"@s",objective:"ap.cactus.spines"},color:"#7ec850",shadow_color:-11184811},{text:" "}]}
+execute if entity @s[tag=cactus_armor.active] run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.cactus.time",atlas:"blocks",sprite:"block/cactus_side",color:"#b5e8a0"}
+execute if entity @s[tag=cactus_armor.active] run data modify storage arenaproject:game_memory bar.effects.extra append value {text:"",extra:[{score:{name:"@s",objective:"ap.cactus.spines"},color:"#7ec850",shadow_color:-11184811},{text:" "}]}
 
 # Cariche
 execute if entity @s[tag=crimson_fangs.active] run function arenaproject:health/auxiliary/actionbar_charges {type:"offensive",objective:"ap.counter.offensive",color:"#dc143c"}

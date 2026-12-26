@@ -13,6 +13,9 @@
 # Già stordito per un tempo uguale o maggiore
 $execute if score @s ap.effect.stunned matches $(duration).. run return 0
 
+# Paperelle (solo se non ci sono già)
+execute unless score @s ap.effect.stunned matches 0.. at @s run function arenaproject:effects/stun/ducks/start
+
 $scoreboard players set @s ap.effect.stunned $(duration)
 
 attribute @s minecraft:movement_speed modifier add arenaproject:effect/stunned -1 add_multiplied_total

@@ -18,10 +18,10 @@ execute if stopwatch arenaproject:map/opening 5.. run function arenaproject:matc
 # Check overtime DINAMICO
 execute if stopwatch arenaproject:match/overtime 0.. run function arenaproject:match/overtime/check with storage arenaproject:match_data mode
 
-# Potenziamenti: attesa -> anteprima (powerupWarning) -> in campo (5s) -> attesa
+# Potenziamenti: attesa -> anteprima (powerupWarning) -> in campo (powerupDuration) -> attesa
 execute if stopwatch arenaproject:powerup/cycle 0.. run function arenaproject:powerup/logic/cycle with storage arenaproject:match_data mode
 execute if stopwatch arenaproject:powerup/incoming 0.. run function arenaproject:powerup/logic/preview with storage arenaproject:match_data mode
-execute if stopwatch arenaproject:powerup/life 5.. run function arenaproject:powerup/logic/despawn
+execute if stopwatch arenaproject:powerup/life 0.. run function arenaproject:powerup/logic/life with storage arenaproject:match_data mode
 
 # Festeggiamenti: un fuoco d'artificio ogni 10 tick attorno a ogni vincitore del round
 execute if stopwatch arenaproject:match/round_break 0.. as @a[tag=round.winner] if predicate {"type":"minecraft:entity_properties","entity":"this","predicate":{"minecraft:periodic_tick":10}} at @s run function arenaproject:match/fireworks/launch

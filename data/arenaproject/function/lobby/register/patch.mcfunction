@@ -35,15 +35,82 @@ data modify storage nevlobby:games list[-1].patches set value [\
             "Custom: ora puoi scegliere anche le vite, da 1 a 5."\
         ]},\
         {name:"Bilanciamento", lines:[\
+            {title:"Generale"},\
+            {name:"Danni puri", type:"buff", text:"ora l'overtime li aumenta. Il Danno Anello resta escluso."},\
+            {name:"Anello", note:"Si creavano situazioni di imbarazzo quando due nemici restavano in zona su due piani diversi, dove non conveniva affatto attaccarsi a vicenda.", changes:[\
+                {type:"rework", text:"si restringe il 50% più velocemente"},\
+                {type:"rework", text:"dimensione finale 3x3 → 0x0"},\
+                {type:"rework", text:"una volta chiuso, il Danno Anello diventa letale"}\
+            ]},\
+            {name:"Pozioni", note:"Una permanenza più lunga dà ai giocatori più tempo per prenderle in caso di ritardi.", changes:[\
+                {type:"buff", text:"permanenza nell'arena 5 → 10 secondi"}\
+            ]},\
+            {name:"Pozione del Ringiovanimento", note:"Il nerf generale alle cure include anche il ringiovanimento.", changes:[\
+                {type:"nerf", text:"cura rigenerativa 200 → 100 HP"},\
+                {type:"nerf", text:"barriera 100 → 50 HP"}\
+            ]},\
             {title:"Abilità"},\
-            {name:"Sputo di seppia", changes:[\
+            {name:"Sputo di seppia", note:"Questi cambiamenti puntano a rendere lo Sputo di seppia più rapido da usare e più affidabile nella mira. La deviazione sembra un nerf, e così l'abbiamo segnata, ma da vicino dovrebbe aiutare molto a prendere i bersagli.", changes:[\
                 {type:"buff", text:"gittata 6 → 8 blocchi"},\
                 {type:"nerf", text:"deviazione 5° → 12°"},\
                 {type:"buff", text:"tempo di carica 0,4 → 0,2 secondi"},\
                 {text:"Grafica meno invasiva."}\
             ]},\
-            {name:"Tornado", changes:[\
+            {name:"Tornado", note:"Il costo sale per renderlo leggermente meno disponibile e non farlo spammare, la velocità serve a renderlo più dinamico.", changes:[\
+                {type:"buff", text:"velocità 1 → 2 blocchi al secondo"},\
+                {type:"nerf", text:"costo 75 → 80 XP"},\
                 {text:"Grafica meno invasiva."}\
+            ]},\
+            {name:"Orda di mucche", note:"La seconda pecora nera, dopo Sputo di seppia: si evitava molto facilmente e aveva effetti molto piccoli. Dovrebbe restare sempre evitabile, ma una volta usata bisogna pensare in fretta. L'aumento della ricarica serve a compensare.", changes:[\
+                {type:"nerf", text:"ricarica 36 → 40 secondi"},\
+                {type:"buff", text:"mucche 5 → 7"},\
+                {type:"buff", text:"danni 20 → 25 per mucca"},\
+                {type:"buff", text:"crescita dopo 1,5 → 0,5 secondi"},\
+                {type:"nerf", text:"velocità da piccole 2 → 1 blocco al secondo"},\
+                {type:"buff", text:"velocità da adulte 6,4 → 9 blocchi al secondo"},\
+                {type:"buff", text:"salgono scale, lastre e blocchi alti fino a 1 blocco invece di esplodere"},\
+                {type:"nerf", text:"evocazioni nemiche: distruzione istantanea → danni doppi"},\
+                {text:"Passi meno rumorosi."}\
+            ]},\
+            {name:"Abilità di supporto", note:"Nerf globale a ricariche e potenza delle abilità di supporto, per diminuire il TTK e legare la loro attivazione a momenti chiave più che all'istinto: finora l'overtime c'era quasi sempre.", changes:[\
+                {text:"Ricariche più lunghe per tutte e cure riviste."}\
+            ]},\
+            {name:"Mela dorata", note:"La Mela era fin troppo forte: veniva usata ogni volta che era pronta, senza incentivi a usarla in modo intelligente. Un rework è dietro le quinte, per ora la si tiene a bada così.", changes:[\
+                {type:"nerf", text:"ricarica 25 → 45 secondi"},\
+                {type:"nerf", text:"cura rigenerativa 250 → 180 HP"}\
+            ]},\
+            {name:"Distributore rigenerativo", note:"Per design il distributore dev'essere l'abilità che cura più di tutte, perché deve punire chi lo ignora. Però le cure erano lente e rallentavano la partita in una sola zona. Ora la sua distruzione è legata ad HP normali, con una difesa extra per non farlo distruggere in un colpo, per esempio, da Respiro congelante. Il nerf al raggio aggiunge un counterplay: allontanare chi lo usa.", changes:[\
+                {type:"nerf", text:"ricarica 20 → 50 secondi"},\
+                {type:"nerf", text:"cura per proiettile 80 → 60 HP"},\
+                {type:"rework", text:"salute 7 colpi → 60 HP, con il 50% di difesa dai danni abilità"},\
+                {type:"buff", text:"uno sparo ogni 2,5 → 1,5 secondi"},\
+                {type:"nerf", text:"durata 10 → 6 secondi"},\
+                {type:"nerf", text:"raggio di mira 7 → 3 blocchi"}\
+            ]},\
+            {name:"Catena vampirica", note:"Piccolo nerf da tenere d'occhio.", changes:[\
+                {type:"nerf", text:"ricarica 20 → 40 secondi"},\
+                {type:"nerf", text:"raggio della catena 10 → 9 blocchi"},\
+                {type:"nerf", text:"cura 50% → 40% del danno"}\
+            ]},\
+            {name:"Scudo osseo", note:"Un grosso cambiamento di Scudo osseo è in arrivo. Per ora mi limito a questo.", changes:[\
+                {type:"nerf", text:"ricarica 30 → 36 secondi"}\
+            ]},\
+            {name:"Portale", note:"È l'unica abilità di supporto di movimento disponibile: la rendo più affidabile per curarsi in meno tempo, ma la ricarica va adattata.", changes:[\
+                {type:"nerf", text:"ricarica 26 → 42 secondi"},\
+                {type:"nerf", text:"durata 10 → 8 secondi"},\
+                {type:"buff", text:"cura 20 → 30 HP per ogni secondo di apertura"}\
+            ]},\
+            {name:"Ragno madre", note:"Il ragno fa meno danni di quanto mi aspettassi. È in progettazione una meccanica extra, che si spera possa risolvere il problema del blocco dietro i muri.", changes:[\
+                {type:"buff", text:"ricarica 75 → 70 secondi"},\
+                {type:"buff", text:"danni del ragno madre 18 → 24"},\
+                {type:"buff", text:"danni dei ragnetti 6 → 8"}\
+            ]},\
+            {name:"Uovo di fenice", note:"La ricarica diminuisce per adattarsi al nuovo TTK, prevedendo un'attivazione anticipata. Il debuff era troppo punitivo: ti rendeva fragilissimo e poco pericoloso per troppo tempo. Il nuovo piazzamento e gli HP potrebbero creare situazioni interessanti.", changes:[\
+                {type:"buff", text:"ricarica 90 → 80 secondi"},\
+                {type:"rework", text:"nasce 8 blocchi davanti a te e si ferma contro i muri. Tenendolo in mano vedi dove apparirà"},\
+                {type:"buff", text:"Debolezza alla rinascita 80% per 7 secondi → 25% per 5 secondi"},\
+                {type:"rework", text:"salute dell'uovo 18 colpi → 250 HP"},\
+                {type:"buff", text:"vita alla rinascita 10% → 15% (300 HP)"}\
             ]},\
             {name:"Armatura cactus", changes:[\
                 {text:"Nuovo aspetto: l'armatura diventa verde e due cactus ti seguono, crescendo con i danni accumulati."}\
@@ -54,6 +121,8 @@ data modify storage nevlobby:games list[-1].patches set value [\
             "Parole di stato: STORDITO, IMMOBILIZZATO e ASSORBITO appaiono sopra la testa di chi li subisce.",\
             "Raggio delle abilità: il cerchio a terra ora è verde per la squadra di chi la usa e rosso per i nemici.",\
             "Riepilogo alla morte: in chat leggi chi ti ha ucciso, con cosa e quanti danni hai subito nel round. Premi [Analisi] per vedere tutte le fonti.",\
+            "Stordimento: al posto delle particelle, 5 paperelle girano intorno alla testa.",\
+            "Armatura cactus: sopra la barra degli oggetti un solo cactus, con i secondi rimasti e i danni accumulati. Prima l'orologio si confondeva con il Portale.",\
             "Danno Anello: nuovo suono quando colpisce.",\
             "Teletrasporto dell'End: tenendolo in mano vedi dove arriverai. Il cerchio è rosso se la strada è bloccata."\
         ]},\

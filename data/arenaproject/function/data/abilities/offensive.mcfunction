@@ -120,12 +120,12 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
             abilityEffect:"damage"\
         },\
         technical: {\
-            cost:75,\
+            cost:80,\
             duration:80,\
             power:20,\
             interval:10,\
             range:3f,\
-            speed:0.05f,\
+            speed:0.1f,\
             deflectOffset:30\
         },\
         display: {\
@@ -143,11 +143,11 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
                 "Segue il terreno e si ferma contro i muri"\
             ],\
             stats:[\
-                {label:"Costo",value:"75 XP"},\
+                {label:"Costo",value:"80 XP"},\
                 {label:"Danno",value:"20 ogni 0,5 secondi"},\
                 {label:"Durata",value:"4 secondi"},\
                 {label:"Raggio",value:"3 blocchi"},\
-                {label:"Velocità",value:"1 blocco al secondo"}\
+                {label:"Velocità",value:"2 blocchi al secondo"}\
             ]\
         }\
     },\
