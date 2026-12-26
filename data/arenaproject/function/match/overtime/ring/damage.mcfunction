@@ -4,13 +4,12 @@
 ## Un colpo del Danno Anello: ringDamage% della vita attuale,    ##
 ## minimo ringDamageMin (provider                                ##
 ## arenaproject:match/overtime/ring/damage). Non uccide: la vita ##
-## resta almeno a 1. Suoni: puntura e danno del giocatore        ##
-## a pitch 0.8, a volume 1 per tutti i giocatori vicini          ##
+## resta almeno a 1. Suono: vex ferito,                          ##
+## sentito da tutti i giocatori vicini                           ##
 ###################################################################
 
-# Feedback: puntura e danno del giocatore, sentiti da tutti i giocatori vicini
-playsound entity.puffer_fish.sting player @a ~ ~ ~ 1 1
-playsound entity.player.hurt player @a ~ ~ ~ 1 0.8
+# Feedback, sentito da tutti i giocatori vicini
+playsound entity.vex.hurt player @a ~ ~ ~ 1 1
 
 # Riduzione vita
 execute store result score @s ap.temp run compute entity @s integer arenaproject:match/overtime/ring/damage

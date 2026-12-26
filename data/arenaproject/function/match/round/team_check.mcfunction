@@ -34,3 +34,6 @@ tag @a[tag=in_game] add round.loser
 execute as @a[tag=in_game] if score @s ap.teamID = #alive ap.temp run tag @s add round.winner
 tag @a[tag=round.winner] remove round.loser
 scoreboard players reset #alive ap.temp
+
+# Cielo: lampo se era l'ultimo colpo della partita
+execute as @a[tag=in_game,tag=round.loser] run function arenaproject:sky/last_hit

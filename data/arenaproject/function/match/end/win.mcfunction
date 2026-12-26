@@ -16,6 +16,9 @@ execute if data storage arenaproject:lobby match as @a[tag=game.winner,limit=1] 
 # Ferma l'overtime
 function arenaproject:match/overtime/stop
 
+# Cielo: lampo e oro, se non è già partito con l'ultimo colpo
+function arenaproject:sky/victory
+
 # Ferma i potenziamenti (e i berserk attivi)
 function arenaproject:powerup/logic/clean
 

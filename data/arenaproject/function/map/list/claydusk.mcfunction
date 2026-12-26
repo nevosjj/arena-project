@@ -6,4 +6,4 @@
 
 place template arenaproject:map/claydusk -24 20 -24 none none
 
-time of arenaproject:sky set 12100
+function arenaproject:sky/open {open:1000000,normal:1000060,overtime:1400000,calm:1800000}

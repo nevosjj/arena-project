@@ -23,6 +23,14 @@
 data modify storage nevlobby:games list[-1].patches set value [\
 {update:"big_beasts_1_1",\
     sections:[\
+        {name:"Nuovi contenuti", lines:[\
+            {title:"Atmosfera"},\
+            "Le partite si giocano in una dimensione tutta loro.",\
+            {name:"Cieli delle mappe", type:"new", text:"ogni mappa ha il suo. Claydusk è sempre al tramonto, Oshanbridges è avvolta da una foschia marina."},\
+            {name:"Cielo dell'overtime", type:"new", text:"il cielo diventa rosso e l'aria si riempie di polvere."},\
+            {name:"Presentazione sotto le stelle", type:"new", text:"le squadre si presentano di notte, poi il cielo si apre sulla mappa."},\
+            {name:"Cielo della vittoria", type:"new", text:"un lampo all'ultimo colpo della partita, poi il cielo diventa dorato."}\
+        ]},\
         {name:"Modalità", lines:[\
             "Custom: ora puoi scegliere anche le vite, da 1 a 5."\
         ]},\
@@ -45,7 +53,8 @@ data modify storage nevlobby:games list[-1].patches set value [\
             "Nome dell'abilità: quando usi un'abilità, il suo nome appare sopra di te, del colore della sua tipologia, e svanisce salendo.",\
             "Parole di stato: STORDITO, IMMOBILIZZATO e ASSORBITO appaiono sopra la testa di chi li subisce.",\
             "Raggio delle abilità: il cerchio a terra ora è verde per la squadra di chi la usa e rosso per i nemici.",\
-            "Riepilogo alla morte: in chat leggi chi ti ha ucciso, con cosa e quanti danni hai subito nel round. Premi [Analisi] per vedere tutte le fonti."\
+            "Riepilogo alla morte: in chat leggi chi ti ha ucciso, con cosa e quanti danni hai subito nel round. Premi [Analisi] per vedere tutte le fonti.",\
+            "Danno Anello: nuovo suono quando colpisce."\
         ]}\
     ]},\
 {update:"big_beasts_1_0",\

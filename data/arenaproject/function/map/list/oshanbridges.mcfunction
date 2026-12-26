@@ -6,4 +6,4 @@
 
 place template arenaproject:map/oshanbridges -24 20 -24 none none
 
-time of arenaproject:sky set 1000
+function arenaproject:sky/open {open:2000000,normal:2000060,overtime:2400000,calm:2800000}

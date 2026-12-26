@@ -39,6 +39,9 @@ bossbar set arenaproject:match/timer visible true
 
 # Rimozione overtime (stopwatch, punteggi e testo, nel caso fosse scattato durante la pausa)
 function arenaproject:match/overtime/stop
+
+# Cielo della mappa
+function arenaproject:sky/normal with storage arenaproject:sky map
 stopwatch remove arenaproject:match/round_break
 
 # Fuochi d'artificio dei festeggiamenti ancora in volo (non devono esplodere vicino a nessuno)

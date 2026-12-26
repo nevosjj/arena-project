@@ -22,6 +22,9 @@ function arenaproject:match/display/overtime with storage arenaproject:match_dat
 # Anello
 function arenaproject:match/overtime/ring/start
 
+# Cielo: rosso, con la polvere nell'aria
+function arenaproject:sky/overtime/start with storage arenaproject:sky map
+
 # Aumento danno
 $scoreboard players add #overtime ap.multiplier $(overtimeDamage)
 

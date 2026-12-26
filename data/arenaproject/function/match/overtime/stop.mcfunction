@@ -14,6 +14,9 @@ stopwatch remove arenaproject:match/overtime
 # Anello
 function arenaproject:match/overtime/ring/stop
 
+# Cielo
+function arenaproject:sky/overtime/stop with storage arenaproject:sky map
+
 # Resetta il punteggio di overtime
 scoreboard players reset #overtime
 
