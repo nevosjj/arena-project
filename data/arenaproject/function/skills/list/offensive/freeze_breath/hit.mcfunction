@@ -1,6 +1,7 @@
 #######################################################################
 ## Chiamata da arenaproject:skills/list/offensive/freeze_breath/step ##
-## Esecutore: il bersaglio | Posizione: il marker                    ##
+## || setup (da vicinissimo)                                         ##
+## Esecutore: il bersaglio                                           ##
 ## Togliendo target.selected ogni bersaglio viene colpito una volta. ##
 #######################################################################
 

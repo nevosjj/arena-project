@@ -31,6 +31,7 @@ scoreboard players reset @s ap.portal.hold
 
 ## Zanne cremisi (la fonte dei colpi la toglie macro_tags)
 tag @s remove crimson_fangs.active
+scoreboard players reset @s ap.melody.fangs
 scoreboard players reset @s ap.counter.offensive
 scoreboard players reset @s ap.duration.offensive
 attribute @s minecraft:movement_speed modifier remove arenaproject:crimson_fangs/speed

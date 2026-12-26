@@ -50,6 +50,10 @@ data modify storage nevlobby:games list[-1].patches set value [\
                 {type:"nerf", text:"barriera 100 → 50 HP"}\
             ]},\
             {title:"Abilità"},\
+            {name:"Zanne cremisi", changes:[\
+                {type:"buff", text:"il danno extra colpisce anche le evocazioni, consumando una carica"},\
+                {text:"Revisione visiva e sonora: le zanne si aprono in una curva ampia, a sinistra o a destra, e l'attivazione ha un suono più corto."}\
+            ]},\
             {name:"Sputo di seppia", note:"Questi cambiamenti puntano a rendere lo Sputo di seppia più rapido da usare e più affidabile nella mira. La deviazione sembra un nerf, e così l'abbiamo segnata, ma da vicino dovrebbe aiutare molto a prendere i bersagli.", changes:[\
                 {type:"buff", text:"gittata 6 → 8 blocchi"},\
                 {type:"nerf", text:"deviazione 5° → 12°"},\
@@ -128,7 +132,8 @@ data modify storage nevlobby:games list[-1].patches set value [\
         ]},\
         {name:"Bugfix", lines:[\
             "Teletrasporto dell'End: non si blocca più quando guardi verso il basso o sei sulle scale. Ora scivola lungo il pavimento e sale i gradini.",\
-            "Pozioni: non vengono più annunciate se l'overtime le farebbe sparire prima del tempo."\
+            "Pozioni: non vengono più annunciate se l'overtime le farebbe sparire prima del tempo.",\
+            "Respiro congelante: ora colpisce anche i nemici molto vicini."\
         ]}\
     ]},\
 {update:"big_beasts_1_0",\

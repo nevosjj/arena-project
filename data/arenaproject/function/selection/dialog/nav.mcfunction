@@ -7,7 +7,9 @@
 ## è un dialog (release)                               ##
 #########################################################
 
+function nevlobby:api/stalk_click {objective:"ap.selection.nav"}
 function arenaproject:selection/dialog/route
+function nevlobby:api/stalk_end
 function arenaproject:selection/dialog/clean
 scoreboard players reset @s ap.selection.nav
 scoreboard players enable @s[tag=selecting] ap.selection.nav

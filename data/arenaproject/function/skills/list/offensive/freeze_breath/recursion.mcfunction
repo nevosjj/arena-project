@@ -6,6 +6,7 @@
 ##   angolo = startAngle + twist * (k - 1)                                           ##
 ##   x = growth * k * cos(angolo) | y = growth * k * sin(angolo)                     ##
 ##   range = max(minRange, rangeGrowth * k)                                          ##
+##   (danno: prima un cilindro di raggio minRange, poi il cono. Le particelle no)    ##
 #######################################################################################
 
 # Passo attuale

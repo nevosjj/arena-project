@@ -28,6 +28,14 @@ tp @s ~ ~ ~ ~ ~
 data modify entity @s data.range set compute default float arenaproject:skills/freeze_breath/select_range
 function arenaproject:skills/auxiliary/targeting/select_enemies with entity @s data
 
+# Via chi sta alle spalle del caster, oltre 0,7 blocchi
+    # Una sfera enorme centrata dietro fa da semispazio. Rotazione solo orizzontale: vale anche guardando in alto o in basso
+execute rotated ~ 0 positioned ^ ^ ^-50 run tag @e[tag=target.selected,distance=..49.3] remove target.selected
+
+# Da vicinissimo: chi tocca con la hitbox un cubo di 1,8 blocchi intorno al caster, appena più avanti
+    # I passi misurano la distanza dai piedi: da soli mancano chi è addosso ma più in alto o più in basso (salti, gradini)
+execute rotated ~ 0 positioned ^ ^ ^0.3 positioned ~-0.9 ~-0.9 ~-0.9 as @e[tag=target.selected,dx=0.8,dy=0.8,dz=0.8] run function arenaproject:skills/list/offensive/freeze_breath/hit
+
 # Ricorsione
 execute at @s run function arenaproject:skills/list/offensive/freeze_breath/recursion
 

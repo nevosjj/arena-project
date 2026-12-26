@@ -1,10 +1,11 @@
-###################################################################
-## Chiamata da arenaproject:health/auxiliary/attack_hurt         ##
-## Esecutore: la vittima | attaccante: damage.dealer             ##
-## Dopo il corpo a corpo: il colpo consuma una carica e infligge ##
-## danno abilità (power). La zanna ha una linea per ogni carica  ##
-## che l'attaccante aveva prima del colpo                        ##
-###################################################################
+#########################################################################
+## Chiamata da arenaproject:health/auxiliary/attack_hurt || summon_hit ##
+## Esecutore: la vittima (giocatore o evocazione)                      ##
+## Attaccante: damage.dealer                                           ##
+## Dopo il corpo a corpo: il colpo consuma una carica e infligge       ##
+## danno abilità (power). La zanna ha una linea per ogni carica        ##
+## che l'attaccante aveva prima del colpo                              ##
+#########################################################################
 
 # Linee della zanna e fonte del danno
 execute store result storage arenaproject:game_memory fangs.n int 1 run scoreboard players get @a[tag=damage.dealer,limit=1] ap.counter.offensive

@@ -7,6 +7,7 @@
 
 scoreboard players reset @s ap.counter.offensive
 scoreboard players reset @s ap.duration.offensive
+scoreboard players reset @s ap.melody.fangs
 tag @s remove crimson_fangs.active
 
 # Portata normale della spada

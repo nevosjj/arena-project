@@ -23,7 +23,7 @@ data modify storage arenaproject:game_memory bezier.p2.y set compute default flo
 data modify storage arenaproject:game_memory bezier.p2.z set compute default float arenaproject:skills/crimson_fangs/p2_z
 
 # Curva: t = tStart + i * tStep, per i da 0 a points-1
-data modify storage arenaproject:game_memory bezier merge value {i:0,points:20,tStart:0.025f,tStep:0.05f}
+data modify storage arenaproject:game_memory bezier merge value {i:0,points:32,tStart:0.015625f,tStep:0.03125f}
 function arenaproject:skills/list/offensive/crimson_fangs/visual/curve
 
 # Linea successiva

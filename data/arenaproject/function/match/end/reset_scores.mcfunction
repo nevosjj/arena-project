@@ -226,6 +226,7 @@ scoreboard players reset * ap.pref.low_at
 
 # Melodie degli avvisi
 scoreboard players reset * ap.melody.util
+scoreboard players reset * ap.melody.fangs
 scoreboard players reset * ap.melody.supp
 scoreboard players reset * ap.melody.ult
 scoreboard players reset * ap.melody.low

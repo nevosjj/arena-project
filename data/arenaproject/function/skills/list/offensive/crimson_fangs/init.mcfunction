@@ -7,8 +7,8 @@
 #####################################################################
 
 # Feedback
-playsound minecraft:entity.evoker.prepare_attack voice @a ~ ~ ~ 0.7 1.3
-playsound minecraft:entity.wolf.growl voice @a ~ ~ ~ 0.5 0.6
+playsound minecraft:block.note_block.bass voice @a ~ ~ ~ 1 0.841
+scoreboard players set @s ap.melody.fangs 0
 particle dust_color_transition{from_color:[0.863,0.078,0.235],to_color:[0.25,0.25,0.25],scale:1.2} ~ ~1 ~ 0.4 0.5 0.4 0 25 force
 particle smoke ~ ~1 ~ 0.3 0.4 0.3 0.02 15 force
 

@@ -7,6 +7,23 @@
       "path": "fangs.v2.y",
       "fallback": 0
     },
-    1.2
+    1.2,
+    {
+      "type": "minecraft:mul",
+      "inputs": [
+        {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "fangs.k",
+          "fallback": 0
+        },
+        {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "fangs.w2",
+          "fallback": 0
+        }
+      ]
+    }
   ]
 }

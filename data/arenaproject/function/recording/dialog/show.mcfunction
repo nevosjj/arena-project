@@ -7,4 +7,5 @@
 ##########################################################
 
 $dialog show @s $(dialog)
+function nevlobby:api/stalk_page {storage:"arenaproject:recording_view",path:"dialog"}
 function arenaproject:recording/dialog/clean

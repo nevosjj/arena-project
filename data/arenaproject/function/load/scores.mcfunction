@@ -222,6 +222,7 @@ scoreboard objectives add ap.pref.low_at dummy
 
 # Melodie degli avvisi (arenaproject:melody/*): tick di ognuna, vita bassa già suonata, rinascita
 scoreboard objectives add ap.melody.util dummy
+scoreboard objectives add ap.melody.fangs dummy
 scoreboard objectives add ap.melody.supp dummy
 scoreboard objectives add ap.melody.ult dummy
 scoreboard objectives add ap.melody.low dummy
