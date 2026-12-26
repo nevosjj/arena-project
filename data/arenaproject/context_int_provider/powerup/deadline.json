@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:sub",
+  "left": { "type": "minecraft:storage", "storage": "arenaproject:match_data", "path": "mode.overtime", "fallback": 120 },
+  "right": {
+    "type": "minecraft:add",
+    "inputs": [
+      { "type": "minecraft:storage", "storage": "arenaproject:match_data", "path": "mode.powerupWarning", "fallback": 10 },
+      5
+    ]
+  }
+}

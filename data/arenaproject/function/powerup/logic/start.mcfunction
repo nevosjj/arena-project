@@ -13,6 +13,10 @@
 # (powerupTimer = secondi tra la fine di un potenziamento e la comparsa del successivo)
 data modify storage arenaproject:match_data mode.powerupWait set compute default integer arenaproject:powerup/wait
 
+# Ultimo secondo del round in cui si può annunciare: overtime - powerupWarning - permanenza
+# (i 5s di permanenza sono scritti in powerup/deadline e in tick/match_stopwatches: vanno cambiati insieme)
+data modify storage arenaproject:match_data mode.powerupDeadline set compute default integer arenaproject:powerup/deadline
+
 # Conto alla rovescia dell'anteprima: powerupWarning - 3, - 2, - 1
 data modify storage arenaproject:match_data mode.powerupCountdown1 set compute default integer arenaproject:powerup/countdown/1
 data modify storage arenaproject:match_data mode.powerupCountdown2 set compute default integer arenaproject:powerup/countdown/2
