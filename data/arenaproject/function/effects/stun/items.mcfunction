@@ -1,13 +1,13 @@
 ###############################################################
 ## Chiamata da arenaproject:effects/stun/apply || tick       ##
 ## Esecutore: il giocatore stordito, in combattimento        ##
-## Una patata in ogni slot della hotbar. Gli oggetti veri    ##
+## Un uovo in ogni slot della hotbar. Gli oggetti veri       ##
 ## restano nelle copie dell'ender chest (slots/save): se nel ##
 ## frattempo una ricarica finisce, si aggiorna la copia e    ##
 ## qui si ricopre lo slot. Li rimette effects/stun/end       ##
 ###############################################################
 
-# Patate buttate o passate nella mano sinistra
+# Uova buttate o passate nella mano sinistra
 execute at @s as @e[type=item,distance=..16] if items entity @s contents *[custom_data~{ap_stun:1b}] run kill @s
 execute if items entity @s weapon.offhand * run item replace entity @s weapon.offhand with air
 

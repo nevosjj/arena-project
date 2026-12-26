@@ -1,0 +1,79 @@
+{
+	"type": "minecraft:min",
+	"inputs": [
+		{
+			"type": "minecraft:max",
+			"inputs": [
+				{
+					"type": "minecraft:div",
+					"left": {
+						"type": "minecraft:add",
+						"inputs": [
+							{
+								"type": "minecraft:storage",
+								"storage": "arenaproject:game_memory",
+								"path": "ring.w0",
+								"fallback": 0
+							},
+							124
+						]
+					},
+					"right": 75
+				},
+				{
+					"type": "minecraft:div",
+					"left": {
+						"type": "minecraft:add",
+						"inputs": [
+							{
+								"type": "minecraft:storage",
+								"storage": "arenaproject:game_memory",
+								"path": "ring.e0",
+								"fallback": 0
+							},
+							24
+						]
+					},
+					"right": 75
+				}
+			]
+		},
+		{
+			"type": "minecraft:max",
+			"inputs": [
+				{
+					"type": "minecraft:div",
+					"left": {
+						"type": "minecraft:add",
+						"inputs": [
+							{
+								"type": "minecraft:storage",
+								"storage": "arenaproject:game_memory",
+								"path": "ring.n0",
+								"fallback": 0
+							},
+							124
+						]
+					},
+					"right": 75
+				},
+				{
+					"type": "minecraft:div",
+					"left": {
+						"type": "minecraft:add",
+						"inputs": [
+							{
+								"type": "minecraft:storage",
+								"storage": "arenaproject:game_memory",
+								"path": "ring.s0",
+								"fallback": 0
+							},
+							24
+						]
+					},
+					"right": 75
+				}
+			]
+		}
+	]
+}

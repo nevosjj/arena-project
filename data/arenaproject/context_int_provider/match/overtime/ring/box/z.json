@@ -1,7 +1,11 @@
 {
-  "type": "minecraft:max",
-  "inputs": [
-    0,
-    { "type": "minecraft:sub", "left": "arenaproject:match/overtime/ring/size/z", "right": 4 }
-  ]
+	"type": "minecraft:max",
+	"inputs": [
+		0,
+		{
+			"type": "minecraft:sub",
+			"left": "arenaproject:match/overtime/ring/size/z",
+			"right": 100
+		}
+	]
 }

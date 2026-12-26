@@ -1,21 +1,21 @@
 {
-  "type": "minecraft:mul",
-  "inputs": [
-    {
-      "type": "minecraft:sub",
-      "left": {
-        "type": "minecraft:storage",
-        "storage": "arenaproject:game_memory",
-        "path": "ring.z2",
-        "fallback": 0
-      },
-      "right": {
-        "type": "minecraft:storage",
-        "storage": "arenaproject:game_memory",
-        "path": "ring.z",
-        "fallback": 0
-      }
-    },
-    4
-  ]
+	"type": "minecraft:mul",
+	"inputs": [
+		{
+			"type": "minecraft:sub",
+			"left": {
+				"type": "minecraft:storage",
+				"storage": "arenaproject:game_memory",
+				"path": "ring.z2",
+				"fallback": 0
+			},
+			"right": {
+				"type": "minecraft:storage",
+				"storage": "arenaproject:game_memory",
+				"path": "ring.z",
+				"fallback": 0
+			}
+		},
+		100
+	]
 }

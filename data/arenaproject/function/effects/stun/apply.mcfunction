@@ -5,7 +5,7 @@
 ## Esecutore: il giocatore colpito                          ##
 ## Macro: duration (tick)                                   ##
 ## Stordimento: niente movimento, attacchi né abilità (al   ##
-## posto degli oggetti ci sono patate velenose). Le abilità ##
+## posto degli oggetti ci sono uova di pollo). Le abilità   ##
 ## già attive continuano. Se ce n'è già uno, vale la durata ##
 ## più lunga                                                ##
 ##############################################################
@@ -26,5 +26,5 @@ execute if entity @s[tag=energy.activated] run function arenaproject:effects/stu
 
 # Feedback
 execute at @s run playsound minecraft:item.trident.return voice @a ~ ~ ~ 2 0.8
-execute at @s run function arenaproject:head_text/status {id:"stunned",text:"STORDITO",color:"#C62828",background:-1325412910}
+execute at @s run function arenaproject:head_text/status {id:"stunned",text:"STORDITO",color:"#C62828"}
 function arenaproject:health/auxiliary/actionbar

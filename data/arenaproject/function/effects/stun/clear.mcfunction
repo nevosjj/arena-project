@@ -2,7 +2,7 @@
 ## Chiamata da arenaproject:effects/stun/end ||          ##
 ## arenaproject:match/clean/skill_state                  ##
 ## Esecutore: il giocatore                               ##
-## Toglie durata, modificatori e patate, senza rimettere ##
+## Toglie durata, modificatori e uova, senza rimettere   ##
 ## gli oggetti                                           ##
 ###########################################################
 

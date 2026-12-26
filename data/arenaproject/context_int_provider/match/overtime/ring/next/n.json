@@ -1,16 +1,41 @@
 {
-  "type": "minecraft:max",
-  "inputs": [
-    -2,
-    {
-      "type": "minecraft:sub",
-      "left": {
-        "type": "minecraft:storage",
-        "storage": "arenaproject:game_memory",
-        "path": "ring.n",
-        "fallback": 0
-      },
-      "right": 3
-    }
-  ]
+	"type": "minecraft:sub",
+	"left": {
+		"type": "minecraft:storage",
+		"storage": "arenaproject:game_memory",
+		"path": "ring.n0",
+		"fallback": 0
+	},
+	"right": {
+		"type": "minecraft:div",
+		"left": {
+			"type": "minecraft:mul",
+			"inputs": [
+				{
+					"type": "minecraft:add",
+					"inputs": [
+						{
+							"type": "minecraft:storage",
+							"storage": "arenaproject:game_memory",
+							"path": "ring.n0",
+							"fallback": 0
+						},
+						50
+					]
+				},
+				{
+					"type": "minecraft:storage",
+					"storage": "arenaproject:game_memory",
+					"path": "ring.step",
+					"fallback": 0
+				}
+			]
+		},
+		"right": {
+			"type": "minecraft:storage",
+			"storage": "arenaproject:game_memory",
+			"path": "ring.steps",
+			"fallback": 1
+		}
+	}
 }

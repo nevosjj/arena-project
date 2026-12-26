@@ -21,6 +21,6 @@ $data modify storage arenaproject:game_memory glass.slot set value $(slot)
 function arenaproject:skills/cooldowns/glass_count with storage arenaproject:game_memory glass
 data remove storage arenaproject:game_memory glass
 
-# Da storditi la hotbar ha le patate: la copia la rimette arenaproject:effects/stun/end
+# Da storditi la hotbar ha le uova: la copia la rimette arenaproject:effects/stun/end
 execute if score @s ap.effect.stunned matches 0.. run return 0
 $function arenaproject:skills/auxiliary/slots/fix {slot:$(slot),type:"$(type)"}

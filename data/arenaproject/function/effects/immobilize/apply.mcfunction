@@ -19,5 +19,5 @@ attribute @s minecraft:movement_speed modifier add arenaproject:effect/immobiliz
 attribute @s minecraft:jump_strength modifier add arenaproject:effect/immobilized -1 add_multiplied_total
 
 # Feedback
-execute at @s run function arenaproject:head_text/status {id:"immobilized",text:"IMMOBILIZZATO",color:"#7B3FC4",background:-1327378433}
+execute at @s run function arenaproject:head_text/status {id:"immobilized",text:"IMMOBILIZZATO",color:"#7B3FC4"}
 function arenaproject:health/auxiliary/actionbar
