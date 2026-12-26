@@ -17,6 +17,10 @@ execute store result storage arenaproject:game_memory regen.healed int 1 run com
 execute store result score @s ap.poststat.regen_healed run compute entity @s integer arenaproject:health/regen/new_healed_stat
 execute store result score @s ap.poststat.regen_lost run compute entity @s integer arenaproject:health/regen/new_lost_stat
 
+# Riepilogo del round: di chi è questa cura
+execute store result storage arenaproject:game_memory regen.ID int 1 run scoreboard players get @s ap.ID
+function arenaproject:health/recap/regen/pulse with storage arenaproject:game_memory regen
+
 # Cura e consumo della pool
 execute store result score @s ap.stat.current_health run compute entity @s integer arenaproject:health/regen/new_health
 execute store result score @s ap.stat.regeneration_pool run compute entity @s integer arenaproject:health/regen/new_pool

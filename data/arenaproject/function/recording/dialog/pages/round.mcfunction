@@ -2,7 +2,7 @@
 ## Chiamata da arenaproject:recording/dialog/route      ##
 ## Esecutore: il giocatore (score ap.temp)              ##
 ## Round r = nevlobby.rec - 300: durata, vincitore      ##
-## ed eventi in ordine                                  ##
+## ed eventi in ordine, e il pulsante Danni e cure      ##
 ##########################################################
 
 # Round
@@ -13,8 +13,10 @@ data remove storage arenaproject:recording_view round
 function arenaproject:recording/dialog/pages/round_load with storage arenaproject:recording_view args
 execute unless data storage arenaproject:recording_view round run return run function arenaproject:recording/dialog/pages/timeline
 
-function arenaproject:recording/dialog/base/notice
-data modify storage arenaproject:recording_view dialog.action.action.command set value "/trigger nevlobby.rec set 13"
+# Con danni e cure c'è anche il loro pulsante; le partite più vecchie non li hanno
+execute unless data storage arenaproject:recording_view round.recap[0] run function arenaproject:recording/dialog/base/notice
+execute unless data storage arenaproject:recording_view round.recap[0] run data modify storage arenaproject:recording_view dialog.action.action.command set value "/trigger nevlobby.rec set 13"
+execute if data storage arenaproject:recording_view round.recap[0] run function arenaproject:recording/dialog/pages/round_menu
 function arenaproject:recording/dialog/text/number with storage arenaproject:recording_view round
 data modify storage arenaproject:recording_view dialog.title set value [{text:"ʀᴏᴜɴᴅ ",color:"gray"},{text:"",color:"gold",bold:true}]
 data modify storage arenaproject:recording_view dialog.title[1].text set from storage arenaproject:recording_view str

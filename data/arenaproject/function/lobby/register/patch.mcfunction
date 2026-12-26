@@ -122,10 +122,11 @@ data modify storage nevlobby:games list[-1].patches set value [\
         ]},\
         {name:"QOL", lines:[\
             "Nome dell'abilità: quando usi un'abilità, il suo nome appare sopra di te, del colore della sua tipologia, e svanisce salendo.",\
-            "Parole di stato: STORDITO, IMMOBILIZZATO e ASSORBITO appaiono sopra la testa di chi li subisce.",\
+            "Parole di stato: STORDITO, IMMOBILIZZATO e ASSORBITO appaiono sopra la testa di chi li subisce, senza sfondo.",\
             "Raggio delle abilità: il cerchio a terra ora è verde per la squadra di chi la usa e rosso per i nemici.",\
             "Riepilogo alla morte: in chat leggi chi ti ha ucciso, con cosa e quanti danni hai subito nel round. Premi [Analisi] per vedere tutte le fonti.",\
-            "Stordimento: al posto delle particelle, 5 paperelle girano intorno alla testa.",\
+            "Registro partite: in ogni round della timeline, il pulsante \"Danni e cure\" mostra i danni subiti e le cure ricevute da tutti i giocatori, con le fonti.",\
+            "Stordimento: al posto delle particelle, 5 paperelle girano intorno alla testa. Nella hotbar ci sono uova di pollo al posto delle patate velenose.",\
             "Armatura cactus: sopra la barra degli oggetti un solo cactus, con i secondi rimasti e i danni accumulati. Prima l'orologio si confondeva con il Portale.",\
             "Danno Anello: nuovo suono quando colpisce.",\
             "Teletrasporto dell'End: tenendolo in mano vedi dove arriverai. Il cerchio è rosso se la strada è bloccata."\
@@ -133,7 +134,9 @@ data modify storage nevlobby:games list[-1].patches set value [\
         {name:"Bugfix", lines:[\
             "Teletrasporto dell'End: non si blocca più quando guardi verso il basso o sei sulle scale. Ora scivola lungo il pavimento e sale i gradini.",\
             "Pozioni: non vengono più annunciate se l'overtime le farebbe sparire prima del tempo.",\
-            "Respiro congelante: ora colpisce anche i nemici molto vicini."\
+            "Respiro congelante: ora colpisce anche i nemici molto vicini.",\
+            "Overtime: l'anello a volte diventava un corridoio sottile, ora si chiude in modo uniforme da tutti i lati.",\
+            "I numeri di danno, cura e barriera non si spargevano più: ora si spostano di poco, entro 1 blocco."\
         ]}\
     ]},\
 {update:"big_beasts_1_0",\

@@ -14,7 +14,7 @@ playsound block.beacon.power_select player @a ~ ~ ~ 1.5 1.6
 playsound block.amethyst_block.chime player @a ~ ~ ~ 2 1.2
 
 # Cura rigenerativa (si somma alla pool già presente)
-$function arenaproject:health/regeneration/add {power:$(power)}
+$function arenaproject:health/regeneration/add {power:$(power),name:"Pozione del Ringiovanimento",playerName:""}
 
 # Barriera
 $function arenaproject:effects/barrier/apply {amount:$(barrier),duration:$(barrierDuration)}

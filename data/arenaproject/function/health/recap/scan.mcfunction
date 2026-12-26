@@ -1,6 +1,7 @@
 ######################################################################
-## Chiamata da arenaproject:health/recap/rows e da sé stessa        ##
-## Esecutore: il morto. ap.temp = danno più alto finora, ap.temp2 = ##
+## Chiamata da arenaproject:health/recap/rows ||                    ##
+## arenaproject:recording/recap/sort, e da sé stessa                ##
+## Esecutore: un giocatore. ap.temp = danno più alto finora, ap.temp2 = ##
 ## danno della voce scan[0]. La voce più alta finisce in pick       ##
 ######################################################################
 

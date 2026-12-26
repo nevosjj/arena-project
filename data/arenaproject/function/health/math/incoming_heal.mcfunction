@@ -7,6 +7,9 @@ scoreboard players operation @s ap.stat.current_health += @s ap.incoming_heal
 # Accumula cure istantanee ricevute (nette, dopo il limite)
 scoreboard players operation @s ap.poststat.instant_heal_received += @s ap.incoming_heal
 
+# Riepilogo del round (registro partite)
+$execute if score @s ap.incoming_heal matches 1.. run function arenaproject:health/recap/heal/instant {who:"$(playerName)",what:"$(name)"}
+
 # Feedback
 $execute if score @s ap.incoming_heal matches 1.. if score @s ap.pref.chat_heal matches 1 run \
     tellraw @s [ \
