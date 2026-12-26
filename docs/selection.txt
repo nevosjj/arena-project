@@ -84,14 +84,14 @@ dell'esecutore) e arenaproject:selection/view/* (codici dei pulsanti calcolati d
 --- PAGINE
 
 Hub (pages/hub)
-  - un pulsante per tipo: icona, nome del tipo, abilità scelta ("—" se manca, spunta verde),
+  - un pulsante per tipo: nome del tipo in grassetto, abilità scelta ("—" se manca, spunta verde),
     riassunto dell'abilità scelta nel tooltip
   - Casuale (solo se manca almeno un tipo: tag must_select.<tipo>)
   - Chiudi / ESC: codice 7
 
 Pagina del tipo (pages/type)
-  - un tasto trasparente per abilità (testo cliccabile nel corpo): icona, nome in grassetto nel
-    colore del tipo, spunta se è quella scelta, display.summary nel tooltip
+  - un pulsante per abilità: icona, nome in grassetto nel colore del tipo,
+    spunta se è quella scelta, display.summary nel tooltip
   - Casuale del tipo
   - Indietro / ESC: torna all'Hub
 
@@ -109,7 +109,8 @@ Dettaglio dell'abilità (pages/ability, dialog "confirmation")
 arenaproject:selection types.list (arenaproject:data/selection_types, caricata dalle pagine quando manca)
   list[0] è vuoto, list[1..4] sono i tipi:
   {id, name (interfaccia), color, code (pagina), random (Casuale del tipo),
-   base (100*t, dettaglio), confirm (1000+100*t, conferma), icon}
+   base (100*t, dettaglio), confirm (1000+100*t, conferma),
+   icon (solo per le statistiche delle scelte della lobby)}
   Il nome interno resta "utility", nell'interfaccia è "Controllo".
 
 arenaproject:ability_data/<tipo> skills[i].display (arenaproject:data/abilities/*)

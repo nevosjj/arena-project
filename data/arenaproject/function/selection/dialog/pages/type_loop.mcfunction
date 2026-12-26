@@ -1,6 +1,6 @@
 #########################################################################
 ## Chiamata da arenaproject:selection/dialog/pages/type e da sé stessa ##
-## Un tasto per ogni abilità in                                        ##
+## Un pulsante per ogni abilità in                                     ##
 ## arenaproject:selection view.skills                                  ##
 ## (copia di ability_data), consumando la lista                        ##
 #########################################################################

@@ -2,19 +2,18 @@
 ## Chiamata da arenaproject:selection/dialog/route/type ##
 ## Esecutore: il giocatore                              ##
 ## Macro: arenaproject:selection view.type (id, random) ##
-## Pagina del tipo: un tasto trasparente per abilità    ##
+## Pagina del tipo: un pulsante per abilità             ##
 ## (icona, nome, riassunto nel tooltip), Casuale        ##
 ## del tipo e Indietro verso l'Hub                      ##
 ##########################################################
 
 function arenaproject:selection/dialog/base
-data modify storage arenaproject:selection view.dialog.title set value [{text:""},{text:" "},{text:"",bold:true}]
-data modify storage arenaproject:selection view.dialog.title[0] set from storage arenaproject:selection view.type.icon
-data modify storage arenaproject:selection view.dialog.title[2].text set from storage arenaproject:selection view.type.name
-data modify storage arenaproject:selection view.dialog.title[2].color set from storage arenaproject:selection view.type.color
+data modify storage arenaproject:selection view.dialog.title set value {text:"",bold:true}
+data modify storage arenaproject:selection view.dialog.title.text set from storage arenaproject:selection view.type.name
+data modify storage arenaproject:selection view.dialog.title.color set from storage arenaproject:selection view.type.color
 data modify storage arenaproject:selection view.dialog.body append value {type:"minecraft:plain_message",width:300,contents:{text:"Scegli un'abilità per vederne i dettagli.",color:"gray"}}
 
-# Tasti delle abilità (k = indice in ability_data)
+# Pulsanti delle abilità (k = indice in ability_data)
 $data modify storage arenaproject:selection view.skills set from storage arenaproject:ability_data/$(id) skills
 data modify storage arenaproject:selection view.loop set value {k:0}
 data modify storage arenaproject:selection view.loop.id set from storage arenaproject:selection view.type.id

@@ -3,24 +3,49 @@
 ## Patch notes di Arena (NPC Informazioni della lobby), ##
 ## nell'ultima voce del registro (quella di Arena)      ##
 ## patches: un elemento per aggiornamento, dal più      ##
-## recente. name: componente di testo (nome colorato).  ##
-## version: testo libero, facoltativo                   ##
+## recente. update: id dell'aggiornamento; nome e       ##
+## versione li tiene la lobby (nevlobby:load/patch)     ##
 ## lines: un testo per riga,                            ##
 ## per esempio lines:["Prima riga","Seconda riga"].     ##
 ## Al posto di un testo, nome con i suoi cambiamenti:   ##
 ## {name:"…",changes:[{type:"nerf",text:"…"}]}          ##
 ## type: nerf | buff | rework | removed | new           ##
+## (senza type: solo il testo)                          ##
 ## note (facoltativa, accanto a name): commento sotto i ##
 ## cambiamenti, con "Note dello sviluppatore: " davanti ##
 ## Cambiamento su una riga sola: {name, type, text},    ##
 ## si legge "ETICHETTA nome: testo"                     ##
 ## Titolo in oro tra le righe: {title:"…"}              ##
 ## Le sezioni senza righe non si vedono; senza nessuna  ##
-## riga l'aggiornamento non compare                     ##
+## riga Arena non compare in quell'aggiornamento        ##
 ##########################################################
 
 data modify storage nevlobby:games list[-1].patches set value [\
-{name:{text:"",bold:true,extra:[{text:"U",color:"#FFBA42"},{text:"n",color:"#F5C63D"},{text:"l",color:"#ECD139"},{text:"e",color:"#E2DD34"},{text:"a",color:"#D8E82F"},{text:"s",color:"#CFF42B"},{text:"h ",color:"#C5FF26"},{text:"t",color:"#ABFF3D"},{text:"h",color:"#90FF54"},{text:"e ",color:"#76FF6B"},{text:"B",color:"#5BFF82"},{text:"i",color:"#40FF99"},{text:"g ",color:"#26FFB0"},{text:"B",color:"#4AEBB4"},{text:"e",color:"#6ED6B9"},{text:"a",color:"#93C2BD"},{text:"s",color:"#B7AEC1"},{text:"t",color:"#DB99C6"},{text:"s",color:"#FF85CA"}]},\
+{update:"big_beasts_1_1",\
+    sections:[\
+        {name:"Modalità", lines:[\
+            "Custom: ora puoi scegliere anche le vite, da 1 a 5."\
+        ]},\
+        {name:"Bilanciamento", lines:[\
+            {title:"Abilità"},\
+            {name:"Sputo di seppia", changes:[\
+                {type:"buff", text:"gittata 6 → 8 blocchi"},\
+                {type:"nerf", text:"deviazione 5° → 12°"},\
+                {type:"buff", text:"tempo di carica 0,4 → 0,2 secondi"},\
+                {text:"Grafica meno invasiva."}\
+            ]},\
+            {name:"Tornado", changes:[\
+                {text:"Grafica meno invasiva."}\
+            ]}\
+        ]},\
+        {name:"QOL", lines:[\
+            "Nome dell'abilità: quando usi un'abilità, il suo nome appare sopra di te, del colore della sua tipologia, e svanisce salendo.",\
+            "Parole di stato: STORDITO, IMMOBILIZZATO e ASSORBITO appaiono sopra la testa di chi li subisce.",\
+            "Raggio delle abilità: il cerchio a terra ora è verde per la squadra di chi la usa e rosso per i nemici.",\
+            "Riepilogo alla morte: in chat leggi chi ti ha ucciso, con cosa e quanti danni hai subito nel round. Premi [Analisi] per vedere tutte le fonti."\
+        ]}\
+    ]},\
+{update:"big_beasts_1_0",\
     sections:[\
         {name:"Nuovi contenuti", lines:[\
             "Selezione delle abilità: nuovo menu con icone, descrizioni e statistiche.",\
