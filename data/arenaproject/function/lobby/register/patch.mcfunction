@@ -54,7 +54,12 @@ data modify storage nevlobby:games list[-1].patches set value [\
             "Parole di stato: STORDITO, IMMOBILIZZATO e ASSORBITO appaiono sopra la testa di chi li subisce.",\
             "Raggio delle abilità: il cerchio a terra ora è verde per la squadra di chi la usa e rosso per i nemici.",\
             "Riepilogo alla morte: in chat leggi chi ti ha ucciso, con cosa e quanti danni hai subito nel round. Premi [Analisi] per vedere tutte le fonti.",\
-            "Danno Anello: nuovo suono quando colpisce."\
+            "Danno Anello: nuovo suono quando colpisce.",\
+            "Teletrasporto dell'End: tenendolo in mano vedi dove arriverai. Il cerchio è rosso se la strada è bloccata."\
+        ]},\
+        {name:"Bugfix", lines:[\
+            "Teletrasporto dell'End: non si blocca più quando guardi verso il basso o sei sulle scale. Ora scivola lungo il pavimento e sale i gradini.",\
+            "Pozioni: non vengono più annunciate se l'overtime le farebbe sparire prima del tempo."\
         ]}\
     ]},\
 {update:"big_beasts_1_0",\

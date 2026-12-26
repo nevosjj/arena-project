@@ -1,5 +1,5 @@
 ################################################################################################
-## Chiamata dagli step dei raycast (es. arenaproject:skills/list/utility/end_teleport/step)   ##
+## Chiamata dai percorsi (es. arenaproject:skills/list/utility/end_teleport/travel)           ##
 ## Uso: execute positioned <piedi> if function arenaproject:skills/auxiliary/hitbox_check ... ##
 ## Ritorna 1 se la hitbox di un giocatore (0.6 x 1.8) con i piedi nella posizione             ##
 ## tocca un blocco solido (non in #arenaproject:skills/raycast). Ritorna fail altrimenti.     ##

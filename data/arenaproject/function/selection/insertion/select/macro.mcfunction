@@ -9,6 +9,7 @@
 ## Reset dei dati precedenti
 $tag @s remove $(skill_type_str).condition.raycast
 $tag @s remove $(skill_type_str).condition.area
+$tag @s remove $(skill_type_str).destination_preview
 $scoreboard players reset @s ap.condition.$(skill_type_str)
 $scoreboard players reset @s ap.condition_range.$(skill_type_str)
 
@@ -48,6 +49,9 @@ $execute if data storage arenaproject:game_memory temporary.skill.technical.cond
 # Range condizione (se manca resta technical.range, impostato sopra)
 $execute if data storage arenaproject:game_memory temporary.skill.technical.condition.range store result score @s ap.condition_range.$(skill_type_str) run \
 data get storage arenaproject:game_memory temporary.skill.technical.condition.range
+
+## ANTEPRIMA DEL PUNTO D'ARRIVO (arenaproject:skills/auxiliary/destination_preview/check)
+$execute if data storage arenaproject:game_memory temporary.skill.technical{destinationPreview:1b} run tag @s add $(skill_type_str).destination_preview
 
 # Controllo selezione completa delle abilità
 function arenaproject:selection/insertion/select/check_full

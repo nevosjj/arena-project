@@ -60,6 +60,8 @@ execute as @e[type=marker,tag=death.actor] at @s run function arenaproject:anima
 
 ## Anteprima dell'aggancio delle abilità con condizione raycast (visibile solo al giocatore)
 execute as @a[tag=in_game,tag=!round.dead] at @s run function arenaproject:skills/auxiliary/range_preview/check
+## Anteprima del punto d'arrivo (Teletrasporto dell'End), visibile solo al giocatore
+execute as @a[tag=in_game,tag=!round.dead] at @s run function arenaproject:skills/auxiliary/destination_preview/check
 
 ## Rigenerazione
 execute as @a[tag=in_game,scores={ap.stat.regeneration_pool=1..}] run function arenaproject:health/regeneration/tick

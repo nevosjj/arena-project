@@ -10,6 +10,7 @@ data modify storage arenaproject:ability_data/utility skills set value [\
             range:9f,\
             speedPower:20f,\
             duration:60,\
+            destinationPreview:1b,\
         },\
         display: {\
             name:"Teletrasporto dell'End",\

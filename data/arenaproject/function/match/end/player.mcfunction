@@ -67,5 +67,9 @@ tag @s remove support.condition.raycast
 tag @s remove support.condition.area
 tag @s remove ultimate.condition.raycast
 tag @s remove ultimate.condition.area
+tag @s remove offensive.destination_preview
+tag @s remove utility.destination_preview
+tag @s remove support.destination_preview
+tag @s remove ultimate.destination_preview
 tag @s remove condition.rotation.target
 tag @s remove silent.cooldown.feedback
