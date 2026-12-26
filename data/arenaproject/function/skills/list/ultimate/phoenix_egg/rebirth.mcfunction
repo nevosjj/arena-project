@@ -13,6 +13,9 @@
 tag @s remove phoenix_egg.rebirth
 tag @s remove round.dead
 scoreboard players reset @s ap.killer
+execute store result storage arenaproject:game_memory recap.ID int 1 run scoreboard players get @s ap.ID
+function arenaproject:health/recap/spare with storage arenaproject:game_memory recap
+data remove storage arenaproject:game_memory recap
 gamemode adventure @s
 tp @s ~ ~ ~
 title @s clear

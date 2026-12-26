@@ -10,6 +10,9 @@ tellraw @a [\
     {"selector":"@s","color":"dark_red"},\
     {"text":" è morto!","color":"gray"}]
 
+# Riepilogo dei danni del round, solo al morto
+function arenaproject:health/recap/show
+
 # Operazione
 scoreboard players operation @s ap.stat.current_health = @s ap.stat.max_health
 

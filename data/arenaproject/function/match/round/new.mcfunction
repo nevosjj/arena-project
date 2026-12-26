@@ -69,6 +69,8 @@ function arenaproject:selection/phase/clean
 
 # Reset
 data remove storage arenaproject:game_memory round
+# Danni del round, per il riepilogo della morte (arenaproject:health/recap)
+data remove storage arenaproject:game_memory players[].recap
 scoreboard players reset @a ap.cooldown.support_timer
 scoreboard players reset @a ap.cooldown.utility_timer
 scoreboard players reset @a ap.cooldown.ultimate_timer

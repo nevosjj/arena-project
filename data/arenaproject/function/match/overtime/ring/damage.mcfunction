@@ -17,6 +17,9 @@ execute store result score @s ap.temp run compute entity @s integer arenaproject
 scoreboard players operation @s ap.stat.current_health -= @s ap.temp
 execute if score @s ap.stat.current_health matches ..0 run scoreboard players set @s ap.stat.current_health 1
 
+# Riepilogo della morte
+function arenaproject:health/recap/ring
+
 # Update display
 function arenaproject:match/display/update
 
