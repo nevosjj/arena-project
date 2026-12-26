@@ -1,13 +1,14 @@
-##########################################################
-## Chiamata da arenaproject:lobby/start                 ##
-## Presentazione della partita, prima della mappa:      ##
-## stand piazzato (origine 110 0 20, centro x 114 z 24, ##
-## pavimento a quota 8), giocatori sopra, danni         ##
-## bloccati, nomi delle squadre pronti in               ##
-## arenaproject:stand intro. Il resto lo fa             ##
-## arenaproject:match/intro/tick (stopwatch             ##
-## arenaproject:match/intro), poi match/intro/end       ##
-##########################################################
+#####################################################
+## Chiamata da arenaproject:lobby/start            ##
+## Dimensione: arenaproject:world                  ##
+## Presentazione della partita, prima della mappa: ##
+## stand piazzato (origine -4 50 -4, centro 0 0,   ##
+## pavimento a quota 58), giocatori sopra, danni   ##
+## bloccati, nomi delle squadre pronti in          ##
+## arenaproject:stand intro. Il resto lo fa        ##
+## arenaproject:match/intro/tick (stopwatch        ##
+## arenaproject:match/intro), poi match/intro/end  ##
+#####################################################
 
 # Inventario della lobby via, armatura e testa addosso (match/start lo rifà comunque)
 execute as @a[tag=in_game] run function arenaproject:outfit/clear
@@ -23,16 +24,16 @@ team modify ap.intro friendlyFire false
 team join ap.intro @a[tag=in_game]
 
 # Stand
-place template arenaproject:props/playerstand 110 0 20
+place template arenaproject:props/playerstand -4 50 -4
 
 # Sullo stand, girati verso i nomi (a nord, in cielo): squadra 1 a sinistra, squadra 2 a destra.
-# In 2v2 il secondo della squadra un blocco più in fuori (pavimento dello stand: x 111..117, z 21..27)
+# In 2v2 il secondo della squadra un blocco più in fuori (pavimento dello stand: x -3..3, z -3..3)
 execute as @a[tag=in_game,scores={ap.teamID=1},limit=1] run tag @s add ap.intro.first
 execute as @a[tag=in_game,scores={ap.teamID=2},limit=1] run tag @s add ap.intro.first
-tp @a[tag=in_game,scores={ap.teamID=1},tag=ap.intro.first] 113.5 8 24.5 facing 114.5 14 4.5
-tp @a[tag=in_game,scores={ap.teamID=1},tag=!ap.intro.first] 112.5 8 24.5 facing 114.5 14 4.5
-tp @a[tag=in_game,scores={ap.teamID=2},tag=ap.intro.first] 115.5 8 24.5 facing 114.5 14 4.5
-tp @a[tag=in_game,scores={ap.teamID=2},tag=!ap.intro.first] 116.5 8 24.5 facing 114.5 14 4.5
+tp @a[tag=in_game,scores={ap.teamID=1},tag=ap.intro.first] -0.5 58 0.5 facing 0.5 64 -19.5
+tp @a[tag=in_game,scores={ap.teamID=1},tag=!ap.intro.first] -1.5 58 0.5 facing 0.5 64 -19.5
+tp @a[tag=in_game,scores={ap.teamID=2},tag=ap.intro.first] 1.5 58 0.5 facing 0.5 64 -19.5
+tp @a[tag=in_game,scores={ap.teamID=2},tag=!ap.intro.first] 2.5 58 0.5 facing 0.5 64 -19.5
 tag @a remove ap.intro.first
 
 # TEMPI DELLA PRESENTAZIONE (secondi dall'arrivo sullo stand): si cambiano solo qui.

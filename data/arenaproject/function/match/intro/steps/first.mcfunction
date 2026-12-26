@@ -6,7 +6,7 @@
 
 data modify storage arenaproject:stand intro.step set value 2
 
-function arenaproject:match/intro/text {y:"17",grow:"ap.intro.grow_name"}
+function arenaproject:match/intro/text {y:"67",grow:"ap.intro.grow_name"}
 data modify entity @e[type=text_display,tag=ap.intro.new,limit=1] text set from storage arenaproject:stand intro.line1
 tag @e[type=text_display,tag=ap.intro.new] remove ap.intro.new
 

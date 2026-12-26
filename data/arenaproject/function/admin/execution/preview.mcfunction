@@ -8,7 +8,7 @@
 ## vola via da lui, il palloncino gli arriva in faccia).   ##
 ## Niente timer del round: nessuno muore.                  ##
 ## Ad arena libera gli attori li muove admin/execution/    ##
-## tick (da tick/main) per 10 secondi, poi li toglie       ##
+## tick (da tick/gate) per 10 secondi, poi li toglie       ##
 #############################################################
 
 $execute unless data storage arenaproject:cosmetics catalog[{id:"execution"}].choices[{id:"$(id)"}] run return run tellraw @s [{"text":"ᴀᴅᴍɪɴ","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Giustiziamento inesistente: $(id).","color":"gray","bold":false}]

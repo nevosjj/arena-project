@@ -14,8 +14,12 @@
 ## Restituisce 1 se la partita parte, fail se no        ##
 ##########################################################
 
+# Dimensione: nuova, compare solo dopo il riavvio del mondo. Chunk: pronti qualche tick dopo il load
+execute unless function arenaproject:map/exists run return run function arenaproject:lobby/abort {text:"serve il riavvio del mondo"}
+execute unless function arenaproject:map/loaded run return run function arenaproject:lobby/abort {text:"l'arena si sta caricando, riprova tra poco"}
+
 # Giocatori: in_game solo se il pid è nel pacchetto; se non tornano, partita annullata
-execute unless function arenaproject:lobby/start/verify run return run function arenaproject:lobby/abort
+execute unless function arenaproject:lobby/start/verify run return run function arenaproject:lobby/abort {text:"giocatori non validi"}
 
 # Feedback sonoro (dopo i tag: prima nessuno aveva in_game). Niente chat: la presentazione annuncia già la partita
 execute as @a[tag=in_game] at @s run playsound block.note_block.pling voice @s ~ ~ ~ 1 0.9
@@ -40,7 +44,7 @@ execute as @a[tag=in_game] run function arenaproject:lobby/start/prefs
 execute as @a[tag=in_game] run function arenaproject:match/setup/attributes with storage arenaproject:match_data mode
 
 # Presentazione sullo stand (poi mappa, teletrasporto, cancelli e selezione: arenaproject:match/intro/end)
-function arenaproject:match/intro/start
+execute in arenaproject:world run function arenaproject:match/intro/start
 
 # Per il pacchetto di risultato (arenaproject:lobby/result): modalità e giocatori della partita
 data modify storage arenaproject:lobby match.mode set from storage nevlobby:outbox request.mode

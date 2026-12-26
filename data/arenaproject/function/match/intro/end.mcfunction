@@ -10,7 +10,7 @@
 function arenaproject:match/intro/stop
 
 # Stand tolto, poi mappa
-fill 110 0 20 118 11 28 air
+fill -4 50 -4 4 61 4 air
 function arenaproject:map/place with storage arenaproject:map_data current
 
 # Spettatori: punto spectate della mappa

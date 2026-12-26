@@ -14,6 +14,6 @@
 gamemode spectator @s
 tag @s add ap.spectator
 
-execute if stopwatch arenaproject:match/intro 0.. run return run tp @s 114.5 8 26.5 facing 114.5 14 4.5
-execute if stopwatch arenaproject:match/stand 0.. run return run tp @s 114.5 9 27.5 facing 114.5 9.5 24.5
-function arenaproject:lobby/spectate_tp with storage arenaproject:map_data current
+execute if stopwatch arenaproject:match/intro 0.. in arenaproject:world run return run tp @s 0.5 58 2.5 facing 0.5 64 -19.5
+execute if stopwatch arenaproject:match/stand 0.. in arenaproject:world run return run tp @s 0.5 59 3.5 facing 0.5 59.5 0.5
+execute in arenaproject:world run function arenaproject:lobby/spectate_tp with storage arenaproject:map_data current

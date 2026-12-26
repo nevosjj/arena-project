@@ -14,4 +14,4 @@ execute if data storage arenaproject:game_memory round{ended:1b} run return run 
 execute if score #overtime ap.bool matches 1 run return run tellraw @s [{"text":"ᴀᴅᴍɪɴ","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"L'overtime è già attivo.","color":"gray","bold":false}]
 
 # Overtime (toglie anche il suo stopwatch)
-function arenaproject:match/overtime/start with storage arenaproject:match_data mode
+execute in arenaproject:world run function arenaproject:match/overtime/start with storage arenaproject:match_data mode

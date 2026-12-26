@@ -12,22 +12,22 @@
 stopwatch remove arenaproject:match/win_break
 
 # Mappa svuotata (stessa zona di arenaproject:lobby/close), razzi rimasti in volo e giustiziamenti tolti
-fill 89 -30 -1 141 16 50 air
-kill @e[type=firework_rocket,x=89,y=-30,z=-1,dx=52,dy=46,dz=51]
+fill -25 20 -25 27 66 26 air
+kill @e[type=firework_rocket,x=-25,y=20,z=-25,dx=52,dy=46,dz=51]
 function arenaproject:animation/deaths/general/clean
 
 # Stand
-place template arenaproject:props/playerstand 110 0 20
+place template arenaproject:props/playerstand -4 50 -4
 
 # Tutti sullo stand, in spettatore, girati verso il centro
 gamemode spectator @a[tag=ap.finalist]
-tp @a[tag=ap.finalist] 114.5 9 27.5 facing 114.5 9.5 24.5
-tp @a[tag=ap.spectator,gamemode=spectator] 114.5 9 27.5 facing 114.5 9.5 24.5
+tp @a[tag=ap.finalist] 0.5 59 3.5 facing 0.5 59.5 0.5
+tp @a[tag=ap.spectator,gamemode=spectator] 0.5 59 3.5 facing 0.5 59.5 0.5
 
 # Mannequin dei vincitori: uno al centro, due vicini (2v2)
-execute unless data storage arenaproject:stand winners[1] if data storage arenaproject:stand winners[0] run function arenaproject:match/stand/mannequin {x:"114.5",index:0}
-execute if data storage arenaproject:stand winners[1] run function arenaproject:match/stand/mannequin {x:"113.9",index:0}
-execute if data storage arenaproject:stand winners[1] run function arenaproject:match/stand/mannequin {x:"115.1",index:1}
+execute unless data storage arenaproject:stand winners[1] if data storage arenaproject:stand winners[0] run function arenaproject:match/stand/mannequin {x:"0.5",index:0}
+execute if data storage arenaproject:stand winners[1] run function arenaproject:match/stand/mannequin {x:"-0.1",index:0}
+execute if data storage arenaproject:stand winners[1] run function arenaproject:match/stand/mannequin {x:"1.1",index:1}
 
 # Feedback
 execute as @a[tag=ap.finalist] at @s run playsound entity.player.levelup voice @s ~ ~ ~ 1 0.8

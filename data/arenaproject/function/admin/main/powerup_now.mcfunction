@@ -20,7 +20,7 @@ execute if entity @e[type=marker,tag=powerup.brain] run return run tellraw @s [{
 # poi niente attesa: annuncio subito
 function arenaproject:powerup/logic/start
 stopwatch remove arenaproject:powerup/cycle
-function arenaproject:powerup/logic/announce
+execute in arenaproject:world run function arenaproject:powerup/logic/announce
 
 # Feedback
 tellraw @s [{"text":"ᴀᴅᴍɪɴ","color":"dark_red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Pozione in arrivo.","color":"gray","bold":false}]

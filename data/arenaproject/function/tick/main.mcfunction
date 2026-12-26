@@ -1,16 +1,8 @@
-#########################################################################
-## Chiamata da #minecraft:tick                                         ##
-## Tick principale: gira solo ad arena occupata, cioè                  ##
-## con arenaproject:lobby active (messo da                             ##
-## arenaproject:lobby/setup, tolto da lobby/close).                    ##
-## Non si usa #match ap.bool: arenaproject:match/end/cleanup lo toglie ##
-## prima dei festeggiamenti (arenaproject:match/win_break)             ##
-#########################################################################
-
-# Arena libera: niente da fare, salvo l'anteprima di un giustiziamento dal menu admin
-# (arenaproject:admin/execution/preview: con l'arena occupata i suoi attori li muove il tick qui sotto)
-execute unless data storage arenaproject:lobby {active:1b} if data storage arenaproject:admin preview run function arenaproject:admin/execution/tick
-execute unless data storage arenaproject:lobby {active:1b} run return 0
+###################################################################
+## Chiamata da arenaproject:tick/gate (solo ad arena occupata)   ##
+## Dimensione: arenaproject:world                                ##
+## Tick principale della partita, dalla presentazione allo stand ##
+###################################################################
 
 ## Selezione abilità (dialog): i pulsanti usano /trigger ap.selection.nav (vedi docs/selection.txt)
 # Senza filtro su selecting: chi preme un pulsante a selezione finita riceve dialog clear dalla route

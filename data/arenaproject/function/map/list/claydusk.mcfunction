@@ -1,3 +1,9 @@
-place template arenaproject:map/claydusk 90 -30 0 none none
+#############################################################
+## Chiamata da arenaproject:map/place (macro mapStructure) ##
+## Dimensione: arenaproject:world                          ##
+## Piazza la mappa e mette l'ora del suo cielo             ##
+#############################################################
 
-time set 12100
+place template arenaproject:map/claydusk -24 20 -24 none none
+
+time of arenaproject:sky set 12100

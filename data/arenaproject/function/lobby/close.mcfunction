@@ -33,7 +33,7 @@ team remove ap.team1
 team remove ap.team2
 
 # Mappa (e stand: sta nella stessa zona)
-fill 89 -30 -1 141 16 50 air
+execute in arenaproject:world run fill -25 20 -25 27 66 26 air
 
 # Comandi admin della partita (overtime e potenziamenti tolti)
 data remove storage arenaproject:game_memory adminOff
@@ -52,5 +52,5 @@ data remove storage arenaproject:ability_data/ultimate skills
 # Dati della partita per il risultato (restano se la partita è annullata)
 data remove storage arenaproject:lobby match
 
-# Arena libera: arenaproject:tick/main si ferma
+# Arena libera: arenaproject:tick/gate non chiama più tick/main
 data remove storage arenaproject:lobby active

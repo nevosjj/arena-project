@@ -12,6 +12,9 @@ tellraw @a [{"text":" ├─┬ ","color":"dark_gray"},{"text":"[","color":"dark
 # Gamerule del mondo: li imposta la lobby (nevlobby:load/gamerules)
 function arenaproject:load/scores
 
+# Chunk della mappa, nella dimensione della partita
+function arenaproject:map/load
+
 # Feedback finale
 tellraw @a [{"text":" │ └─ ","color":"dark_gray"},{"text":"[","color":"dark_gray"},{"text":"Arena Project","color":"green"},\
     {"text":"]","color":"dark_gray","bold":false},{"text":" Caricamento concluso.","color":"gray"}]

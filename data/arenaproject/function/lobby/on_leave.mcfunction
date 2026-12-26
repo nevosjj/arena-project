@@ -17,19 +17,19 @@ execute if stopwatch arenaproject:match/win_break 0.. run return 0
 execute if stopwatch arenaproject:match/stand 0.. run return 0
 
 # Presentazione sullo stand (prima della selezione)
-execute if stopwatch arenaproject:match/intro 0.. run return run function arenaproject:lobby/leave/cancel
+execute if stopwatch arenaproject:match/intro 0.. in arenaproject:world run return run function arenaproject:lobby/leave/cancel
 
 # Nessuno rimasto in partita
-execute unless entity @a[tag=in_game] run return run function arenaproject:lobby/leave/cancel
+execute unless entity @a[tag=in_game] in arenaproject:world run return run function arenaproject:lobby/leave/cancel
 
 # Selezione delle abilità (anche il conto dei cancelli)
-execute if stopwatch arenaproject:match/first_timer 0.. run return run function arenaproject:lobby/leave/cancel
-execute if stopwatch arenaproject:map/opening 0.. run return run function arenaproject:lobby/leave/cancel
-execute if stopwatch arenaproject:match/break 0.. run return run function arenaproject:lobby/leave/cancel
+execute if stopwatch arenaproject:match/first_timer 0.. in arenaproject:world run return run function arenaproject:lobby/leave/cancel
+execute if stopwatch arenaproject:map/opening 0.. in arenaproject:world run return run function arenaproject:lobby/leave/cancel
+execute if stopwatch arenaproject:match/break 0.. in arenaproject:world run return run function arenaproject:lobby/leave/cancel
 
 # Dopo la selezione: una squadra senza nessuno, vittoria a tavolino dell'altra
-execute unless entity @a[tag=in_game,scores={ap.teamID=1}] run return run function arenaproject:lobby/leave/forfeit
-execute unless entity @a[tag=in_game,scores={ap.teamID=2}] run return run function arenaproject:lobby/leave/forfeit
+execute unless entity @a[tag=in_game,scores={ap.teamID=1}] in arenaproject:world run return run function arenaproject:lobby/leave/forfeit
+execute unless entity @a[tag=in_game,scores={ap.teamID=2}] in arenaproject:world run return run function arenaproject:lobby/leave/forfeit
 
 # Tutte e due le squadre hanno ancora qualcuno: si continua
-function arenaproject:lobby/leave/continue
+execute in arenaproject:world run function arenaproject:lobby/leave/continue

@@ -1,5 +1,5 @@
 ##########################################################
-## Chiamata da arenaproject:tick/main                   ##
+## Chiamata da arenaproject:tick/gate                   ##
 ## Solo ad arena libera e con arenaproject:admin        ##
 ## preview (admin/execution/preview)                    ##
 ## Muove gli attori dei giustiziamenti come il tick     ##

@@ -12,6 +12,7 @@ execute unless score @s ap.animation matches 0.. run scoreboard players set @s a
 scoreboard players remove @s ap.animation 1
 execute if score @s ap.animation matches ..0 run return run function arenaproject:animation/deaths/standard/burst
 # Caduta fuori dalla mappa
+execute if dimension arenaproject:world if entity @s[y=-190,dy=200] run return run function arenaproject:animation/deaths/standard/burst
 execute if entity @s[y=-240,dy=200] run return run function arenaproject:animation/deaths/standard/burst
 
 # Velocità

@@ -1,12 +1,12 @@
-##########################################################
-## Chiamata da arenaproject:lobby/start                 ##
-## I giocatori non tornano col pacchetto: annulla la    ##
-## partita prima che cominci. Chiude l'arena (close:    ##
-## mappa e dati di setup), toglie i tag in_game e       ##
-## nevlobby.handoff e il pacchetto                      ##
-##########################################################
+############################################################
+## Chiamata da arenaproject:lobby/start                   ##
+## Macro: text (il motivo)                                ##
+## Annulla la partita prima che cominci. Chiude l'arena   ##
+## (close: mappa e dati di setup), toglie i tag in_game e ##
+## nevlobby.handoff e il pacchetto                        ##
+############################################################
 
-tellraw @a[tag=nevlobby.handoff] [{"text":"ᴘᴀʀᴛɪᴛᴀ","color":"red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Annullata: giocatori non validi.","color":"gray","bold":false}]
+$tellraw @a[tag=nevlobby.handoff] [{"text":"ᴘᴀʀᴛɪᴛᴀ","color":"red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Annullata: $(text).","color":"gray","bold":false}]
 
 # Mappa e dati di setup
 function arenaproject:lobby/close

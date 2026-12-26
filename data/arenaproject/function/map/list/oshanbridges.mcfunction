@@ -1,3 +1,9 @@
-place template arenaproject:map/oshanbridges 90 -30 0 none none
+#############################################################
+## Chiamata da arenaproject:map/place (macro mapStructure) ##
+## Dimensione: arenaproject:world                          ##
+## Piazza la mappa e mette l'ora del suo cielo             ##
+#############################################################
 
-time set day
+place template arenaproject:map/oshanbridges -24 20 -24 none none
+
+time of arenaproject:sky set 1000

@@ -11,6 +11,10 @@
 # Arena occupata: da qui gira arenaproject:tick/main, fino a lobby/close
 data modify storage arenaproject:lobby active set value 1b
 
+# Chunk della mappa (già caricati dal load) e cielo della dimensione
+function arenaproject:map/load
+function arenaproject:sky/reset
+
 # Storage abilità
 function arenaproject:data/abilities/offensive
 function arenaproject:data/abilities/utility

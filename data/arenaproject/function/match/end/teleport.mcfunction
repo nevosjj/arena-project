@@ -11,4 +11,4 @@ stopwatch remove arenaproject:match/win_break
 stopwatch remove arenaproject:match/stand
 
 # Fine partita per la lobby: chiude l'arena (close), la libera e riporta i giocatori in lobby
-function nevlobby:api/match_end {game:"arenaproject"}
+execute in minecraft:overworld run function nevlobby:api/match_end {game:"arenaproject"}
