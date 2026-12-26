@@ -13,6 +13,8 @@ data modify storage arenaproject:ability_data/support skills set value [\
         },\
         display: {\
             name:"Mela dorata",\
+            headName:"ᴍᴇʟᴀ ᴅᴏʀᴀᴛᴀ",\
+            headText:1,\
             item:"golden_apple",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/golden_apple"},\
             summary:"Ti dà Rigenerazione e ti toglie i depotenziamenti",\
@@ -45,6 +47,8 @@ data modify storage arenaproject:ability_data/support skills set value [\
         },\
         display: {\
             name:"Scudo osseo",\
+            headName:"ꜱᴄᴜᴅᴏ ᴏꜱꜱᴇᴏ",\
+            headText:1,\
             item:"bone",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/bone"},\
             summary:"Dei teschi ti proteggono dalle abilità e ti curano",\
@@ -78,6 +82,8 @@ data modify storage arenaproject:ability_data/support skills set value [\
         },\
         display: {\
             name:"Catena vampirica",\
+            headName:"ᴄᴀᴛᴇɴᴀ ᴠᴀᴍᴘɪʀɪᴄᴀ",\
+            headText:1,\
             item:"ghast_tear",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/ghast_tear"},\
             summary:"Ti incateni a un nemico e ti curi col danno che gli infliggi",\
@@ -118,6 +124,8 @@ data modify storage arenaproject:ability_data/support skills set value [\
         },\
         display: {\
             name:"Distributore rigenerativo",\
+            headName:"ᴅɪꜱᴛʀɪʙᴜᴛᴏʀᴇ ʀɪɢᴇɴᴇʀᴀᴛɪᴠᴏ",\
+            headText:1,\
             item:"dispenser",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/dispenser_front"},\
             summary:"Evoca un distributore che spara proiettili curativi",\
@@ -151,6 +159,9 @@ data modify storage arenaproject:ability_data/support skills set value [\
         },\
         display: {\
             name:"Portale",\
+            headName:"ᴘᴏʀᴛᴀʟᴇ",\
+            headText:0,\
+            recast:{headText:1},\
             item:"clock",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/clock_00"},\
             summary:"Apri un portale in cui tornare per curarti",\

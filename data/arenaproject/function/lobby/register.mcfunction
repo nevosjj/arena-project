@@ -67,6 +67,7 @@ data modify storage nevlobby:games list append value {\
         {id:"1v1", name:"1v1", players:2, teams:2, quick:1b,\
             description:"Uno contro uno: scegli le abilità, sopravvivi e abbatti l'avversario.",\
             options:[\
+                {id:"playerLives", name:"Vite", prefix:"", suffix:"", default:2, min:1, max:5, step:1},\
                 {id:"maxHealth", name:"Vita", prefix:"", suffix:" HP", default:2000, min:500, max:5000, step:100},\
                 {id:"attack", name:"Attacco", prefix:"", suffix:"", default:10, min:0, max:100, step:5},\
                 {id:"overtime", name:"Inizio overtime", prefix:"", suffix:" s", default:120, min:30, max:300, step:10},\
@@ -78,6 +79,7 @@ data modify storage nevlobby:games list append value {\
         {id:"2v2", name:"2v2", players:4, teams:2, quick:1b,\
             description:"Due contro due: vite di squadra, niente fuoco amico. Il round lo vince l'ultima squadra in piedi.",\
             options:[\
+                {id:"playerLives", name:"Vite", prefix:"", suffix:"", default:2, min:1, max:5, step:1},\
                 {id:"maxHealth", name:"Vita", prefix:"", suffix:" HP", default:2000, min:500, max:5000, step:100},\
                 {id:"attack", name:"Attacco", prefix:"", suffix:"", default:10, min:0, max:100, step:5},\
                 {id:"overtime", name:"Inizio overtime", prefix:"", suffix:" s", default:120, min:30, max:300, step:10},\

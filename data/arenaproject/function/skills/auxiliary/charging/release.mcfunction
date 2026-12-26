@@ -6,3 +6,6 @@
 ######################################################################
 
 $function arenaproject:skills/list/$(abilityType)/$(abilityName)/release with storage arenaproject:game_memory players[{ID:$(ID)}].charging
+
+# Nome sopra la testa: solo adesso, non durante la carica
+$function arenaproject:head_text/ability {type:"$(abilityType)",name:"$(abilityName)",entry:"display"}

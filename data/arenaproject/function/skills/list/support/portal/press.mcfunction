@@ -23,5 +23,6 @@ execute store result storage arenaproject:game_memory portal.ID int 1 run scoreb
 tag @s add portal.traveler
 function arenaproject:skills/list/support/portal/find with storage arenaproject:game_memory portal
 tag @s remove portal.traveler
+execute at @s run function arenaproject:head_text/ability {type:"support",name:"portal",entry:"display.recast"}
 data remove storage arenaproject:game_memory portal
 function arenaproject:skills/list/support/portal/end

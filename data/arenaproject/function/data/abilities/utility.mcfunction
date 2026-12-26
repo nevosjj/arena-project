@@ -13,6 +13,8 @@ data modify storage arenaproject:ability_data/utility skills set value [\
         },\
         display: {\
             name:"Teletrasporto dell'End",\
+            headName:"ᴛᴇʟᴇᴛʀᴀꜱᴘᴏʀᴛᴏ ᴅᴇʟʟ'ᴇɴᴅ",\
+            headText:1,\
             item:"ender_pearl",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/ender_pearl"},\
             summary:"Ti teletrasporta in avanti e ti rende più veloce",\
@@ -43,6 +45,8 @@ data modify storage arenaproject:ability_data/utility skills set value [\
         },\
         display: {\
             name:"Impulso magnetico",\
+            headName:"ɪᴍᴘᴜʟꜱᴏ ᴍᴀɢɴᴇᴛɪᴄᴏ",\
+            headText:1,\
             item:"copper_ingot",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/copper_ingot"},\
             summary:"Attira su di te i nemici vicini e li immobilizza",\
@@ -88,6 +92,8 @@ data modify storage arenaproject:ability_data/utility skills set value [\
         },\
         display: {\
             name:"Orda di mucche",\
+            headName:"ᴏʀᴅᴀ ᴅɪ ᴍᴜᴄᴄʜᴇ",\
+            headText:1,\
             item:"milk_bucket",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/milk_bucket"},\
             summary:"Evoca un'orda di mucche che travolge i nemici",\
@@ -130,6 +136,8 @@ data modify storage arenaproject:ability_data/utility skills set value [\
         },\
         display: {\
             name:"Pugno dello slime",\
+            headName:"ᴘᴜɢɴᴏ ᴅᴇʟʟᴏ ꜱʟɪᴍᴇ",\
+            headText:1,\
             item:"slime_ball",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/slime_ball"},\
             summary:"Il tuo prossimo colpo scaraventa via il nemico",\

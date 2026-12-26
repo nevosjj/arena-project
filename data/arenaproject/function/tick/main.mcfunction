@@ -44,6 +44,9 @@ execute if score #match ap.bool matches 1 as @a[tag=in_game,limit=1] if predicat
 # Controllo text_display danno
 execute as @e[type=text_display,tag=feedback_text] at @s run function arenaproject:health/texts/tick
 
+# Testi sopra la testa: nomi delle abilità e parole di stato
+execute as @e[type=text_display,tag=head_text] at @s run function arenaproject:head_text/tick
+
 ## Skills
 function arenaproject:tick/skills
 

@@ -13,5 +13,9 @@ execute as @e[type=marker,tag=new_marker,distance=..2,limit=1,sort=nearest] run 
 # Ricerca funzione dalla macro temporanea
 $function arenaproject:skills/list/$(abilityType)/$(abilityName)/init
 
+# Nome sopra la testa, dove il giocatore è adesso (Teletrasporto dell'End: all'arrivo)
+# Abilità a carica: al rilascio, in arenaproject:skills/auxiliary/charging/release
+$execute unless data storage arenaproject:ability_data/$(abilityType) skills[{meta:{abilityName:"$(abilityName)"}}].technical.chargeTicks at @s run function arenaproject:head_text/ability {type:"$(abilityType)",name:"$(abilityName)",entry:"display"}
+
 # Cleanup
 data remove storage arenaproject:game_memory temporary

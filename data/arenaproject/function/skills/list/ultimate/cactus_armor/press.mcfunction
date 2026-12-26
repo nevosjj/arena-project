@@ -18,3 +18,4 @@ execute unless entity @s[tag=cactus_armor.armed] run return run scoreboard playe
 execute if data storage arenaproject:game_memory round{ended:1b} run return fail
 
 function arenaproject:skills/list/ultimate/cactus_armor/burst
+function arenaproject:head_text/ability {type:"ultimate",name:"cactus_armor",entry:"display.recast"}

@@ -11,6 +11,7 @@
 
 # Entità che spariscono da sole solo con il tick: testi di danni e cure, biscotti e inchiostro in volo, giustiziamenti
 kill @e[type=text_display,tag=feedback_text]
+kill @e[type=text_display,tag=head_text]
 kill @e[type=item,tag=cookie.projectile]
 kill @e[type=item,tag=squid_ink.projectile]
 function arenaproject:animation/deaths/general/clean

@@ -35,6 +35,8 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
         },\
         display: {\
             name:"Ragno madre",\
+            headName:"ʀᴀɢɴᴏ ᴍᴀᴅʀᴇ",\
+            headText:1,\
             item:"spider_spawn_egg",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/spider_spawn_egg"},\
             summary:"Evoca un ragno che salta verso il bersaglio e si divide alla morte",\
@@ -79,6 +81,8 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
         },\
         display: {\
             name:"Uovo di fenice",\
+            headName:"ᴜᴏᴠᴏ ᴅɪ ꜰᴇɴɪᴄᴇ",\
+            headText:1,\
             item:"gunpowder",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/gunpowder"},\
             summary:"Se muori mentre l'uovo esiste, rinasci nella sua posizione",\
@@ -117,6 +121,9 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
         },\
         display: {\
             name:"Armatura cactus",\
+            headName:"ᴀʀᴍᴀᴛᴜʀᴀ ᴄᴀᴄᴛᴜꜱ",\
+            headText:1,\
+            recast:{headText:0},\
             item:"cactus",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/cactus_side"},\
             summary:"Trasforma in spine parte dei danni che subisci, poi sparale tutte insieme",\

@@ -27,6 +27,9 @@ $execute if score @s ap.ability_damage matches 1.. if score @s ap.pref.chat_dama
 execute store result storage arenaproject:game_memory damageFeedback.text int 1.0 run scoreboard players get @s ap.incoming_damage
 execute at @s run function arenaproject:health/texts/barrier with storage arenaproject:game_memory damageFeedback
 
+# Parola di stato
+execute at @s run function arenaproject:head_text/status {id:"absorbed",text:"ASSORBITO",color:"#B27D00",background:-1325403720}
+
 # Suono
 execute at @s run playsound minecraft:block.amethyst_cluster.break player @a ~ ~ ~ 2 1.75
 

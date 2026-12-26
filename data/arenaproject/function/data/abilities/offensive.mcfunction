@@ -16,6 +16,8 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
         },\
         display: {\
             name:"Spara Biscotto",\
+            headName:"ꜱᴘᴀʀᴀ ʙɪꜱᴄᴏᴛᴛᴏ",\
+            headText:1,\
             item:"cookie",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/cookie"},\
             summary:"Spara una raffica di biscotti a corto raggio",\
@@ -53,6 +55,8 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
         },\
         display: {\
             name:"Respiro congelante",\
+            headName:"ʀᴇꜱᴘɪʀᴏ ᴄᴏɴɢᴇʟᴀɴᴛᴇ",\
+            headText:1,\
             item:"ice_ball",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/ice_ball"},\
             summary:"Soffia un cono di ghiaccio che danneggia e rallenta",\
@@ -87,6 +91,8 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
         },\
         display: {\
             name:"Zanne cremisi",\
+            headName:"ᴢᴀɴɴᴇ ᴄʀᴇᴍɪꜱɪ",\
+            headText:1,\
             item:"ominous_bottle",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/ominous_bottle"},\
             summary:"Trasforma l'XP in cariche che potenziano i prossimi colpi di spada",\
@@ -124,6 +130,8 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
         },\
         display: {\
             name:"Tornado",\
+            headName:"ᴛᴏʀɴᴀᴅᴏ",\
+            headText:1,\
             item:"wind_charge",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/wind_charge"},\
             summary:"Evoca un tornado che avanza lentamente e danneggia i nemici",\
@@ -168,6 +176,8 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
         },\
         display: {\
             name:"Sputo di seppia",\
+            headName:"ꜱᴘᴜᴛᴏ ᴅɪ ꜱᴇᴘᴘɪᴀ",\
+            headText:1,\
             item:"ink_sac",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/ink_sac"},\
             summary:"Tieni premuto per caricare, rilascia per spruzzare inchiostro",\

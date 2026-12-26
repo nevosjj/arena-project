@@ -23,4 +23,5 @@ execute if entity @s[tag=energy.activated] run function arenaproject:effects/stu
 
 # Feedback
 execute at @s run playsound minecraft:item.trident.return voice @a ~ ~ ~ 2 0.8
+execute at @s run function arenaproject:head_text/status {id:"stunned",text:"STORDITO",color:"#C62828",background:-1325412910}
 function arenaproject:health/auxiliary/actionbar
