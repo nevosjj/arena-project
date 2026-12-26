@@ -2,8 +2,8 @@
 ## Chiamata da arenaproject:skills/activations/flow/marker       ##
 ## Esecutore e posizione: il caster                              ##
 ## Armatura cactus: il marker dell'abilità resta vivo con i suoi ##
-## data, e allo scoppio è la fonte del danno. Le spine sono      ##
-## 15 block_display che seguono il caster (cactus_armor/tick)    ##
+## data, e allo scoppio è la fonte del danno. Armatura           ##
+## verde e due cactus sospesi seguono il caster                  ##
 ###################################################################
 
 function arenaproject:skills/list/ultimate/cactus_armor/setup with entity @e[type=marker,tag=cactus_armor.marker,distance=..2,limit=1,sort=nearest] data

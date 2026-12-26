@@ -62,10 +62,10 @@ execute as @e[type=item,tag=regen_dispenser.projectile] at @s run function arena
 execute as @a[tag=portal.active] at @s run function arenaproject:skills/list/support/portal/tick
 execute as @e[type=marker,tag=portal.marker] at @s run function arenaproject:skills/list/support/portal/visual with entity @s data
 
-# Armatura cactus: il proprietario, poi marker rimasti senza, fiore che si apre e spine in volo
+# Armatura cactus: il proprietario, poi marker rimasti senza, pezzi che spuntano e spine in volo
 execute as @a[tag=cactus_armor.active] at @s run function arenaproject:skills/list/ultimate/cactus_armor/tick
 execute as @e[type=marker,tag=cactus_armor.marker] at @s run function arenaproject:skills/list/ultimate/cactus_armor/owner_check with entity @s data
-execute as @e[type=block_display,tag=cactus_armor.flower,tag=!cactus_armor.open] run function arenaproject:skills/list/ultimate/cactus_armor/petals
+execute as @e[type=block_display,tag=cactus_armor.seed,tag=cactus_armor.bud] run function arenaproject:skills/list/ultimate/cactus_armor/seed
 execute as @e[type=block_display,tag=cactus_armor.flying] run function arenaproject:skills/list/ultimate/cactus_armor/flight
 
 # Uovo di fenice (in fondo: una morte di questo tick conta subito per la rinascita)

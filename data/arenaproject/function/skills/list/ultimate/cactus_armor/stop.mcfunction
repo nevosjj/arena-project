@@ -13,5 +13,8 @@ scoreboard players reset @s ap.cactus.spines
 scoreboard players reset @s ap.cactus.pulse
 scoreboard players reset @s ap.cactus.hold
 
+# Armatura normale
+function arenaproject:outfit/equip
+
 function arenaproject:skills/activations/flow/unavailable {hotbarIndex:3,skillTYPE_txt:"ultimate",glassItem:"red_stained_glass_pane",glassName:"IN RICARICA",glassColor:"red"}
 function arenaproject:health/auxiliary/actionbar

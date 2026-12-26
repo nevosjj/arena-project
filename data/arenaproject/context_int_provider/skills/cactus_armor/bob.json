@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:max",
+  "inputs": [
+    { "type": "minecraft:mod", "left": { "type": "minecraft:score", "score": "ap.cactus.time", "target": { "type": "context", "target": "this" }, "fallback": 0 }, "right": 40 },
+    { "type": "minecraft:add", "inputs": [40, { "type": "minecraft:mul", "inputs": [{ "type": "minecraft:mod", "left": { "type": "minecraft:score", "score": "ap.cactus.time", "target": { "type": "context", "target": "this" }, "fallback": 0 }, "right": 40 }, -1] }] }
+  ]
+}

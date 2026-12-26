@@ -18,21 +18,31 @@ tag @s remove cactus_armor.ready
 tag @s remove cactus_armor.armed
 tag @s add cactus_armor.active
 
-# Spine: tre giri da 5, sfalsati. Non salgono oltre il petto, per non coprire la visuale
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:0,y:0.62,z:0.247,qx:0.777,qw:0.629}
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:72,y:0.62,z:0.247,qx:0.777,qw:0.629}
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:144,y:0.62,z:0.247,qx:0.777,qw:0.629}
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:216,y:0.62,z:0.247,qx:0.777,qw:0.629}
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:288,y:0.62,z:0.247,qx:0.777,qw:0.629}
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:24,y:0.975,z:0.2,qx:0.7071,qw:0.7071}
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:96,y:0.975,z:0.2,qx:0.7071,qw:0.7071}
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:168,y:0.975,z:0.2,qx:0.7071,qw:0.7071}
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:240,y:0.975,z:0.2,qx:0.7071,qw:0.7071}
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:312,y:0.975,z:0.2,qx:0.7071,qw:0.7071}
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:48,y:1.275,z:0.2,qx:0.7071,qw:0.7071}
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:120,y:1.275,z:0.2,qx:0.7071,qw:0.7071}
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:192,y:1.275,z:0.2,qx:0.7071,qw:0.7071}
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:264,y:1.275,z:0.2,qx:0.7071,qw:0.7071}
-function arenaproject:skills/list/ultimate/cactus_armor/spine {yaw:336,y:1.275,z:0.2,qx:0.7071,qw:0.7071}
+# Armatura verde
+function arenaproject:outfit/cactus
+
+# Due cactus sospesi dietro le spalle, fuori dalla visuale. Il tronco spunta subito,
+# i bracci con i danni accumulati (cactus_armor/stretch)
+# Cactus sinistro
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"seed",block:"cactus",cx:0.78,cy:1.1,cz:-0.6,x:0.635,z:-0.744,w:0.289,h:0.289,d:0.289}
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"seed",block:"cactus",cx:0.78,cy:1.389,cz:-0.6,x:0.635,z:-0.744,w:0.289,h:0.289,d:0.289}
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"l1",block:"cactus",cx:1.01,cy:1.27,cz:-0.6,x:0.899,z:-0.668,w:0.221,h:0.136,d:0.136}
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"l1",block:"cactus",cx:1.052,cy:1.406,cz:-0.6,x:0.984,z:-0.668,w:0.136,h:0.136,d:0.136}
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"l2",block:"cactus",cx:0.55,cy:1.372,cz:-0.6,x:0.44,z:-0.668,w:0.221,h:0.136,d:0.136}
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"l2",block:"cactus",cx:0.508,cy:1.508,cz:-0.6,x:0.44,z:-0.668,w:0.136,h:0.136,d:0.136}
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"l3",block:"cactus",cx:1.052,cy:1.542,cz:-0.6,x:0.984,z:-0.668,w:0.136,h:0.136,d:0.136}
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"l4",block:"cactus",cx:0.508,cy:1.644,cz:-0.6,x:0.44,z:-0.668,w:0.136,h:0.136,d:0.136}
+# Cactus destro
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"seed",block:"cactus",cx:-0.78,cy:1.1,cz:-0.6,x:-0.925,z:-0.744,w:0.289,h:0.289,d:0.289}
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"seed",block:"cactus",cx:-0.78,cy:1.389,cz:-0.6,x:-0.925,z:-0.744,w:0.289,h:0.289,d:0.289}
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"l1",block:"cactus",cx:-1.01,cy:1.27,cz:-0.6,x:-1.12,z:-0.668,w:0.221,h:0.136,d:0.136}
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"l1",block:"cactus",cx:-1.052,cy:1.406,cz:-0.6,x:-1.12,z:-0.668,w:0.136,h:0.136,d:0.136}
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"l2",block:"cactus",cx:-0.55,cy:1.372,cz:-0.6,x:-0.661,z:-0.668,w:0.221,h:0.136,d:0.136}
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"l2",block:"cactus",cx:-0.508,cy:1.508,cz:-0.6,x:-0.576,z:-0.668,w:0.136,h:0.136,d:0.136}
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"l3",block:"cactus",cx:-1.052,cy:1.542,cz:-0.6,x:-1.12,z:-0.668,w:0.136,h:0.136,d:0.136}
+function arenaproject:skills/list/ultimate/cactus_armor/part {stage:"l4",block:"cactus",cx:-0.508,cy:1.644,cz:-0.6,x:-0.576,z:-0.668,w:0.136,h:0.136,d:0.136}
+
+# Già girati come il caster
+execute at @s as @e[type=block_display,tag=cactus_armor.new] run tp @s ~ ~ ~ ~ 0
 scoreboard players operation @e[type=block_display,tag=cactus_armor.new] ap.ID = @s ap.ID
 tag @e[type=block_display,tag=cactus_armor.new] remove cactus_armor.new

@@ -1,7 +1,7 @@
 ###############################################################
 ## Chiamata da arenaproject:tick/skills                      ##
 ## Esecutore e posizione: un giocatore con l'armatura attiva ##
-## Durata, fiore, crescita e spine che lo seguono.           ##
+## Durata, fiori, crescita e cactus che lo seguono.          ##
 ## Alla fine della durata le spine partono da sole; con la   ##
 ## morte o a round finito si perdono                         ##
 ###############################################################
@@ -12,9 +12,11 @@ execute if data storage arenaproject:game_memory round{ended:1b} run return run 
 scoreboard players remove @s ap.cactus.time 1
 execute if score @s ap.cactus.time matches ..0 run return run function arenaproject:skills/list/ultimate/cactus_armor/burst
 
-# Spine e fiore sul giocatore
+# Cactus dietro le spalle, che ondeggiano
 tag @s add cactus_armor.current
-execute as @e[type=block_display,tag=cactus_armor.part,tag=!cactus_armor.flying] if score @s ap.ID = @a[tag=cactus_armor.current,limit=1] ap.ID run tp @s ~ ~ ~
+execute store result storage arenaproject:game_memory cactus.bob float 0.004 run compute entity @s integer arenaproject:skills/cactus_armor/bob
+function arenaproject:skills/list/ultimate/cactus_armor/follow with storage arenaproject:game_memory cactus
+data remove storage arenaproject:game_memory cactus
 tag @s remove cactus_armor.current
 
 # Fiore, poi tasto rilasciato (cactus_armor.armed): da lì si può sparare
