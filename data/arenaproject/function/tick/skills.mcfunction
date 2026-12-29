@@ -24,6 +24,10 @@ execute as @e[type=item,tag=cookie.projectile,tag=ready] at @s run function aren
 # Freeze breath
 execute as @a[tag=freeze_breath.slowed] at @s run function arenaproject:skills/list/offensive/freeze_breath/remove
 
+# Respiro ustionante: le fiamme, poi chi è ustionato
+execute as @e[type=marker,tag=burning_breath.ready] at @s run function arenaproject:skills/list/offensive/burning_breath/tick
+execute as @a[scores={ap.burning_breath.time=0..}] at @s run function arenaproject:skills/list/offensive/burning_breath/burn/tick
+
 # End teleport
 execute as @a[tag=end_teleport.speed] run function arenaproject:skills/list/utility/end_teleport/remove
 

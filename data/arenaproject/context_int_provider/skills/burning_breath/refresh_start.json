@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:sub",
+  "left": {
+    "type": "minecraft:add",
+    "inputs": [
+      "arenaproject:skills/burning_breath/phase",
+      1
+    ]
+  },
+  "right": {
+    "type": "minecraft:storage",
+    "storage": "arenaproject:game_memory",
+    "path": "tempFreezingBreath.refresh",
+    "fallback": 1
+  }
+}

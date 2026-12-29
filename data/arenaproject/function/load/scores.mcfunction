@@ -177,6 +177,9 @@ scoreboard objectives add ap.counter.selection dummy
 
 # Sensibili alle abilità
 scoreboard objectives add ap.freeze_breath.counter dummy
+# Ustione (Respiro ustionante): tick rimasti, percentuale di cure in meno
+scoreboard objectives add ap.burning_breath.time dummy
+scoreboard objectives add ap.burning_breath.cut dummy
 scoreboard objectives add ap.end_teleport.counter dummy
 scoreboard objectives add ap.squid_ink.hits dummy
 scoreboard objectives add ap.portal.hold dummy

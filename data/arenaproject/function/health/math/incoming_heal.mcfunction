@@ -1,3 +1,6 @@
+# Ustione (Respiro ustionante): cure ridotte, prima del limite
+execute if score @s ap.burning_breath.cut matches 1.. store result score @s ap.incoming_heal run compute entity @s integer arenaproject:health/heal/burned
+
 # Limite: min(ap.incoming_heal, max_health - current_health) (arenaproject:health/heal/limited)
 execute store result score @s ap.incoming_heal run compute entity @s integer arenaproject:health/heal/limited
 

@@ -2,7 +2,8 @@
 ## Chiamata da arenaproject:health/regeneration/tick (timer a 0)             ##
 ## Esecutore: il giocatore che rigenera                                      ##
 ## Un impulso: consuma min(pool, regenPulse) dalla pool e cura fino al max.  ##
-## Quello che non entra (vita piena) è perso (ap.poststat.regen_lost).       ##
+## Quello che non entra (vita piena) è perso (ap.poststat.regen_lost),       ##
+## come la parte tolta dall'Ustione (nel provider healed).                   ##
 ## Provider: arenaproject:health/regen/*                                     ##
 ###############################################################################
 

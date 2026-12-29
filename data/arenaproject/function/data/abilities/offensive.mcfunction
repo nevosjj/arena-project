@@ -200,5 +200,48 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
                 {label:"Potenziamento",value:"dopo 10 colpi a segno sui giocatori"}\
             ]\
         }\
+    },\
+    {\
+        meta: {\
+            abilityName:"burning_breath",\
+            abilityType:"offensive",\
+            abilityEffect:"damage"\
+        },\
+        technical: {\
+            cost:70,\
+            distance:6f,\
+            shape:{stepLength:0.06f,growth:0.0175f,rangeGrowth:0.025f,minRange:1.5f,twist:7.5f,startAngle:198.43f},\
+            power:80,\
+            blockedReduction:50,\
+            duration:40,\
+            interval:10,\
+            areaPower:10,\
+            healCut:30,\
+            burnDuration:40,\
+            refresh:10\
+        },\
+        display: {\
+            name:"Respiro ustionante",\
+            headName:"ʀᴇꜱᴘɪʀᴏ ᴜꜱᴛɪᴏɴᴀɴᴛᴇ",\
+            headText:1,\
+            item:"blaze_powder",\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/blaze_powder"},\
+            summary:"Soffia un cono di cenere che prende fuoco e riduce le cure dei nemici",\
+            description:[\
+                "Soffia un cono di cenere davanti a te, che si allarga con la distanza e infligge danno",\
+                "Subito dopo le fiamme percorrono la cenere e la tengono accesa",\
+                "Chi sta nelle fiamme subisce danno e si ustiona: le cure che riceve sono ridotte",\
+                "Danno e ustione si riducono se il nemico è coperto da un muro"\
+            ],\
+            stats:[\
+                {label:"Costo",value:"70 XP"},\
+                {label:"Distanza",value:"6 blocchi"},\
+                {label:"Danno",value:"80"},\
+                {label:"Danno delle fiamme",value:"20 al secondo"},\
+                {label:"Durata delle fiamme",value:"2 secondi"},\
+                {label:"Ustione",value:"-30% alle cure ricevute per 2 secondi"},\
+                {label:"Danno e ustione se coperto",value:"-50%"}\
+            ]\
+        }\
     }\
 ]

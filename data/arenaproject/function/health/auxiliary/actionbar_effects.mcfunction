@@ -16,6 +16,7 @@ execute if score @s ap.effect.stunned matches 1.. run function arenaproject:heal
 execute if score @s ap.effect.immobilized matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.immobilized",atlas:"gui",sprite:"mob_effect/weaving",color:"#c47777"}
 execute if score @s ap.effect.poisoned matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.poisoned",atlas:"gui",sprite:"mob_effect/poison",color:"#c47777"}
 execute if score @s ap.freeze_breath.counter matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.freeze_breath.counter",atlas:"gui",sprite:"mob_effect/slowness",color:"#c47777"}
+execute if score @s ap.burning_breath.time matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.burning_breath.time",atlas:"items",sprite:"item/blaze_powder",color:"#c47777"}
 execute if score @s ap.effect.slowed matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.slowed",atlas:"gui",sprite:"mob_effect/slowness",color:"#c47777"}
 execute if score @s ap.effect.weakened matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.weakened",atlas:"gui",sprite:"mob_effect/weakness",color:"#c47777"}
 

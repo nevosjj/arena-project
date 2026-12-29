@@ -183,6 +183,8 @@ scoreboard players reset * ap.counter.selection
 
 # Sensibili alle abilità
 scoreboard players reset * ap.freeze_breath.counter
+scoreboard players reset * ap.burning_breath.time
+scoreboard players reset * ap.burning_breath.cut
 scoreboard players reset * ap.end_teleport.counter
 scoreboard players reset * ap.squid_ink.hits
 scoreboard players reset * ap.portal.hold

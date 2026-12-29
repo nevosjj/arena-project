@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:mod",
+  "left": {
+    "type": "minecraft:storage",
+    "storage": "arenaproject:game_memory",
+    "path": "tempFreezingBreath.elapsed",
+    "fallback": 0
+  },
+  "right": {
+    "type": "minecraft:storage",
+    "storage": "arenaproject:game_memory",
+    "path": "tempFreezingBreath.refresh",
+    "fallback": 1
+  }
+}

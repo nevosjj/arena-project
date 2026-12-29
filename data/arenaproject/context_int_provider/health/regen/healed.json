@@ -1,7 +1,17 @@
 {
   "type": "minecraft:min",
   "inputs": [
-    "arenaproject:health/regen/step",
+    {
+      "type": "minecraft:div",
+      "left": {
+        "type": "minecraft:mul",
+        "inputs": [
+          "arenaproject:health/regen/step",
+          { "type": "minecraft:sub", "left": 100, "right": { "type": "minecraft:score", "score": "ap.burning_breath.cut", "target": { "type": "context", "target": "this" }, "fallback": 0 } }
+        ]
+      },
+      "right": 100
+    },
     { "type": "minecraft:max", "inputs": [ 0, { "type": "minecraft:sub", "left": { "type": "minecraft:score", "score": "ap.stat.max_health", "target": { "type": "context", "target": "this" }, "fallback": 0 }, "right": { "type": "minecraft:score", "score": "ap.stat.current_health", "target": { "type": "context", "target": "this" }, "fallback": 0 } } ] }
   ]
 }

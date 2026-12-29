@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:min",
+  "inputs": [
+    {
+      "type": "minecraft:storage",
+      "storage": "arenaproject:game_memory",
+      "path": "tempFreezingBreath.steps",
+      "fallback": 0
+    },
+    {
+      "type": "minecraft:div",
+      "left": {
+        "type": "minecraft:mul",
+        "inputs": [
+          {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "tempFreezingBreath.steps",
+            "fallback": 0
+          },
+          {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "tempFreezingBreath.elapsed",
+            "fallback": 0
+          }
+        ]
+      },
+      "right": {
+        "type": "minecraft:storage",
+        "storage": "arenaproject:game_memory",
+        "path": "tempFreezingBreath.duration",
+        "fallback": 1
+      }
+    }
+  ]
+}
