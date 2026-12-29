@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    "arenaproject:skills/stellar_favor/yaw",
+    {
+      "type": "minecraft:div",
+      "left": {
+        "type": "minecraft:mul",
+        "inputs": [
+          180,
+          {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "stellar_ring.step",
+            "fallback": 2
+          }
+        ]
+      },
+      "right": {
+        "type": "minecraft:storage",
+        "storage": "arenaproject:game_memory",
+        "path": "stellar_ring.count",
+        "fallback": 5
+      }
+    }
+  ]
+}

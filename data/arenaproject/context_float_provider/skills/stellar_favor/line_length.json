@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    {
+      "type": "minecraft:mul",
+      "inputs": [
+        2.12,
+        {
+          "type": "minecraft:sin",
+          "input": {
+            "type": "minecraft:div",
+            "left": {
+              "type": "minecraft:mul",
+              "inputs": [
+                3.1415927,
+                {
+                  "type": "minecraft:storage",
+                  "storage": "arenaproject:game_memory",
+                  "path": "stellar_ring.step",
+                  "fallback": 2
+                }
+              ]
+            },
+            "right": {
+              "type": "minecraft:storage",
+              "storage": "arenaproject:game_memory",
+              "path": "stellar_ring.count",
+              "fallback": 5
+            }
+          }
+        }
+      ]
+    },
+    -0.416
+  ]
+}

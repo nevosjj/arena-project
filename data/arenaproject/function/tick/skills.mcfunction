@@ -14,9 +14,9 @@ execute as @a[scores={ap.effect.weakened=0..}] at @s run function arenaproject:e
 # Interaction (Evocazioni)
 execute as @e[type=interaction,tag=player_summon] at @s run function arenaproject:summon/tick
 
-# Bone shield
-execute as @e[type=block_display,tag=bone_shield.visual] at @s run function arenaproject:skills/list/support/bone_shield/skill_tick with entity @s data
-execute as @a[tag=skill.bone_shield] run function arenaproject:skills/list/support/bone_shield/tick
+# Favore Stellare
+execute as @a[tag=stellar_favor.active] at @s run function arenaproject:skills/list/support/stellar_favor/tick
+execute as @e[tag=stellar_favor.part] at @s run function arenaproject:skills/list/support/stellar_favor/star/tick with entity @s data
 
 # Cookie blaster
 execute as @e[type=item,tag=cookie.projectile,tag=ready] at @s run function arenaproject:skills/list/offensive/cookie_blaster/tick with entity @s data

@@ -2,7 +2,7 @@
 ## Chiamata da arenaproject:effects/stun/apply ||              ##
 ## arenaproject:effects/immobilize/apply ||                    ##
 ## arenaproject:effects/barrier/absorb ||                      ##
-## arenaproject:health/types/ability_damage (Scudo osseo)      ##
+## stellar_favor/consume                                       ##
 ## Esecutore e posizione: il giocatore                         ##
 ## Macro: id (nome per il tag), text, color                    ##
 ## Parola di stato sopra la testa, senza sfondo e con l'ombra. ##

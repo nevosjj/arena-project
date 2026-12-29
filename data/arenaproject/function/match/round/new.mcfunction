@@ -56,16 +56,11 @@ function arenaproject:summon/cleanup
 # Abilità rimaste attive nel round precedente
 # Tutti i marker in partita sono di abilità
 kill @e[type=marker,tag=!nevlobby.melody]
-kill @e[type=block_display,tag=bone_shield.visual]
 kill @e[type=block_display,tag=slime_punch.splat]
 kill @e[type=block_display,tag=cactus_armor.part]
 # Zanne cremisi attiva a fine round: spada con portata normale (prima che skill_state tolga il tag)
 execute as @a[tag=in_game,tag=crimson_fangs.active] run function arenaproject:skills/auxiliary/sword/give {reach:3.0}
 execute as @a[tag=in_game] run function arenaproject:match/clean/skill_state
-
-# Pulizia di game_memory: dati dello scudo osseo (macro_tags toglie
-# bone_shield.id<ID>, ma il compound bone_shield vuoto restava e teneva in vita lo storage)
-data remove storage arenaproject:game_memory bone_shield
 
 # Storage della selezione (pagina e tipi)
 function arenaproject:selection/phase/clean

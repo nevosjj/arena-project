@@ -40,7 +40,7 @@ Therefore, when defense is active:
 
 $$\text{incoming\_damage} = (\text{ability\_damage} + \text{melee\_damage}) \times \frac{100 + \text{overtime multiplier}}{100} \times 0.5$$
 
-The system also supports defensive mechanics such as `bone_shield`, which can interrupt the damage source before the damage is applied.
+The system also supports defensive mechanics such as `stellar_favor`, which can interrupt the damage source before the damage is applied.
 
 After the final damage value has been calculated, it is:
 

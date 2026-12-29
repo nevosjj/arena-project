@@ -6,6 +6,9 @@
 ## della stessa fonte. Con le altre fonti si somma                ##
 ####################################################################
 
+# Favore Stellare: una stella annulla l'effetto
+execute if entity @s[tag=stellar_favor.active] run return run function arenaproject:skills/list/support/stellar_favor/absorb
+
 $data modify storage arenaproject:game_memory weakness.new set value {power:$(power),duration:$(duration),source:"$(source)"}
 $data modify storage arenaproject:game_memory weakness.source set value "$(source)"
 execute store result storage arenaproject:game_memory weakness.now int 1 run time query gametime

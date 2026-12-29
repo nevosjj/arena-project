@@ -13,6 +13,9 @@
 # Già stordito per un tempo uguale o maggiore
 $execute if score @s ap.effect.stunned matches $(duration).. run return 0
 
+# Favore Stellare: una stella annulla l'effetto
+execute if entity @s[tag=stellar_favor.active] run return run function arenaproject:skills/list/support/stellar_favor/absorb
+
 # Paperelle (solo se non ci sono già)
 execute unless score @s ap.effect.stunned matches 0.. at @s run function arenaproject:effects/stun/ducks/start
 

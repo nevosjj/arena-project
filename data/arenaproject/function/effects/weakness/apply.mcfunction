@@ -12,6 +12,9 @@
 ## ap.effect.weakness_next -> tick alla prossima scadenza                          ##
 #####################################################################################
 
+# Favore Stellare: una stella annulla l'effetto
+execute if entity @s[tag=stellar_favor.active] run return run function arenaproject:skills/list/support/stellar_favor/absorb
+
 $data modify storage arenaproject:game_memory weakness.new set value {power:$(power),duration:$(duration)}
 execute store result storage arenaproject:game_memory weakness.now int 1 run time query gametime
 data modify storage arenaproject:game_memory weakness.new.end set compute default integer arenaproject:effects/weakness/end

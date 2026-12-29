@@ -32,37 +32,37 @@ data modify storage arenaproject:ability_data/support skills set value [\
     },\
     {\
         meta: {\
-            abilityName:"bone_shield",\
+            abilityName:"stellar_favor",\
             abilityType:"support",\
             abilityEffect:"buff"\
         },\
         technical: {\
-            cooldown:36,\
+            cooldown:35,\
             delayedCooldown:1b,\
-            count:6,\
+            count:5,\
             power:100,\
-            meleePower:0,\
-            heal:25,\
+            meleePower:100,\
+            heal:30,\
             duration:200\
         },\
         display: {\
-            name:"Scudo osseo",\
-            headName:"ꜱᴄᴜᴅᴏ ᴏꜱꜱᴇᴏ",\
+            name:"Favore Stellare",\
+            headName:"ꜰᴀᴠᴏʀᴇ ꜱᴛᴇʟʟᴀʀᴇ",\
             headText:1,\
-            item:"bone",\
-            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/bone"},\
-            summary:"Dei teschi ti proteggono dalle abilità e ti curano",\
+            item:"nether_star",\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/nether_star"},\
+            summary:"Delle stelle annullano colpi ed effetti negativi e ti curano",\
             description:[\
-                "Dei teschi ti circondano per una breve durata",\
-                "Annullano i danni delle abilità che subisci",\
-                "Ogni colpo subito consuma un teschio e ti cura"\
+                "Delle stelle ti circondano per una breve durata",\
+                "Ogni stella annulla un colpo, di spada o di abilità, oppure un effetto negativo",\
+                "Un colpo che dà anche un effetto negativo consuma due stelle",\
+                "Ogni stella consumata ti cura"\
             ],\
             stats:[\
-                {label:"Ricarica",value:"36 secondi, dalla fine dell'effetto"},\
+                {label:"Ricarica",value:"35 secondi, dalla fine dell'effetto"},\
                 {label:"Durata",value:"10 secondi"},\
-                {label:"Teschi",value:"6"},\
-                {label:"Riduzione danni abilità",value:"100%"},\
-                {label:"Cura per teschio",value:"25 punti salute"}\
+                {label:"Stelle",value:"5"},\
+                {label:"Cura per stella",value:"30 punti salute"}\
             ]\
         }\
     },\

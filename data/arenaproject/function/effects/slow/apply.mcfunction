@@ -7,6 +7,9 @@
 ## (Respiro congelante)                                               ##
 ########################################################################
 
+# Favore Stellare: una stella annulla l'effetto
+execute if entity @s[tag=stellar_favor.active] run return run function arenaproject:skills/list/support/stellar_favor/absorb
+
 $scoreboard players set @s ap.effect.slowed $(duration)
 
 attribute @s minecraft:movement_speed modifier remove arenaproject:effect/slowed

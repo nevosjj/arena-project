@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:mul",
+  "inputs": [
+    -0.5,
+    "arenaproject:skills/stellar_favor/line_length"
+  ]
+}

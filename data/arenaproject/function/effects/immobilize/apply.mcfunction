@@ -12,6 +12,9 @@
 # Già immobilizzato per un tempo uguale o maggiore
 $execute if score @s ap.effect.immobilized matches $(duration).. run return 0
 
+# Favore Stellare: una stella annulla l'effetto
+execute if entity @s[tag=stellar_favor.active] run return run function arenaproject:skills/list/support/stellar_favor/absorb
+
 $scoreboard players set @s ap.effect.immobilized $(duration)
 
 # -1 add_multiplied_total = x0: resta 0 qualunque altro modificatore ci sia

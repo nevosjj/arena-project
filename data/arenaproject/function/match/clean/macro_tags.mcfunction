@@ -4,9 +4,9 @@
 ## Pulisce @a: alcuni tag stanno sul bersaglio con l'ID di @s.   ##
 ###################################################################
 
-# Owner
-$tag @a remove owner_$(ID).bone_shield
-$data remove storage arenaproject:game_memory bone_shield.id$(ID)
+# Favore Stellare: stelle e dati della cura
+$execute as @e[tag=stellar_favor.part,scores={ap.ID=$(ID)}] run function arenaproject:skills/list/support/stellar_favor/star/remove
+$data remove storage arenaproject:game_memory players[{ID:$(ID)}].stellar
 
 # Condizioni e bersagli dell'attivazione
 $tag @a remove offensive.condition.user_$(ID)

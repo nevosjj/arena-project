@@ -24,9 +24,7 @@ execute if entity @s[tag=charging.active] run function arenaproject:skills/auxil
 execute if entity @s[tag=squid_ink.active] run function arenaproject:skills/list/offensive/squid_ink/end
 execute if entity @s[tag=portal.active] run function arenaproject:skills/list/support/portal/end
 execute if entity @s[tag=slime_punch.active] run function arenaproject:skills/list/utility/slime_punch/end
-execute store result storage arenaproject:game_memory phoenix_reset.ID int 1 run scoreboard players get @s ap.ID
-execute if entity @s[tag=skill.bone_shield] run function arenaproject:skills/list/support/bone_shield/end with storage arenaproject:game_memory phoenix_reset
-data remove storage arenaproject:game_memory phoenix_reset
+execute if entity @s[tag=stellar_favor.active] run function arenaproject:skills/list/support/stellar_favor/end
 
 # Catene vampiriche: la sua e quelle che lo tengono agganciato
 tag @s add phoenix_egg.reset

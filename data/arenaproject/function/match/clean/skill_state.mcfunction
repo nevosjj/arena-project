@@ -5,7 +5,8 @@
 ## Esecutore: un giocatore in partita             ##
 ## Azzera lo stato lasciato dalle abilità attive: ##
 ## tag dinamici, tag di stato, rallentamenti,     ##
-## scudo osseo. Non tocca i dati della selezione. ##
+## Favore Stellare. Non tocca i dati della        ##
+## selezione                                      ##
 ####################################################
 
 ## Tag con ID (serve lo score ap.ID)
@@ -17,8 +18,8 @@ data remove storage arenaproject:game_memory skill_state
 tag @s remove support.in_use
 tag @s remove utility.in_use
 
-## Scudo osseo
-tag @s remove skill.bone_shield
+## Favore Stellare (le stelle le toglie macro_tags)
+tag @s remove stellar_favor.active
 scoreboard players reset @s ap.counter.support
 scoreboard players reset @s ap.duration.support
 scoreboard players reset @s ap.stat.ability_defense

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:mod",
+  "left": {
+    "type": "minecraft:add",
+    "inputs": [
+      {
+        "type": "minecraft:storage",
+        "storage": "arenaproject:game_memory",
+        "path": "stellar_ring.i",
+        "fallback": 0
+      },
+      {
+        "type": "minecraft:storage",
+        "storage": "arenaproject:game_memory",
+        "path": "stellar_ring.step",
+        "fallback": 2
+      }
+    ]
+  },
+  "right": {
+    "type": "minecraft:storage",
+    "storage": "arenaproject:game_memory",
+    "path": "stellar_ring.count",
+    "fallback": 5
+  }
+}

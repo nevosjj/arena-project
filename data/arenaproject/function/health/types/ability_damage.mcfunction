@@ -5,7 +5,7 @@
 
 
 ## DANNO PURO (pure:1b nei data della fonte, es. inchiostro arcobaleno): solo l'Overtime lo cambia,
-## niente difese, barriera, Furia né Debolezza (arenaproject:health/math/incoming_damage); lo Scudo osseo non reagisce. Testo bianco
+## niente difese, barriera, Furia né Debolezza (arenaproject:health/math/incoming_damage); Favore Stellare non reagisce. Testo bianco
 execute if data storage arenaproject:game_memory targetSource{pure:1b} run tag @s add damage.pure
 
 # Trasformazione danni
@@ -34,9 +34,8 @@ function arenaproject:health/auxiliary/ability_source with storage arenaproject:
 # Funzione danni
 function arenaproject:health/math/incoming_damage with storage arenaproject:game_memory damageFeedback
 
-## Abilità che reagiscono al colpo (dopo il danno: la cura del teschio non va sprecata a vita piena)
-# Scudo osseo: consuma un teschio e cura
-execute if entity @s[tag=skill.bone_shield,tag=!damage.pure] unless data storage arenaproject:game_memory round{ended:1b} at @s run function arenaproject:head_text/status {id:"absorbed",text:"ASSORBITO",color:"#B27D00"}
-execute if entity @s[tag=skill.bone_shield,tag=!damage.pure] unless data storage arenaproject:game_memory round{ended:1b} run function arenaproject:skills/list/support/bone_shield/marker
+## Abilità che reagiscono al colpo (dopo il danno: la cura della stella non va sprecata a vita piena)
+# Favore Stellare: consuma una stella e cura
+execute if entity @s[tag=stellar_favor.active,tag=!damage.pure] run function arenaproject:skills/list/support/stellar_favor/absorb
 
 tag @s remove damage.pure

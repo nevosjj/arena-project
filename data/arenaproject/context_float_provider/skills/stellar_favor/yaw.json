@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:div",
+  "left": {
+    "type": "minecraft:mul",
+    "inputs": [
+      360,
+      {
+        "type": "minecraft:storage",
+        "storage": "arenaproject:game_memory",
+        "path": "stellar_ring.i",
+        "fallback": 0
+      }
+    ]
+  },
+  "right": {
+    "type": "minecraft:storage",
+    "storage": "arenaproject:game_memory",
+    "path": "stellar_ring.count",
+    "fallback": 5
+  }
+}
