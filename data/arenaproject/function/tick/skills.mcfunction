@@ -18,6 +18,11 @@ execute as @e[type=interaction,tag=player_summon] at @s run function arenaprojec
 execute as @a[tag=stellar_favor.active] at @s run function arenaproject:skills/list/support/stellar_favor/tick
 execute as @e[tag=stellar_favor.part] at @s run function arenaproject:skills/list/support/stellar_favor/star/tick with entity @s data
 
+# Canzone del Potere: chi suona, il bonus XP della squadra, le note di chiusura
+execute as @a[tag=power_song.active] at @s run function arenaproject:skills/list/support/power_song/tick
+execute as @a[scores={ap.power_song.time=0..}] at @s run function arenaproject:skills/list/support/power_song/member/tick
+execute as @a[scores={ap.melody.song_end=0..}] at @s run function arenaproject:skills/list/support/power_song/outro
+
 # Cookie blaster
 execute as @e[type=item,tag=cookie.projectile,tag=ready] at @s run function arenaproject:skills/list/offensive/cookie_blaster/tick with entity @s data
 

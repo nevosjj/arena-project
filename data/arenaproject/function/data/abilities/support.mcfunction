@@ -68,6 +68,46 @@ data modify storage arenaproject:ability_data/support skills set value [\
     },\
     {\
         meta: {\
+            abilityName:"power_song",\
+            abilityType:"support",\
+            abilityEffect:"buff"\
+        },\
+        technical: {\
+            cooldown:37,\
+            delayedCooldown:1b,\
+            duration:160,\
+            barrierPerXp:2,\
+            xpSpeed:50,\
+            xpBonus:1,\
+            speed:0.2f\
+        },\
+        display: {\
+            name:"Canzone del Potere",\
+            headName:"ᴄᴀɴᴢᴏɴᴇ ᴅᴇʟ ᴘᴏᴛᴇʀᴇ",\
+            headText:1,\
+            item:"music_disc_otherside",\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/music_disc_otherside"},\
+            summary:"Trasformi la tua XP in barriera e potenzi tutta la squadra",\
+            description:[\
+                "Spendi tutta la tua XP e la trasformi in una barriera, divisa tra i vivi della tua squadra",\
+                "Suoni una canzone che dà a tutta la squadra più XP e più velocità",\
+                "Finché suona, nessun colpo può respingere te e la tua squadra",\
+                "Si attiva anche senza XP, ma non dà barriera",\
+                "Se vieni stordito la canzone si interrompe"\
+            ],\
+            stats:[\
+                {label:"Ricarica",value:"37 secondi, dalla fine dell'effetto"},\
+                {label:"Durata",value:"8 secondi"},\
+                {label:"Barriera",value:"2 punti salute per ogni XP spesa"},\
+                {label:"XP passiva",value:"50% più veloce"},\
+                {label:"XP in più",value:"1 da ogni fonte"},\
+                {label:"Velocità",value:"+20%"},\
+                {label:"Resistenza al knockback",value:"100%"}\
+            ]\
+        }\
+    },\
+    {\
+        meta: {\
             abilityName:"vampiric_chain",\
             abilityType:"support",\
             abilityEffect:"heal"\

@@ -26,6 +26,8 @@ execute if score @s ap.powerup.berserk_timer matches 1.. run function arenaproje
 execute if score @s ap.powerup.ice_timer matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.powerup.ice_timer",atlas:"items",sprite:"item/snowball",color:"#b5e8a0"}
 execute if score @s ap.end_teleport.counter matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.end_teleport.counter",atlas:"gui",sprite:"mob_effect/speed",color:"#b5e8a0"}
 
+execute if score @s ap.power_song.time matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.power_song.time",atlas:"items",sprite:"item/music_disc_otherside",color:"#b5e8a0"}
+
 # Abilità attive (Armatura cactus: icona, secondi, danni accumulati)
 execute if entity @s[tag=portal.active] run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.duration.support",atlas:"items",sprite:"item/clock_00",color:"#b5e8a0"}
 execute if entity @s[tag=slime_punch.active] run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.duration.utility",atlas:"items",sprite:"item/slime_ball",color:"#b5e8a0"}

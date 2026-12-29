@@ -180,6 +180,10 @@ scoreboard objectives add ap.freeze_breath.counter dummy
 # Ustione (Respiro ustionante): tick rimasti, percentuale di cure in meno
 scoreboard objectives add ap.burning_breath.time dummy
 scoreboard objectives add ap.burning_breath.cut dummy
+# Canzone del Potere, bonus XP: tick rimasti, percentuale di generazione passiva più veloce, XP in più da ogni fonte
+scoreboard objectives add ap.power_song.time dummy
+scoreboard objectives add ap.power_song.speed dummy
+scoreboard objectives add ap.power_song.bonus dummy
 scoreboard objectives add ap.end_teleport.counter dummy
 scoreboard objectives add ap.squid_ink.hits dummy
 scoreboard objectives add ap.portal.hold dummy
@@ -226,6 +230,8 @@ scoreboard objectives add ap.pref.low_at dummy
 # Melodie degli avvisi (arenaproject:melody/*): tick di ognuna, vita bassa già suonata, rinascita
 scoreboard objectives add ap.melody.util dummy
 scoreboard objectives add ap.melody.fangs dummy
+scoreboard objectives add ap.melody.song dummy
+scoreboard objectives add ap.melody.song_end dummy
 scoreboard objectives add ap.melody.supp dummy
 scoreboard objectives add ap.melody.ult dummy
 scoreboard objectives add ap.melody.low dummy

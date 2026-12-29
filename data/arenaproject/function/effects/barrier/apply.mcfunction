@@ -1,6 +1,6 @@
 ############################################################
-## Chiamata da arenaproject:powerup/types/heal/pick,      ##
-## o da comando                                           ##
+## Chiamata da arenaproject:powerup/types/heal/pick ||    ##
+## power_song/member/shield, o da comando                 ##
 ## Esecutore: il giocatore che riceve la barriera         ##
 ## Macro: amount (HP), duration (tick)                    ##
 ## Barriera: i colpi vanno su di lei e non sulla vita     ##

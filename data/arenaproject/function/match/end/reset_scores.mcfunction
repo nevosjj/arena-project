@@ -185,6 +185,9 @@ scoreboard players reset * ap.counter.selection
 scoreboard players reset * ap.freeze_breath.counter
 scoreboard players reset * ap.burning_breath.time
 scoreboard players reset * ap.burning_breath.cut
+scoreboard players reset * ap.power_song.time
+scoreboard players reset * ap.power_song.speed
+scoreboard players reset * ap.power_song.bonus
 scoreboard players reset * ap.end_teleport.counter
 scoreboard players reset * ap.squid_ink.hits
 scoreboard players reset * ap.portal.hold
@@ -229,6 +232,8 @@ scoreboard players reset * ap.pref.low_at
 # Melodie degli avvisi
 scoreboard players reset * ap.melody.util
 scoreboard players reset * ap.melody.fangs
+scoreboard players reset * ap.melody.song
+scoreboard players reset * ap.melody.song_end
 scoreboard players reset * ap.melody.supp
 scoreboard players reset * ap.melody.ult
 scoreboard players reset * ap.melody.low

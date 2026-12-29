@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    {
+      "type": "minecraft:score",
+      "score": "ap.experience_combo_gain",
+      "target": {
+        "type": "context",
+        "target": "this"
+      },
+      "fallback": 0
+    },
+    {
+      "type": "minecraft:score",
+      "score": "ap.power_song.bonus",
+      "target": {
+        "type": "context",
+        "target": "this"
+      },
+      "fallback": 0
+    }
+  ]
+}

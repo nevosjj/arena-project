@@ -25,6 +25,13 @@ scoreboard players reset @s ap.duration.support
 scoreboard players reset @s ap.stat.ability_defense
 scoreboard players reset @s ap.stat.melee_defense
 
+## Canzone del Potere (contatore e durata azzerati qui sopra)
+tag @s remove power_song.active
+tag @s remove power_song.opened
+scoreboard players reset @s ap.melody.song
+scoreboard players reset @s ap.melody.song_end
+function arenaproject:skills/list/support/power_song/member/end
+
 ## Portale (il marker lo toglie match/round/new o match/end/cleanup)
 tag @s remove portal.active
 tag @s remove portal.armed

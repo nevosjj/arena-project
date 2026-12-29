@@ -6,8 +6,8 @@
 ## Macro: duration (tick)                                   ##
 ## Stordimento: niente movimento, attacchi né abilità (al   ##
 ## posto degli oggetti ci sono uova di pollo). Le abilità   ##
-## già attive continuano. Se ce n'è già uno, vale la durata ##
-## più lunga                                                ##
+## già attive continuano, tranne la Canzone del Potere. Se  ##
+## ce n'è già uno, vale la durata più lunga                 ##
 ##############################################################
 
 # Già stordito per un tempo uguale o maggiore
@@ -23,6 +23,9 @@ $scoreboard players set @s ap.effect.stunned $(duration)
 
 attribute @s minecraft:movement_speed modifier add arenaproject:effect/stunned -1 add_multiplied_total
 attribute @s minecraft:jump_strength modifier add arenaproject:effect/stunned -1 add_multiplied_total
+
+# Canzone del Potere: si interrompe (prima delle uova, che coprono il vetro della ricarica)
+execute if entity @s[tag=power_song.active] run function arenaproject:skills/list/support/power_song/end
 
 # Oggetti
 execute if entity @s[tag=energy.activated] run function arenaproject:effects/stun/items
