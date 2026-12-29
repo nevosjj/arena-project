@@ -152,6 +152,7 @@ scoreboard objectives add ap.poststat.total_heal_received dummy
 scoreboard objectives add ap.poststat.total_xp_generated dummy
 scoreboard objectives add ap.poststat.timer_xp_generated dummy
 scoreboard objectives add ap.poststat.melee_xp_generated dummy
+scoreboard objectives add ap.poststat.slice_xp_generated dummy
 scoreboard objectives add ap.poststat.xp_wasted dummy
 # Obiettivi
 scoreboard objectives add ap.poststat.powerup_picked dummy

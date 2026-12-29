@@ -46,6 +46,10 @@ execute as @e[type=item,tag=squid_ink.projectile] at @s run function arenaprojec
 execute as @a[tag=charging.active] at @s run function arenaproject:skills/auxiliary/charging/tick
 execute as @a[tag=squid_ink.active] at @s run function arenaproject:skills/list/offensive/squid_ink/tick
 
+# Cannone di Meloni: il melone in volo, poi le angurie (prima del Tornado, che respinge il melone)
+execute as @e[type=item_display,tag=melon_cannon.projectile] at @s run function arenaproject:skills/list/offensive/melon_cannon/tick with entity @s data
+execute as @e[type=item_display,tag=melon_cannon.slice] at @s run function arenaproject:skills/list/offensive/melon_cannon/slice/tick with entity @s data
+
 # Tornado
 execute as @e[type=marker,tag=tornado.marker] at @s run function arenaproject:skills/list/offensive/tornado/tick with entity @s data
 

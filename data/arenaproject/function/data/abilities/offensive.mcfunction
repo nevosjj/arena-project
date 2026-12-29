@@ -243,5 +243,52 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
                 {label:"Danno e ustione se coperto",value:"-50%"}\
             ]\
         }\
+    },\
+    {\
+        meta: {\
+            abilityName:"melon_cannon",\
+            abilityType:"offensive",\
+            abilityEffect:"damage"\
+        },\
+        technical: {\
+            cost:60,\
+            power:80,\
+            bouncePower:15,\
+            maxBounces:2,\
+            motion:12,\
+            lift:150,\
+            gravity:30,\
+            bounce:70,\
+            duration:60,\
+            range:1.2f,\
+            sliceXp:2,\
+            sliceDuration:200,\
+            sliceRange:1.3f\
+        },\
+        display: {\
+            name:"Cannone di Meloni",\
+            headName:"ᴄᴀɴɴᴏɴᴇ ᴅɪ ᴍᴇʟᴏɴɪ",\
+            headText:1,\
+            item:"melon",\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/melon_side"},\
+            summary:"Lancia un melone che rimbalza e fa più danno a ogni sponda",\
+            description:[\
+                "Lancia un melone che vola ad arco e si rompe sul primo nemico che colpisce",\
+                "Ogni rimbalzo su un muro aumenta il danno, quelli a terra e sul soffitto no",\
+                "Dopo i rimbalzi massimi, al muro successivo si rompe",\
+                "Quando si rompe, anche a vuoto, lascia a terra delle angurie",\
+                "Le angurie danno XP a chi le raccoglie nella tua squadra"\
+            ],\
+            stats:[\
+                {label:"Costo",value:"60 XP"},\
+                {label:"Danno",value:"80"},\
+                {label:"Danno per rimbalzo",value:"+15"},\
+                {label:"Rimbalzi massimi",value:"2"},\
+                {label:"Durata del volo",value:"3 secondi"},\
+                {label:"Velocità",value:"24 blocchi al secondo"},\
+                {label:"Angurie",value:"3, da 2 XP l'una"},\
+                {label:"Durata delle angurie",value:"10 secondi"}\
+            ]\
+        }\
     }\
 ]

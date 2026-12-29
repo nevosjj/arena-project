@@ -158,6 +158,7 @@ scoreboard players reset * ap.poststat.total_heal_received
 scoreboard players reset * ap.poststat.total_xp_generated
 scoreboard players reset * ap.poststat.timer_xp_generated
 scoreboard players reset * ap.poststat.melee_xp_generated
+scoreboard players reset * ap.poststat.slice_xp_generated
 scoreboard players reset * ap.poststat.xp_wasted
 # Obiettivi
 scoreboard players reset * ap.poststat.powerup_picked

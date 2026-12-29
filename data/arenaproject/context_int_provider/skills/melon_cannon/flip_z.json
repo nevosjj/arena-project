@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:mul",
+  "inputs": [
+    -1,
+    {
+      "type": "minecraft:score",
+      "score": "ap.motion.z1",
+      "target": {
+        "type": "context",
+        "target": "this"
+      },
+      "fallback": 0
+    }
+  ]
+}

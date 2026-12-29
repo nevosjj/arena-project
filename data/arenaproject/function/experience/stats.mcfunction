@@ -1,5 +1,6 @@
 #################################################################
 ## Chiamata da arenaproject:experience/gain || attack || combo ##
+## || skills/list/offensive/melon_cannon/slice/gain            ##
 ## Esecutore: il giocatore che sta per ricevere l'XP           ##
 ## Macro: storage arenaproject:game_memory xpStats             ##
 ##   objective (poststat dove sommare l'XP netta)              ##

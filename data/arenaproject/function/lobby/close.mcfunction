@@ -9,11 +9,12 @@
 ## già gli stessi storage a fine partita)                           ##
 ######################################################################
 
-# Entità che spariscono da sole solo con il tick: testi di danni e cure, biscotti e inchiostro in volo, stelle, barriere, giustiziamenti
+# Entità che spariscono da sole solo con il tick: testi di danni e cure, biscotti e inchiostro in volo, meloni e angurie, stelle, barriere, giustiziamenti
 kill @e[type=text_display,tag=feedback_text]
 kill @e[type=text_display,tag=head_text]
 kill @e[type=item,tag=cookie.projectile]
 kill @e[type=item,tag=squid_ink.projectile]
+execute as @e[type=item_display,tag=melon_cannon.part] run function arenaproject:skills/list/offensive/melon_cannon/remove
 execute as @e[tag=stellar_favor.part] run function arenaproject:skills/list/support/stellar_favor/star/remove
 execute as @e[tag=barrier.part] run function arenaproject:effects/barrier/shell/drop
 execute as @e[type=item_display,tag=barrier.shard] run function arenaproject:effects/barrier/shell/drop
