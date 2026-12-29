@@ -168,8 +168,8 @@ data modify storage arenaproject:ability_data/utility skills set value [\
         technical: {\
             cooldown:16,\
             duration:20,\
-            lock:60,\
-            away:100,\
+            lock:100,\
+            away:160,\
             spread:1.0f\
         },\
         display: {\
@@ -189,8 +189,8 @@ data modify storage arenaproject:ability_data/utility skills set value [\
             stats:[\
                 {label:"Ricarica",value:"16 secondi"},\
                 {label:"Guardia",value:"1 secondo"},\
-                {label:"Attesa per la spada",value:"3 secondi"},\
-                {label:"Ritorno automatico",value:"5 secondi"}\
+                {label:"Attesa per la spada",value:"5 secondi"},\
+                {label:"Ritorno automatico",value:"dopo altri 3 secondi"}\
             ]\
         }\
     },\
