@@ -10,6 +10,9 @@
 ## ce n'è già uno, vale la durata più lunga                 ##
 ##############################################################
 
+# Disarmo: colpo parato, niente effetto
+execute if entity @s[tag=disarm.parried] run return 0
+
 # Già stordito per un tempo uguale o maggiore
 $execute if score @s ap.effect.stunned matches $(duration).. run return 0
 

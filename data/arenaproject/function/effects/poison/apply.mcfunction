@@ -9,6 +9,9 @@
 ## (la fonte diventa quella nuova solo se rinnova)            ##
 ################################################################
 
+# Disarmo: colpo parato, niente effetto
+execute if entity @s[tag=disarm.parried] run return 0
+
 # Già avvelenato per un tempo uguale o maggiore
 $execute if score @s ap.effect.poisoned matches $(duration).. run return 0
 

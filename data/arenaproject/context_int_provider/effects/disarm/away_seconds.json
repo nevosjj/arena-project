@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:div",
+  "left": {
+    "type": "minecraft:add",
+    "inputs": [
+      {
+        "type": "minecraft:score",
+        "score": "ap.effect.disarmed",
+        "target": {
+          "type": "context",
+          "target": "this"
+        },
+        "fallback": 0
+      },
+      19
+    ]
+  },
+  "right": 20
+}

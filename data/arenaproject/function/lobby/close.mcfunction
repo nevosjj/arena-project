@@ -9,7 +9,7 @@
 ## già gli stessi storage a fine partita)                           ##
 ######################################################################
 
-# Entità che spariscono da sole solo con il tick: testi di danni e cure, biscotti e inchiostro in volo, meloni e angurie, stelle, barriere, giustiziamenti
+# Entità che spariscono da sole solo con il tick: testi di danni e cure, biscotti e inchiostro in volo, meloni e angurie, stelle, barriere, spade di Disarmo, giustiziamenti
 kill @e[type=text_display,tag=feedback_text]
 kill @e[type=text_display,tag=head_text]
 kill @e[type=item,tag=cookie.projectile]
@@ -18,6 +18,9 @@ execute as @e[type=item_display,tag=melon_cannon.part] run function arenaproject
 execute as @e[tag=stellar_favor.part] run function arenaproject:skills/list/support/stellar_favor/star/remove
 execute as @e[tag=barrier.part] run function arenaproject:effects/barrier/shell/drop
 execute as @e[type=item_display,tag=barrier.shard] run function arenaproject:effects/barrier/shell/drop
+execute as @e[type=item_display,tag=disarm.sword] run function arenaproject:effects/disarm/sword/remove
+execute as @e[type=text_display,tag=disarm.label] run function arenaproject:effects/disarm/sword/remove
+execute as @e[type=item_display,tag=disarm.blade] run function arenaproject:effects/disarm/sword/remove
 function arenaproject:animation/deaths/general/clean
 
 # Anello dell'overtime

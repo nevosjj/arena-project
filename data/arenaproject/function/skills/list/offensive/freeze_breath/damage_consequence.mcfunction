@@ -7,6 +7,9 @@ playsound entity.player.attack.crit player @a ~ ~ ~ 2 0
 # Aggiunta tag (anche alle evocazioni, per non colpirle più volte)
 $tag @s add freeze_breath_$(ID).victim
 
+# Disarmo: colpo parato, niente effetto
+execute if entity @s[tag=disarm.parried] run return 0
+
 # Favore Stellare: una stella annulla l'effetto
 execute if entity @s[tag=stellar_favor.active] run return run function arenaproject:skills/list/support/stellar_favor/absorb
 

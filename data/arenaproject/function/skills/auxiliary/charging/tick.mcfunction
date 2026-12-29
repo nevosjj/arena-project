@@ -7,9 +7,10 @@
 ## (o la mano non tiene più quell'oggetto)                            ##
 ########################################################################
 
-# Morto o stordito: carica persa. Prima del rilascio: lo stordimento toglie anche la spada di mano
+# Morto, stordito o disarmato: carica persa. Prima del rilascio: stordimento e disarmo tolgono anche la spada di mano
 execute if entity @s[tag=round.dead] run return run function arenaproject:skills/auxiliary/charging/finish {to:"cancel"}
 execute if score @s ap.effect.stunned matches 0.. run return run function arenaproject:skills/auxiliary/charging/finish {to:"cancel"}
+execute if score @s ap.effect.disarmed matches 0.. run return run function arenaproject:skills/auxiliary/charging/finish {to:"cancel"}
 
 # Rilasciato
 execute unless score @s ap.charging.hold matches 1.. run return run function arenaproject:skills/auxiliary/charging/finish {to:"release"}

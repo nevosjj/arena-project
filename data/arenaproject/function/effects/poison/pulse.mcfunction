@@ -7,6 +7,9 @@
 ## difesa dalle abilità, damage vanilla né avviso "!!!"        ##
 #################################################################
 
+# Disarmo: guardia alzata, colpo annullato
+execute if entity @s[tag=disarm.guard] unless data storage arenaproject:game_memory round{ended:1b} run return run function arenaproject:skills/list/utility/disarm/parry/poison
+
 # Fonte (fallisce se chi avvelena non è più nella memoria della partita)
 data modify storage arenaproject:game_memory damageFeedback set value {abilitySource:"Veleno"}
 execute store result storage arenaproject:game_memory poison.source int 1 run scoreboard players get @s ap.effect.poison_source

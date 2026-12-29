@@ -61,6 +61,8 @@ kill @e[type=block_display,tag=cactus_armor.part]
 execute as @e[type=item_display,tag=melon_cannon.part] run function arenaproject:skills/list/offensive/melon_cannon/remove
 # Zanne cremisi attiva a fine round: spada con portata normale (prima che skill_state tolga il tag)
 execute as @a[tag=in_game,tag=crimson_fangs.active] run function arenaproject:skills/auxiliary/sword/give {reach:3.0}
+# Disarmato a fine round: spada di nuovo in mano
+execute as @a[tag=in_game,scores={ap.effect.disarmed=0..}] run function arenaproject:skills/auxiliary/sword/give {reach:3.0}
 execute as @a[tag=in_game] run function arenaproject:match/clean/skill_state
 
 # Storage della selezione (pagina e tipi)

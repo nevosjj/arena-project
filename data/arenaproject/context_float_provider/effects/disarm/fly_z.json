@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    {
+      "type": "minecraft:storage",
+      "storage": "arenaproject:game_memory",
+      "path": "disarm_fly.p0.z",
+      "fallback": 0
+    },
+    {
+      "type": "minecraft:mul",
+      "inputs": [
+        {
+          "type": "minecraft:div",
+          "left": {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "disarm_fly.t",
+            "fallback": 0
+          },
+          "right": 20
+        },
+        {
+          "type": "minecraft:sub",
+          "left": {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "disarm_fly.p1.z",
+            "fallback": 0
+          },
+          "right": {
+            "type": "minecraft:storage",
+            "storage": "arenaproject:game_memory",
+            "path": "disarm_fly.p0.z",
+            "fallback": 0
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -13,6 +13,7 @@ data modify storage arenaproject:game_memory bar.effects set value {text:"",extr
 
 # Effetti negativi
 execute if score @s ap.effect.stunned matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.stunned",atlas:"particles",sprite:"angry",color:"#c47777"}
+execute if score @s ap.effect.disarmed matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.disarmed",atlas:"items",sprite:"item/iron_sword",color:"#c47777"}
 execute if score @s ap.effect.immobilized matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.immobilized",atlas:"gui",sprite:"mob_effect/weaving",color:"#c47777"}
 execute if score @s ap.effect.poisoned matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.effect.poisoned",atlas:"gui",sprite:"mob_effect/poison",color:"#c47777"}
 execute if score @s ap.freeze_breath.counter matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.freeze_breath.counter",atlas:"gui",sprite:"mob_effect/slowness",color:"#c47777"}
@@ -31,6 +32,7 @@ execute if score @s ap.power_song.time matches 1.. run function arenaproject:hea
 # Abilità attive (Armatura cactus: icona, secondi, danni accumulati)
 execute if entity @s[tag=portal.active] run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.duration.support",atlas:"items",sprite:"item/clock_00",color:"#b5e8a0"}
 execute if entity @s[tag=slime_punch.active] run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.duration.utility",atlas:"items",sprite:"item/slime_ball",color:"#b5e8a0"}
+execute if entity @s[tag=disarm.guard] run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.duration.utility",atlas:"gui",sprite:"mob_effect/resistance",color:"#b5e8a0"}
 execute if entity @s[tag=cactus_armor.active] run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.cactus.time",atlas:"blocks",sprite:"block/cactus_side",color:"#b5e8a0"}
 execute if entity @s[tag=cactus_armor.active] run data modify storage arenaproject:game_memory bar.effects.extra append value {text:"",extra:[{score:{name:"@s",objective:"ap.cactus.spines"},color:"#7ec850",shadow_color:-11184811},{text:" "}]}
 

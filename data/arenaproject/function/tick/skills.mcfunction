@@ -62,6 +62,13 @@ execute as @a[tag=slime_punch.active] at @s run function arenaproject:skills/lis
 execute as @e[type=marker,tag=slime_punch.flight] at @s run function arenaproject:skills/list/utility/slime_punch/flight/tick with entity @s data
 execute as @e[type=block_display,tag=slime_punch.splat] run function arenaproject:skills/list/utility/slime_punch/splat/tick
 
+# Disarmo: chi è in guardia e le sue spade, poi i disarmati (dopo Zanne cremisi, che a fine durata ridà la spada), spade a terra e scritte
+execute as @a[tag=disarm.guard] at @s run function arenaproject:skills/list/utility/disarm/tick
+execute as @e[type=item_display,tag=disarm.blade] at @s run function arenaproject:skills/list/utility/disarm/guard/tick with entity @s data
+execute as @a[scores={ap.effect.disarmed=0..}] at @s run function arenaproject:effects/disarm/tick
+execute as @e[type=item_display,tag=disarm.sword] at @s run function arenaproject:effects/disarm/sword/tick with entity @s data
+execute as @e[type=text_display,tag=disarm.label] run function arenaproject:effects/disarm/sword/label_check
+
 # Ragno madre (l'evocazione è la hitbox, il ragno la segue) e melodia della sua morte
 execute as @e[type=interaction,tag=broodmother.summon] at @s run function arenaproject:skills/list/ultimate/broodmother/tick
 execute as @e[type=marker,tag=broodmother.dirge] at @s run function arenaproject:skills/list/ultimate/broodmother/dirge

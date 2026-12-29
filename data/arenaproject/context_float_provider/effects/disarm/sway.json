@@ -1,0 +1,69 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    10,
+    {
+      "type": "minecraft:div",
+      "left": {
+        "type": "minecraft:mul",
+        "inputs": [
+          16,
+          {
+            "type": "minecraft:sin",
+            "input": {
+              "type": "minecraft:mul",
+              "inputs": [
+                0.9,
+                {
+                  "type": "minecraft:storage",
+                  "storage": "arenaproject:game_memory",
+                  "path": "disarm_sway.t",
+                  "fallback": 0
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "right": {
+        "type": "minecraft:add",
+        "inputs": [
+          1,
+          {
+            "type": "minecraft:mul",
+            "inputs": [
+              0.35,
+              {
+                "type": "minecraft:storage",
+                "storage": "arenaproject:game_memory",
+                "path": "disarm_sway.t",
+                "fallback": 0
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "type": "minecraft:mul",
+      "inputs": [
+        3,
+        {
+          "type": "minecraft:sin",
+          "input": {
+            "type": "minecraft:mul",
+            "inputs": [
+              0.13,
+              {
+                "type": "minecraft:storage",
+                "storage": "arenaproject:game_memory",
+                "path": "disarm_sway.t",
+                "fallback": 0
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

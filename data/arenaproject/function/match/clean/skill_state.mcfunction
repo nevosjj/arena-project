@@ -54,6 +54,9 @@ attribute @s minecraft:attack_knockback modifier remove arenaproject:slime_punch
 attribute @s minecraft:scale modifier remove arenaproject:slime_punch/growth
 attribute @s minecraft:bounciness modifier remove arenaproject:slime_punch/bounce
 
+## Disarmo, guardia (le spade incrociate spariscono da sole)
+function arenaproject:skills/list/utility/disarm/clear
+
 ## Abilità a carica e Sputo di seppia (i dati li toglie macro_tags)
 function arenaproject:skills/auxiliary/charging/clear
 tag @s remove squid_ink.active
@@ -84,9 +87,10 @@ scoreboard players reset @s ap.end_teleport.counter
 attribute @s minecraft:movement_speed modifier remove arenaproject:freeze_breath/slow
 attribute @s minecraft:jump_strength modifier remove arenaproject:freeze_breath/jump_slow
 attribute @s minecraft:movement_speed modifier remove arenaproject:end_teleport/speed
-# Effetti comuni (stun/clear e non end: gli oggetti non vanno rimessi; barrier/clear: niente schegge)
+# Effetti comuni (stun/clear e disarm/clear, non end: gli oggetti non vanno rimessi; barrier/clear: niente schegge)
 function arenaproject:effects/immobilize/end
 function arenaproject:effects/stun/clear
+function arenaproject:effects/disarm/clear
 function arenaproject:effects/barrier/clear
 function arenaproject:effects/poison/end
 function arenaproject:effects/weakness/end

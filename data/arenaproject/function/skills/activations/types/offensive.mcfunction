@@ -6,6 +6,9 @@
 ## Revocazione advancement
 advancement revoke @s only arenaproject:skills/offensive
 
+## Disarmato: niente offensiva (di norma non arriva nemmeno: la spada non c'è)
+execute if score @s ap.effect.disarmed matches 0.. run return fail
+
 ## Sta caricando un'abilità a carica: il tasto è ancora premuto (arenaproject:skills/auxiliary/charging/tick)
 execute if entity @s[tag=offensive.charging] run return run scoreboard players set @s ap.charging.hold 1
 

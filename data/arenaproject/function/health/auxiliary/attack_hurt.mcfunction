@@ -9,6 +9,9 @@ execute if stopwatch arenaproject:match/intro 0.. run return 0
 tag @s add damage.victim
 execute on attacker run tag @s add damage.dealer
 
+# Disarmo: guardia alzata, il colpo non conta (toglie lei i tag). A round finito non ci sono danni da parare
+execute if entity @s[tag=disarm.guard] unless data storage arenaproject:game_memory round{ended:1b} run return run function arenaproject:skills/list/utility/disarm/parry/melee
+
 ## ESPERIENZA
 # Assegnazione esperienza per l'attacco
 execute as @a[tag=damage.dealer] run function arenaproject:experience/attack

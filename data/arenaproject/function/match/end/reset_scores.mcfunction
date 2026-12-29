@@ -213,6 +213,9 @@ scoreboard players reset * ap.effect.poison_source
 scoreboard players reset * ap.effect.weakness
 scoreboard players reset * ap.effect.weakened
 scoreboard players reset * ap.effect.weakness_next
+scoreboard players reset * ap.effect.disarmed
+scoreboard players reset * ap.disarm.lock
+scoreboard players reset * ap.disarm.shown
 
 # Impostazioni del giocatore
 scoreboard players reset * ap.pref.bar_health

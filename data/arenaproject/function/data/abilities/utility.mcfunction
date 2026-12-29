@@ -159,4 +159,39 @@ data modify storage arenaproject:ability_data/utility skills set value [\
             ]\
         }\
     },\
+    {\
+        meta: {\
+            abilityName:"disarm",\
+            abilityType:"utility",\
+            abilityEffect:"control"\
+        },\
+        technical: {\
+            cooldown:16,\
+            duration:20,\
+            lock:60,\
+            away:100,\
+            spread:1.0f\
+        },\
+        display: {\
+            name:"Disarmo",\
+            headName:"ᴅɪꜱᴀʀᴍᴏ",\
+            headText:1,\
+            item:"stick",\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/stick"},\
+            summary:"Pari i colpi e fai volare via la spada di chi ti attacca",\
+            description:[\
+                "Alzi la guardia per un istante",\
+                "Se vieni colpito annulli il danno e disarmi chi ti ha attaccato, a qualsiasi distanza",\
+                "La sua spada si pianta a terra lì vicino: dopo un po' può riprenderla andandoci sopra, altrimenti torna da sola",\
+                "Senza spada non si può attaccare né usare l'abilità offensiva",\
+                "Para anche il veleno, le fiamme e i colpi delle evocazioni, ma non il Danno Anello"\
+            ],\
+            stats:[\
+                {label:"Ricarica",value:"16 secondi"},\
+                {label:"Guardia",value:"1 secondo"},\
+                {label:"Attesa per la spada",value:"3 secondi"},\
+                {label:"Ritorno automatico",value:"5 secondi"}\
+            ]\
+        }\
+    },\
 ]

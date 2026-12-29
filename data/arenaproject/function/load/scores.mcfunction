@@ -212,6 +212,11 @@ scoreboard objectives add ap.effect.weakness dummy
 scoreboard objectives add ap.effect.weakened dummy
 scoreboard objectives add ap.effect.weakness_next dummy
 
+# Disarmo: tick al ritorno automatico (effetto), tick a quando si può raccogliere, secondi scritti sopra la spada
+scoreboard objectives add ap.effect.disarmed dummy
+scoreboard objectives add ap.disarm.lock dummy
+scoreboard objectives add ap.disarm.shown dummy
+
 # Impostazioni del giocatore (arenaproject:lobby/start/prefs)
 scoreboard objectives add ap.pref.bar_health dummy
 scoreboard objectives add ap.pref.bar_recent dummy
