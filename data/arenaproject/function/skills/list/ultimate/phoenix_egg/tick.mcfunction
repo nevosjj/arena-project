@@ -10,19 +10,18 @@
 $execute unless entity @a[tag=in_game,scores={ap.ID=$(ID)}] run return run function arenaproject:skills/list/ultimate/phoenix_egg/vanish
 $execute if entity @a[tag=in_game,tag=round.dead,tag=!phoenix_egg.rebirth,scores={ap.ID=$(ID)}] run return run function arenaproject:skills/list/ultimate/phoenix_egg/vanish
 
-# Rotazione lenta (3° a tick), ciclo di 30 tick
+# Ciclo di 60 tick: un su e giù completo, due impulsi
 scoreboard players add @s ap.animation 1
-execute if score @s ap.animation matches 30.. run scoreboard players set @s ap.animation 0
-execute if score @s ap.animation matches 0 run function arenaproject:skills/list/ultimate/phoenix_egg/spin
-execute if score @s ap.animation matches 10 run function arenaproject:skills/list/ultimate/phoenix_egg/spin
-execute if score @s ap.animation matches 20 run function arenaproject:skills/list/ultimate/phoenix_egg/spin
+execute if score @s ap.animation matches 60.. run scoreboard players set @s ap.animation 0
 
-# Fascia di fumo e fiamme (la hitbox gira insieme all'uovo)
-execute rotated as @s run rotate @s ~3 0
-execute rotated as @s run function arenaproject:skills/list/ultimate/phoenix_egg/band
+# Rotazione lenta (3° a tick) e ondeggiamento, ogni 5 tick
+execute store result score @s ap.temp run compute entity @s integer {type:"minecraft:mod",left:{type:"minecraft:score",score:"ap.animation",target:{type:"context",target:"this"},fallback:0},right:5}
+execute if score @s ap.temp matches 0 run function arenaproject:skills/list/ultimate/phoenix_egg/spin
+scoreboard players reset @s ap.temp
 
-# Sottofondo
-execute if score @s ap.animation matches 0 run playsound block.lava.ambient player @a ~ ~ ~ 1 1.8
+# Impulso: anello di fiamme e battito, ogni 30 tick
+execute if score @s ap.animation matches 0 run function arenaproject:skills/list/ultimate/phoenix_egg/pulse
+execute if score @s ap.animation matches 30 run function arenaproject:skills/list/ultimate/phoenix_egg/pulse
 
 # Melodia dell'evocazione
 execute if score @s ap.melody.phoenix matches 0.. run function arenaproject:skills/list/ultimate/phoenix_egg/melody

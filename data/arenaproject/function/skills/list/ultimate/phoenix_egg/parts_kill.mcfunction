@@ -5,5 +5,5 @@
 ##############################################################
 
 tag @s add phoenix_egg.current
-execute as @e[type=block_display,tag=phoenix_egg.part,distance=..0.1] if score @s ap.ID = @e[type=interaction,tag=phoenix_egg.current,limit=1] ap.ID run function arenaproject:summon/kill
+execute as @e[type=block_display,tag=phoenix_egg.part,distance=..0.5] if score @s ap.ID = @e[type=interaction,tag=phoenix_egg.current,limit=1] ap.ID run function arenaproject:summon/kill
 tag @s remove phoenix_egg.current
