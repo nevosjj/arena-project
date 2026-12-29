@@ -84,10 +84,10 @@ scoreboard players reset @s ap.end_teleport.counter
 attribute @s minecraft:movement_speed modifier remove arenaproject:freeze_breath/slow
 attribute @s minecraft:jump_strength modifier remove arenaproject:freeze_breath/jump_slow
 attribute @s minecraft:movement_speed modifier remove arenaproject:end_teleport/speed
-# Effetti comuni (stun/clear e non end: gli oggetti non vanno rimessi)
+# Effetti comuni (stun/clear e non end: gli oggetti non vanno rimessi; barrier/clear: niente schegge)
 function arenaproject:effects/immobilize/end
 function arenaproject:effects/stun/clear
-function arenaproject:effects/barrier/end
+function arenaproject:effects/barrier/clear
 function arenaproject:effects/poison/end
 function arenaproject:effects/weakness/end
 function arenaproject:effects/slow/end

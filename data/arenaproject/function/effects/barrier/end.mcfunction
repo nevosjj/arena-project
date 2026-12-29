@@ -1,16 +1,14 @@
-#######################################################
-## Chiamata da arenaproject:effects/barrier/tick ||  ##
-## arenaproject:effects/barrier/absorb ||            ##
-## arenaproject:match/round/pause ||                 ##
-## arenaproject:match/clean/skill_state              ##
-## Esecutore: il giocatore                           ##
-## Non aggiorna l'actionbar: skill_state gira anche  ##
-## a partita finita                                  ##
-#######################################################
+############################################################
+## Chiamata da arenaproject:effects/barrier/tick ||       ##
+## arenaproject:effects/barrier/absorb ||                 ##
+## arenaproject:match/round/pause || phoenix_egg/reset    ##
+## Esecutore: il giocatore                                ##
+## La barriera va in frantumi: finiti gli HP o la durata, ##
+## alla morte, a fine round. Niente se non ce l'ha        ##
+## Non aggiorna l'actionbar                               ##
+############################################################
 
-scoreboard players reset @s ap.stat.barrier
-scoreboard players reset @s ap.effect.barrier
+execute unless score @s ap.effect.barrier matches 0.. run return 0
 
-# Suono
-execute at @s run playsound minecraft:block.ice_crystal.break player @a ~ ~ ~ 2 0.8
-
+execute at @s run function arenaproject:effects/barrier/shell/shatter
+function arenaproject:effects/barrier/clear

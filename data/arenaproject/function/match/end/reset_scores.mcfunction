@@ -33,6 +33,7 @@ scoreboard players reset * ap.stat.regeneration_pool
 scoreboard players reset * ap.stat.regeneration_timer
 scoreboard players reset * ap.stat.regeneration_frequency
 scoreboard players reset * ap.stat.barrier
+scoreboard players reset * ap.stat.barrier_max
 scoreboard players reset * ap.stat.hunger
 
 # Operazioni vita

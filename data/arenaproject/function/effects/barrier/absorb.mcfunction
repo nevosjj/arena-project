@@ -44,8 +44,15 @@ tag @a[tag=damage.ability_dealer] remove damage.ability_dealer
 
 # Rimozione; a 0 la barriera si rompe
 scoreboard players operation @s ap.stat.barrier -= @s ap.incoming_damage
-execute if score @s ap.stat.barrier matches ..0 at @s run playsound minecraft:block.ice_crystal.break player @a ~ ~ ~ 2 0.8
 execute if score @s ap.stat.barrier matches ..0 run function arenaproject:effects/barrier/end
+
+# Guscio: lampo dal lato del colpo, crepe sotto metà e sotto un quarto
+execute store result storage arenaproject:game_memory barrier.ID int 1 run scoreboard players get @s ap.ID
+$data modify storage arenaproject:game_memory barrier.playerName set value "$(playerName)"
+execute if score @s ap.stat.barrier matches 1.. at @s run function arenaproject:effects/barrier/shell/hit with storage arenaproject:game_memory barrier
+execute if score @s ap.stat.barrier matches 1.. if predicate arenaproject:effects/barrier/half run function arenaproject:effects/barrier/shell/crack with storage arenaproject:game_memory barrier
+execute if score @s ap.stat.barrier matches 1.. if predicate arenaproject:effects/barrier/quarter at @s run function arenaproject:effects/barrier/shell/crack_more with storage arenaproject:game_memory barrier
+data remove storage arenaproject:game_memory barrier
 
 # Aggiornamento actionbar
 function arenaproject:health/auxiliary/actionbar

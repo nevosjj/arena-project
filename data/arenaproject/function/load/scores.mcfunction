@@ -26,6 +26,7 @@ scoreboard objectives add ap.stat.regeneration_pool dummy
 scoreboard objectives add ap.stat.regeneration_timer dummy
 scoreboard objectives add ap.stat.regeneration_frequency dummy
 scoreboard objectives add ap.stat.barrier dummy
+scoreboard objectives add ap.stat.barrier_max dummy
 scoreboard objectives add ap.stat.hunger food
 
 # Operazioni vita

@@ -9,12 +9,14 @@
 ## già gli stessi storage a fine partita)                           ##
 ######################################################################
 
-# Entità che spariscono da sole solo con il tick: testi di danni e cure, biscotti e inchiostro in volo, stelle, giustiziamenti
+# Entità che spariscono da sole solo con il tick: testi di danni e cure, biscotti e inchiostro in volo, stelle, barriere, giustiziamenti
 kill @e[type=text_display,tag=feedback_text]
 kill @e[type=text_display,tag=head_text]
 kill @e[type=item,tag=cookie.projectile]
 kill @e[type=item,tag=squid_ink.projectile]
 execute as @e[tag=stellar_favor.part] run function arenaproject:skills/list/support/stellar_favor/star/remove
+execute as @e[tag=barrier.part] run function arenaproject:effects/barrier/shell/drop
+execute as @e[type=item_display,tag=barrier.shard] run function arenaproject:effects/barrier/shell/drop
 function arenaproject:animation/deaths/general/clean
 
 # Anello dell'overtime
