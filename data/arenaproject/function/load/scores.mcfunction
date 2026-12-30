@@ -36,6 +36,8 @@ scoreboard objectives add ap.melee_damage dummy
 scoreboard objectives add ap.ability_damage dummy
 scoreboard objectives add ap.recent_damage dummy
 scoreboard objectives add ap.recent_damage.timer dummy
+# Tick in cui altri colpi di spada non contano (arenaproject:health/auxiliary/attack_hurt)
+scoreboard objectives add ap.sword.iframes dummy
 
 # Operazioni esperienza
 scoreboard objectives add ap.experience_gain dummy

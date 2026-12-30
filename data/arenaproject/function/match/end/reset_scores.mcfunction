@@ -43,6 +43,7 @@ scoreboard players reset * ap.melee_damage
 scoreboard players reset * ap.ability_damage
 scoreboard players reset * ap.recent_damage
 scoreboard players reset * ap.recent_damage.timer
+scoreboard players reset * ap.sword.iframes
 
 # Operazioni esperienza
 scoreboard players reset * ap.experience_gain

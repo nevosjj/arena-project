@@ -24,6 +24,9 @@ function arenaproject:tick/stopwatches
 # Controllo esperienza
 execute as @a[tag=energy.activated] run function arenaproject:experience/tick
 
+# Attesa tra due colpi di spada subiti (arenaproject:health/auxiliary/attack_hurt)
+scoreboard players remove @a[scores={ap.sword.iframes=1..}] ap.sword.iframes 1
+
 # Suoni d'attacco vanilla dei colpi corpo a corpo
 execute as @a[tag=hit.silence] run function arenaproject:health/sounds/silence_attack
 

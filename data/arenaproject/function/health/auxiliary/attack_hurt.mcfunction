@@ -5,12 +5,19 @@ advancement revoke @s only arenaproject:health/attack
 # Presentazione sullo stand: i colpi non contano (di norma non arrivano nemmeno: squadra ap.intro senza fuoco amico)
 execute if stopwatch arenaproject:match/intro 0.. run return 0
 
+# Colpo di spada già contato da meno di 10 tick (ap.sword.iframes): questo non vale. Il gioco lascia passare
+# i colpi più forti dell'ultimo, come un critico o un clic più carico. La guardia di Disarmo para comunque
+execute if score @s ap.sword.iframes matches 1.. unless entity @s[tag=disarm.guard] run return run tag @s add hit.silence
+
 # Assegnazione tags
 tag @s add damage.victim
 execute on attacker run tag @s add damage.dealer
 
 # Disarmo: guardia alzata, il colpo non conta (toglie lei i tag). A round finito non ci sono danni da parare
 execute if entity @s[tag=disarm.guard] unless data storage arenaproject:game_memory round{ended:1b} run return run function arenaproject:skills/list/utility/disarm/parry/melee
+
+# Il colpo conta: per 10 tick gli altri colpi di spada no (scende in arenaproject:tick/main)
+scoreboard players set @s ap.sword.iframes 10
 
 ## ESPERIENZA
 # Assegnazione esperienza per l'attacco

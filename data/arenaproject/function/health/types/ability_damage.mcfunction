@@ -18,8 +18,9 @@ scoreboard players operation @s ap.incoming_damage += @s ap.ability_damage
 execute unless entity @s[tag=damage.pure] if score @s ap.stat.ability_defense matches 1.. store result score @s ap.poststat.damage_halved run compute entity @s integer arenaproject:health/damage/ability_halved_total
 execute unless entity @s[tag=damage.pure] if score @s ap.stat.ability_defense matches 1.. store result score @s ap.incoming_damage run compute entity @s integer arenaproject:health/damage/ability_defense
 
-# Display danno
-damage @s 0.0000001 generic
+# Display danno. Più basso del colpo di spada più debole (attacco 0.00000001 in arenaproject:match/setup/attributes,
+# un quinto se il clic non è carico): per 10 tick il gioco scarta i colpi che non superano l'ultimo, e la spada non conterebbe
+damage @s 0.000000001 generic
 
 # Suoni del colpo (dopo damage, che fa partire quello vanilla)
 function arenaproject:health/sounds/hit {sound:"block.ice_crystal.break",pitch:1.7}
