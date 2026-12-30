@@ -73,16 +73,8 @@ execute at @s run function arenaproject:health/texts/damage with storage arenapr
 # Catena Vampirica check
 execute at @s as @e[type=marker,tag=vampiric_chain.marker,distance=..96] run function arenaproject:skills/list/support/vampiric_chain/heal with entity @s data
 
-## STATISTICHE POST-PARTITA
-# Danno netto: dopo overtime e difesa
-# Corpo a corpo: l'attaccante ha il tag damage.dealer (arenaproject:health/auxiliary/attack_hurt)
-execute if score @s ap.melee_damage matches 1.. run scoreboard players operation @s ap.poststat.melee_damage_received += @s ap.incoming_damage
-execute if score @s ap.melee_damage matches 1.. run scoreboard players operation @a[tag=damage.dealer] ap.poststat.melee_inflicted += @s ap.incoming_damage
-# Abilità: l'attaccante si trova dal nome (playerName)
-execute if score @s ap.ability_damage matches 1.. run scoreboard players operation @s ap.poststat.ability_damage_received += @s ap.incoming_damage
-$execute if score @s ap.ability_damage matches 1.. run tag $(playerName) add damage.ability_dealer
-scoreboard players operation @a[tag=damage.ability_dealer] ap.poststat.ability_inflicted += @s ap.incoming_damage
-tag @a[tag=damage.ability_dealer] remove damage.ability_dealer
+# Vita tolta davvero dal colpo, in ap.temp: vita prima meno vita dopo
+scoreboard players operation @s ap.temp = @s ap.stat.current_health
 
 # Rimozione
 scoreboard players operation @s ap.stat.current_health -= @s ap.incoming_damage
@@ -93,8 +85,22 @@ execute if score @s ap.stat.current_health matches ..-1 run scoreboard players s
 # Immortale dal menu admin (arenaproject:admin/main/immortal): i danni arrivano, la vita resta almeno a 1
 execute if entity @s[tag=admin.immortal] if score @s ap.stat.current_health matches ..0 run scoreboard players set @s ap.stat.current_health 1
 
+scoreboard players operation @s ap.temp -= @s ap.stat.current_health
+
+## STATISTICHE POST-PARTITA
+# Danno netto: la vita tolta davvero (ap.temp), senza l'eccesso del colpo mortale
+# Corpo a corpo: l'attaccante ha il tag damage.dealer (arenaproject:health/auxiliary/attack_hurt)
+execute if score @s ap.melee_damage matches 1.. run scoreboard players operation @s ap.poststat.melee_damage_received += @s ap.temp
+execute if score @s ap.melee_damage matches 1.. run scoreboard players operation @a[tag=damage.dealer] ap.poststat.melee_inflicted += @s ap.temp
+# Abilità: l'attaccante si trova dal nome (playerName)
+execute if score @s ap.ability_damage matches 1.. run scoreboard players operation @s ap.poststat.ability_damage_received += @s ap.temp
+$execute if score @s ap.ability_damage matches 1.. run tag $(playerName) add damage.ability_dealer
+scoreboard players operation @a[tag=damage.ability_dealer] ap.poststat.ability_inflicted += @s ap.temp
+tag @a[tag=damage.ability_dealer] remove damage.ability_dealer
+
 # Riepilogo della morte: segna il colpo (dopo la vita: riconosce quello mortale)
 execute if score @s ap.incoming_damage matches 1.. run function arenaproject:health/recap/hit with storage arenaproject:game_memory damageFeedback
+scoreboard players reset @s ap.temp
 
 # Pool di rigenerazione: ogni colpo con danno > 0 toglie regenDrain (overtime escluso, non passa da qui)
 execute if score @s ap.incoming_damage matches 1.. if score @s ap.stat.regeneration_pool matches 1.. run function arenaproject:health/regeneration/drain

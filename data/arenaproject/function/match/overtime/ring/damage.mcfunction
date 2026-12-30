@@ -16,11 +16,16 @@ playsound entity.vex.hurt player @a ~ ~ ~ 1 1
 
 # Riduzione vita
 execute store result score @s ap.temp run compute entity @s integer arenaproject:match/overtime/ring/damage
+scoreboard players operation @s ap.temp2 = @s ap.stat.current_health
 scoreboard players operation @s ap.stat.current_health -= @s ap.temp
 execute unless data storage arenaproject:game_memory ring{closed:1b} if score @s ap.stat.current_health matches ..0 run scoreboard players set @s ap.stat.current_health 1
 execute if entity @s[tag=admin.immortal] if score @s ap.stat.current_health matches ..0 run scoreboard players set @s ap.stat.current_health 1
 
-# Riepilogo della morte
+# Riepilogo della morte: la vita tolta davvero (vita prima meno vita dopo; mai sotto lo zero)
+execute if score @s ap.stat.current_health matches ..-1 run scoreboard players set @s ap.stat.current_health 0
+scoreboard players operation @s ap.temp = @s ap.temp2
+scoreboard players operation @s ap.temp -= @s ap.stat.current_health
+scoreboard players reset @s ap.temp2
 function arenaproject:health/recap/ring
 
 # Update display

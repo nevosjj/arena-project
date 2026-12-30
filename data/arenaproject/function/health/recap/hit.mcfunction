@@ -1,7 +1,7 @@
 #######################################################################
 ## Chiamata da arenaproject:health/math/incoming_damage, dopo aver   ##
 ## tolto la vita (colpo > 0)                                         ##
-## Esecutore: chi subisce il danno                                   ##
+## Esecutore: chi subisce il danno, vita tolta in ap.temp            ##
 ## Macro: damageFeedback (abilitySource, playerName)                 ##
 ## Riepilogo della morte: segna il colpo in arenaproject:game_memory ##
 ## players[].recap {total, count, hits:[{who, what, damage, count}], ##
@@ -12,7 +12,7 @@
 
 data modify storage arenaproject:game_memory recap set value {who:"Sconosciuto",what:"Spada",how:"la spada"}
 execute store result storage arenaproject:game_memory recap.ID int 1 run scoreboard players get @s ap.ID
-execute store result storage arenaproject:game_memory recap.damage int 1 run scoreboard players get @s ap.incoming_damage
+execute store result storage arenaproject:game_memory recap.damage int 1 run scoreboard players get @s ap.temp
 
 # Abilità (nome dell'attaccante e della fonte) o spada (attaccante: tag damage.dealer)
 $execute if score @s ap.ability_damage matches 1.. run data modify storage arenaproject:game_memory recap merge value {who:"$(playerName)",what:"$(abilitySource)",how:"$(abilitySource)"}

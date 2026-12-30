@@ -45,7 +45,7 @@ function arenaproject:sky/normal with storage arenaproject:sky map
 stopwatch remove arenaproject:match/round_break
 
 # Fuochi d'artificio dei festeggiamenti ancora in volo (non devono esplodere vicino a nessuno)
-kill @e[type=firework_rocket]
+execute in arenaproject:world run kill @e[type=firework_rocket,distance=0..]
 
 # Giustiziamenti rimasti (2v2: l'ultimo morto del round può averne uno ancora in corso)
 function arenaproject:animation/deaths/general/clean
@@ -54,8 +54,8 @@ function arenaproject:animation/deaths/general/clean
 function arenaproject:summon/cleanup
 
 # Abilità rimaste attive nel round precedente
-# Tutti i marker in partita sono di abilità
-kill @e[type=marker,tag=!nevlobby.melody]
+# Tutti i marker in partita sono di abilità (solo nella dimensione di Arena)
+execute in arenaproject:world run kill @e[type=marker,distance=0..,tag=!nevlobby.melody]
 kill @e[type=block_display,tag=slime_punch.splat]
 kill @e[type=block_display,tag=cactus_armor.part]
 execute as @e[type=item_display,tag=melon_cannon.part] run function arenaproject:skills/list/offensive/melon_cannon/remove

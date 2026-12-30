@@ -15,8 +15,9 @@ stopwatch remove arenaproject:match/round_break
 # Uccisione entità
 function arenaproject:summon/cleanup
 # I giustiziamenti (death.part) restano: li toglie animation/deaths/general/clean allo stand
-kill @e[type=marker,tag=!nevlobby.melody,tag=!death.part]
-kill @e[type=block_display,tag=!nevlobby.melody.part,tag=!death.part]
+# Solo nella dimensione di Arena (distance=0..), da qualsiasi contesto
+execute in arenaproject:world run kill @e[type=marker,distance=0..,tag=!nevlobby.melody,tag=!death.part]
+execute in arenaproject:world run kill @e[type=block_display,distance=0..,tag=!nevlobby.melody.part,tag=!death.part]
 execute as @e[type=item_display,tag=melon_cannon.part] run function arenaproject:skills/list/offensive/melon_cannon/remove
 function arenaproject:selection/npc/remove
 

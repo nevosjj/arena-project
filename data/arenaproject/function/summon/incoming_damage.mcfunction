@@ -29,10 +29,15 @@ execute if entity @s[tag=summon.hits] if score @s ap.incoming_damage matches 1..
 execute if entity @s[tag=summon.hits] if score @s ap.incoming_damage matches 1 if score @s ap.ability_damage matches 1.. if data storage arenaproject:game_memory targetSource.summonMultiplier store result score @s ap.incoming_damage run data get storage arenaproject:game_memory targetSource.summonMultiplier
 
 ## Statistiche post-partita (danno netto, dopo l'overtime)
+# Vita tolta davvero, per le statistiche: l'eccesso dell'ultimo colpo non conta
+scoreboard players operation #taken ap.temp = @s ap.incoming_damage
+scoreboard players operation #taken ap.temp < @s ap.summon.health
+
 # Attaccante: tag summon.attacker (arenaproject:summon/melee || arenaproject:summon/ability_damage)
-scoreboard players operation @a[tag=summon.attacker] ap.poststat.summon_damage_inflicted += @s ap.incoming_damage
-execute if score @s ap.melee_damage matches 1.. run scoreboard players operation @a[tag=summon.attacker] ap.poststat.melee_inflicted += @s ap.incoming_damage
-execute if score @s ap.ability_damage matches 1.. run scoreboard players operation @a[tag=summon.attacker] ap.poststat.ability_inflicted += @s ap.incoming_damage
+scoreboard players operation @a[tag=summon.attacker] ap.poststat.summon_damage_inflicted += #taken ap.temp
+execute if score @s ap.melee_damage matches 1.. run scoreboard players operation @a[tag=summon.attacker] ap.poststat.melee_inflicted += #taken ap.temp
+execute if score @s ap.ability_damage matches 1.. run scoreboard players operation @a[tag=summon.attacker] ap.poststat.ability_inflicted += #taken ap.temp
+scoreboard players reset #taken ap.temp
 
 # Feedback in-game text_display
 execute store result storage arenaproject:game_memory damageFeedback.text int 1.0 run scoreboard players get @s ap.incoming_damage
