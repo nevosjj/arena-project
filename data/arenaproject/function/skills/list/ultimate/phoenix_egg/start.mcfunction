@@ -13,7 +13,7 @@ playsound entity.player.hurt player @a ~ ~ ~ 5 0
 playsound entity.breeze.hurt player @a ~ ~ ~ 5 0.75
 particle flash{color:[1.000,0.450,0.100,1.00]} ~ ~ ~ 0 0 0 0 0 force
 particle flame ~ ~1 ~ 0.3 0.5 0.3 0.05 30 force
-tellraw @a [\
+tellraw @a[predicate=arenaproject:in_arena] [\
     {"atlas":"minecraft:items","sprite":"item/gunpowder"},{"text":" "},\
     {"selector":"@s","color":"dark_red"},\
     {"text":" è morto, ma sta per rinascere dal suo uovo!","color":"gray"}]

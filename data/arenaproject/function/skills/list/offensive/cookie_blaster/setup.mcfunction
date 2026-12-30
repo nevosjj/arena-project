@@ -19,8 +19,5 @@ data remove storage arenaproject:game_memory cookieTemp
 # Rimozione tag
 tag @s remove new.projectile
 
-# Assegnazione tag ricerca
-tag @s add cookie_blaster.finder
-
 # Pronto
 tag @s add ready

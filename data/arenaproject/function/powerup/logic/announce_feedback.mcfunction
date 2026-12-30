@@ -7,15 +7,15 @@
 ##########################################################
 
 # Feedback in chat
-$tellraw @a [{"text":"ᴘᴏᴢɪᴏɴᴇ","color":"light_purple","bold":true}, \
+$tellraw @a[predicate=arenaproject:in_arena] [{"text":"ᴘᴏᴢɪᴏɴᴇ","color":"light_purple","bold":true}, \
     {"text":" > ","color":"dark_gray","bold":false}, \
         {"text":"$(displayName)","color":"$(color)","bold":false}, \
         {"text":" in arrivo tra $(warning)s!","color":"gray","bold":false}]
 
 # Feedback titolo
-title @a times 1 16 1
-title @a title [{"text":""}]
-$title @a subtitle [{"text":"$(smallName)","color":"$(color)","bold":true}, \
+title @a[predicate=arenaproject:in_arena] times 1 16 1
+title @a[predicate=arenaproject:in_arena] title [{"text":""}]
+$title @a[predicate=arenaproject:in_arena] subtitle [{"text":"$(smallName)","color":"$(color)","bold":true}, \
     {"text":" ɪɴ ᴀʀʀɪᴠᴏ","color":"light_purple","bold":true}]
 
 # Sidebar

@@ -26,20 +26,20 @@ function arenaproject:powerup/logic/clean
 stopwatch create arenaproject:match/win_break
 
 # Feedback audio
-execute as @a at @s run playsound ui.toast.challenge_complete voice @s ~ ~ ~ 1 0.9
+execute as @a[predicate=arenaproject:in_arena] at @s run playsound ui.toast.challenge_complete voice @s ~ ~ ~ 1 0.9
 
 # Feedback testo
-title @a times 10 40 10
-title @a title [{"text":"II ","obfuscated":true},{"selector":"@a[tag=game.winner]","color":"gold","bold":true,"obfuscated":false},{"text":" II","obfuscated":true}]
-title @a actionbar [{"text":"la partita è vinta da ","color":"gray","bold":false},{"selector":"@a[tag=game.winner]","color":"gold","bold":true},{"text":"!","color":"gray","bold":false}]
+title @a[predicate=arenaproject:in_arena] times 10 40 10
+title @a[predicate=arenaproject:in_arena] title [{"text":"II ","obfuscated":true},{"selector":"@a[tag=game.winner]","color":"gold","bold":true,"obfuscated":false},{"text":" II","obfuscated":true}]
+title @a[predicate=arenaproject:in_arena] actionbar [{"text":"la partita è vinta da ","color":"gray","bold":false},{"selector":"@a[tag=game.winner]","color":"gold","bold":true},{"text":"!","color":"gray","bold":false}]
 # Più vincitori (2v2): verbo al plurale
 execute store result score #winners ap.temp if entity @a[tag=game.winner]
-execute if score #winners ap.temp matches ..1 run title @a subtitle [{"text":"ha vinto la partita!","color":"dark_gray"}]
-execute if score #winners ap.temp matches 2.. run title @a subtitle [{"text":"hanno vinto la partita!","color":"dark_gray"}]
-execute if score #winners ap.temp matches ..1 run tellraw @a [{"text":"ᴠɪɴᴄɪᴛᴏʀᴇ","color":"gold","bold":true},{"text":" > ","color":"dark_gray","bold":false}, \
+execute if score #winners ap.temp matches ..1 run title @a[predicate=arenaproject:in_arena] subtitle [{"text":"ha vinto la partita!","color":"dark_gray"}]
+execute if score #winners ap.temp matches 2.. run title @a[predicate=arenaproject:in_arena] subtitle [{"text":"hanno vinto la partita!","color":"dark_gray"}]
+execute if score #winners ap.temp matches ..1 run tellraw @a[predicate=arenaproject:in_arena] [{"text":"ᴠɪɴᴄɪᴛᴏʀᴇ","color":"gold","bold":true},{"text":" > ","color":"dark_gray","bold":false}, \
     {"selector":"@a[tag=game.winner]","color":"white","bold":false},\
     {"text":" ha vinto la partita!","color":"gray","bold":false}]
-execute if score #winners ap.temp matches 2.. run tellraw @a [{"text":"ᴠɪɴᴄɪᴛᴏʀɪ","color":"gold","bold":true},{"text":" > ","color":"dark_gray","bold":false}, \
+execute if score #winners ap.temp matches 2.. run tellraw @a[predicate=arenaproject:in_arena] [{"text":"ᴠɪɴᴄɪᴛᴏʀɪ","color":"gold","bold":true},{"text":" > ","color":"dark_gray","bold":false}, \
     {"selector":"@a[tag=game.winner]","color":"white","bold":false},\
     {"text":" hanno vinto la partita!","color":"gray","bold":false}]
 scoreboard players reset #winners ap.temp

@@ -4,17 +4,17 @@
 ###################################################
 
 # Feedback in chat
-$tellraw @a [{"text":"ᴏᴠᴇʀᴛɪᴍᴇ ","color":"dark_red","bold":true}, \
+$tellraw @a[predicate=arenaproject:in_arena] [{"text":"ᴏᴠᴇʀᴛɪᴍᴇ ","color":"dark_red","bold":true}, \
     {"text":" >","color":"dark_gray","bold":false}, \
         {"text":" +$(overtimeDamage)% ᴅᴀɴɴɪ ꜱᴜʙɪᴛɪ","color":"gray","bold":false}]
 
 # Feedback titolo
-title @a times 2 8 2
-title @a title [{"text":""}]
-title @a subtitle [{"text":"ᴏᴠᴇʀᴛɪᴍᴇ","color":"red","bold":true}]
+title @a[predicate=arenaproject:in_arena] times 2 8 2
+title @a[predicate=arenaproject:in_arena] title [{"text":""}]
+title @a[predicate=arenaproject:in_arena] subtitle [{"text":"ᴏᴠᴇʀᴛɪᴍᴇ","color":"red","bold":true}]
 
 # Feedback sonoro
-execute as @a at @s run playsound entity.ghast.scream ui @s ~ ~ ~ 10 0
+execute as @a[predicate=arenaproject:in_arena] at @s run playsound entity.ghast.scream ui @s ~ ~ ~ 10 0
 
 # Display
 function arenaproject:match/display/overtime with storage arenaproject:match_data mode

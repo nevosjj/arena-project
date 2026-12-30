@@ -45,12 +45,12 @@ execute as @a[tag=in_game] run function arenaproject:match/display/update
 effect give @a[tag=round.winner] resistance 6 4 true
 
 # Annuncia vincitore
-playsound minecraft:block.beacon.power_select ui @a ~ ~ ~ 10 1
-title @a times 10 40 10
+playsound minecraft:block.beacon.power_select ui @a[predicate=arenaproject:in_arena] ~ ~ ~ 10 1
+title @a[predicate=arenaproject:in_arena] times 10 40 10
 # Più vincitori (2v2): nomi separati da virgole, verbo al plurale
-title @a title [{"selector":"@a[tag=round.winner]","bold":true,"color":"#b1def8"}]
+title @a[predicate=arenaproject:in_arena] title [{"selector":"@a[tag=round.winner]","bold":true,"color":"#b1def8"}]
 execute store result score #winners ap.temp if entity @a[tag=round.winner]
-execute if score #winners ap.temp matches ..1 run title @a subtitle [{"text":"ha vinto il round!","color":"gray","bold":false}]
-execute if score #winners ap.temp matches 2.. run title @a subtitle [{"text":"hanno vinto il round!","color":"gray","bold":false}]
+execute if score #winners ap.temp matches ..1 run title @a[predicate=arenaproject:in_arena] subtitle [{"text":"ha vinto il round!","color":"gray","bold":false}]
+execute if score #winners ap.temp matches 2.. run title @a[predicate=arenaproject:in_arena] subtitle [{"text":"hanno vinto il round!","color":"gray","bold":false}]
 scoreboard players reset #winners ap.temp
-title @a actionbar [{"text":"il round è vinto da ","color":"gray","bold":false},{"selector":"@a[tag=round.winner]","color":"aqua","bold":true},{"text":"!","color":"gray","bold":false}]
+title @a[predicate=arenaproject:in_arena] actionbar [{"text":"il round è vinto da ","color":"gray","bold":false},{"selector":"@a[tag=round.winner]","color":"aqua","bold":true},{"text":"!","color":"gray","bold":false}]

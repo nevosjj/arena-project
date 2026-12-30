@@ -7,7 +7,7 @@
 ## (il suono del tipo lo dà la sua funzione pick).                  ##
 ######################################################################
 
-$tellraw @a [{"text":"ᴘᴏᴢɪᴏɴᴇ","color":"light_purple","bold":true}, \
+$tellraw @a[predicate=arenaproject:in_arena] [{"text":"ᴘᴏᴢɪᴏɴᴇ","color":"light_purple","bold":true}, \
     {"text":" > ","color":"dark_gray","bold":false}, \
         {"selector":"@s","color":"white","bold":false}, \
         {"text":" ha bevuto la ","color":"gray","bold":false}, \

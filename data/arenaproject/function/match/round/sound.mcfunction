@@ -5,7 +5,7 @@
 #####################################################
 
 # Feedback sonoro
-execute as @a at @s run playsound block.lever.click ui @s ~ ~ ~ 1 1.9
+execute as @a[predicate=arenaproject:in_arena] at @s run playsound block.lever.click ui @s ~ ~ ~ 1 1.9
 
 # Reset
 stopwatch restart arenaproject:match/sound

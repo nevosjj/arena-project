@@ -51,7 +51,6 @@ data remove storage arenaproject:match_data id
 # Memoria partita
 # Tutte le chiavi: vuoto, lo storage sparisce
 data remove storage arenaproject:game_memory players
-data remove storage arenaproject:game_memory temp
 data remove storage arenaproject:game_memory temporary
 data remove storage arenaproject:game_memory temporary_exp
 data remove storage arenaproject:game_memory animationTemp
@@ -64,7 +63,6 @@ data remove storage arenaproject:game_memory sword
 data remove storage arenaproject:game_memory cookieTemp
 data remove storage arenaproject:game_memory tempFreezingBreath
 data remove storage arenaproject:game_memory motion
-data remove storage arenaproject:game_memory rangePreview
 data remove storage arenaproject:game_memory targetSource
 data remove storage arenaproject:game_memory summonHealth
 data remove storage arenaproject:game_memory damageFeedback

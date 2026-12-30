@@ -1,6 +1,6 @@
 ###################################################################
 ## Chiamata da arenaproject:match/clean/skill_state              ##
-## Rimuove i tag con l'ID del giocatore (es. owner_$(ID).*).     ##
+## Rimuove i tag con l'ID del giocatore (es. switch_user.$(ID)). ##
 ## Pulisce @a: alcuni tag stanno sul bersaglio con l'ID di @s.   ##
 ###################################################################
 

@@ -36,7 +36,7 @@ $function arenaproject:effects/weakness/apply {power:$(weaknessPower),duration:$
 execute unless data storage arenaproject:game_memory round{ended:1b} run function arenaproject:recording/timestamps/rebirth
 
 # Feedback
-tellraw @a [\
+tellraw @a[predicate=arenaproject:in_arena] [\
     {"atlas":"minecraft:items","sprite":"item/gunpowder"},{"text":" "},\
     {"selector":"@s","color":"gold"},\
     {"text":" è rinato dall'Uovo di fenice!","color":"gray"}]

@@ -44,8 +44,8 @@ execute unless data storage arenaproject:game_memory adminOff{powerups:1b} run f
 function arenaproject:recording/rounds/start
 
 # Feedback
-tellraw @a [{"text":"ʀᴏᴜɴᴅ ","color":"red","bold":true},{"score":{"name":"#round","objective":"ap.counter"},"color":"red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Combattete!","color":"gray","bold":false}]
-execute as @a at @s run playsound entity.ender_dragon.ambient voice @s ~ ~ ~ 1 0.9
+tellraw @a[predicate=arenaproject:in_arena] [{"text":"ʀᴏᴜɴᴅ ","color":"red","bold":true},{"score":{"name":"#round","objective":"ap.counter"},"color":"red","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Combattete!","color":"gray","bold":false}]
+execute as @a[predicate=arenaproject:in_arena] at @s run playsound entity.ender_dragon.ambient voice @s ~ ~ ~ 1 0.9
 
 # Permesso all'energia ai giocanti
 tag @a[tag=in_game] add energy.activated
