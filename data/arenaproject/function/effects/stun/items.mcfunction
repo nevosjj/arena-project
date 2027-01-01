@@ -1,5 +1,5 @@
 ###############################################################
-## Chiamata da arenaproject:effects/stun/apply || tick       ##
+## Chiamata da stun/apply || stun/tick || crimson_fangs/end  ##
 ## Esecutore: il giocatore stordito, in combattimento        ##
 ## Un uovo in ogni slot della hotbar. Gli oggetti veri       ##
 ## restano nelle copie dell'ender chest (slots/save): se nel ##

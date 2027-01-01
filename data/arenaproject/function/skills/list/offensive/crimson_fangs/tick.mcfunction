@@ -4,6 +4,9 @@
 ## Durata: a 0 le cariche rimaste si perdono                         ##
 #######################################################################
 
+# Morto (in 2v2 il round continua): finisce subito
+execute if entity @s[tag=round.dead] run return run function arenaproject:skills/list/offensive/crimson_fangs/end
+
 scoreboard players remove @s ap.duration.offensive 1
 execute if score @s ap.duration.offensive matches ..0 run return run function arenaproject:skills/list/offensive/crimson_fangs/end
 

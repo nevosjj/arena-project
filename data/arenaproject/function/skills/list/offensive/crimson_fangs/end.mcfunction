@@ -12,6 +12,8 @@ tag @s remove crimson_fangs.active
 
 # Portata normale della spada
 function arenaproject:skills/auxiliary/sword/give {reach:3.0}
+# Stordito: la spada resta solo nella copia, in mano torna l'uovo (la rimette effects/stun/end)
+execute if entity @s[tag=energy.activated] if score @s ap.effect.stunned matches 0.. run function arenaproject:effects/stun/items
 
 # Velocità normale
 attribute @s minecraft:movement_speed modifier remove arenaproject:crimson_fangs/speed

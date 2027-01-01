@@ -1,3 +1,9 @@
+########################################################################
+## Chiamata da arenaproject:skills/list/offensive/cookie_blaster/tick ##
+## Esecutore e posizione: il biscotto                                 ##
+## A vuoto: contro un blocco, o a fine volo                           ##
+########################################################################
+
 scoreboard players reset @s
 kill @s
 particle smoke ~ ~ ~ 0.05 0.05 0.05 0.05 5 force

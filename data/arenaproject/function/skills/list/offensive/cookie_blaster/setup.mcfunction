@@ -1,3 +1,9 @@
+########################################################################
+## Chiamata da arenaproject:skills/list/offensive/cookie_blaster/init ##
+## Esecutore e posizione: un biscotto appena nato                     ##
+## Dati dal marker, deviazione casuale e lancio                       ##
+########################################################################
+
 # Feedback
 playsound entity.armadillo.scute_drop ambient @a ~ ~ ~ 2 0
 

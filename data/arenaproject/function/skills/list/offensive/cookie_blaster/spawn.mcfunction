@@ -1,3 +1,9 @@
+########################################################################
+## Chiamata da arenaproject:skills/list/offensive/cookie_blaster/init ##
+## Esecutore: il marker | Posizione: gli occhi del caster             ##
+## Macro: count (quanti biscotti)                                     ##
+########################################################################
+
 # Quantità proiettili
 $scoreboard players set @s ap.temp $(count)
 

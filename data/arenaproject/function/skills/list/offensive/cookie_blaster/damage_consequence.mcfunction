@@ -1,4 +1,12 @@
+########################################################################
+## Chiamata da arenaproject:skills/auxiliary/targeting/apply_damage   ##
+## Esecutore e posizione: il bersaglio (giocatore o evocazione)       ##
+## Il biscotto si rompe. Il tag cookie.hit dice a cookie_blaster/tick ##
+## che ha già finito                                                  ##
+########################################################################
+
 # Uccisione del proiettile che ha colpito (la fonte della ricerca)
+tag @e[type=item,tag=target.source,limit=1] add cookie.hit
 scoreboard players reset @e[type=item,tag=target.source,limit=1]
 kill @e[type=item,tag=target.source,limit=1]
 

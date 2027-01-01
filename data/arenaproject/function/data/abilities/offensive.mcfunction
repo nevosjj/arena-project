@@ -7,7 +7,7 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
         },\
         technical: {\
             cost:50,\
-            range:1.5f,\
+            range:1.2f,\
             power:11,\
             distance:9,\
             motion:17,\
@@ -31,7 +31,7 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
                 {label:"Danno",value:"11 per biscotto"},\
                 {label:"Biscotti",value:"7"},\
                 {label:"Deviazione",value:"7° rispetto alla visuale"},\
-                {label:"Raggio d'impatto",value:"1,5 blocchi"},\
+                {label:"Raggio d'impatto",value:"1,2 blocchi"},\
                 {label:"Durata del volo",value:"9 tick"},\
                 {label:"Velocità",value:"17"}\
             ]\
@@ -171,7 +171,7 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
             motion:16,\
             distance:5,\
             spread:12,\
-            range:1.1f,\
+            range:1.2f,\
             rainbowHits:10\
         },\
         display: {\
