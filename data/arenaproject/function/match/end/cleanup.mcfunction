@@ -1,6 +1,12 @@
-######################################################################
-## La funzione pulisce tutto ciò che c'è da pulire dopo una partita ##
-######################################################################
+#####################################################################
+## Chiamata da arenaproject:match/end/win ||                       ##
+## arenaproject:match/end/cancel                                   ##
+## Esecutore: qualsiasi, una sola volta per partita                ##
+## Pulisce tutto ciò che c'è da pulire dopo una partita: prima     ##
+## ogni giocatore (arenaproject:match/end/player), poi il resto.   ##
+## Gira anche se in partita non è rimasto nessuno online: se no la ##
+## partita dopo comincerebbe con il round già finito               ##
+#####################################################################
 
 # Sidebar
 # Impostare in modo tale che mostri il vincitore con colori intermittenti
@@ -21,19 +27,18 @@ execute in arenaproject:world run kill @e[type=block_display,distance=0..,tag=!n
 execute as @e[type=item_display,tag=melon_cannon.part] run function arenaproject:skills/list/offensive/melon_cannon/remove
 function arenaproject:selection/npc/remove
 
-# Giocatore: inventario, squadra, energia, attributi, stato abilità, tag (stessa funzione del rientro dopo un'uscita)
-function arenaproject:match/end/player
+# Giocatori: inventario, squadra, energia, attributi, stato abilità, tag (stessa funzione del rientro dopo un'uscita)
+execute as @a[tag=in_game] run function arenaproject:match/end/player
 
 # Effetto di rigenerazione dopo la redistribuzione di vita
-effect give @s regeneration 10 10 true
+effect give @a[tag=in_game] regeneration 10 10 true
 
 ## Squadre
 team remove ap.team1
 team remove ap.team2
 
 ## Obiettivi
-# Non qui: arenaproject:match/end/reset_scores, una volta sola dopo il cleanup di tutti
-# (un reset qui cancellava l'ID degli altri giocatori prima del loro skill_state)
+# Non qui: arenaproject:match/end/reset_scores, chiamata subito dopo questa
 
 
 ## STORAGE
@@ -81,4 +86,4 @@ data remove storage arenaproject:ability_data/ultimate skills
 function arenaproject:selection/phase/clean
 
 ## Tag finale
-tag @s remove in_game
+tag @a[tag=in_game] remove in_game

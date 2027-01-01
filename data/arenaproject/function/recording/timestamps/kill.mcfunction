@@ -1,11 +1,14 @@
-##########################################################
-## Chiamata da arenaproject:health/math/incoming_damage ##
-## Esecutore: il giocatore ucciso                       ##
-## Il colpo che lo porta a 0 di vita (il vuoto non      ##
-## passa da qui e non viene registrato)                 ##
-## Evento: {event:"kill",player,killer,ability}         ##
-## ability manca se l'uccisione è in corpo a corpo      ##
-##########################################################
+################################################################
+## Chiamata da arenaproject:health/math/incoming_damage ||    ##
+## arenaproject:match/overtime/ring/kill ||                   ##
+## arenaproject:match/round/vanilla_death                     ##
+## Esecutore: il giocatore ucciso                             ##
+## Il colpo che lo porta a 0 di vita, il Danno Anello o una   ##
+## morte vanilla (/kill, vuoto)                               ##
+## Evento: {event:"kill",player,killer,ability}               ##
+## ability manca se l'uccisione è in corpo a corpo, killer se ##
+## nessuno l'ha ucciso (nel registro: "è morto")              ##
+################################################################
 
 data modify storage arenaproject:match_recorder event set value {event:"kill"}
 

@@ -35,7 +35,7 @@ tag @a remove ap.finalist
 tag @a remove ap.champion
 tag @a remove ap.spectator
 
-# Squadre vanilla (se la partita finisce senza nessuno in_game online, il cleanup non le toglie)
+# Squadre vanilla (se la lobby libera l'arena senza passare da arenaproject:match/end/cleanup)
 team remove ap.team1
 team remove ap.team2
 

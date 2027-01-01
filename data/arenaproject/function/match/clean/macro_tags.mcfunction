@@ -1,8 +1,9 @@
-###################################################################
-## Chiamata da arenaproject:match/clean/skill_state              ##
-## Rimuove i tag con l'ID del giocatore (es. switch_user.$(ID)). ##
-## Pulisce @a: alcuni tag stanno sul bersaglio con l'ID di @s.   ##
-###################################################################
+#######################################################################
+## Chiamata da arenaproject:match/clean/skill_state                  ##
+## Rimuove i tag con l'ID del giocatore (es. switch_user.$(ID)).     ##
+## Pulisce @a: alcuni tag stanno sul bersaglio con l'ID di @s.       ##
+## Un tag nuovo va scritto anche in arenaproject:match/clean/id_tags ##
+#######################################################################
 
 # Favore Stellare: stelle e dati della cura
 $execute as @e[tag=stellar_favor.part,scores={ap.ID=$(ID)}] run function arenaproject:skills/list/support/stellar_favor/star/remove

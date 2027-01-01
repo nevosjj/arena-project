@@ -17,6 +17,11 @@ execute unless entity @s[tag=in_game] run return 0
 
 # Inventario, squadra, energia, attributi, stato abilità, tag
 function arenaproject:match/end/player
+# Tag con l'ID degli altri giocatori (ID da 1 a 4: al massimo 4 in partita, 2v2)
+function arenaproject:match/clean/id_tags {ID:1}
+function arenaproject:match/clean/id_tags {ID:2}
+function arenaproject:match/clean/id_tags {ID:3}
+function arenaproject:match/clean/id_tags {ID:4}
 
 # Effetti della partita
 effect clear @s

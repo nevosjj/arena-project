@@ -19,4 +19,6 @@ execute if data storage arenaproject:game_memory round{ended:1b} run return 0
 
 # Round perso
 scoreboard players set @s ap.stat.current_health 0
+# Registrazione: morte senza uccisore (timestamps), prima del flusso di morte
+function arenaproject:recording/timestamps/kill
 function arenaproject:health/deaths/health

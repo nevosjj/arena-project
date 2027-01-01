@@ -9,6 +9,6 @@
 
 tellraw @a[tag=in_game] [{"text":"ᴘᴀʀᴛɪᴛᴀ","color":"gold","bold":true},{"text":" > ","color":"dark_gray","bold":false},{"text":"Un giocatore è uscito: la partita continua.","color":"gray","bold":false}]
 
-# Solo in combattimento: in pausa tra i round il round è già finito, e i due controlli non fanno niente
+# Solo in combattimento: in pausa il round è già finito, a cancelli chiusi sono tutti vivi: i due controlli non fanno niente
 function arenaproject:match/round/team_check
 function arenaproject:match/round/check_life

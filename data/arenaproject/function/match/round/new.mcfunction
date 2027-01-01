@@ -88,6 +88,8 @@ execute as @a[tag=in_game] run scoreboard players operation @s ap.stat.current_h
 scoreboard players set @a[tag=in_game] ap.experience_timer 0
 scoreboard players set @a[tag=in_game] ap.experience_level 0
 scoreboard players set @a[tag=in_game] ap.experience_combo 0
+# Combo di colpi da zero (il record della partita, ap.poststat.best_combo, resta)
+scoreboard players set @a[tag=in_game] ap.stat.combo 0
 experience set @a[tag=in_game] 0 levels
 tag @a[tag=in_game] remove energy.activated
 tag @a[tag=in_game,tag=round.dead] remove round.dead

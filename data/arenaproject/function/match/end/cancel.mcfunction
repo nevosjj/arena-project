@@ -31,8 +31,8 @@ function arenaproject:animation/deaths/general/clean
 
 
 ## CHIUSURA
-# Pulizia (come a fine partita, ma senza arenaproject:recording/actions/start_recording)
-execute as @a[tag=in_game] run function arenaproject:match/end/cleanup
+# Pulizia (come a fine partita, ma senza arenaproject:recording/actions/start_recording). Anche se non è rimasto nessuno
+function arenaproject:match/end/cleanup
 function arenaproject:match/end/reset_scores
 
 # Fine partita per la lobby (mappa, ritorno)

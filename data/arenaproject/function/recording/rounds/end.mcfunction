@@ -6,6 +6,9 @@
 ## poi danni e cure di tutti (arenaproject:recording/recap/save)            ##
 ##############################################################################
 
+# Round già chiuso (vittoria a tavolino in pausa o a cancelli chiusi): vincitore e durata restano quelli veri
+execute if data storage arenaproject:match_recorder actual_match.rounds[-1].events[{event:"round_end"}] run return 0
+
 # Durata
 execute store result storage arenaproject:match_recorder actual_match.rounds[-1].duration.m int 1.0 run scoreboard players get #match ap.round.minutes
 execute store result storage arenaproject:match_recorder actual_match.rounds[-1].duration.s int 1.0 run scoreboard players get #match ap.round.seconds
@@ -20,5 +23,5 @@ execute as @a[tag=in_game,tag=round.winner] run function arenaproject:recording/
 function arenaproject:recording/timestamps/add
 data remove storage arenaproject:match_recorder name
 
-# Danni e cure di tutti (dopo un nuovo round non ce ne sono più: si tengono quelli già salvati)
+# Danni e cure di tutti (non ce ne sono se nessuno si è fatto male, es. /kill)
 execute if data storage arenaproject:game_memory players[].recap as @a[tag=in_game,limit=1] run function arenaproject:recording/recap/save

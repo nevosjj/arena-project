@@ -13,6 +13,9 @@ execute unless data storage arenaproject:match_data {id:"1v1"} run tellraw @a[ta
 # Timer della morte (chiamerebbe check_life). Il giustiziamento finisce da solo
 kill @e[type=marker,tag=death.timer]
 
+# Bossbar dei cancelli (uscita a cancelli chiusi, dal secondo round)
+bossbar remove arenaproject:match/timer
+
 # Chi resta vince anche se è morto in questo round (arenaproject:match/end/win premia round.winner)
 tag @a[tag=in_game] remove round.loser
 tag @a[tag=in_game] add round.winner
