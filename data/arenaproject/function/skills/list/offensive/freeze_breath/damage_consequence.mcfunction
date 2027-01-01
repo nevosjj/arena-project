@@ -7,6 +7,9 @@ playsound entity.player.attack.crit player @a ~ ~ ~ 2 0
 # Aggiunta tag (anche alle evocazioni, per non colpirle più volte)
 $tag @s add freeze_breath_$(ID).victim
 
+# Morto per questo stesso colpo: niente effetto
+execute if entity @s[tag=round.dead] run return 0
+
 # Disarmo: colpo parato, niente effetto
 execute if entity @s[tag=disarm.parried] run return 0
 

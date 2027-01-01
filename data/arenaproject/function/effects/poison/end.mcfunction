@@ -9,3 +9,4 @@
 
 scoreboard players reset @s ap.effect.poisoned
 scoreboard players reset @s ap.effect.poison_source
+scoreboard players reset @s ap.effect.poison_next

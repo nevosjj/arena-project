@@ -11,9 +11,8 @@ execute if score @s ap.temp matches ..0 run return run function arenaproject:ski
 execute unless block ~ ~ ~ #arenaproject:skills/raycast run return run function arenaproject:skills/auxiliary/range_preview/end
 
 # Nemico
-execute if entity @a[limit=1,sort=nearest,distance=..1.5,tag=in_game,gamemode=!spectator] \
-    unless score @s ap.teamID = @a[limit=1,sort=nearest,distance=..1.5,tag=in_game,gamemode=!spectator] ap.teamID run \
-    return run function arenaproject:skills/auxiliary/range_preview/lock
+execute unless score @s ap.ID = @a[limit=1,sort=nearest,distance=..1.5,tag=in_game,gamemode=!spectator] ap.ID as @a[distance=..1.5,tag=in_game,gamemode=!spectator] unless score @s ap.teamID = #preview ap.teamID run tag @s add range_preview.enemy
+execute if entity @a[tag=range_preview.enemy] run return run function arenaproject:skills/auxiliary/range_preview/lock
 
 # Puntino, uno ogni 3 passi
 execute if score @s ap.preview.dot matches ..0 run function arenaproject:skills/auxiliary/range_preview/dot

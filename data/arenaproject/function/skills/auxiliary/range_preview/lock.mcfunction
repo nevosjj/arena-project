@@ -8,7 +8,7 @@ tag @s add range_preview.locked
 scoreboard players set @s ap.preview.memory 5
 
 # Bersaglio nuovo: il suono riparte
-scoreboard players operation @s ap.temp = @a[limit=1,sort=nearest,distance=..1.5,tag=in_game,gamemode=!spectator] ap.ID
+scoreboard players operation @s ap.temp = @a[tag=range_preview.enemy,sort=nearest,limit=1] ap.ID
 execute unless score @s ap.preview.target = @s ap.temp run scoreboard players set @s ap.preview.lock 0
 scoreboard players operation @s ap.preview.target = @s ap.temp
 
@@ -21,7 +21,11 @@ execute if score @s ap.preview.lock matches 3 at @s run playsound block.note_blo
 scoreboard players add @s ap.preview.spin 9
 execute if score @s ap.preview.spin matches 45.. run scoreboard players set @s ap.preview.spin 0
 execute store result storage arenaproject:game_memory range_preview.spin int 1 run scoreboard players get @s ap.preview.spin
-execute at @a[limit=1,sort=nearest,distance=..1.5,tag=in_game,gamemode=!spectator] run function arenaproject:skills/auxiliary/range_preview/circle with storage arenaproject:game_memory range_preview
+execute at @a[tag=range_preview.enemy,sort=nearest,limit=1] run function arenaproject:skills/auxiliary/range_preview/circle with storage arenaproject:game_memory range_preview
 data remove storage arenaproject:game_memory range_preview
+
+# Pulizia
+tag @a[tag=range_preview.enemy] remove range_preview.enemy
+scoreboard players reset #preview ap.teamID
 
 return 1

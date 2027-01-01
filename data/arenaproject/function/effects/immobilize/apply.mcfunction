@@ -9,6 +9,9 @@
 ## vale la durata più lunga                            ##
 #########################################################
 
+# Morto per questo stesso colpo: niente effetto
+execute if entity @s[tag=round.dead] run return 0
+
 # Disarmo: colpo parato, niente effetto
 execute if entity @s[tag=disarm.parried] run return 0
 

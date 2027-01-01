@@ -6,8 +6,14 @@
 ## Veleno: rigenerazione al contrario. Ogni secondo un colpo  ##
 ## di poisonDamage (arenaproject:match_data mode), a nome di  ##
 ## chi avvelena. Se ce n'è già uno, vale la durata più lunga  ##
-## (la fonte diventa quella nuova solo se rinnova)            ##
+## (la fonte diventa quella nuova solo se rinnova) e il       ##
+## secondo in corso continua: rinnovarlo non rimanda il colpo ##
+## ap.effect.poisoned    -> tick rimasti                      ##
+## ap.effect.poison_next -> tick al prossimo colpo            ##
 ################################################################
+
+# Morto per questo stesso colpo: niente effetto
+execute if entity @s[tag=round.dead] run return 0
 
 # Disarmo: colpo parato, niente effetto
 execute if entity @s[tag=disarm.parried] run return 0
@@ -20,6 +26,7 @@ execute if entity @s[tag=stellar_favor.active] run return run function arenaproj
 
 $scoreboard players set @s ap.effect.poisoned $(duration)
 $scoreboard players set @s ap.effect.poison_source $(source)
+execute unless score @s ap.effect.poison_next matches 1.. run scoreboard players set @s ap.effect.poison_next 20
 
 # Feedback
 execute at @s run playsound entity.puffer_fish.flop player @a ~ ~ ~ 1 1.8

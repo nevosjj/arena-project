@@ -209,6 +209,7 @@ scoreboard objectives add ap.effect.poisoned dummy
 scoreboard objectives add ap.effect.slowed dummy
 # Veleno: ap.ID di chi avvelena
 scoreboard objectives add ap.effect.poison_source dummy
+scoreboard objectives add ap.effect.poison_next dummy
 # Debolezza: somma delle percentuali, tick rimasti, tick alla prossima scadenza
 scoreboard objectives add ap.effect.weakness dummy
 scoreboard objectives add ap.effect.weakened dummy

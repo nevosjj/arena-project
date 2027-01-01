@@ -80,6 +80,7 @@ scoreboard players reset @s ap.cactus.hold
 ## Effetti subiti
 function arenaproject:skills/list/offensive/burning_breath/burn/end
 tag @s remove freeze_breath.slowed
+scoreboard players reset @s ap.freeze_breath.counter
 tag @s remove switch.stun_pending
 tag @s remove end_teleport.player
 tag @s remove end_teleport.speed

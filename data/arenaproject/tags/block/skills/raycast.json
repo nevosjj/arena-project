@@ -4,6 +4,7 @@
     "#minecraft:replaceable",
     "#minecraft:small_flowers",
     "#minecraft:wool_carpets",
+    "minecraft:torch", "minecraft:wall_torch",
     "minecraft:light"
   ]
 }

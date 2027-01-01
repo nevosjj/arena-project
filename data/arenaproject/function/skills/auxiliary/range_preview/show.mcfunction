@@ -23,7 +23,8 @@ scoreboard players add @s ap.preview.phase 1
 execute if score @s ap.preview.phase matches 3.. run scoreboard players set @s ap.preview.phase 0
 scoreboard players operation @s ap.preview.dot = @s ap.preview.phase
 
-# Percorso: ritorna 1 se aggancia un nemico
+# Percorso: ritorna 1 se aggancia un nemico. #preview: la sua squadra, da confrontare con i vicini
+scoreboard players operation #preview ap.teamID = @s ap.teamID
 execute positioned ~ ~1.25 ~ if function arenaproject:skills/auxiliary/range_preview/step run return 1
 
 # Nessuno: il bersaglio si dimentica dopo 5 tick (niente suoni a raffica sul bordo)

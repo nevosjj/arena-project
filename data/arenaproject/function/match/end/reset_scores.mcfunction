@@ -211,6 +211,7 @@ scoreboard players reset * ap.effect.barrier
 scoreboard players reset * ap.effect.poisoned
 scoreboard players reset * ap.effect.slowed
 scoreboard players reset * ap.effect.poison_source
+scoreboard players reset * ap.effect.poison_next
 scoreboard players reset * ap.effect.weakness
 scoreboard players reset * ap.effect.weakened
 scoreboard players reset * ap.effect.weakness_next
