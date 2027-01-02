@@ -19,15 +19,14 @@ data modify storage arenaproject:ability_data/utility skills set value [\
             item:"ender_pearl",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/ender_pearl"},\
             summary:"Ti teletrasporta in avanti e ti rende più veloce",\
-            description:[\
-                "Ti teletrasporti in avanti, nella direzione in cui guardi",\
-                "Non puoi attraversare i blocchi",\
-                "Dopo il teletrasporto ottieni velocità di movimento"\
+            cost:["Ricarica: ",{text:"18 secondi",color:"yellow"}],\
+            text:[\
+                ["Ti teletrasporti fino a ",{text:"9 blocchi",color:"yellow"}," dove guardi, poi hai il ",{text:"20%",color:"yellow"}," di velocità in più per ",{text:"3 secondi",color:"yellow"},"."]\
             ],\
-            stats:[\
-                {label:"Ricarica",value:"18 secondi"},\
-                {label:"Distanza",value:"9 blocchi"},\
-                {label:"Velocità",value:"+20% per 3 secondi"}\
+            details:[\
+                ["Ti fermi contro i muri, ma sali i gradini alti fino a un blocco"],\
+                ["Tenendo l'abilità in mano vedi dove arriverai"],\
+                ["Da immobilizzato non puoi usarla"]\
             ]\
         }\
     },\
@@ -51,15 +50,13 @@ data modify storage arenaproject:ability_data/utility skills set value [\
             item:"copper_ingot",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/copper_ingot"},\
             summary:"Attira su di te i nemici vicini e li immobilizza",\
-            description:[\
-                "Teletrasporta sulla tua posizione i nemici nel raggio",\
-                "Li immobilizza per una breve durata",\
-                "Non ha effetto sulle evocazioni"\
+            cost:["Ricarica: ",{text:"35 secondi",color:"yellow"}],\
+            text:[\
+                ["Teletrasporti su di te tutti i nemici entro ",{text:"7 blocchi",color:"yellow"}," e infliggi loro ",{text:"Immobilizzazione",color:"#B07CFF",underlined:true,hover_event:{action:"show_text",value:{text:"Non puoi muoverti, saltare né usare le abilità di movimento",color:"gray"}}}," per ",{text:"2 secondi",color:"yellow"},"."]\
             ],\
-            stats:[\
-                {label:"Ricarica",value:"35 secondi"},\
-                {label:"Raggio",value:"7 blocchi"},\
-                {label:"Immobilizzazione",value:"2 secondi"}\
+            details:[\
+                ["Si attiva solo se c'è almeno un nemico nel raggio"],\
+                ["Non ha effetto sulle evocazioni"]\
             ]\
         }\
     },\
@@ -99,23 +96,16 @@ data modify storage arenaproject:ability_data/utility skills set value [\
             item:"milk_bucket",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/milk_bucket"},\
             summary:"Evoca un'orda di mucche che travolge i nemici",\
-            description:[\
-                "Evoca un'orda di mucche davanti a te",\
-                "Le mucche avanzano in avanti",\
-                "All'inizio sono piccole, dopo un breve ritardo crescono",\
-                "Le mucche adulte accelerano",\
-                "Si distruggono appena incontrano un nemico o un muro più alto di un blocco",\
-                "Al contatto con un nemico, lo stordiscono e lo danneggiano",\
-                "Infliggono danni doppi alle evocazioni nemiche"\
+            cost:["Ricarica: ",{text:"40 secondi",color:"yellow"}],\
+            text:[\
+                ["Evochi ",{text:"7 mucche",color:"yellow"}," che corrono in avanti. Ognuna esplode sul nemico che tocca e infligge ",{text:"25 danni",color:"red"}," e ",{text:"Stordimento",color:"#FFA04D",underlined:true,hover_event:{action:"show_text",value:{text:"Non puoi muoverti, saltare, attaccare né usare le abilità",color:"gray"}}}," per ",{text:"3 secondi",color:"yellow"},"."]\
             ],\
-            stats:[\
-                {label:"Ricarica",value:"40 secondi"},\
-                {label:"Mucche",value:"7"},\
-                {label:"Danno",value:"25"},\
-                {label:"Stordimento",value:"3 secondi"},\
-                {label:"Durata",value:"8 secondi"},\
-                {label:"Velocità",value:"1 blocco al secondo, 9 da adulte"},\
-                {label:"Salute",value:"3 colpi"}\
+            details:[\
+                ["Nei primi ",{text:"0,5 secondi",color:"yellow"}," sono piccole, lente e innocue"],\
+                ["Salgono i dislivelli di un blocco, ma esplodono contro recinzioni e muri più alti"],\
+                ["Ogni mucca si può distruggere con ",{text:"3 colpi",color:"yellow"}],\
+                ["Alle evocazioni nemiche infliggono il doppio"],\
+                ["Spariscono dopo ",{text:"8 secondi",color:"yellow"}]\
             ]\
         }\
     },\
@@ -177,18 +167,18 @@ data modify storage arenaproject:ability_data/utility skills set value [\
             item:"stick",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/stick"},\
             summary:"Pari i colpi e fai volare via la spada di chi ti attacca",\
-            description:[\
-                "Alzi la guardia per un istante",\
-                "Se vieni colpito annulli il danno e disarmi chi ti ha attaccato, a qualsiasi distanza",\
-                "La sua spada si pianta a terra lì vicino: dopo un po' può riprenderla andandoci sopra, altrimenti torna da sola",\
-                "Senza spada non si può attaccare né usare l'abilità offensiva",\
-                "Para anche il veleno, le fiamme e i colpi delle evocazioni, ma non il Danno Anello"\
+            cost:["Ricarica: ",{text:"16 secondi",color:"yellow"}],\
+            text:[\
+                ["Alzi la guardia per ",{text:"1 secondo",color:"yellow"},": annulli ogni danno e ",{text:"disarmi",color:"#D9C7A0",underlined:true,hover_event:{action:"show_text",value:{text:"Senza spada non si può attaccare né usare l'abilità offensiva",color:"gray"}}}," chi te lo infligge, a qualsiasi distanza."],\
+                ["La sua spada cade lì vicino: può riprenderla dopo ",{text:"5 secondi",color:"yellow"},", altrimenti torna da sola dopo ",{text:"8 secondi",color:"yellow"},"."]\
             ],\
-            stats:[\
-                {label:"Ricarica",value:"16 secondi"},\
-                {label:"Guardia",value:"1 secondo"},\
-                {label:"Attesa per la spada",value:"5 secondi"},\
-                {label:"Ritorno automatico",value:"dopo altri 3 secondi"}\
+            details:[\
+                ["Para anche danni puri, Veleno, fiamme e colpi delle evocazioni, ma non il Danno Anello"],\
+                ["Puoi parare più colpi con la stessa guardia"],\
+                ["Un colpo parato non applica effetti, e non dà XP né combo"],\
+                ["In guardia nessun colpo può respingerti"],\
+                ["Una stella di Favore Stellare annulla il disarmo"],\
+                ["La ricarica parte subito, anche se non pari niente"]\
             ]\
         }\
     },\

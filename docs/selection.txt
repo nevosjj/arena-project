@@ -45,7 +45,7 @@ Se tutti hanno finito, check_full fa partire subito low_timer.
   11..14        Casuale del tipo t = codice - 10 (anche se il tipo era già scelto)
   100..499      Dettaglio dell'abilità: t = codice / 100, i = codice % 100
   1100..1499    Conferma dell'abilità: t = (codice / 100) % 10, i = codice % 100
-  2100..2499    Dettagli dell'abilità (solo testi nuovi): t e i come sopra
+  2100..2499    Dettagli dell'abilità: t e i come sopra
 
   t = tipo: 1 offensive, 2 utility, 3 support, 4 ultimate
   i = indice dell'abilità nella lista arenaproject:ability_data/<tipo> skills (massimo 99 per tipo)
@@ -96,18 +96,12 @@ Pagina del tipo (pages/type)
   - Casuale del tipo
   - Indietro / ESC: torna all'Hub
 
-Dettaglio dell'abilità (pages/ability, dialog "confirmation")
-  - item (display.item) con display.summary accanto
-  - "Cosa fa": una riga per ogni stringa di display.description
-  - "Statistiche": una riga "label: value" per ogni elemento di display.stats
+Dettaglio dell'abilità (pages/ability)
+  - item (display.item) con display.cost accanto, poi le frasi di display.text
+  - Dettagli / Descrizione: passa a display.details e torna
   - Conferma: salva l'abilità (arenaproject:selection/insertion/select/macro, la stessa della scelta casuale)
     e torna all'Hub, oppure chiude se la selezione è completa
   - Indietro / ESC: torna alla pagina del tipo
-
-Dettaglio con i testi nuovi (pages/ability_text, se c'è display.text)
-  - item con display.cost accanto, poi le frasi di display.text
-  - pulsante Dettagli / Descrizione: passa a display.details e torna
-  - Conferma e Indietro come sopra
 
 Pannello scuro (arenaproject:selection/panel)
   - block_display davanti agli occhi, uno per giocatore, dietro a tutte le pagine
@@ -131,14 +125,11 @@ arenaproject:ability_data/<tipo> skills[i].display (arenaproject:data/abilities/
                item  -> {type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/<nome>"}
                blocco -> {type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/<texture>"}
   summary      una riga: cosa fa l'abilità, per chi legge in fretta (tooltip)
-  description  lista di stringhe: cosa fa, senza numeri. Una voce {sub:"testo"} è un sottopunto
-  stats        lista di {label, value}: i numeri, nello stesso ordine della descrizione
-               quando possibile. Scritti a mano: vanno aggiornati a ogni bilanciamento di technical.
-
-  Testi nuovi, al posto di description e stats (chi non li ha usa la pagina vecchia):
   cost         costo o ricarica: una lista di pezzi di testo
-  text         lista di frasi, ognuna una lista di pezzi, con i numeri che servono per scegliere
-  details      lista di voci: interazioni particolari e numeri secondari (facoltativa)
+  text         lista di frasi con i numeri che servono per scegliere
+  details      lista di voci: interazioni particolari e numeri secondari
+  In text e details ogni riga è una lista di pezzi di testo. I numeri sono scritti a mano:
+  vanno aggiornati a ogni bilanciamento di technical.
   Colori: grigio se non indicato, red danni, green cure, yellow durate/distanze/quantità, aqua XP.
   Effetti: colore proprio, sottolineati, con la spiegazione in hover_event
 

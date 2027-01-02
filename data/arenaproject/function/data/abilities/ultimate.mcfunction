@@ -40,24 +40,17 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
             item:"spider_spawn_egg",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/spider_spawn_egg"},\
             summary:"Evoca un ragno che salta verso il bersaglio e si divide alla morte",\
-            description:[\
-                "Bersaglia un nemico visibile per attivare",\
-                "Evoca un ragno per tutta la durata del round",\
-                "Salta periodicamente verso il bersaglio",\
-                "Al primo nemico che tocca infligge danno ed applica Veleno",\
-                "In volo è considerato un proiettile",\
-                "Quando viene ucciso, si separa in tre ragnetti",\
-                "I ragnetti hanno statistiche minori e non infliggono Veleno",\
-                "Possono essere uccisi da abilità e colpi di spada"\
+            cost:["Pronta dopo ",{text:"70 secondi",color:"yellow"}," dall'inizio del round"],\
+            text:[\
+                ["Bersagli un nemico visibile entro ",{text:"10 blocchi",color:"yellow"}," ed evochi un ragno madre, che gli salta addosso fino alla fine del round."],\
+                ["Ogni salto infligge ",{text:"24 danni",color:"red"}," e ",{text:"Veleno",color:"#8FD14F",underlined:true,hover_event:{action:"show_text",value:{text:"Perdi 7 punti salute al secondo",color:"gray"}}}," per ",{text:"3 secondi",color:"yellow"},". Quando muore si divide in ",{text:"3 ragnetti",color:"yellow"}," da ",{text:"8 danni",color:"red"},"."]\
             ],\
-            stats:[\
-                {label:"Pronta dopo",value:"70 secondi dall'inizio del round"},\
-                {label:"Gittata d'aggancio",value:"10 blocchi"},\
-                {label:"Danno",value:"24 per salto"},\
-                {label:"Veleno",value:"3 secondi"},\
-                {label:"Intervallo di salto",value:"1 secondo"},\
-                {label:"Salute",value:"9 colpi"},\
-                {label:"Ragnetti",value:"3, con 8 di danno e 3 colpi di salute"}\
+            details:[\
+                ["La madre salta ",{text:"1 secondo",color:"yellow"}," dopo l'atterraggio, i ragnetti dopo ",{text:"0,5 secondi",color:"yellow"}],\
+                ["La madre si uccide con ",{text:"9 colpi",color:"yellow"},", un ragnetto con ",{text:"3",color:"yellow"}],\
+                ["I ragnetti non avvelenano"],\
+                ["Se il bersaglio muore, passa al nemico più vicino"],\
+                ["Mentre salta è un proiettile: il Tornado lo respinge"]\
             ]\
         }\
     },\
@@ -124,24 +117,15 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
             item:"cactus",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/cactus_side"},\
             summary:"Trasforma in spine parte dei danni che subisci, poi sparale tutte insieme",\
-            description:[\
-                "Ti ricopri di spine per una breve durata",\
-                "Le spine crescono nei seguenti modi:",\
-                {sub:"Passivamente"},\
-                {sub:"Subendo danni non puri, assorbendone una parte"},\
-                "Dopo un breve ritardo puoi riattivare l'abilità",\
-                "La riattivazione fa esplodere le spine in un'area, restituendo tutti i danni delle spine accumulati",\
-                "Se non la riattivi, le spine esplodono da sole a fine durata",\
-                "Esiste un massimo di danni"\
+            cost:["Pronta dopo ",{text:"70 secondi",color:"yellow"}," dall'inizio del round"],\
+            text:[\
+                ["Per ",{text:"12 secondi",color:"yellow"}," assorbi il ",{text:"50%",color:"yellow"}," dei danni, che fanno crescere le tue spine. Crescono anche da sole, di ",{text:"10",color:"yellow"}," al secondo."],\
+                ["Dopo ",{text:"4 secondi",color:"yellow"}," puoi riattivarla per spararle: infliggono i danni accumulati, fino a ",{text:"200",color:"red"},", ai nemici entro ",{text:"5 blocchi",color:"yellow"},"."]\
             ],\
-            stats:[\
-                {label:"Pronta dopo",value:"70 secondi dall'inizio del round"},\
-                {label:"Durata",value:"12 secondi"},\
-                {label:"Danni assorbiti",value:"50%"},\
-                {label:"Crescita passiva",value:"10 danni al secondo"},\
-                {label:"Danno massimo",value:"200"},\
-                {label:"Ritardo di riattivazione",value:"4 secondi"},\
-                {label:"Raggio",value:"5 blocchi"}\
+            details:[\
+                ["Se non la riattivi, le spine partono da sole alla fine"],\
+                ["I danni puri ignorano l'armatura e non fanno crescere le spine"],\
+                ["Con le spine al massimo continui ad assorbire i danni"]\
             ]\
         }\
     }\

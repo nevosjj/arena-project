@@ -18,15 +18,14 @@ data modify storage arenaproject:ability_data/support skills set value [\
             item:"golden_apple",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/golden_apple"},\
             summary:"Ti dà Rigenerazione e ti toglie i depotenziamenti",\
-            description:[\
-                "Consumi una mela dorata che ti dà Rigenerazione",\
-                "L'effetto si applica anche agli alleati vicini",\
-                "Rimuove i depotenziamenti"\
+            cost:["Ricarica: ",{text:"45 secondi",color:"yellow"}],\
+            text:[\
+                ["Tu e gli alleati entro ",{text:"4 blocchi",color:"yellow"}," ottenete ",{text:"Rigenerazione",color:"#F58AC0",underlined:true,hover_event:{action:"show_text",value:{text:"Recuperi vita un po' alla volta. Ogni colpo che subisci te ne toglie una parte",color:"gray"}}}," per ",{text:"180 punti salute",color:"green"}," e perdete tutti i ",{text:"depotenziamenti",color:"#C58BD9",underlined:true,hover_event:{action:"show_text",value:{text:"Rallentamento, Immobilizzazione, Stordimento, Disarmo, Veleno, Debolezza e Ustione",color:"gray"}}},"."]\
             ],\
-            stats:[\
-                {label:"Ricarica",value:"45 secondi"},\
-                {label:"Rigenerazione",value:"180 punti salute"},\
-                {label:"Raggio alleati",value:"4 blocchi"}\
+            details:[\
+                ["Da stordito non puoi usarla, ma quella di un alleato ti libera"],\
+                ["Chi è disarmato riprende subito la spada"],\
+                ["Si somma alla Rigenerazione che hai già"]\
             ]\
         }\
     },\
@@ -52,17 +51,15 @@ data modify storage arenaproject:ability_data/support skills set value [\
             item:"nether_star",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/nether_star"},\
             summary:"Delle stelle annullano colpi ed effetti negativi e ti curano",\
-            description:[\
-                "Delle stelle ti circondano per una breve durata",\
-                "Ogni stella annulla un colpo, di spada o di abilità, oppure un effetto negativo",\
-                "Un colpo che dà anche un effetto negativo consuma due stelle",\
-                "Ogni stella consumata ti cura"\
+            cost:["Ricarica: ",{text:"35 secondi",color:"yellow"}],\
+            text:[\
+                [{text:"5 stelle",color:"yellow"}," ti circondano per ",{text:"10 secondi",color:"yellow"},". Ognuna annulla un colpo o un effetto negativo, e ti cura di ",{text:"30 punti salute",color:"green"},"."]\
             ],\
-            stats:[\
-                {label:"Ricarica",value:"35 secondi, dalla fine dell'effetto"},\
-                {label:"Durata",value:"10 secondi"},\
-                {label:"Stelle",value:"5"},\
-                {label:"Cura per stella",value:"30 punti salute"}\
+            details:[\
+                ["Un colpo che dà anche un effetto negativo consuma due stelle"],\
+                ["Non ferma i danni puri, il Danno Anello e il Veleno che hai già addosso"],\
+                ["Gli effetti negativi che hai già quando la attivi restano"],\
+                ["La ricarica parte quando finiscono le stelle o il tempo"]\
             ]\
         }\
     },\
@@ -88,21 +85,18 @@ data modify storage arenaproject:ability_data/support skills set value [\
             item:"music_disc_otherside",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/music_disc_otherside"},\
             summary:"Trasformi la tua XP in barriera e potenzi tutta la squadra",\
-            description:[\
-                "Spendi tutta la tua XP e la trasformi in una barriera, divisa tra i vivi della tua squadra",\
-                "Suoni una canzone che dà a tutta la squadra più XP e più velocità",\
-                "Finché suona, nessun colpo può respingere te e la tua squadra",\
-                "Si attiva anche senza XP, ma non dà barriera",\
-                "Se vieni stordito la canzone si interrompe"\
+            cost:["Ricarica: ",{text:"37 secondi",color:"yellow"}],\
+            text:[\
+                ["Spendi tutta la tua XP: ogni punto diventa ",{text:"2 punti salute",color:"green"}," di ",{text:"Barriera",color:"#FFE9A8",underlined:true,hover_event:{action:"show_text",value:{text:"Subisce i danni al posto tuo, tranne i danni puri e il Danno Anello",color:"gray"}}},", divisi tra i vivi della tua squadra."],\
+                ["Per ",{text:"8 secondi",color:"yellow"}," la squadra ha il ",{text:"20%",color:"yellow"}," di velocità in più, genera XP passiva il ",{text:"50%",color:"aqua"}," più in fretta e ottiene ",{text:"1 XP",color:"aqua"}," in più ogni volta."]\
             ],\
-            stats:[\
-                {label:"Ricarica",value:"37 secondi, dalla fine dell'effetto"},\
-                {label:"Durata",value:"8 secondi"},\
-                {label:"Barriera",value:"2 punti salute per ogni XP spesa"},\
-                {label:"XP passiva",value:"50% più veloce"},\
-                {label:"XP in più",value:"1 da ogni fonte"},\
-                {label:"Velocità",value:"+20%"},\
-                {label:"Resistenza al knockback",value:"100%"}\
+            details:[\
+                ["Se vieni stordito la canzone si interrompe, ma la Barriera resta"],\
+                ["Finché suona, nessun colpo può respingere la tua squadra"],\
+                ["L'XP in più vale per quella passiva, i colpi di spada e le combo"],\
+                ["Si attiva anche senza XP, ma non dà Barriera"],\
+                ["Due canzoni nella stessa squadra non si sommano"],\
+                ["La ricarica parte quando la canzone finisce"]\
             ]\
         }\
     },\
@@ -127,17 +121,16 @@ data modify storage arenaproject:ability_data/support skills set value [\
             item:"ghast_tear",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/ghast_tear"},\
             summary:"Ti incateni a un nemico e ti curi con il danno che subisce",\
-            description:[\
-                "Incateni te e un nemico visibile davanti a te",\
-                "Il danno che viene inferto sulla vittima ti cura in parte",\
-                "La catena si spezza se il nemico si allontana troppo"\
+            cost:["Ricarica: ",{text:"40 secondi",color:"yellow"}],\
+            text:[\
+                ["Ti incateni per ",{text:"8 secondi",color:"yellow"}," a un nemico visibile entro ",{text:"5 blocchi",color:"yellow"}," e ti curi del ",{text:"40% del danno",color:"green"}," che subisce."]\
             ],\
-            stats:[\
-                {label:"Ricarica",value:"40 secondi, dalla fine dell'effetto"},\
-                {label:"Gittata d'aggancio",value:"5 blocchi"},\
-                {label:"Cura",value:"40% del danno subito dalla vittima"},\
-                {label:"Rottura della catena",value:"oltre 9 blocchi"},\
-                {label:"Durata",value:"8 secondi"}\
+            details:[\
+                ["Si spezza se il nemico si allontana oltre ",{text:"9 blocchi",color:"yellow"}],\
+                ["Conta il danno di chiunque, anche dei tuoi alleati"],\
+                ["Il danno assorbito da una Barriera non ti cura"],\
+                ["Una volta agganciata, i muri non la spezzano"],\
+                ["La ricarica parte quando la catena finisce"]\
             ]\
         }\
     },\
@@ -169,20 +162,16 @@ data modify storage arenaproject:ability_data/support skills set value [\
             item:"dispenser",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:blocks",sprite:"block/dispenser_front"},\
             summary:"Evoca un distributore che spara proiettili curativi",\
-            description:[\
-                "Evoca un distributore volante che mira all'alleato più vicino",\
-                "Spara periodicamente un proiettile che cura il primo alleato che colpisce",\
-                "Può essere distrutto da abilità e colpi di spada"\
+            cost:["Ricarica: ",{text:"50 secondi",color:"yellow"}],\
+            text:[\
+                ["Evochi un distributore volante per ",{text:"6 secondi",color:"yellow"},". Ogni ",{text:"1,5 secondi",color:"yellow"}," spara all'alleato più vicino entro ",{text:"3 blocchi",color:"yellow"},", te compreso, e lo cura di ",{text:"60 punti salute",color:"green"},"."]\
             ],\
-            stats:[\
-                {label:"Ricarica",value:"50 secondi, dalla fine dell'effetto"},\
-                {label:"Durata",value:"6 secondi"},\
-                {label:"Raggio di mira",value:"3 blocchi"},\
-                {label:"Intervallo di sparo",value:"1,5 secondi"},\
-                {label:"Cura",value:"60 punti salute per proiettile"},\
-                {label:"Velocità proiettili",value:"18 blocchi al secondo"},\
-                {label:"Salute",value:"60 punti salute"},\
-                {label:"Difesa",value:"50% dai danni abilità"}\
+            details:[\
+                ["Il proiettile cura il primo alleato che tocca"],\
+                ["Attraversa i nemici, ma si ferma contro i muri"],\
+                ["Ha ",{text:"60 punti salute",color:"yellow"}," e dimezza i danni abilità: i nemici possono distruggerlo"],\
+                ["Se non c'è nessuno nel raggio, aspetta e spara appena arriva qualcuno"],\
+                ["La ricarica parte quando sparisce"]\
             ]\
         }\
     },\
