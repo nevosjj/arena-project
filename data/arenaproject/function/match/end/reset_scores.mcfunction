@@ -194,6 +194,11 @@ scoreboard players reset * ap.power_song.bonus
 scoreboard players reset * ap.end_teleport.counter
 scoreboard players reset * ap.squid_ink.hits
 scoreboard players reset * ap.portal.hold
+scoreboard players reset * ap.grapple.hold
+scoreboard players reset * ap.impulse.left
+scoreboard players reset * ap.impulse.up
+scoreboard players reset * ap.impulse.forward
+scoreboard players reset * ap.impulse.on
 scoreboard players reset * ap.cactus.time
 scoreboard players reset * ap.cactus.spines
 scoreboard players reset * ap.cactus.pulse

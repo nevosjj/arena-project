@@ -13,6 +13,8 @@
 $item replace entity @s armor.chest with $(material)_chestplate[attribute_modifiers=[],unbreakable={},enchantments={"minecraft:binding_curse":1},enchantment_glint_override=false,tooltip_display={hide_tooltip:true},custom_data={ap_outfit:1b}]
 $item replace entity @s armor.legs with $(material)_leggings[attribute_modifiers=[],unbreakable={},enchantments={"minecraft:binding_curse":1},enchantment_glint_override=false,tooltip_display={hide_tooltip:true},custom_data={ap_outfit:1b}]
 $item replace entity @s armor.feet with $(material)_boots[attribute_modifiers=[],unbreakable={},enchantments={"minecraft:binding_curse":1},enchantment_glint_override=false,tooltip_display={hide_tooltip:true},custom_data={ap_outfit:1b}]
+# Spinta (skills/auxiliary/impulse): un incantesimo in più sugli stivali
+function arenaproject:skills/auxiliary/impulse/enable
 
 # Testa: un blocco qualsiasi si vede in testa. In una funzione a parte: con "none" la riga
 # macro non sarebbe un oggetto valido, e una riga sbagliata fa fallire tutta la funzione

@@ -103,6 +103,12 @@
             "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/execution/menu"}
         },
         {
+            "label": {"text": "Rampino di prova", "color": "yellow"},
+            "tooltip": {"text": "Acceso/spento, solo per te: il tasto del controllo lancia il gancio, e di nuovo ti tira. Senza ricarica. Si spegne a fine partita"},
+            "width": 150,
+            "action": {"type": "minecraft:run_command", "command": "/function arenaproject:admin/main/grapple"}
+        },
+        {
             "label": {"text": "Annulla partita", "color": "red"},
             "tooltip": {"text": "Chiude la partita senza vincitore e senza registrarla"},
             "width": 150,

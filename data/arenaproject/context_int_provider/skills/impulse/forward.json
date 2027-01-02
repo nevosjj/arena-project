@@ -1,0 +1,176 @@
+{
+  "type": "minecraft:mod",
+  "left": {
+    "type": "minecraft:add",
+    "inputs": [
+      {
+        "type": "minecraft:from_float",
+        "input": {
+          "type": "minecraft:round",
+          "input": {
+            "type": "minecraft:max",
+            "inputs": [
+              -128,
+              {
+                "type": "minecraft:min",
+                "inputs": [
+                  127,
+                  {
+                    "type": "minecraft:mul",
+                    "inputs": [
+                      32,
+                      {
+                        "type": "minecraft:add",
+                        "inputs": [
+                          {
+                            "type": "minecraft:mul",
+                            "inputs": [
+                              -1,
+                              {
+                                "type": "minecraft:sub",
+                                "left": {
+                                  "type": "minecraft:storage",
+                                  "storage": "arenaproject:game_memory",
+                                  "path": "impulse.x",
+                                  "fallback": 0
+                                },
+                                "right": {
+                                  "type": "minecraft:storage",
+                                  "storage": "arenaproject:game_memory",
+                                  "path": "impulse.mx",
+                                  "fallback": 0
+                                }
+                              },
+                              {
+                                "type": "minecraft:sin",
+                                "input": {
+                                  "type": "minecraft:mul",
+                                  "inputs": [
+                                    {
+                                      "type": "minecraft:storage",
+                                      "storage": "arenaproject:game_memory",
+                                      "path": "impulse.yaw",
+                                      "fallback": 0
+                                    },
+                                    0.017453292
+                                  ]
+                                }
+                              },
+                              {
+                                "type": "minecraft:cos",
+                                "input": {
+                                  "type": "minecraft:mul",
+                                  "inputs": [
+                                    {
+                                      "type": "minecraft:storage",
+                                      "storage": "arenaproject:game_memory",
+                                      "path": "impulse.pitch",
+                                      "fallback": 0
+                                    },
+                                    0.017453292
+                                  ]
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "type": "minecraft:mul",
+                            "inputs": [
+                              -1,
+                              {
+                                "type": "minecraft:sub",
+                                "left": {
+                                  "type": "minecraft:storage",
+                                  "storage": "arenaproject:game_memory",
+                                  "path": "impulse.y",
+                                  "fallback": 0
+                                },
+                                "right": {
+                                  "type": "minecraft:storage",
+                                  "storage": "arenaproject:game_memory",
+                                  "path": "impulse.my",
+                                  "fallback": 0
+                                }
+                              },
+                              {
+                                "type": "minecraft:sin",
+                                "input": {
+                                  "type": "minecraft:mul",
+                                  "inputs": [
+                                    {
+                                      "type": "minecraft:storage",
+                                      "storage": "arenaproject:game_memory",
+                                      "path": "impulse.pitch",
+                                      "fallback": 0
+                                    },
+                                    0.017453292
+                                  ]
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "type": "minecraft:mul",
+                            "inputs": [
+                              {
+                                "type": "minecraft:sub",
+                                "left": {
+                                  "type": "minecraft:storage",
+                                  "storage": "arenaproject:game_memory",
+                                  "path": "impulse.z",
+                                  "fallback": 0
+                                },
+                                "right": {
+                                  "type": "minecraft:storage",
+                                  "storage": "arenaproject:game_memory",
+                                  "path": "impulse.mz",
+                                  "fallback": 0
+                                }
+                              },
+                              {
+                                "type": "minecraft:cos",
+                                "input": {
+                                  "type": "minecraft:mul",
+                                  "inputs": [
+                                    {
+                                      "type": "minecraft:storage",
+                                      "storage": "arenaproject:game_memory",
+                                      "path": "impulse.yaw",
+                                      "fallback": 0
+                                    },
+                                    0.017453292
+                                  ]
+                                }
+                              },
+                              {
+                                "type": "minecraft:cos",
+                                "input": {
+                                  "type": "minecraft:mul",
+                                  "inputs": [
+                                    {
+                                      "type": "minecraft:storage",
+                                      "storage": "arenaproject:game_memory",
+                                      "path": "impulse.pitch",
+                                      "fallback": 0
+                                    },
+                                    0.017453292
+                                  ]
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      256
+    ]
+  },
+  "right": 256
+}

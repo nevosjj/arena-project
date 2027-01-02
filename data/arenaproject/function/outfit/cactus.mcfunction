@@ -9,3 +9,5 @@
 item replace entity @s armor.chest with leather_chestplate[dyed_color=7054898,trim={material:"minecraft:netherite",pattern:"minecraft:rib"},attribute_modifiers=[],unbreakable={},enchantments={"minecraft:binding_curse":1},enchantment_glint_override=false,tooltip_display={hide_tooltip:true},custom_data={ap_outfit:1b}]
 item replace entity @s armor.legs with leather_leggings[dyed_color=7054898,trim={material:"minecraft:netherite",pattern:"minecraft:silence"},attribute_modifiers=[],unbreakable={},enchantments={"minecraft:binding_curse":1},enchantment_glint_override=false,tooltip_display={hide_tooltip:true},custom_data={ap_outfit:1b}]
 item replace entity @s armor.feet with leather_boots[dyed_color=7054898,trim={material:"minecraft:netherite",pattern:"minecraft:rib"},attribute_modifiers=[],unbreakable={},enchantments={"minecraft:binding_curse":1},enchantment_glint_override=false,tooltip_display={hide_tooltip:true},custom_data={ap_outfit:1b}]
+# Spinta (skills/auxiliary/impulse): un incantesimo in più sugli stivali
+function arenaproject:skills/auxiliary/impulse/enable

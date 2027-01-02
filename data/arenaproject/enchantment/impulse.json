@@ -1,0 +1,1008 @@
+{
+  "description": {
+    "text": "Spinta"
+  },
+  "supported_items": [
+    "minecraft:leather_boots"
+  ],
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 1,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "feet"
+  ],
+  "effects": {
+    "minecraft:tick": [
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.left",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 1
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.03125
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.left",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 2
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.0625
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.left",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 4
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.125
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.left",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 8
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.25
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.left",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 16
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.5
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.left",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 32
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 1
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.left",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 64
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 2
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.left",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 128
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            1,
+            0,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": -4
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.up",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 1
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.03125
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.up",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 2
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.0625
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.up",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 4
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.125
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.up",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 8
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.25
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.up",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 16
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.5
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.up",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 32
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 1
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.up",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 64
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 2
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.up",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 128
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            1,
+            0
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": -4
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.forward",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 1
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.03125
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.forward",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 2
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.0625
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.forward",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 4
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.125
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.forward",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 8
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.25
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.forward",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 16
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 0.5
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.forward",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 32
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 1
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.forward",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 64
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": 2
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:mod",
+            "left": {
+              "type": "minecraft:div",
+              "left": {
+                "type": "minecraft:score",
+                "score": "ap.impulse.forward",
+                "target": {
+                  "type": "context",
+                  "target": "this"
+                },
+                "fallback": 0
+              },
+              "right": 128
+            },
+            "right": 2
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:apply_impulse",
+          "direction": [
+            0,
+            0,
+            1
+          ],
+          "coordinate_scale": [
+            1,
+            1,
+            1
+          ],
+          "magnitude": -4
+        }
+      },
+      {
+        "requirements": {
+          "type": "minecraft:int_value_check",
+          "value": {
+            "type": "minecraft:score",
+            "score": "ap.impulse.on",
+            "target": {
+              "type": "context",
+              "target": "this"
+            },
+            "fallback": 0
+          },
+          "test": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "arenaproject:skills/auxiliary/impulse/done"
+        }
+      }
+    ]
+  }
+}

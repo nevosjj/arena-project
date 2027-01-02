@@ -191,6 +191,12 @@ scoreboard objectives add ap.power_song.bonus dummy
 scoreboard objectives add ap.end_teleport.counter dummy
 scoreboard objectives add ap.squid_ink.hits dummy
 scoreboard objectives add ap.portal.hold dummy
+scoreboard objectives add ap.grapple.hold dummy
+# Spinta ai giocatori (arenaproject:skills/auxiliary/impulse/*)
+scoreboard objectives add ap.impulse.left dummy
+scoreboard objectives add ap.impulse.up dummy
+scoreboard objectives add ap.impulse.forward dummy
+scoreboard objectives add ap.impulse.on dummy
 scoreboard objectives add ap.cactus.time dummy
 scoreboard objectives add ap.cactus.spines dummy
 scoreboard objectives add ap.cactus.pulse dummy

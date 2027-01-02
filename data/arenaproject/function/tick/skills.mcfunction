@@ -69,6 +69,11 @@ execute as @a[scores={ap.effect.disarmed=0..}] at @s run function arenaproject:e
 execute as @e[type=item_display,tag=disarm.sword] at @s run function arenaproject:effects/disarm/sword/tick with entity @s data
 execute as @e[type=text_display,tag=disarm.label] run function arenaproject:effects/disarm/sword/label_check
 
+# Rampino (prototipo): tasto, gancio (volo e viaggio), poi i nodi della corda
+scoreboard players remove @a[scores={ap.grapple.hold=1..}] ap.grapple.hold 1
+execute as @e[type=marker,tag=grapple.hook] at @s run function arenaproject:skills/list/utility/grapple/hook/tick with entity @s data
+execute as @e[type=bat,tag=grapple.node] run function arenaproject:skills/list/utility/grapple/rope/tick with entity @s data
+
 # Ragno madre (l'evocazione è la hitbox, il ragno la segue) e melodia della sua morte
 execute as @e[type=interaction,tag=broodmother.summon] at @s run function arenaproject:skills/list/ultimate/broodmother/tick
 execute as @e[type=marker,tag=broodmother.dirge] at @s run function arenaproject:skills/list/ultimate/broodmother/dirge

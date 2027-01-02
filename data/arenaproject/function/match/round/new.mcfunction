@@ -55,6 +55,8 @@ function arenaproject:summon/cleanup
 
 # Abilità rimaste attive nel round precedente
 # Tutti i marker in partita sono di abilità (solo nella dimensione di Arena)
+# Rampino (prima dei marker: toglie anche i loro score)
+execute as @e[tag=grapple.part] run function arenaproject:skills/list/utility/grapple/remove
 execute in arenaproject:world run kill @e[type=marker,distance=0..,tag=!nevlobby.melody]
 kill @e[type=block_display,tag=slime_punch.splat]
 kill @e[type=block_display,tag=cactus_armor.part]

@@ -57,6 +57,9 @@ attribute @s minecraft:bounciness modifier remove arenaproject:slime_punch/bounc
 ## Disarmo, guardia (le spade incrociate spariscono da sole)
 function arenaproject:skills/list/utility/disarm/clear
 
+## Rampino (prototipo)
+function arenaproject:skills/list/utility/grapple/clear
+
 ## Abilità a carica e Sputo di seppia (i dati li toglie macro_tags)
 function arenaproject:skills/auxiliary/charging/clear
 tag @s remove squid_ink.active
