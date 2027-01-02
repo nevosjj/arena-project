@@ -12,6 +12,7 @@
 # Entità che spariscono da sole solo con il tick: testi di danni e cure, biscotti e inchiostro in volo, meloni e angurie, stelle, barriere, spade di Disarmo, giustiziamenti
 kill @e[type=text_display,tag=feedback_text]
 kill @e[type=text_display,tag=head_text]
+kill @e[type=block_display,tag=selection.panel]
 kill @e[type=item,tag=cookie.projectile]
 kill @e[type=item,tag=squid_ink.projectile]
 execute as @e[type=item_display,tag=melon_cannon.part] run function arenaproject:skills/list/offensive/melon_cannon/remove

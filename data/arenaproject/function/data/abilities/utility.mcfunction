@@ -143,19 +143,17 @@ data modify storage arenaproject:ability_data/utility skills set value [\
             item:"slime_ball",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/slime_ball"},\
             summary:"Il tuo prossimo colpo scaraventa via il nemico",\
-            description:[\
-                "Potenzia il tuo prossimo colpo di spada",\
-                "Il potenziamento infligge più danno e scaraventa via il nemico colpito",\
-                "Se il nemico sbatte contro un muro, viene stordito e subisce danni",\
-                "Lo stesso accade se incontra un altro giocatore nemico, infliggendo l'effetto ad entrambi"\
+            cost:["Ricarica: ",{text:"20 secondi",color:"yellow"}],\
+            text:[\
+                ["Per ",{text:"3 secondi",color:"yellow"}," il tuo prossimo colpo di spada infligge il ",{text:"50% di danno in più",color:"red"}," e scaraventa via il nemico."],\
+                ["Se sbatte contro un muro o un altro nemico subisce ",{text:"40 danni",color:"red"}," e ",{text:"Stordimento",color:"#FFA04D",underlined:true,hover_event:{action:"show_text",value:{text:"Non puoi muoverti, saltare, attaccare né usare le abilità",color:"gray"}}}," per ",{text:"3 secondi",color:"yellow"},"."]\
             ],\
-            stats:[\
-                {label:"Ricarica",value:"20 secondi"},\
-                {label:"Durata",value:"3 secondi"},\
-                {label:"Attacco",value:"+50%"},\
-                {label:"Spinta",value:"+300%"},\
-                {label:"Danno all'impatto",value:"40"},\
-                {label:"Stordimento",value:"3 secondi"}\
+            details:[\
+                ["Contro un altro nemico, danno e Stordimento valgono per tutti e due"],\
+                ["Se vieni stordito prima di colpire, perdi il pugno"],\
+                ["Le evocazioni non lo consumano e non vengono scaraventate via"],\
+                ["La ricarica parte quando colpisci o quando perdi il pugno"],\
+                ["Finché è carico diventi più grande del ",{text:"25%",color:"yellow"}]\
             ]\
         }\
     },\

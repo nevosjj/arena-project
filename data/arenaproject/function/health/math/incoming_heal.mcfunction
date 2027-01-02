@@ -1,3 +1,6 @@
+# Round finito: niente cure (come arenaproject:health/regeneration/heal)
+execute if data storage arenaproject:game_memory round{ended:1b} run return run scoreboard players reset @s ap.incoming_heal
+
 # Ustione (Respiro ustionante): cure ridotte, prima del limite
 execute if score @s ap.burning_breath.cut matches 1.. store result score @s ap.incoming_heal run compute entity @s integer arenaproject:health/heal/burned
 

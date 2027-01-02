@@ -87,22 +87,17 @@ data modify storage arenaproject:ability_data/ultimate skills set value [\
             item:"gunpowder",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/gunpowder"},\
             summary:"Se muori mentre l'uovo esiste, rinasci nella sua posizione",\
-            description:[\
-                "Evoca un uovo di fenice davanti a te, che si ferma contro i muri",\
-                "Rimane fermo per tutta la durata",\
-                "Se muori mentre c'è l'uovo, dopo un breve ritardo, rinasci sulla sua posizione",\
-                "La rinascita applica Debolezza e azzera certe statistiche",\
-                "Può essere distrutto da abilità e colpi di spada"\
+            cost:["Pronta dopo ",{text:"80 secondi",color:"yellow"}," dall'inizio del round"],\
+            text:[\
+                ["Evochi un uovo fino a ",{text:"8 blocchi",color:"yellow"}," davanti a te, che resta lì per ",{text:"20 secondi",color:"yellow"},"."],\
+                ["Se muori mentre c'è l'uovo, dopo ",{text:"2 secondi",color:"yellow"}," rinasci nella sua posizione con il ",{text:"15% della vita",color:"green"}," e ",{text:"Debolezza",color:"#C58BD9",underlined:true,hover_event:{action:"show_text",value:{text:"Infliggi meno danni, con la spada e con le abilità",color:"gray"}}}," del ",{text:"25%",color:"yellow"}," per ",{text:"5 secondi",color:"yellow"},"."]\
             ],\
-            stats:[\
-                {label:"Pronta dopo",value:"80 secondi dall'inizio del round"},\
-                {label:"Distanza",value:"8 blocchi"},\
-                {label:"Durata",value:"20 secondi"},\
-                {label:"Ritardo della rinascita",value:"2 secondi"},\
-                {label:"Vita alla rinascita",value:"15% della vita massima"},\
-                {label:"Azzera",value:"XP, effetti, barriera, rigenerazione e abilità attive"},\
-                {label:"Debolezza",value:"25% per 5 secondi"},\
-                {label:"Salute",value:"250 punti salute"}\
+            details:[\
+                ["L'uovo ha ",{text:"250 punti salute",color:"yellow"},": abilità e spada possono distruggerlo"],\
+                ["Se lo distruggono mentre stai rinascendo, muori davvero"],\
+                ["Rinascendo perdi XP, effetti, Barriera, Rigenerazione e abilità attive"],\
+                ["Le ricariche e le tue evocazioni invece restano"],\
+                ["Si ferma contro i muri: tenendo l'abilità in mano vedi dove apparirà"]\
             ]\
         }\
     },\

@@ -17,7 +17,7 @@ execute if score @s ap.counter.support2 matches 40.. run scoreboard players set 
 # Mira continua: il visual guarda l'alleato più vicino entro range
 # (l'evocazione si marca con un tag per confrontare la squadra, niente fakeplayer)
 tag @s add regen_dispenser.self
-$execute as @a[tag=in_game,gamemode=!spectator,distance=..$(range)] if score @s ap.teamID = @e[type=interaction,tag=regen_dispenser.self,distance=..1,limit=1] ap.teamID run tag @s add regen_dispenser.aim
+$execute positioned ~ ~-1 ~ as @a[tag=in_game,gamemode=!spectator,distance=..$(range)] if score @s ap.teamID = @e[type=interaction,tag=regen_dispenser.self,distance=..1,limit=1] ap.teamID run tag @s add regen_dispenser.aim
 tag @s remove regen_dispenser.self
 # Il dispenser (facing:north) va ruotato con yaw +180 e pitch invertito rispetto alla mira:
 # è esattamente la direzione inversa, dal busto del bersaglio (piedi + 1) verso il dispenser.
@@ -35,5 +35,7 @@ execute as @e[type=block_display,tag=regen_dispenser.visual,distance=..0.1,limit
 execute as @e[type=marker,tag=regen_dispenser.range,distance=..0.1,limit=1] at @s run function arenaproject:skills/list/support/regen_dispenser/range with entity @s data
 
 # Sparo: prima scala, a 0 spara (spari ogni delay tick, l'ultimo a fine durata; senza bersaglio resta in attesa)
+# A round finito non spara più
+execute if data storage arenaproject:game_memory round{ended:1b} run return 0
 scoreboard players remove @s ap.counter.support 1
 execute if score @s ap.counter.support matches ..0 run function arenaproject:skills/list/support/regen_dispenser/shoot with entity @s data

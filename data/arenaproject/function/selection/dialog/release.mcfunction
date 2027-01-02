@@ -11,3 +11,4 @@
 
 dialog show @s {type:"minecraft:notice",title:"",pause:false}
 dialog clear @s
+function arenaproject:selection/panel/close

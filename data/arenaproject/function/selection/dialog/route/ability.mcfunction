@@ -1,5 +1,6 @@
 #######################################################################
 ## Chiamata da arenaproject:selection/dialog/route (codici 100..499) ##
+## || arenaproject:selection/dialog/route/details (2100..2499)       ##
 ## Tipo t = (codice / 100) % 10, indice i = codice % 100             ##
 #######################################################################
 

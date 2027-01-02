@@ -60,17 +60,16 @@ data modify storage arenaproject:ability_data/offensive skills set value [\
             item:"ice_ball",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/ice_ball"},\
             summary:"Soffia un cono di ghiaccio che danneggia e rallenta",\
-            description:[\
-                "Soffia un cono di ghiaccio davanti a te, che si allarga con la distanza",\
-                "Infligge danno e rallenta i nemici colpiti",\
-                "Il danno si riduce se il nemico è coperto da un muro"\
+            cost:["Costo: ",{text:"90 XP",color:"aqua"}],\
+            text:[\
+                ["Soffi un cono di ghiaccio lungo ",{text:"6 blocchi",color:"yellow"},", che infligge ",{text:"110 danni",color:"red"},"."],\
+                ["I nemici colpiti subiscono ",{text:"Rallentamento",color:"#7FA6FF",underlined:true,hover_event:{action:"show_text",value:{text:"Riduce la velocità di movimento e l'altezza del salto",color:"gray"}}}," del ",{text:"40%",color:"yellow"}," per ",{text:"3 secondi",color:"yellow"},"."]\
             ],\
-            stats:[\
-                {label:"Costo",value:"90 XP"},\
-                {label:"Distanza",value:"6 blocchi"},\
-                {label:"Danno",value:"110"},\
-                {label:"Rallentamento",value:"-40% movimento e salto per 3 secondi"},\
-                {label:"Danno se coperto",value:"-50%"}\
+            details:[\
+                ["Attraverso i muri il danno si dimezza, il Rallentamento no"],\
+                ["Parte stretto e si allarga con la distanza, ma colpisce anche chi ti sta addosso"],\
+                ["Danneggia le evocazioni, ma non le rallenta"],\
+                ["Un altro soffio non somma il Rallentamento: fa ripartire la durata"]\
             ]\
         }\
     },\

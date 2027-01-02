@@ -1,18 +1,24 @@
-#################################################################
-## Chiamato da arenaproject:tick/skills                        ##
-## Funzione tick di vampiric_chain                             ##
-## Controlla se esiste ancora il bersaglio ancorato nel raggio ##
-#################################################################
+############################################################################
+## Chiamata da arenaproject:tick/skills                                   ##
+## Esecutore: il marker | Macro: i suoi data (ID, range)                  ##
+## Segue chi ha lanciato, a qualsiasi distanza (teletrasporti compresi).  ##
+## La catena si spezza a fine durata, se il bersaglio è oltre range, o se ##
+## muore uno dei due (in 2v2 il round continua)                           ##
+############################################################################
 
 ## Teletrasporto (proprietario)
-$tp @s @a[distance=..2,limit=1,sort=nearest,tag=vampiric_chain_user.$(ID)]
+$tp @s @a[limit=1,tag=vampiric_chain_user.$(ID)]
 
 ## Durata (score sul marker, preso da data.duration): a 0 la catena si spezza
 execute if score @s ap.duration.support matches ..0 run return run function arenaproject:skills/list/support/vampiric_chain/end with entity @s data
 scoreboard players remove @s ap.duration.support 1
 
-## Controllo distanza bersaglio
-$execute if entity @a[distance=$(range)..,limit=1,tag=vampiric_chain_target.$(ID)] run return run function arenaproject:skills/list/support/vampiric_chain/end with entity @s data 
+## Morto uno dei due
+$execute if entity @a[tag=round.dead,tag=vampiric_chain_user.$(ID)] run return run function arenaproject:skills/list/support/vampiric_chain/end with entity @s data
+$execute if entity @a[tag=round.dead,tag=vampiric_chain_target.$(ID)] run return run function arenaproject:skills/list/support/vampiric_chain/end with entity @s data
+
+## Controllo distanza bersaglio (dalla posizione nuova)
+$execute at @s if entity @a[distance=$(range)..,limit=1,tag=vampiric_chain_target.$(ID)] run return run function arenaproject:skills/list/support/vampiric_chain/end with entity @s data 
 
 ## temp++ 
 scoreboard players add @s ap.temp 1

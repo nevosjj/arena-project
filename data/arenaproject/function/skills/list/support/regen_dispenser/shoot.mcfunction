@@ -6,7 +6,8 @@
 #######################################################################################
 
 # Bersaglio: alleato più vicino entro range (i data dell'evocazione bastano al targeting)
-function arenaproject:skills/auxiliary/targeting/select_allies_single with entity @s data
+# Dai piedi (il dispenser è un blocco più in alto), come il cerchio
+execute positioned ~ ~-1 ~ run function arenaproject:skills/auxiliary/targeting/select_allies_single with entity @s data
 
 # Nessun bersaglio: attesa
 execute unless entity @a[tag=target.selected] run return run function arenaproject:skills/auxiliary/targeting/clear

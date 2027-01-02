@@ -7,6 +7,8 @@
 ## Selezione abilità (dialog): i pulsanti usano /trigger ap.selection.nav (vedi docs/selection.txt)
 # Senza filtro su selecting: chi preme un pulsante a selezione finita riceve dialog clear dalla route
 execute as @a[scores={ap.selection.nav=1..}] at @s run function arenaproject:selection/dialog/nav
+# Pannello scuro dietro ai dialog
+execute as @e[type=block_display,tag=selection.panel] run function arenaproject:selection/panel/tick with entity @s data
 
 # Morti vanilla (/kill, vuoto): @e[type=player] e non @a, esclude chi non è ancora rinato
 execute as @e[type=player,tag=in_game,scores={ap.deaths=1..}] at @s run function arenaproject:match/round/vanilla_death

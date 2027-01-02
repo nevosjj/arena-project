@@ -126,16 +126,16 @@ data modify storage arenaproject:ability_data/support skills set value [\
             headText:1,\
             item:"ghast_tear",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/ghast_tear"},\
-            summary:"Ti incateni a un nemico e ti curi col danno che gli infliggi",\
+            summary:"Ti incateni a un nemico e ti curi con il danno che subisce",\
             description:[\
                 "Incateni te e un nemico visibile davanti a te",\
-                "Ti curi di una parte del danno che infliggi al bersaglio",\
+                "Il danno che viene inferto sulla vittima ti cura in parte",\
                 "La catena si spezza se il nemico si allontana troppo"\
             ],\
             stats:[\
                 {label:"Ricarica",value:"40 secondi, dalla fine dell'effetto"},\
                 {label:"Gittata d'aggancio",value:"5 blocchi"},\
-                {label:"Cura",value:"40% del danno inflitto"},\
+                {label:"Cura",value:"40% del danno subito dalla vittima"},\
                 {label:"Rottura della catena",value:"oltre 9 blocchi"},\
                 {label:"Durata",value:"8 secondi"}\
             ]\
@@ -180,7 +180,7 @@ data modify storage arenaproject:ability_data/support skills set value [\
                 {label:"Raggio di mira",value:"3 blocchi"},\
                 {label:"Intervallo di sparo",value:"1,5 secondi"},\
                 {label:"Cura",value:"60 punti salute per proiettile"},\
-                {label:"Velocità proiettili",value:"9"},\
+                {label:"Velocità proiettili",value:"18 blocchi al secondo"},\
                 {label:"Salute",value:"60 punti salute"},\
                 {label:"Difesa",value:"50% dai danni abilità"}\
             ]\
@@ -206,17 +206,17 @@ data modify storage arenaproject:ability_data/support skills set value [\
             item:"clock",\
             icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/clock_00"},\
             summary:"Apri un portale in cui tornare per curarti",\
-            description:[\
-                "Generi un portale sulla tua posizione, visibile solo alla tua squadra",\
-                "Riattiva l'abilità per tornarci, da qualsiasi distanza",\
-                "Al teletrasporto, ti curi",\
-                "La cura aumenta in base al tempo di permanenza del portale",\
-                "Se scade senza utilizzo, non conferisce nulla"\
+            cost:["Ricarica: ",{text:"42 secondi",color:"yellow"}],\
+            text:[\
+                ["Apri un portale dove ti trovi, che dura ",{text:"8 secondi",color:"yellow"},". Riattiva l'abilità per tornarci, da qualsiasi distanza."],\
+                ["Al ritorno recuperi ",{text:"30 punti salute",color:"green"}," per ogni secondo in cui è rimasto aperto."]\
             ],\
-            stats:[\
-                {label:"Ricarica",value:"42 secondi, dalla fine dell'effetto"},\
-                {label:"Durata",value:"8 secondi"},\
-                {label:"Cura",value:"30 punti salute per ogni secondo di apertura"}\
+            details:[\
+                ["Se scade prima che tu lo usi, non ti cura"],\
+                ["Lo vede solo la tua squadra"],\
+                ["Da immobilizzato non puoi aprirlo né tornarci"],\
+                ["Se vieni stordito resta aperto, ma devi aspettare per tornarci"],\
+                ["La ricarica parte quando si chiude"]\
             ]\
         }\
     }\

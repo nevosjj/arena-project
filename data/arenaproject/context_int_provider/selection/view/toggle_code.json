@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:add",
+  "inputs": [
+    { "type": "minecraft:storage", "storage": "arenaproject:selection", "path": "view.type.base", "fallback": 0 },
+    { "type": "minecraft:storage", "storage": "arenaproject:selection", "path": "view.type.index", "fallback": 0 },
+    { "type": "minecraft:storage", "storage": "arenaproject:selection", "path": "view.toggle", "fallback": 0 }
+  ]
+}

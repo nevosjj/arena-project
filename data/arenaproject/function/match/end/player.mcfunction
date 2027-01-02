@@ -50,6 +50,7 @@ tag @s remove admin.immortal
 
 # Selezione (se la partita finisce durante la selezione)
 dialog clear @s[tag=selecting]
+execute if entity @s[tag=selecting] run function arenaproject:selection/panel/close
 tag @s remove selecting
 tag @s remove selection.admin
 tag @s remove done_selecting
