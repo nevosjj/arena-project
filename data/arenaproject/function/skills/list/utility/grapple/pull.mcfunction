@@ -1,16 +1,19 @@
-##################################################################
-## Chiamata da arenaproject:skills/list/utility/grapple/route   ##
-## Esecutore e posizione: il gancio piantato                    ##
-## Macro: i suoi data (ID)                                      ##
-## Riattivazione: comincia il viaggio (flight/tick). Senza peso ##
-## né attrito il giocatore va dritto. Punteggi del gancio:      ##
-## ap.temp  -> tick di viaggio                                  ##
-## ap.temp2 -> tick di fila senza avanzare                      ##
-## ap.temp3 -> distanza dall'arrivo (millesimi di blocco)       ##
-##################################################################
+################################################################
+## Chiamata da arenaproject:skills/list/utility/grapple/press ##
+## Esecutore e posizione: il caster | Macro: ID               ##
+## Comincia il volo: da solo verso un blocco (launch/start) o ##
+## insieme al nemico agganciato (drag/start)                  ##
+################################################################
 
-tag @s add grapple.pulling
-scoreboard players set @s ap.temp 0
-scoreboard players set @s ap.temp2 0
+$execute unless entity @e[type=marker,tag=grapple.hook,tag=grapple.set,tag=!grapple.pulling,scores={ap.ID=$(ID)}] run return fail
 
-$execute as @a[tag=in_game,scores={ap.ID=$(ID)},limit=1] at @s run function arenaproject:skills/list/utility/grapple/flight/start
+# Di nuovo IN USO, fino alla fine del volo
+tag @s remove grapple.armed
+scoreboard players reset @s ap.duration.utility
+function arenaproject:skills/activations/flow/unavailable {hotbarIndex:1,skillTYPE_txt:"utility",glassItem:"orange_stained_glass_pane",glassName:"IN USO",glassColor:"gold"}
+function arenaproject:head_text/ability {type:"utility",name:"grapple",entry:"display.recast"}
+
+$tag @e[type=marker,tag=grapple.hook,scores={ap.ID=$(ID)},limit=1] add grapple.go
+execute as @e[type=marker,tag=grapple.go] run function arenaproject:skills/list/utility/grapple/go
+tag @e[type=marker,tag=grapple.go] remove grapple.go
+function arenaproject:health/auxiliary/actionbar

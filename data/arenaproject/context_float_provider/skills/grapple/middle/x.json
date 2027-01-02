@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:mul",
+  "inputs": [
+    0.5,
+    {
+      "type": "minecraft:add",
+      "inputs": [
+        {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "grapple_flight.px",
+          "fallback": 0
+        },
+        {
+          "type": "minecraft:storage",
+          "storage": "arenaproject:game_memory",
+          "path": "grapple_flight.tx",
+          "fallback": 0
+        }
+      ]
+    }
+  ]
+}

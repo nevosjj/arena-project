@@ -182,4 +182,52 @@ data modify storage arenaproject:ability_data/utility skills set value [\
             ]\
         }\
     },\
+    {\
+        meta: {\
+            abilityName:"grapple",\
+            abilityType:"utility",\
+            abilityEffect:"movement"\
+        },\
+        technical: {\
+            cooldown:30,\
+            delayedCooldown:1b,\
+            range:1.2f,\
+            ignoreSummons:1b,\
+            motion:11,\
+            lift:190,\
+            gravity:30,\
+            duration:60,\
+            rope:50,\
+            window:160,\
+            hookWindow:60,\
+            stun:60,\
+            minDistance:12,\
+            xp:20,\
+            boost:100,\
+            speed:0.2f\
+        },\
+        display: {\
+            name:"Rampino",\
+            headName:"ʀᴀᴍᴘɪɴᴏ",\
+            headText:1,\
+            recast:{headText:1},\
+            item:"lead",\
+            icon:{type:"object",object:"atlas",atlas:"minecraft:items",sprite:"item/lead"},\
+            summary:"Lanci un gancio e voli dove si pianta, o contro il nemico che prende",\
+            cost:["Ricarica: ",{text:"30 secondi",color:"yellow"}],\
+            text:[\
+                ["Lanci un gancio. Se si pianta in un blocco hai ",{text:"8 secondi",color:"yellow"}," per riattivare l'abilità e volare fin lì. Dopo un volo di almeno ",{text:"12 blocchi",color:"yellow"}," ottieni ",{text:"20 XP",color:"yellow"}," e il ",{text:"20%",color:"yellow"}," di velocità in più per ",{text:"5 secondi",color:"yellow"},"."],\
+                ["Se aggancia un nemico hai ",{text:"3 secondi",color:"yellow"}," per riattivarla: vi scontrate a metà strada e subite tutti e due ",{text:"Stordimento",color:"#FFA04D",underlined:true,hover_event:{action:"show_text",value:{text:"Non puoi muoverti, saltare, attaccare né usare le abilità",color:"gray"}}}," per ",{text:"3 secondi",color:"yellow"},"."]\
+            ],\
+            details:[\
+                ["Se sbatti contro un muro prima di arrivare, subisci Stordimento per ",{text:"3 secondi",color:"yellow"}],\
+                ["In volo puoi correggere la direzione con i tasti di movimento"],\
+                ["La corda si spezza oltre i ",{text:"50 blocchi",color:"yellow"}],\
+                ["Da stordito perdi il gancio. Da immobilizzato non puoi usarlo né farti lanciare"],\
+                ["Attraversa le evocazioni, e si spezza sulla guardia di Disarmo"],\
+                ["Un nemico che non può essere respinto resta fermo: voli tu fino a lui"],\
+                ["La ricarica parte quando arrivi o perdi il gancio"]\
+            ]\
+        }\
+    },\
 ]

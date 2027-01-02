@@ -1,7 +1,8 @@
 ####################################################################
-## Chiamata da arenaproject:skills/list/utility/grapple/hook/tick ##
+## Chiamata da grapple/hook/{tick,wait,fly} || grapple/drag/start ##
 ## Esecutore e posizione: il gancio | Macro: i suoi data (ID)     ##
-## Corda spezzata: a vuoto, troppo lontano o tempo scaduto        ##
+## Corda spezzata: a vuoto, troppo lontano, tempo scaduto, caster ##
+## stordito, nemico perso o guardia di Disarmo                    ##
 ####################################################################
 
 playsound item.lead.break player @a ~ ~ ~ 2 0.8

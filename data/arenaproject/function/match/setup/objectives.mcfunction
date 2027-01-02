@@ -43,6 +43,7 @@ scoreboard players set @a[tag=in_game] ap.poststat.total_xp_generated 0
 scoreboard players set @a[tag=in_game] ap.poststat.timer_xp_generated 0
 scoreboard players set @a[tag=in_game] ap.poststat.melee_xp_generated 0
 scoreboard players set @a[tag=in_game] ap.poststat.slice_xp_generated 0
+scoreboard players set @a[tag=in_game] ap.poststat.grapple_xp_generated 0
 scoreboard players set @a[tag=in_game] ap.poststat.xp_wasted 0
 # Obiettivi
 scoreboard players set @a[tag=in_game] ap.poststat.powerup_picked 0

@@ -160,6 +160,7 @@ scoreboard players reset * ap.poststat.total_xp_generated
 scoreboard players reset * ap.poststat.timer_xp_generated
 scoreboard players reset * ap.poststat.melee_xp_generated
 scoreboard players reset * ap.poststat.slice_xp_generated
+scoreboard players reset * ap.poststat.grapple_xp_generated
 scoreboard players reset * ap.poststat.xp_wasted
 # Obiettivi
 scoreboard players reset * ap.poststat.powerup_picked
@@ -195,6 +196,9 @@ scoreboard players reset * ap.end_teleport.counter
 scoreboard players reset * ap.squid_ink.hits
 scoreboard players reset * ap.portal.hold
 scoreboard players reset * ap.grapple.hold
+scoreboard players reset * ap.grapple.presses
+scoreboard players reset * ap.grapple.still
+scoreboard players reset * ap.grapple.boost
 scoreboard players reset * ap.impulse.left
 scoreboard players reset * ap.impulse.up
 scoreboard players reset * ap.impulse.forward

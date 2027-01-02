@@ -8,8 +8,6 @@
 ####################################################################
 
 tag @s remove grapple.new
-scoreboard players operation @s ap.ID = @a[tag=grapple.owner,limit=1] ap.ID
-execute store result entity @s data.ID int 1 run scoreboard players get @s ap.ID
 scoreboard players set @s ap.temp 0
 scoreboard players set @s ap.duration.utility 2
 

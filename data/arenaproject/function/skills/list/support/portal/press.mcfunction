@@ -22,6 +22,8 @@ execute if score @s ap.effect.immobilized matches 1.. if function arenaproject:e
 execute store result storage arenaproject:game_memory portal.ID int 1 run scoreboard players get @s ap.ID
 tag @s add portal.traveler
 function arenaproject:skills/list/support/portal/find with storage arenaproject:game_memory portal
+# In volo col Rampino: il volo finisce qui
+execute if entity @s[tag=grapple.active,tag=grapple.flying] run function arenaproject:skills/list/utility/grapple/cancel
 tag @s remove portal.traveler
 execute at @s run function arenaproject:head_text/ability {type:"support",name:"portal",entry:"display.recast"}
 data remove storage arenaproject:game_memory portal

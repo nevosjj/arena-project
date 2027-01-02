@@ -12,7 +12,8 @@ scoreboard players operation @s ap.poststat.total_damage_received += @s ap.posts
 scoreboard players operation @s ap.poststat.total_heal_received = @s ap.poststat.instant_heal_received
 scoreboard players operation @s ap.poststat.total_heal_received += @s ap.poststat.regen_healed
 
-# XP generata = secondi + colpi melee + angurie del Cannone di Meloni (nette, senza scarto)
+# XP generata = secondi + colpi melee + angurie del Cannone di Meloni + Rampino (nette, senza scarto)
 scoreboard players operation @s ap.poststat.total_xp_generated = @s ap.poststat.timer_xp_generated
 scoreboard players operation @s ap.poststat.total_xp_generated += @s ap.poststat.melee_xp_generated
 scoreboard players operation @s ap.poststat.total_xp_generated += @s ap.poststat.slice_xp_generated
+scoreboard players operation @s ap.poststat.total_xp_generated += @s ap.poststat.grapple_xp_generated

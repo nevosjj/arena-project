@@ -29,10 +29,13 @@ execute if score @s ap.end_teleport.counter matches 1.. run function arenaprojec
 
 execute if score @s ap.power_song.time matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.power_song.time",atlas:"items",sprite:"item/music_disc_otherside",color:"#b5e8a0"}
 
+execute if score @s ap.grapple.boost matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.grapple.boost",atlas:"gui",sprite:"mob_effect/speed",color:"#b5e8a0"}
+
 # Abilità attive (Armatura cactus: icona, secondi, danni accumulati)
 execute if entity @s[tag=portal.active] run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.duration.support",atlas:"items",sprite:"item/clock_00",color:"#b5e8a0"}
 execute if entity @s[tag=slime_punch.active] run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.duration.utility",atlas:"items",sprite:"item/slime_ball",color:"#b5e8a0"}
 execute if entity @s[tag=disarm.guard] run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.duration.utility",atlas:"gui",sprite:"mob_effect/resistance",color:"#b5e8a0"}
+execute if entity @s[tag=grapple.active] if score @s ap.duration.utility matches 1.. run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.duration.utility",atlas:"items",sprite:"item/lead",color:"#b5e8a0"}
 execute if entity @s[tag=cactus_armor.active] run function arenaproject:health/auxiliary/actionbar_effect {objective:"ap.cactus.time",atlas:"blocks",sprite:"block/cactus_side",color:"#b5e8a0"}
 execute if entity @s[tag=cactus_armor.active] run data modify storage arenaproject:game_memory bar.effects.extra append value {text:"",extra:[{score:{name:"@s",objective:"ap.cactus.spines"},color:"#7ec850",shadow_color:-11184811},{text:" "}]}
 

@@ -38,3 +38,6 @@ playsound block.anvil.land player @a ~ ~ ~ 1.2 1.4
 playsound item.trident.hit_ground player @a ~ ~ ~ 2 0.7
 playsound item.lead.tied player @a ~ ~ ~ 2 0.8
 particle crit ~ ~ ~ 0.15 0.15 0.15 0.3 12 force
+
+# Si può riattivare
+function arenaproject:skills/list/utility/grapple/hook/attached with entity @s data

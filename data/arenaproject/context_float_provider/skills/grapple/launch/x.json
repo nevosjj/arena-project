@@ -3,34 +3,36 @@
   "left": {
     "type": "minecraft:mul",
     "inputs": [
+      0.045,
       {
         "type": "minecraft:sub",
         "left": {
           "type": "minecraft:storage",
           "storage": "arenaproject:game_memory",
-          "path": "grapple_flight.tz",
+          "path": "grapple_flight.tx",
           "fallback": 0
         },
         "right": {
           "type": "minecraft:storage",
           "storage": "arenaproject:game_memory",
-          "path": "grapple_flight.pz",
+          "path": "grapple_flight.px",
           "fallback": 0
         }
-      },
-      {
-        "type": "minecraft:storage",
-        "storage": "arenaproject:game_memory",
-        "path": "grapple_flight.speed",
-        "fallback": 0
       }
     ]
   },
   "right": {
-    "type": "minecraft:max",
-    "inputs": [
-      0.001,
-      "arenaproject:skills/grapple/distance"
-    ]
+    "type": "minecraft:sub",
+    "left": 1,
+    "right": {
+      "type": "minecraft:pow",
+      "base": 0.955,
+      "exponent": {
+        "type": "minecraft:storage",
+        "storage": "arenaproject:game_memory",
+        "path": "grapple_flight.time",
+        "fallback": 0
+      }
+    }
   }
 }

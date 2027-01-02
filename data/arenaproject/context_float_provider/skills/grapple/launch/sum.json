@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:div",
+  "left": {
+    "type": "minecraft:sub",
+    "left": 1,
+    "right": {
+      "type": "minecraft:pow",
+      "base": 0.99,
+      "exponent": {
+        "type": "minecraft:storage",
+        "storage": "arenaproject:game_memory",
+        "path": "grapple_flight.time",
+        "fallback": 0
+      }
+    }
+  },
+  "right": 0.01
+}

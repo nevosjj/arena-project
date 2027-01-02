@@ -47,7 +47,6 @@ tag @s remove hit.silence
 tag @s remove range_preview.locked
 tag @s remove overtime.outside
 tag @s remove admin.immortal
-tag @s remove grapple.test
 
 # Selezione (se la partita finisce durante la selezione)
 dialog clear @s[tag=selecting]

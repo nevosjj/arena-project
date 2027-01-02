@@ -3,8 +3,8 @@
 ## ADVANCEMENT: arenaproject:skills/utility ##
 ##############################################
 
-## Rampino di prova (arenaproject:admin/main/grapple): il tasto è suo
-execute if entity @s[tag=grapple.test] run return run function arenaproject:skills/list/utility/grapple/press
+## Rampino in uso: lo stesso tasto riattiva l'abilità
+execute if entity @s[tag=grapple.active] run return run function arenaproject:skills/list/utility/grapple/press
 
 ## Immobilizzato: niente abilità di movimento
 execute if score @s ap.effect.immobilized matches 1.. run data modify storage arenaproject:game_memory movement_check set value {skillTYPE_txt:"utility"}

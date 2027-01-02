@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:from_float",
+  "input": {
+    "type": "minecraft:round",
+    "input": {
+      "type": "minecraft:add",
+      "inputs": [
+        8,
+        {
+          "type": "minecraft:mul",
+          "inputs": [
+            0.35,
+            "arenaproject:skills/grapple/distance"
+          ]
+        }
+      ]
+    }
+  }
+}

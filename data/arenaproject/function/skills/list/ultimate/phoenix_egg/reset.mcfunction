@@ -25,6 +25,8 @@ execute if entity @s[tag=squid_ink.active] run function arenaproject:skills/list
 execute if entity @s[tag=portal.active] run function arenaproject:skills/list/support/portal/end
 execute if entity @s[tag=slime_punch.active] run function arenaproject:skills/list/utility/slime_punch/end
 execute if entity @s[tag=disarm.guard] run function arenaproject:skills/list/utility/disarm/end
+execute if entity @s[tag=grapple.active] run function arenaproject:skills/list/utility/grapple/cancel
+execute if score @s ap.grapple.boost matches 0.. run function arenaproject:skills/list/utility/grapple/reward/end
 execute if entity @s[tag=stellar_favor.active] run function arenaproject:skills/list/support/stellar_favor/end
 execute if entity @s[tag=power_song.active] run function arenaproject:skills/list/support/power_song/end
 execute if score @s ap.power_song.time matches 0.. run function arenaproject:skills/list/support/power_song/member/end
