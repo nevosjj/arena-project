@@ -5,6 +5,8 @@
 ## Scheda: name, color, kind (categoria), icon, item, summary,                                      ##
 ## description [testi, o {sub:"…"} per un sottopunto], stats [{label, value}],                      ##
 ## terms [{name, color, text}] (un elenco di "Nome: testo", col nome colorato),                     ##
+## cost, text [frasi], details [voci] (pezzi di testo già colorati, come in docs/selection.txt:     ##
+## cost sta al posto di summary, details si apre con un pulsante),                                  ##
 ## entries (altre schede raccolte in questa, un solo livello).                                      ##
 ## Solo name, color e summary sono obbligatori.                                                     ##
 ## Con entries e senza description la scheda è una scelta di menu (es. i tipi di abilità).          ##

@@ -133,6 +133,9 @@ arenaproject:ability_data/<tipo> skills[i].display (arenaproject:data/abilities/
   Colori: grigio se non indicato, red danni, green cure, yellow durate/distanze/quantità, aqua XP.
   Effetti: colore proprio, sottolineati, con la spiegazione in hover_event
 
+Gli stessi campi li mostra il manuale della lobby (arenaproject:lobby/register/manual):
+chi cambia il formato controlla anche nevlobby:info/manual/pages/entry_rich.
+
 Per aggiungere un'abilità basta aggiungerla alla lista del suo tipo con questi campi:
 la pagina del tipo, i codici e la scelta casuale si adattano da soli.
 
